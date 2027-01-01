@@ -27,6 +27,11 @@ const noRawUi = {
         const banned = ['className', 'class', 'class:list', 'dangerouslySetInnerHTML', 'set:html', ...(allowSvg ? [] : ['style'])];
         if (banned.includes(name)) context.report({ node, message: `\`${name}\` is not allowed here. ${hint}` });
       },
+      'JSXSpreadAttribute > ObjectExpression > Property'(node) {
+        const name = node.key.name ?? node.key.value;
+        if (['className', 'class', 'dangerouslySetInnerHTML', ...(allowSvg ? [] : ['style'])].includes(name))
+          context.report({ node, message: `\`${name}\` is not allowed here. ${hint}` });
+      },
       CallExpression(node) {
         const callee = node.callee.type === 'MemberExpression' ? node.callee.property : node.callee;
         if (callee.name === 'createElement' && node.arguments[0]?.type === 'Literal')
