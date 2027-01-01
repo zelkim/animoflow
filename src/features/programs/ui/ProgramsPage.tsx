@@ -7,8 +7,7 @@ import { colorOfId } from '@/shared/id-color';
 import { flowchartPath, LINKS } from '@/shared/navigation';
 import { forgetOpened, recallId, recallOpened, rememberId, type Opened } from '@/shared/recall';
 import { useResource } from '@/shared/useResource';
-import { collegeIcon, iconOf } from '../model/icons';
-import { allIds, browse, searchPrograms, type College, type Item } from '../model/filter';
+import { allIds, browse, collegeIcon, iconOf, searchPrograms, type College, type Item } from '@/flowchart/react';
 
 const ANY = '';
 const FIRST = 8;

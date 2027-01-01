@@ -26,8 +26,8 @@ test('[B1] a student makes a version from a flowchart, colors and notes a course
   await expect(page.getByRole('button', { name: 'CCPROG2, Programming with Structured Data Types, 3 units, blue, note: Retake with Ana' })).toBeVisible();
   await page.reload();
   await expect(page.getByRole('button', { name: /^CCPROG2,.* blue, note: Retake with Ana/ })).toBeVisible();
-  await page.getByRole('link', { name: 'My versions' }).click();
-  await page.getByRole('link', { name: 'Open My BSCS-ST' }).click();
+  await page.getByRole('link', { name: 'My Flowcharts' }).click();
+  await page.getByRole('link', { name: /^My BSCS-ST/ }).click();
   await expect(page.getByRole('button', { name: /^CCPROG2,.* blue/ })).toBeVisible();
 });
 
@@ -35,7 +35,7 @@ test('[B2] looking without changing anything saves nothing', async ({ page }) =>
   await api(page);
   await edit(page);
   await page.goto('/mine');
-  await expect(page.getByRole('heading', { name: 'No versions yet' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'No flowcharts yet' })).toBeVisible();
 });
 
 test('[B3] a course dragged to another term snaps there, takes its units along, and stays after a reload', async ({ page }) => {
@@ -124,7 +124,8 @@ test('[B8] a version saved to a file can be opened from it', async ({ page, brow
   const other = await (await browser.newContext()).newPage();
   await api(other);
   await other.goto('/mine');
-  await other.getByLabel('Open a file').setInputFiles(path);
+  await other.getByRole('button', { name: 'Create', exact: true }).first().click();
+  await other.getByLabel('Open a saved file').setInputFiles(path);
   await expect(other.getByRole('button', { name: /^CCPROG2,.* pink/ })).toBeVisible();
 });
 
@@ -133,13 +134,13 @@ test('[B9] deleting asks first, and only then deletes', async ({ page }) => {
   await edit(page);
   await course(page, 'CCPROG2').click();
   await page.getByRole('radio', { name: 'Blue' }).check({ force: true });
-  await page.goto('/mine');
-  await page.getByRole('button', { name: 'Delete My BSCS-ST' }).click();
+  await page.keyboard.press('Escape');
+  await page.getByRole('button', { name: 'Delete this flowchart' }).click();
   await page.getByRole('button', { name: 'Keep it' }).click();
-  await expect(page.getByRole('link', { name: 'Open My BSCS-ST' })).toBeVisible();
-  await page.getByRole('button', { name: 'Delete My BSCS-ST' }).click();
-  await page.getByRole('button', { name: 'Delete version' }).click();
-  await expect(page.getByRole('heading', { name: 'No versions yet' })).toBeVisible();
+  await expect(course(page, 'CCPROG2')).toHaveAccessibleName(/blue/);
+  await page.getByRole('button', { name: 'Delete this flowchart' }).click();
+  await page.getByRole('button', { name: 'Delete flowchart' }).click();
+  await expect(page.getByRole('heading', { name: 'No flowcharts yet' })).toBeVisible();
 });
 
 test('[B10] a correction to the checklist reaches a saved version, and its changes stay', async ({ page }) => {
@@ -174,7 +175,7 @@ test('[B12] a damaged share link and a deleted version say so, and lead somewher
   await expect(page.getByRole('heading', { name: 'This link is damaged' })).toBeVisible();
   await page.goto('/mine/edit?version=gone');
   await expect(page.getByRole('heading', { name: 'No such version' })).toBeVisible();
-  await page.getByRole('button', { name: 'See my versions' }).click();
+  await page.getByRole('button', { name: 'See my flowcharts' }).click();
   await expect(page).toHaveURL(/\/mine$/);
 });
 
@@ -197,7 +198,7 @@ for (const [name, viewport] of [['phone', { width: 375, height: 812 }], ['deskto
     await settled();
     await clean();
     await page.goto('/mine');
-    await page.getByRole('link', { name: 'Open My BSCS-ST' }).waitFor();
+    await page.getByRole('link', { name: /^My BSCS-ST/ }).waitFor();
     await clean();
   });
 

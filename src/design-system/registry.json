@@ -292,5 +292,12 @@
     "summary": "Picks one short value, shown as a colored badge.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "LinkCard",
+    "level": "molecules",
+    "summary": "Opens one saved thing, with a picture above its name.",
+    "public": true,
+    "content": true
   }
 ]

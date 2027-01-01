@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
-import { collegeIcon, iconOf } from './icons';
+import { collegeIcon, iconOf } from './program-icons';
 
-const programs: { program: string; name: string }[] = JSON.parse(readFileSync(new URL('../../../../tests/contracts/programs.json', import.meta.url), 'utf8')).items;
+const programs: { program: string; name: string }[] = JSON.parse(readFileSync(new URL('../../../tests/contracts/programs.json', import.meta.url), 'utf8')).items;
 
 it('[B1] gives a program the icon of its subject', () => {
   expect(['BSA', 'BSCS-ST', 'LGL', 'BSE-MAT', 'AB-HIM'].map(iconOf)).toEqual(['calculator', 'code', 'scale', 'sigma', 'scroll-text']);

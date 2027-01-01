@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import type { Program } from '@/shared/animoapi';
-import { allIds, browse, filterPrograms, searchPrograms } from './filter';
+import { allIds, browse, filterPrograms, searchPrograms } from './programs';
 
 const programs = [
   { program: 'BSA', name: 'Bachelor of Science in Accountancy', shortName: 'Accountancy', college: 'RVRCOB', batchIds: ['119', '120', '121', '123', '125'] },
@@ -41,7 +41,7 @@ it('[B8] lists each program with its short name', () => {
   expect(filterPrograms(programs, 'bsa', '')[0]?.programs[0]).toEqual(expect.objectContaining({ program: 'BSA', name: 'Accountancy' }));
 });
 
-const real: Program[] = JSON.parse(readFileSync(new URL('../../../../tests/contracts/programs.json', import.meta.url), 'utf8')).items;
+const real: Program[] = JSON.parse(readFileSync(new URL('../../../tests/contracts/programs.json', import.meta.url), 'utf8')).items;
 const codes = (query: string, id = '') => searchPrograms(real, query, id).map((p) => p.program);
 
 it('[B9] a search puts the exact code first, then codes that start with it, then the rest', () => {
