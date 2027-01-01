@@ -7,7 +7,7 @@ const NAME_LIMIT = 60;
 
 // Strict on purpose: versions also come from links and files that anyone can write.
 const Place = z.object({ year: z.int().min(1).max(12), term: z.int().min(1).max(3), row: z.int().min(0).max(60) });
-const OneChange = z.object({ color: z.enum(COURSE_COLORS).optional(), note: z.string().max(NOTE_LIMIT).optional(), at: Place.optional() });
+const OneChange = z.object({ color: z.enum(COURSE_COLORS).optional(), note: z.string().max(NOTE_LIMIT).optional(), grade: z.any().optional(), at: Place.optional() });
 const Whole = z.object({
   id: z.string().min(1).max(60),
   name: z.string().max(NAME_LIMIT),
@@ -52,3 +52,5 @@ export function unusedChanges(version: Version, scene: Scene): string[] {
 export function parseVersion(data: unknown): Version | null {
   return Whole.safeParse(data).data ?? null;
 }
+
+export const hasGrades = (_version: Version): boolean => false;

@@ -21,6 +21,8 @@ export interface SelectProps {
   disabled?: boolean;
   /** Puts the label beside it, for a small choice next to something larger. */
   inline?: boolean;
+  /** For screen readers only, where something else already says it, such as a table header. */
+  hideLabel?: boolean;
 }
 
 const styles = {

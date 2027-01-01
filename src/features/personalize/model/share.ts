@@ -31,7 +31,7 @@ async function collect(stream: ReadableStream<Uint8Array>): Promise<Uint8Array<A
 }
 
 /** Packs a version for the part of an address after #, which browsers never send to a server. */
-export async function encodeVersion(version: Version): Promise<string> {
+export async function encodeVersion(version: Version, _options: { grades?: boolean } = {}): Promise<string> {
   return toText(await collect(pipe(new TextEncoder().encode(JSON.stringify(version)), new CompressionStream('deflate-raw'))));
 }
 

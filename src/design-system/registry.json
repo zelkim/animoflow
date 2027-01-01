@@ -264,5 +264,12 @@
     "summary": "The courses of one term as a table.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "Switch",
+    "level": "atoms",
+    "summary": "Turns one thing on or off, at once.",
+    "public": true,
+    "content": true
   }
 ]

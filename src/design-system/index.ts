@@ -38,3 +38,4 @@ export * from './molecules/Disclosure';
 export * from './atoms/Logo';
 export * from './molecules/Tabs';
 export * from './organisms/CourseTable';
+export * from './atoms/Switch';

@@ -55,3 +55,8 @@ it('[B6] a colored option has a dot in the list, and the others have none', asyn
   await screen.findByRole('listbox');
   expect(screen.getAllByRole('option').map((o) => o.querySelector('[data-dot]')?.getAttribute('data-dot') ?? null)).toEqual([null, 'blue']);
 });
+it('[B7] a label can be for screen readers only, where a table already says it', () => {
+  renderUi(<Select label="Grade for CCPROG1" hideLabel value="123" options={options} onChange={() => {}} />);
+  expect(screen.getByRole('combobox', { name: 'Grade for CCPROG1' })).toBeVisible();
+  expect(screen.getByText('Grade for CCPROG1')).toHaveAttribute('data-hidden-label');
+});
