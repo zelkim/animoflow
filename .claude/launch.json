@@ -1,0 +1,4 @@
+{
+  "version": "0.0.1",
+  "configurations": [{ "name": "animoflow", "runtimeExecutable": "pnpm", "runtimeArgs": ["exec", "astro", "dev", "--ignore-lock", "--port", "4321"], "port": 4321 }]
+}
