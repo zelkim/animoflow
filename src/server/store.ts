@@ -89,6 +89,7 @@ export function createStore(db: Db) {
          where t.id = $1 and t.status = 'approved' and lower(s.program) = lower(t.program) and s.batch_id = t.batch_id and s.status = 'approved' returning s.id`,
         [id],
       ),
+    async eraseOldSources() {},
     async publishedList() {
       const { rows } = await db.query<Row & { college: string }>("select distinct program, program_name, college, batch_id from submission where status = 'approved' order by program, batch_id");
       return rows.map((r) => ({ program: r.program, programName: r.program_name, college: r.college, batchId: r.batch_id }));

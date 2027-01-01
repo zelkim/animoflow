@@ -30,3 +30,7 @@ it('[B4] says so when there is no way to sign in, and when signing in failed', (
   rerender(<SignIn why="Sign in to send it." email={null} google test={false} problem="Our server could not be reached." {...actions} />);
   expect(screen.getByRole('alert')).toHaveTextContent('Our server could not be reached.');
 });
+it('[B5] links to what is kept about people, before they sign in', () => {
+  renderUi(<SignIn why="Sign in to send it." email={null} google test={false} {...actions} />);
+  expect(screen.getByRole('link', { name: 'What we keep about you' })).toHaveAttribute('href', '/privacy');
+});
