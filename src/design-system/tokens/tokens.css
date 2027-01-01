@@ -220,6 +220,7 @@
 
 /* Printed pages: black on white, whatever the screen looks like. Read by src/flowchart/document. */
 :root {
+  --paper-paper: #ffffff;
   --paper-ink: #111418;
   --paper-muted: #555b63;
   --paper-wire: #3f454d;

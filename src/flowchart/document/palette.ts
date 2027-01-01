@@ -1,7 +1,7 @@
 const COLORS = ['red', 'orange', 'yellow', 'lime', 'teal', 'blue', 'violet', 'pink'] as const;
 export type PaperColor = (typeof COLORS)[number];
 /** Colors by name. Their values are in tokens.css, as --paper-<name>. */
-const INKS = ['ink', 'muted', 'wire', 'rule', 'band', 'stripe', ...COLORS.map((c) => `tint-${c}` as const)] as const;
+const INKS = ['paper', 'ink', 'muted', 'wire', 'rule', 'band', 'stripe', ...COLORS.map((c) => `tint-${c}` as const)] as const;
 export type Ink = (typeof INKS)[number];
 export type Palette = Record<Ink, string>;
 

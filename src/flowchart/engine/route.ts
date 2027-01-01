@@ -1,4 +1,4 @@
-import { BOX, HEADER } from './size';
+import { SCREEN, type Sizes } from './size';
 import type { Box, Flowchart, Line, Link, Point, Scene } from './types';
 
 /*
@@ -7,13 +7,6 @@ import type { Box, Flowchart, Line, Link, Point, Scene } from './types';
   so arrows of different courses can cross but never lie on top of each other. Arrows of the same
   course share a lane and look like one line that branches, as on the printed charts.
 */
-const MARGIN = 24;
-const LANE = 8;
-const GUTTER = 40; // the least room between two columns
-const CHANNEL = 12; // the least room between two rows
-const PORT = 7;
-const PORT_RANGE = BOX.height / 2 - 2; // how far from the middle an arrow may enter a box
-
 /** Positions along a gutter or channel as whole numbers: rows are odd, the channels around them even. */
 const rowAt = (row: number) => 2 * row + 1;
 const channelAt = (channel: number) => 2 * channel;
@@ -52,7 +45,9 @@ interface Plan {
   channel: number;
 }
 
-export function route(chart: Flowchart, rows: Map<string, number>, spareRows = 0): Scene {
+export function route(chart: Flowchart, rows: Map<string, number>, spareRows = 0, sizes: Sizes = SCREEN): Scene {
+  const { box: BOX, header: HEADER, margin: MARGIN, lane: LANE, gutter: GUTTER, channel: CHANNEL, clear: CLEAR, port: PORT } = sizes;
+  const PORT_RANGE = BOX.height / 2 - 2; // how far from the middle an arrow may enter a box
   const { columns, boxes, links, options, incomplete } = chart;
   const row = (b: Box) => rows.get(b.id) ?? 0;
   const rowCount = Math.max(0, ...boxes.map(row)) + 1 + spareRows;
@@ -149,7 +144,7 @@ export function route(chart: Flowchart, rows: Map<string, number>, spareRows = 0
   }
 
   // From lanes to pixels.
-  const gutterWidth = gutters.map((l, i) => Math.max(i === 0 ? MARGIN : GUTTER, 2 * 16 + l.count * LANE));
+  const gutterWidth = gutters.map((l, i) => Math.max(i === 0 ? MARGIN : GUTTER, 2 * CLEAR + l.count * LANE));
   const columnX: number[] = [];
   let x = gutterWidth[0] ?? MARGIN;
   columns.forEach((_, c) => {

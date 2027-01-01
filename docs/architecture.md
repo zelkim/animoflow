@@ -54,6 +54,7 @@ animoAPI answer → normalize → rearrange → place → route → Scene → to
 | `toReactFlow` | Which boxes and arrows are lit or dimmed. Changes no position |
 
 - `audit(scene, version)` adds up a student's own grades. Grades stay in the browser: `encodeVersion` drops them unless asked, and the backup file always has them.
+- `src/flowchart/document` draws printed pages. `compose(program, choices)` returns shapes and text, and `toPdf` only writes them down. Colors come from `--paper-*` in tokens.css. A sweep checks every checklist on both papers.
 - `toChecklist(scene)` turns the same scene into the table per term of an official document, so a moved course moves there too.
 - `layout(checklist)` is the whole engine. Plain data in, plain data out, no libraries, the same result every time.
 - We save our own document format, never React Flow's, so its upgrades cannot break saved flowcharts.
