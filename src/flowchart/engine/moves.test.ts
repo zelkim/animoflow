@@ -80,8 +80,8 @@ describe('editing', () => {
   });
 });
 
-it('[B12] real charts stay clean with a fifth of their courses moved', () => {
-  const found = allChecklists().filter((_, i) => i % 125 === 7).flatMap((c) => {
+it('[B12] 166 real charts stay clean with a fifth of their courses moved', () => {
+  const found = allChecklists().filter((_, i) => i % 9 === 0).flatMap((c) => {
     const before = layout(c);
     const moves = Object.fromEntries(before.boxes.filter((_, i) => i % 5 === 0).map((b, i) => {
       const column = before.columns[(b.column + 1) % before.columns.length];

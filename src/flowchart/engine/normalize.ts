@@ -4,7 +4,7 @@ const TERMS_PER_YEAR = 3;
 const INCOMPLETE_BELOW = 0.4;
 
 /** "2023-2024" moved by a number of years. */
-const shiftYear = (academicYear: string, by: number) => academicYear.replace(/\d+/g, (y) => String(Number(y) + by));
+export const shiftYear = (academicYear: string, by: number) => academicYear.replace(/\d+/g, (y) => String(Number(y) + by));
 
 /** Turns a checklist into columns, boxes and links. Decides nothing about positions. */
 export function normalize({ courses }: Checklist): Flowchart {

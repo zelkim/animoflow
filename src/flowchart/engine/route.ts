@@ -117,9 +117,10 @@ export function route(chart: Flowchart, rows: Map<string, number>, spareRows = 0
     for (const side of [false, true]) {
       const plansHere = entering(side).sort((p, q) => comesFrom(p) - comesFrom(q));
       // A lone line may use the middle only if nothing else does, in any gutter it crosses on this row.
+      // From the right it never may: a line into the next column can be on the same height.
       const starts = plansHere.map((p) => (p.shape === 'in' ? p.from.column : b.column - 1));
       const crossed = Array.from({ length: b.column - Math.min(b.column - 1, ...starts) }, (_, i) => b.column - 1 - i);
-      const busy = side ? leaves.has(b.id) : crossed.some((g) => middle.has(`${g}:${row(b)}`));
+      const busy = side || crossed.some((g) => middle.has(`${g}:${row(b)}`));
       const above = plansHere.filter((p) => comesFrom(p) < rowAt(row(b)));
       const below = plansHere.filter((p) => comesFrom(p) >= rowAt(row(b)));
       // Half steps on the right side, so lines into neighboring columns never meet in the gutter.
