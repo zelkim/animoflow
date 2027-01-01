@@ -61,8 +61,8 @@ test('[B6] a double degree can be opened from the row of its first degree, by ke
   await home(page);
   await page.getByRole('button', { name: /^Liberal Arts/ }).focus();
   await page.keyboard.press('Enter');
-  const row = page.getByRole('listitem').filter({ hasText: 'Psychology and' });
-  await expect(row.getByRole('link')).toHaveCount(8);
+  const row = page.getByRole('listitem').filter({ hasText: /^Psychology/ });
+  await expect(row.getByRole('link')).toHaveText(['PSM-ADV', 'PSM-APC', 'PSM-BSA', 'PSM-ENT', 'PSM-FIN', 'PSM-LGL', 'PSM-MGT', 'PSM-MKT']);
   await row.getByRole('link', { name: 'PSM-MKT' }).focus();
   await page.keyboard.press('Enter');
   await expect(page).toHaveURL(/program=PSM-MKT/);
