@@ -35,7 +35,7 @@ export function Button({ children, onClick, variant = 'secondary', size = 'md', 
       aria-busy={pending || undefined}
       aria-disabled={pending || undefined}
       className={cx(
-        'press relative inline-flex min-w-0 max-w-full items-center justify-center rounded-md font-medium',
+        'press relative inline-flex min-w-0 max-w-full items-center justify-center rounded-md font-semibold',
         'disabled:cursor-not-allowed disabled:opacity-50 aria-disabled:cursor-progress',
         styles.variant[variant],
         styles.size[size],

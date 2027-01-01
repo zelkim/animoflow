@@ -4,7 +4,7 @@ import { cx } from '../../lib/cx';
 const styles = {
   size: { xs: 'text-xs', sm: 'text-sm', md: 'text-md', lg: 'text-lg' },
   tone: { body: 'text-body', ink: 'text-ink', muted: 'text-muted', accent: 'text-accent', danger: 'text-danger', warning: 'text-warning' },
-  weight: { normal: 'font-normal', medium: 'font-medium', semibold: 'font-semibold' },
+  weight: { normal: 'font-normal', medium: 'font-medium', semibold: 'font-semibold', bold: 'font-bold' },
   lines: { 1: 'line-clamp-1', 2: 'line-clamp-2', 3: 'line-clamp-3' },
 };
 

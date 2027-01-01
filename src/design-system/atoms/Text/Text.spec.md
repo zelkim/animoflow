@@ -6,7 +6,7 @@ Every piece of text that is not a heading.
 Keeps size, tone and wrapping consistent.
 
 ## States
-Six tones, four sizes, three weights, cut after 1 to 3 lines.
+Six tones, four sizes, four weights, cut after 1 to 3 lines.
 
 ## Content
 Unbroken text wraps instead of overflowing. Cut text keeps the full version in its title.

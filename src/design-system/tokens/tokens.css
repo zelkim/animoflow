@@ -11,7 +11,7 @@
   --*: initial;
 
   /* One typeface for everything, codes included. */
-  --font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Libre Franklin Variable', ui-sans-serif, system-ui, sans-serif;
   --default-font-family: var(--font-sans);
   --default-mono-font-family: var(--font-sans);
 
@@ -88,10 +88,13 @@
   --spacing-icon-sm: 1rem;
   --spacing-icon-md: 1.25rem;
   --spacing-icon-lg: 1.5rem;
+  /* Each kind of text has its own weight: docs/design/principles.md */
+  --font-weight-light: 300;
   --font-weight-normal: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
   --tracking-tight: -0.01em;
 
   --radius-sm: 0.35rem;
@@ -146,7 +149,7 @@
 @layer base {
   :root { color-scheme: dark; }
   :root[data-theme='light'] { color-scheme: light; }
-  body { background: var(--color-base); color: var(--color-body); font-size: var(--text-md); line-height: 1.5rem; font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; caret-color: var(--color-accent); scrollbar-color: var(--color-control-strong) transparent; }
+  body { background: var(--color-base); color: var(--color-body); font-size: var(--text-md); line-height: 1.5rem; font-variant-numeric: tabular-nums; word-spacing: 0.06em; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; caret-color: var(--color-accent); scrollbar-color: var(--color-control-strong) transparent; }
   ::selection { background: var(--color-accent-fill); color: var(--color-on-accent); }
   h1, h2, h3, h4 { text-wrap: balance; }
   p { text-wrap: pretty; }
