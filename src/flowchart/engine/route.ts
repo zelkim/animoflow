@@ -111,31 +111,40 @@ export function route(chart: Flowchart, rows: Map<string, number>, spareRows = 0
 
   // Where each net enters each box: spread around the middle, from above on top.
   const ports = new Map<string, number>();
+  const comesFrom = (p: Plan) => (p.shape === 'channel' ? channelAt(p.channel) : rowAt(row(p.from)));
+  const entering = (b: Box) => plans.filter((p) => p.to === b).sort((p, q) => comesFrom(p) - comesFrom(q));
   for (const b of boxes) {
-    const entering = (side: boolean) => plans.filter((p) => p.to === b && (p.shape === 'side') === side && p.shape !== 'straight');
-    const comesFrom = (p: Plan) => (p.shape === 'channel' ? channelAt(p.channel) : rowAt(row(p.from)));
-    for (const side of [false, true]) {
-      const plansHere = entering(side).sort((p, q) => comesFrom(p) - comesFrom(q));
-      // A lone line may use the middle only if nothing else does, in any gutter it crosses on this row.
-      // From the right it never may: a line into the next column can be on the same height.
-      const starts = plansHere.map((p) => (p.shape === 'in' ? p.from.column : b.column - 1));
-      const crossed = Array.from({ length: b.column - Math.min(b.column - 1, ...starts) }, (_, i) => b.column - 1 - i);
-      const busy = side || crossed.some((g) => middle.has(`${g}:${row(b)}`));
-      const above = plansHere.filter((p) => comesFrom(p) < rowAt(row(b)));
-      const below = plansHere.filter((p) => comesFrom(p) >= rowAt(row(b)));
-      // Half steps on the right side, so lines into neighboring columns never meet in the gutter.
-      const shift = side ? PORT / 2 : 0;
-      const step = Math.min(PORT, PORT_RANGE / Math.max(above.length, below.length, 1));
-      if (plansHere.length === 1 && !busy) ports.set(plansHere[0]?.link.id ?? '', 0);
-      else if (step >= PORT / 2) {
-        above.forEach((p, i) => ports.set(p.link.id, -(above.length - i) * step + shift));
-        below.forEach((p, i) => ports.set(p.link.id, (i + 1) * step - shift));
-      } else {
-        // Too many from one side: use the whole height, and leave the middle slot to the line that runs there.
-        const slots = plansHere.length + (plansHere.length % 2 ? 2 : 1);
-        const middleSlot = (slots - 1) / 2;
-        plansHere.forEach((p, i) => ports.set(p.link.id, ((i < middleSlot ? i : i + 1) - middleSlot) * ((2 * PORT_RANGE) / (slots - 1))));
-      }
+    const left = entering(b).filter((p) => p.shape !== 'side' && p.shape !== 'straight');
+    const above = left.filter((p) => comesFrom(p) < rowAt(row(b)));
+    const below = left.filter((p) => comesFrom(p) >= rowAt(row(b)));
+    // A lone line may use the middle only if nothing else does, in any gutter it crosses on this row.
+    const starts = left.map((p) => (p.shape === 'in' ? p.from.column : b.column - 1));
+    const crossed = Array.from({ length: b.column - Math.min(b.column - 1, ...starts) }, (_, i) => b.column - 1 - i);
+    const busy = crossed.some((g) => middle.has(`${g}:${row(b)}`));
+    const step = Math.min(PORT, PORT_RANGE / Math.max(above.length, below.length, 1));
+    if (left.length === 1 && !busy) ports.set(left[0]?.link.id ?? '', 0);
+    else if (step >= PORT / 2) {
+      above.forEach((p, i) => ports.set(p.link.id, -(above.length - i) * step));
+      below.forEach((p, i) => ports.set(p.link.id, (i + 1) * step));
+    } else {
+      // Too many from one side: use the whole height, and leave the middle slot to the line that runs there.
+      const slots = left.length + (left.length % 2 ? 2 : 1);
+      const middleSlot = (slots - 1) / 2;
+      left.forEach((p, i) => ports.set(p.link.id, ((i < middleSlot ? i : i + 1) - middleSlot) * ((2 * PORT_RANGE) / (slots - 1))));
+    }
+  }
+  // Lines that come back into the right side share the gutter with lines into the next column.
+  // Each takes the free height closest to the middle, on the side it comes from.
+  for (const b of boxes) {
+    const next = boxes.filter((o) => o.column === b.column + 1 && row(o) === row(b)).flatMap(entering);
+    const used = [0, ...next.map((p) => ports.get(p.link.id) ?? 0)];
+    for (const p of entering(b).filter((q) => q.shape === 'side')) {
+      const side = comesFrom(p) < rowAt(row(b)) ? -1 : 1;
+      const heights = Array.from({ length: PORT_RANGE * 2 }, (_, i) => (side * (i + 1)) / 2);
+      const clearance = (at: number) => Math.min(...used.map((u) => Math.abs(u - at)));
+      const at = heights.find((h) => clearance(h) >= PORT / 2) ?? heights.toSorted((x, y) => clearance(y) - clearance(x))[0] ?? 0;
+      used.push(at);
+      ports.set(p.link.id, at);
     }
   }
 

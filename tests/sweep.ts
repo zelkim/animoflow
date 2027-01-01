@@ -29,7 +29,7 @@ const CLOSEST = 1.5;
 /** How much an eye has to follow: arrows that run straight, and the corners and climbs of the rest. */
 export function effort(charts: Checklist[]) {
   const total = { straight: 0, corners: 0, climb: 0 };
-  for (const { lines } of charts.map(layout))
+  for (const { lines } of charts.map((c) => layout(c)))
     for (const { points } of lines) {
       if (points.length === 2) total.straight++;
       total.corners += points.length - 2;
