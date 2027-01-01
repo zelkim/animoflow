@@ -8,6 +8,7 @@ export { related } from './related';
 export { BOX, HEADER } from './size';
 export { findProblems, type Problem } from './check';
 export { compare, fingerprint, type Changed, type Comparison } from './compare';
+export { toChecklist, type ChecklistRow, type ChecklistTable, type ChecklistTerm, type ChecklistYear, type Requisite } from './checklist';
 export { cellAt, freeRow } from './cells';
 export type { Cell, Checklist, Course, Line, Link, LayoutOptions, Moves, PlacedBox, PlacedColumn, Point, Scene, TermTotal, Unlinked } from './types';
 

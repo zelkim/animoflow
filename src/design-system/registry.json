@@ -250,5 +250,19 @@
     "summary": "The mark of animoflow, small or large.",
     "public": true,
     "content": false
+  },
+  {
+    "name": "Tabs",
+    "level": "molecules",
+    "summary": "Switches between views of the same thing.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "CourseTable",
+    "level": "organisms",
+    "summary": "The courses of one term as a table.",
+    "public": true,
+    "content": true
   }
 ]
