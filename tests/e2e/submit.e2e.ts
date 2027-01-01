@@ -289,3 +289,16 @@ for (const [name, viewport] of [['phone', { width: 375, height: 812 }], ['deskto
     await page.getByRole('button', { name: 'Approve' }).waitFor();
     await clean();
   });
+
+test('[R1] on a slow connection, what someone types before the page is ready counts', async ({ page }) => {
+  await api(page);
+  // No script arrives until both fields are filled in.
+  const { promise: typed, resolve: done } = Promise.withResolvers<void>();
+  await page.route('**/*.js', (route) => typed.then(() => route.continue()));
+  await page.goto('/submit', { waitUntil: 'commit' });
+  await page.getByLabel('Program code').fill('BSEARLY');
+  await page.getByLabel('ID number').fill('125');
+  done();
+  await expect(page.getByRole('button', { name: 'Start' })).toBeEnabled();
+  await expect(page.getByLabel('Program code')).toHaveValue('BSEARLY');
+});
