@@ -11,7 +11,7 @@
   --*: initial;
 
   /* One typeface for everything, codes included. */
-  --font-sans: 'IBM Plex Sans Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Hanken Grotesk Variable', ui-sans-serif, system-ui, sans-serif;
   --default-font-family: var(--font-sans);
   --default-mono-font-family: var(--font-sans);
 
