@@ -127,6 +127,13 @@ function chartPage(scene: Scene, years: Year[], scale: number, paper: Paper, col
   return sheet;
 }
 
+/** Small enough to break a code after a slash or a space, not in the middle of a part. */
+function twoLineSize(code: string, room: number, size: number): number {
+  const parts = code.split(/(?<=[ /])/);
+  const whole = (at: number) => wrap(code, room, at, true).length <= 2 && parts.every((part) => widthOf(part.trimEnd(), at, true) <= room);
+  return [1, 0.95, 0.9, 0.85, 0.8].map((share) => size * share).find((at) => at >= SMALLEST && whole(at)) ?? size;
+}
+
 function courseBox(sheet: Sheet, { code, course }: PlacedBox, x: number, y: number, scale: number, color: PaperColor | undefined) {
   const [w, h] = [PAPER_BOX.width * scale, PAPER_BOX.height * scale];
   sheet.box(x, y, w, h, { fill: color ? `tint-${color}` : 'paper', stroke: 'ink', radius: 2 * scale });
@@ -141,7 +148,7 @@ function courseBox(sheet: Sheet, { code, course }: PlacedBox, x: number, y: numb
   const fitting = Math.min(full, (full * room) / widthOf(code, full, true)) * 0.999;
   // One line as long as it can be read, so that no letter drops to a second line on its own.
   const oneLine = fitting >= Math.max(SMALLEST, ONE_LINE * scale);
-  const size = oneLine ? fitting : SMALL * scale;
+  const size = oneLine ? fitting : twoLineSize(code, room, SMALL * scale);
   const lines = oneLine ? [code] : clamp(wrap(code, room, size, true), 2, room, size, true);
   lines.forEach((line, i) => sheet.text(line, x + 3.5 * scale, y + h / 2 + 0.36 * size + (i - (lines.length - 1) / 2) * size * 1.05, { size, bold: true }));
 }
