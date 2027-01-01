@@ -18,4 +18,4 @@ Announced as a combobox with its label. Enter, Space or an arrow opens it, arrow
 Two or three options that fit on the page, or finding something in a long list of things. Use SearchField for that.
 
 ## Inspiration
-HeroUI `select`. Taken: no line but a fill that lightens under the pointer, rounded highlights, a check at the end, the arrow that turns, the list scrolling inside its rounded frame, opening from 95% size. It closes at once, without a fade: keys pressed during one would be lost. Left: its shadow, because our surfaces stand out by fill, and choosing several or clearing, because nothing needs it. Its 36 px rows became 32 px with medium text, the same as our small buttons.
+HeroUI `select`. Taken: no line but a fill that lightens under the pointer, rounded highlights, a check at the end, the arrow that turns, the list scrolling inside its rounded frame, opening from 95% size. It closes at once, without a fade: keys pressed during one would be lost. Left: its shadow, because our surfaces stand out by fill, and choosing several or clearing, because nothing needs it. Its 36 px rows became 32 px, the same as our small buttons, and options are semibold.

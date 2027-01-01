@@ -63,7 +63,7 @@ export function Select({ label, value, options, onChange, placeholder = 'Choose 
             <Base.Popup className="popup-fit flex min-w-0 flex-col overflow-hidden rounded-lg bg-raised appear duration-quick ease-out outline-none data-ending-style:transition-none data-starting-style:opacity-0 motion-safe:data-starting-style:scale-95">
               <Base.List aria-labelledby={id} className="min-h-0 overflow-y-auto overscroll-contain p-1">
                 {options.map((o) => (
-                  <Base.Item key={o.value} value={o.value} label={o.label} className="flex min-h-8 cursor-pointer items-center gap-2 rounded-md px-2 py-0.5 text-sm font-medium text-ink outline-none data-highlighted:bg-field-hover pointer-coarse:min-h-touch">
+                  <Base.Item key={o.value} value={o.value} label={o.label} className="flex min-h-8 cursor-pointer items-center gap-2 rounded-md px-2 py-0.5 text-sm font-semibold text-ink outline-none data-highlighted:bg-field-hover pointer-coarse:min-h-touch">
                     {o.color && <span data-dot={o.color} aria-hidden="true" className={cx('size-2 shrink-0 rounded-full', styles.dot[o.color])} />}
                     <Base.ItemText className="min-w-0 flex-1 wrap-anywhere">{o.label}</Base.ItemText>
                     <Base.ItemIndicator className="flex shrink-0 text-accent"><Icon name="check" size="sm" /></Base.ItemIndicator>

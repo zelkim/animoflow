@@ -55,7 +55,7 @@ export function ProgramsPage() {
                 inline
                 value={id}
                 // A remembered number is shown before the list of numbers arrives.
-                options={[{ value: ANY, label: 'Any, show the newest', quiet: true }, ...(id && !ids.includes(id) ? [id] : []).concat(ids).map((n) => ({ value: n, label: `ID ${n}`, color: colorOfId(n) }))]}
+                options={[{ value: ANY, label: 'Any', quiet: true }, ...(id && !ids.includes(id) ? [id] : []).concat(ids).map((n) => ({ value: n, label: `ID ${n}`, color: colorOfId(n) }))]}
                 onChange={chooseId}
               />
             </Stack>
