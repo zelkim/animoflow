@@ -7,5 +7,4 @@ export type { ChecklistExtra } from './Checklist';
 export { Overview } from './Overview';
 export type { Marks } from './to-react-flow';
 export { NoFlowchart, Workspace } from './Workspace';
-export { allIds, browse, searchPrograms, type College, type Item } from './programs';
-export { collegeIcon, iconOf } from './program-icons';
+export { ProgramFinder } from './ProgramFinder';

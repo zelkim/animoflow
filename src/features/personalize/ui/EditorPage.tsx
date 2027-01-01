@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { AppHeader, AppShell, Button, EmptyState, Field, IconButton, Notice, Stack, Text, Tooltip } from '@/design-system';
+import { AppHeader, AppShell, Button, Dialog, EmptyState, Field, IconButton, Notice, Section, Stack, Text, Tooltip } from '@/design-system';
 import type { Scene } from '@/flowchart/engine';
 import { CourseDetails, Overview, Workspace } from '@/flowchart/react';
 import { plural } from '@/shared/format';
@@ -7,7 +7,7 @@ import { LINKS, versionPath } from '@/shared/navigation';
 import { keepView } from '@/shared/useView';
 import { useUndoKey } from '@/shared/useSaved';
 import { marksOf } from '../model/marks';
-import { readVersion } from '../model/storage';
+import { readVersion, removeVersion } from '../model/storage';
 import { useVersion, type Saved } from '../model/useVersion';
 import { movesOf, newVersion, unusedChanges, withChange, withName, type Version } from '../model/version';
 import { EditPanel } from './EditPanel';
@@ -33,7 +33,7 @@ export function EditorPage() {
   if (version === null)
     return (
       <AppShell header={header}>
-        <EmptyState reason="first-use" icon="layers" title="No such version" body="Versions are kept on the device they were made on. It may have been deleted, or made on another one." action={{ label: 'See my versions', onClick: () => window.location.assign('/mine') }} />
+        <EmptyState reason="first-use" icon="layers" title="No such version" body="Versions are kept on the device they were made on. It may have been deleted, or made on another one." action={{ label: 'See my flowcharts', onClick: () => window.location.assign('/mine') }} />
       </AppShell>
     );
   return <Editor start={version} />;
@@ -54,7 +54,7 @@ function Editor({ start }: { start: Version }) {
     <>
       <Workspace
         header={header}
-        title={version.name || 'Untitled version'}
+        title={version.name || 'Untitled flowchart'}
         program={version.program}
         id={version.batchId}
         moves={moves}
@@ -79,6 +79,7 @@ function Editor({ start }: { start: Version }) {
                 <Text tone="muted">{`Based on ${version.program}, ID ${version.batchId}. Pick a course to color it, add a note or a grade, or move it to another term. With a mouse, you can also drag it.`}</Text>
                 {scene && <Checks scene={scene} version={version} />}
                 {scene && <Overview scene={scene} />}
+                {version.updatedAt && <DangerZone version={version} />}
               </>
             )}
           </Stack>
@@ -101,5 +102,28 @@ function Checks({ scene, version }: { scene: Scene; version: Version }) {
       {clashes > 0 && <Notice tone="warning" title={`${plural(clashes, 'prerequisite is', 'prerequisites are')} out of order`}>The orange arrows show where a course comes before something it needs.</Notice>}
       {unused.length > 0 && <Notice title={`${plural(unused.length, 'change has', 'changes have')} no course to go with`}>{`The checklist no longer schedules ${unused.join(', ')}. Your changes are kept in case it does again.`}</Notice>}
     </>
+  );
+}
+
+function DangerZone({ version }: { version: Version }) {
+  const [asking, setAsking] = useState(false);
+  const remove = () => {
+    removeVersion(version.id);
+    window.location.assign('/mine');
+  };
+  return (
+    <Section title="Danger zone">
+      <Stack gap="sm" align="start">
+        <Text tone="muted">It is only on this device, so deleting it cannot be undone.</Text>
+        <Button variant="danger" size="sm" icon="trash" onClick={() => setAsking(true)}>Delete this flowchart</Button>
+      </Stack>
+      <Dialog
+        open={asking}
+        onClose={() => setAsking(false)}
+        title={`Delete ${version.name || 'this flowchart'}?`}
+        description="Its colors, notes, grades and moves are gone for good. Links you already shared keep working."
+        actions={<><Button onClick={() => setAsking(false)}>Keep it</Button><Button variant="danger" onClick={remove}>Delete flowchart</Button></>}
+      />
+    </Section>
   );
 }

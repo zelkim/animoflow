@@ -1,7 +1,7 @@
 /** The links in the header of every page. */
 export const LINKS = [
   { label: 'Programs', href: '/' },
-  { label: 'My versions', href: '/mine' },
+  { label: 'My Flowcharts', href: '/mine' },
   { label: 'Submit', href: '/submit' },
   { label: 'Design', href: '/design' },
 ];

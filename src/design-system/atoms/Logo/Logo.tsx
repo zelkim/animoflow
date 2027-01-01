@@ -11,12 +11,14 @@ const styles = { size: { sm: 'size-6', lg: 'size-16' } };
 export interface LogoProps {
   /** `lg` shows the sides of the boxes, which would blur when small. */
   size?: 'sm' | 'lg';
+  /** Gray, where it only stands in for a picture. */
+  tone?: 'muted';
 }
 
-export function Logo({ size = 'sm' }: LogoProps) {
+export function Logo({ size = 'sm', tone }: LogoProps) {
   const { width, path } = DRAWING[size];
   return (
-    <svg data-logo={size} aria-hidden="true" viewBox="0 0 32 32" className={cx('shrink-0 text-accent', styles.size[size])}>
+    <svg data-logo={size} aria-hidden="true" viewBox="0 0 32 32" className={cx('shrink-0', tone ? 'text-muted' : 'text-accent', styles.size[size])}>
       <path d={path} fill="none" stroke="currentColor" strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
