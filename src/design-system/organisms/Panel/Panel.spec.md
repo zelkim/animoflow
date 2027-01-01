@@ -1,12 +1,12 @@
 # Panel
 
-A titled section on its own surface.
+A box for one object that can be picked, moved or repeated.
 
 ## Purpose
-Groups one topic, such as options, a legend or a canvas.
+Marks something as an object of its own, such as a saved version or a submission. Use it rarely.
 
 ## States
-Stands out from `base` by its fill alone. With or without icon, actions and padding.
+A faint fill and a hairline. With or without icon, actions and padding.
 
 ## Content
 The title is short. Long titles wrap.
@@ -15,4 +15,4 @@ The title is short. Long titles wrap.
 A region named by its title, which is a level 2 heading.
 
 ## Not for
-Panels inside panels. Use Box or Stack inside.
+Parts of a page. Use Section. Never a Panel inside a Panel: lint refuses it.

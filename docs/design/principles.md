@@ -1,13 +1,34 @@
 # Design principles
 
-animoflow shares its look with [animo.li](https://animo.li): Geist, the same emerald, text and error colors, radii and control sizes. The source is `src/app/globals.css` in `zelkim/animo.li`. When it changes there, change it here. Two differences are deliberate: no outlines, and no mono font.
+animoflow looks like [animo.li](https://animo.li). Font, surfaces, lines, text, accent, radii and control sizes are its exact values, from `src/app/globals.css` in `zelkim/animo.li`. A browser test compares the colors. When it changes there, change it here.
 
-1. **Flat. Fills separate, outlines do not.** Each surface stands out from the one behind it by color alone. No borders, dividers, rings, shadows, glows or gradients. ESLint refuses them. The exceptions are keyboard focus, and Windows high-contrast mode, which removes fills and so gets plain edges.
-2. **Black first, one color.** Dark is the default for everyone; light is a choice. Grays are neutral, never tinted green. Emerald marks the current page, links, the one main action and a chosen course. Decoration never uses it.
-3. **One typeface.** Geist for everything, codes included, as on animo.li. Codes stand out by weight, never by a mono font. Interface text is 14 px by default. Text is antialiased, which keeps light text on black from looking heavy on macOS.
-4. **The flowchart is the page.** Controls stay small and out of its way.
-5. **Like the printed one.** Years and terms across the top, code and units in each box, right-angle arrows, unit totals, a legend. A student should recognize it.
-6. **Both themes are equal.** Every token has a light and a dark value.
+Design guides call this style **borders-only, or flat**: the look of Linear, Vercel and Supabase. The idea under it is Gestalt's **proximity before common region**: group with space first, and draw a box only when space cannot do it.
+
+1. **One background runs under everything.** Header, side navigation and content share it. No section has its own fill.
+2. **Group in this order, and stop at the first that works.**
+   1. Space: close together means related.
+   2. Type: a white title over muted text.
+   3. A hairline between regions or sections (`line-faint`).
+   4. A box (`Panel`, `line` and a faint fill), for an object someone can pick, move or repeat.
+3. **Two tones of text.** White is what matters, muted is the rest. If everything is white, nothing is.
+4. **Emerald means something.** The current page, links, the one main action and a chosen course. Decoration never uses it.
+5. **Lines are hairlines.** 1 px and nearly invisible. No thick borders, shadows, glows or gradients. Lint refuses them.
+6. **One typeface.** Geist for everything, codes included, 14 px by default. Codes stand out by weight, not by a mono font.
+7. **The flowchart is the page.** Controls stay small and out of its way.
+8. **Like the printed one.** Years and terms across the top, code and units in each box, right-angle arrows, unit totals, a legend.
+9. **Dark only**, as on animo.li.
+
+## Box or no box?
+
+| Thing | Use |
+|---|---|
+| Part of a page: options, notes, legend, settings | `Section` |
+| One of several saved versions, a submission, a program to pick | `Panel` |
+| A course | `CourseBox` |
+| A decision on top of the page | `Dialog` |
+| A lasting message | `Notice` |
+
+More than one box of different kinds on a screen is a sign that space or a `Section` should do the work. A `Panel` inside a `Panel` fails lint.
 
 ## Tokens
 
@@ -15,14 +36,14 @@ animoflow shares its look with [animo.li](https://animo.li): Geist, the same eme
 
 | Group | Tokens |
 |---|---|
-| Fill ladder, back to front | `base` page and canvas, `panel` content, `raised` groups and inputs, `control` things to press, `control-strong` their hover and second tone |
-| Hover on a plain item | `hover` |
-| Text | `ink`, `body`, `muted` |
-| Emerald | `accent`, `accent-fill`, `accent-soft` |
-| Status | `danger`, `warning`, each with `-soft` |
-| Space | 0, 0.5, 1, 2, 3, 4, 5, 6, 8, 10, 12, 16 (× 4 px) |
+| Surfaces | `base` everywhere, `panel` objects, `raised` badges and placeholders, `field` inputs and secondary buttons, `hover` |
+| Lines | `line-faint` regions, `line` objects, `line-input` controls |
+| Text | `ink`, `muted` |
+| Emerald | `accent`, `accent-hover`, `accent-soft`, `on-accent` |
+| Status | `danger`, `warning`, each with `-soft`, and `danger-fill` |
+| Space | 0, 0.5, 1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 16 (× 4 px) |
 | Text size | `xs` 12, `sm` 14, `md` 16, `lg` 18, `xl` 22, `2xl` 30 px |
-| Corners | `sm`, `md`, `lg`, `full` |
+| Corners | `sm` 6, `md` 8, `lg` 10, `xl` 14 px, `full` |
 
 ## Weights
 
@@ -39,10 +60,6 @@ These are animo.li's weights. `Heading` also offers 300 and 800 for a landing pa
 
 Make one step in weight or one step in color, rarely both. Two texts side by side should differ by at least 200 when they play different roles, such as a code (600) and its units (400).
 
-## Choosing a fill
-
-Move one step or more up the ladder from whatever is behind. `base` → `panel` → `raised` → `control`. Neighbors on the ladder differ by at least 1.12:1, which a browser test checks. The header and side navigation sit on `base`, so content is what stands out. If two things look merged, change the fill or add space. Never add a line.
-
 ## Icons
 
 Lucide only, through `Icon`. The size is named after the text beside it, about 1.2 times as large, and centered on the first line.
@@ -56,4 +73,4 @@ Lucide only, through `Icon`. The size is named after the text beside it, about 1
 
 An icon on its own is 16 px, in a 32 or 36 px button.
 
-Add a token only when two components need it, and give it a light and a dark value.
+Add a token only when two components need it, and only if animo.li has no value for it.

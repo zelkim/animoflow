@@ -3,7 +3,7 @@ import { cx } from '../../lib/cx';
 
 const styles = {
   padding: { none: '', sm: 'p-2', md: 'p-4', lg: 'p-6' },
-  surface: { none: '', base: 'rounded-md bg-base', panel: 'rounded-md bg-panel', raised: 'rounded-md bg-raised', canvas: 'canvas-dots rounded-md bg-base' },
+  surface: { none: '', outline: 'rounded-xl border border-line', object: 'rounded-xl border border-line bg-panel', canvas: 'canvas-dots bg-base' },
   width: { auto: '', reading: 'mx-auto w-full max-w-reading' },
 };
 

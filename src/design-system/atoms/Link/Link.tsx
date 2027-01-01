@@ -4,11 +4,11 @@ import { Icon } from '../Icon';
 
 const styles = {
   kind: {
-    text: 'text-accent underline decoration-control-strong underline-offset-4 hover:decoration-accent',
-    nav: 'flex items-center rounded-sm px-2 py-1 text-sm font-medium pointer-coarse:min-h-touch',
+    text: 'text-accent underline decoration-accent/40 underline-offset-4 hover:decoration-accent',
+    nav: 'flex items-center rounded-md px-2 py-1 text-sm pointer-coarse:min-h-touch',
   },
-  current: 'bg-accent-soft text-accent',
-  rest: 'text-muted hover:bg-hover hover:text-ink',
+  current: 'bg-accent-soft font-medium text-accent',
+  rest: 'text-muted hover:text-ink',
 };
 
 export interface LinkProps {

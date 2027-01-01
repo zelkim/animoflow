@@ -17,7 +17,7 @@ export interface PanelProps {
 export function Panel({ title, children, icon, actions, padded = true, anchor }: PanelProps) {
   const id = useId();
   return (
-    <section id={anchor} aria-labelledby={id} className="min-w-0 scroll-mt-16 rounded-lg bg-panel">
+    <section id={anchor} aria-labelledby={id} className="min-w-0 scroll-mt-16 rounded-xl border border-line bg-panel">
       <div className="flex min-w-0 items-start gap-2 px-4 pt-4 text-md">
         {icon && <span className="flex h-lh items-center text-muted"><Icon name={icon} /></span>}
         <div className="min-w-0 flex-1"><Heading level={2} size="sm" id={id}>{title}</Heading></div>

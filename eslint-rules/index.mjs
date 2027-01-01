@@ -44,8 +44,7 @@ const noRawUi = {
 const ARBITRARY = /(?:^|[\s:!])(?:-?[a-z][a-z0-9-]*-\[[^\]]+\]|-?[a-z][a-z0-9-]*-\(--[^)]+\)|\[[a-z-]+:[^\]]+\])/;
 const COLOR = /(?:^|[\s:(,'"])(?:#(?=[\da-f]*[a-f\d]{3})(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})(?![\w-])|(?:rgba?|hsla?|hwb|lab|lch|oklab|oklch)\()/i;
 const MOTION = /(?:^|[\s:])(?:transition-all|scale-0|(?:duration|delay)-\d+|ease-in|ease-linear|ease-initial)(?=$|\s)/;
-// A lone `border` counts only when the whole text is class names, so a sentence may still say "border".
-const OUTLINE = /(?:^|[\s:])(?:border|divide|shadow|ring)-(?:\d|[trblxyse](?=$|[\s-])|xs|sm|md|lg|xl|[a-z]+)|(?:^|:)border(?=$|\s+[a-z]+-)/;
+const HEAVY = /(?:^|[\s:])(?:border(?:-[trblxyse])?-[2-9]|ring(?:-|$)|shadow-(?:xs|sm|md|lg|xl|2xl))/;
 
 const noOffSystemValues = {
   meta: { type: 'problem', schema: [] },
@@ -54,7 +53,7 @@ const noOffSystemValues = {
       const report = (message) => context.report({ node, message });
       if (ARBITRARY.test(text)) report('Arbitrary Tailwind values are not allowed. Use a token from tokens.css.');
       else if (COLOR.test(text)) report('Raw colors live only in tokens.css. Use a color token.');
-      else if (OUTLINE.test(text)) report('The design is flat. Separate things with the next fill in tokens.css, not an outline or shadow.');
+      else if (HEAVY.test(text)) report('Lines are hairlines and nothing casts a shadow. Use `border` with a line token.');
       else if (MOTION.test(text)) report('Use duration-quick, -standard or -slow with ease-out or ease-in-out. See docs/design/motion.md.');
     });
   },
@@ -139,7 +138,19 @@ const testStandard = {
   },
 };
 
+const noNestedPanels = {
+  meta: { type: 'problem', schema: [] },
+  create: (context) => ({
+    JSXElement(node) {
+      const isPanel = (n) => n.type === 'JSXElement' && n.openingElement.name.name === 'Panel';
+      if (!isPanel(node)) return;
+      for (let up = node.parent; up; up = up.parent)
+        if (isPanel(up)) return context.report({ node: node.openingElement, message: 'A Panel inside a Panel is never right. Group with space or a Section. See docs/design/principles.md.' });
+    },
+  }),
+};
+
 export default {
   meta: { name: 'animoflow' },
-  rules: { 'no-raw-ui': noRawUi, 'no-off-system-values': noOffSystemValues, 'no-vague-copy': noVagueCopy, 'test-standard': testStandard },
+  rules: { 'no-raw-ui': noRawUi, 'no-off-system-values': noOffSystemValues, 'no-vague-copy': noVagueCopy, 'test-standard': testStandard, 'no-nested-panels': noNestedPanels },
 };

@@ -5,9 +5,9 @@ import { cx } from '../../lib/cx';
 
 const styles = {
   // One fixed size. The flowchart engine places boxes without measuring them.
-  box: 'flex h-course-h w-course-w items-stretch overflow-hidden rounded-sm text-left text-sm',
-  selected: 'bg-accent-fill text-on-accent',
-  rest: 'bg-control text-ink',
+  box: 'flex h-course-h w-course-w items-stretch overflow-hidden rounded-md border text-left text-sm',
+  selected: 'border-accent bg-accent-soft text-ink',
+  rest: 'border-line bg-panel text-ink',
 };
 
 // A few codes are long, such as NSTPCW2/LT2/RO2. They take two small lines instead of being cut.
@@ -35,14 +35,14 @@ export function CourseBox({ code, title, units, nonAcademic = false, note, selec
       <span className="sr-only">{spoken}</span>
       <span aria-hidden="true" className="flex min-w-0 flex-1 items-center gap-1 px-2">
         <span className={cx('min-w-0 font-semibold', code.length > LONG_CODE ? 'line-clamp-2 text-xs text-balance wrap-anywhere' : 'truncate')}>{breakAfterSlash(code)}</span>
-        {note && <span className={cx('shrink-0', !selected && 'text-warning')}><Icon name="note" size="xs" /></span>}
+        {note && <span className="shrink-0 text-warning"><Icon name="note" size="xs" /></span>}
       </span>
-      <span aria-hidden="true" className={cx('flex shrink-0 items-center px-2 text-xs', selected ? 'bg-accent-fill-hover' : 'bg-control-strong')}>{formatUnits(units, nonAcademic)}</span>
+      <span aria-hidden="true" className={cx('flex shrink-0 items-center border-l px-2 text-xs', selected ? 'border-accent/40 text-accent' : 'border-line text-muted')}>{formatUnits(units, nonAcademic)}</span>
     </>
   );
   if (!onSelect) return <div className={className} title={spoken}>{content}</div>;
   return (
-    <button type="button" className={cx(className, 'press hover:brightness-95')} title={spoken} aria-pressed={selected} onClick={onSelect}>
+    <button type="button" className={cx(className, 'press hover:border-accent/60')} title={spoken} aria-pressed={selected} onClick={onSelect}>
       {content}
     </button>
   );

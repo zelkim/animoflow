@@ -1,4 +1,4 @@
-import { AppHeader, AppShell, Box, Grid, Heading, Link, Panel, Stack, Text } from '@/design-system';
+import { AppHeader, AppShell, Box, Grid, Heading, Link, Section, Stack, Text } from '@/design-system';
 import { plural } from '@/shared/format';
 import { components } from '../model/gallery';
 
@@ -34,9 +34,8 @@ export function DesignGallery() {
             <Text tone="muted">{plural(components.length, 'component', 'components')}, each in every state and with the worst data we expect.</Text>
           </Stack>
           {components.map((c) => (
-            <Panel key={c.name} title={c.name} anchor={c.name}>
+            <Section key={c.name} title={c.name} description={c.summary} anchor={c.name}>
               <Stack>
-                <Text tone="muted">{c.summary}</Text>
                 {c.level === 'templates' ? (
                   <Stack gap="sm" align="start">
                     {c.variants.map((v) => <Link key={v.slug} href={`/design/${v.slug}`}>{v.label}</Link>)}
@@ -45,14 +44,14 @@ export function DesignGallery() {
                   <Grid gap="lg">
                     {c.variants.map(({ label, slug, View }) => (
                       <Stack key={slug} gap="sm">
-                        <Text size="xs" weight="medium" tone="muted">{label}</Text>
+                        <Text size="xs" tone="muted">{label}</Text>
                         <Box id={`preview-${slug}`}><View /></Box>
                       </Stack>
                     ))}
                   </Grid>
                 )}
               </Stack>
-            </Panel>
+            </Section>
           ))}
         </Stack>
       </Box>

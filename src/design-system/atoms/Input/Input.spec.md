@@ -6,7 +6,7 @@ A bare text box.
 The building block for Field and SearchField.
 
 ## States
-Default, focus, invalid (a red fill), disabled. Always use it on a `panel`, where its fill shows.
+Default, focus, invalid (a red line), disabled.
 
 ## Content
 Long values scroll inside the box.

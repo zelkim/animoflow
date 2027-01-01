@@ -4,7 +4,7 @@ import { Icon, type IconName } from '../Icon';
 
 const styles = {
   tone: {
-    neutral: 'bg-control text-ink',
+    neutral: 'bg-raised text-ink',
     accent: 'bg-accent-soft text-accent',
     warning: 'bg-warning-soft text-warning',
     danger: 'bg-danger-soft text-danger',

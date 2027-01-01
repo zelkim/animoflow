@@ -24,6 +24,6 @@ Only when 1 to 3 fail.
 4. Write the tests and commit them failing.
 5. Build it from tokens and lower levels. Use Base UI for anything with focus or popups.
 6. Add a preview per state and a hostile one. Replace the summary in `registry.json`.
-7. Run `pnpm ds:check`, `pnpm check:fast` and `pnpm e2e`, and look at it on `/design` in both themes and on a phone.
+7. Run `pnpm ds:check`, `pnpm check:fast` and `pnpm e2e`, and look at it on `/design` on desktop and on a phone.
 
 Motion: `docs/design/motion.md`. States and words: `docs/ux.md`. Looks: `docs/design/principles.md`.

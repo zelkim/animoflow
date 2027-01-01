@@ -15,13 +15,13 @@ export interface CanvasPageProps {
 export function CanvasPage({ title, canvas, canvasLabel, tools, side, sideLabel = 'Details' }: CanvasPageProps) {
   return (
     <div className="flex min-w-0 flex-1 flex-col">
-      <div className="flex min-w-0 flex-wrap items-center justify-between gap-3 bg-panel px-4 py-3">
+      <div className="flex min-w-0 flex-wrap items-center justify-between gap-3 border-b border-line-faint px-4 py-3">
         <Heading level={1} size="md">{title}</Heading>
         {tools && <div role="toolbar" aria-label={`${canvasLabel} tools`} className="flex flex-wrap items-center gap-1">{tools}</div>}
       </div>
       <div className="flex min-w-0 flex-1 flex-col lg:flex-row">
         <section aria-label={canvasLabel} className="canvas-dots min-h-canvas min-w-0 flex-1 bg-base">{canvas}</section>
-        {side && <aside aria-label={sideLabel} className="min-w-0 bg-panel p-4 lg:w-sidebar">{side}</aside>}
+        {side && <aside aria-label={sideLabel} className="min-w-0 border-t border-line-faint p-4 lg:border-t-0 lg:border-l lg:w-sidebar">{side}</aside>}
       </div>
     </div>
   );

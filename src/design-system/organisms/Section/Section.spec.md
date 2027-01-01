@@ -1,16 +1,18 @@
 # Section
 
+A titled part of a page, without a box.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Divides a page by space and one hairline. This is the default way to group things; Panel is the exception.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+With or without description, icon and actions. The first section on a page has no line above it.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+The title is a few words, the description one sentence. Long titles wrap.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+A region named by its title, which is a level 2 heading.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+One object that can be picked, moved or repeated, such as a saved version. Use Panel.

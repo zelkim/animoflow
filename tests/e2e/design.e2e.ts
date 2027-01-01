@@ -246,3 +246,13 @@ test('[B20] every surface, line and text color is exactly animo.li\'s', async ({
   });
   expect(same).toEqual([]);
 });
+
+test('[B21] buttons and inputs are both 36 pixels tall, and the side line meets the header', async ({ page }) => {
+  await page.setViewportSize(DESKTOP);
+  await open(page);
+  const height = async (selector: string) => (await page.locator(selector).first().boundingBox())?.height;
+  expect([await height('#preview-button-disabled button'), await height('#preview-input-filled input')]).toEqual([36, 36]);
+  const header = await page.locator('header').first().boundingBox();
+  const side = await page.getByRole('navigation', { name: 'Components' }).boundingBox();
+  expect(side?.y).toBe((header?.y ?? 0) + (header?.height ?? 0));
+});

@@ -5,10 +5,10 @@ import { Box } from './Box';
 
 export const preview: Preview = {
   variants: {
-    Base: () => <Box surface="base" padding="md"><Text>Ready</Text></Box>,
-    Panel: () => <Box surface="panel" padding="md"><Text>Ready</Text></Box>,
-    Raised: () => <Box surface="raised" padding="md"><Text>Ready</Text></Box>,
+    Plain: () => <Box><Text>Ready</Text></Box>,
+    Outline: () => <Box surface="outline" padding="md"><Text>Ready</Text></Box>,
+    Object: () => <Box surface="object" padding="md"><Text>Ready</Text></Box>,
     Canvas: () => <Box surface="canvas" padding="md"><Text>Ready</Text></Box>,
   },
-  hostile: () => <Box surface="raised" padding="sm"><Text>{hostile.unbroken}</Text></Box>,
+  hostile: () => <Box surface="outline" padding="sm"><Text>{hostile.unbroken}</Text></Box>,
 };

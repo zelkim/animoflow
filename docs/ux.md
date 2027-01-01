@@ -58,4 +58,4 @@ Title of three or four words, then one sentence. `EmptyState` asks for the reaso
 
 ## Keyboard and screen readers
 
-Everything works without a mouse. Focus is always visible. Text contrast is at least 4.5:1. Controls are flat fills, so each one also has a visible label or icon. Controls are 32 or 36 px tall with a mouse and at least 44 px on a touch screen. The components do this. Layouts must survive 320 px and text at 200%.
+Everything works without a mouse. Focus is always visible. Text contrast is at least 4.5:1. Control lines are faint, so each control also has a visible label or icon. Controls are 32 or 36 px tall with a mouse and at least 44 px on a touch screen. The components do this. Layouts must survive 320 px and text at 200%.

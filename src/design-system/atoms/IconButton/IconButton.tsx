@@ -31,7 +31,7 @@ export function IconButton({ icon, label, onClick, size = 'md', pressed, pending
       aria-busy={pending || undefined}
       aria-disabled={pending || undefined}
       className={cx(
-        'press inline-flex shrink-0 items-center justify-center rounded-md text-muted aria-pressed:bg-control aria-pressed:text-ink hover:bg-hover hover:text-ink',
+        'press inline-flex shrink-0 items-center justify-center rounded-md text-muted aria-pressed:bg-accent-soft aria-pressed:text-accent hover:bg-hover hover:text-ink',
         'disabled:cursor-not-allowed disabled:opacity-50 aria-disabled:cursor-progress',
         styles.size[size],
       )}

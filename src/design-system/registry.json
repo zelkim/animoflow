@@ -156,7 +156,7 @@
   {
     "name": "Panel",
     "level": "organisms",
-    "summary": "A titled section on its own surface.",
+    "summary": "A box for one object that can be picked, moved or repeated.",
     "public": true,
     "content": true
   },
@@ -191,7 +191,7 @@
   {
     "name": "Section",
     "level": "organisms",
-    "summary": "TODO",
+    "summary": "A titled part of a page, without a box.",
     "public": true,
     "content": true
   }

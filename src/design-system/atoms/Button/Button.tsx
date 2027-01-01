@@ -6,12 +6,12 @@ import { Spinner } from '../Spinner';
 
 const styles = {
   variant: {
-    primary: 'bg-accent-fill text-on-accent hover:bg-accent-fill-hover',
-    secondary: 'bg-control text-ink hover:bg-control-strong',
-    ghost: 'text-body hover:bg-hover hover:text-ink',
-    danger: 'bg-danger-soft text-danger hover:bg-danger hover:text-panel',
+    primary: 'border-transparent bg-accent text-on-accent hover:bg-accent-hover',
+    secondary: 'border-line-input bg-field text-ink hover:bg-hover',
+    ghost: 'border-transparent text-ink hover:bg-hover',
+    danger: 'border-transparent bg-danger-fill text-ink hover:bg-danger-fill-hover',
   },
-  size: { sm: 'min-h-8 px-3 py-1 pointer-coarse:min-h-touch', md: 'min-h-9 px-4 py-2 pointer-coarse:min-h-touch' },
+  size: { sm: 'min-h-8 px-3 py-0.5 pointer-coarse:min-h-touch', md: 'min-h-9 px-4 py-1 pointer-coarse:min-h-touch' },
 };
 
 export interface ButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'className' | 'style' | 'onClick'> {
@@ -35,7 +35,7 @@ export function Button({ children, onClick, variant = 'secondary', size = 'md', 
       aria-busy={pending || undefined}
       aria-disabled={pending || undefined}
       className={cx(
-        'press relative inline-flex min-w-0 max-w-full items-center justify-center rounded-md text-sm font-medium',
+        'press relative inline-flex min-w-0 max-w-full items-center justify-center rounded-md border text-sm font-medium',
         'disabled:cursor-not-allowed disabled:opacity-50 aria-disabled:cursor-progress',
         styles.variant[variant],
         styles.size[size],

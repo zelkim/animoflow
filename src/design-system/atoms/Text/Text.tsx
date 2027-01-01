@@ -3,7 +3,7 @@ import { cx } from '../../lib/cx';
 
 const styles = {
   size: { xs: 'text-xs', sm: 'text-sm', md: 'text-md', lg: 'text-lg' },
-  tone: { body: 'text-body', ink: 'text-ink', muted: 'text-muted', accent: 'text-accent', danger: 'text-danger', warning: 'text-warning' },
+  tone: { ink: 'text-ink', muted: 'text-muted', accent: 'text-accent', danger: 'text-danger', warning: 'text-warning' },
   weight: { normal: 'font-normal', medium: 'font-medium', semibold: 'font-semibold', bold: 'font-bold' },
   lines: { 1: 'line-clamp-1', 2: 'line-clamp-2', 3: 'line-clamp-3' },
 };
@@ -19,7 +19,7 @@ export interface TextProps {
   id?: string;
 }
 
-export function Text({ children, as: Tag = 'p', size = 'sm', tone = 'body', weight = 'normal', lines, id }: TextProps) {
+export function Text({ children, as: Tag = 'p', size = 'sm', tone = 'ink', weight = 'normal', lines, id }: TextProps) {
   return (
     <Tag
       id={id}

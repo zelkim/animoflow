@@ -112,6 +112,7 @@ export default tseslint.config(
       'animoflow/no-raw-ui': 'error',
       'animoflow/no-off-system-values': 'error',
       'animoflow/no-vague-copy': 'error',
+      'animoflow/no-nested-panels': 'error',
     },
   },
   { files: ['src/design-system/**/*.{ts,tsx,astro}'], rules: { 'animoflow/no-raw-ui': 'off' } },
