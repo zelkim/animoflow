@@ -1,10 +1,34 @@
 {
   "testRunner": "vitest",
-  "plugins": ["@stryker-mutator/vitest-runner"],
-  "ignorePatterns": [".claude", "dist", "reports", "test-results"],
-  "reporters": ["clear-text", "progress", "json"],
-  "clearTextReporter": { "allowColor": false, "reportTests": false },
-  "mutator": { "excludedMutations": ["StringLiteral"] },
+  "plugins": [
+    "@stryker-mutator/vitest-runner"
+  ],
+  "ignorePatterns": [
+    ".claude",
+    "dist",
+    "reports",
+    "test-results"
+  ],
+  "reporters": [
+    "clear-text",
+    "progress",
+    "json"
+  ],
+  "clearTextReporter": {
+    "allowColor": false,
+    "reportTests": false
+  },
+  "mutator": {
+    "excludedMutations": [
+      "StringLiteral"
+    ]
+  },
   "concurrency": 6,
-  "thresholds": { "high": 90, "low": 80, "break": 80 }
+  "thresholds": {
+    "high": 90,
+    "low": 80,
+    "break": 80
+  },
+  "incremental": true,
+  "incrementalFile": "node_modules/.cache/stryker.json"
 }

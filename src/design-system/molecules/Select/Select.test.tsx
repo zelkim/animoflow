@@ -15,3 +15,7 @@ it('[B2] with nothing chosen, it asks for a choice that cannot itself be chosen'
   expect(screen.getByRole('combobox')).toHaveDisplayValue('Choose an ID');
   expect(screen.getByRole('option', { name: 'Choose an ID' })).toBeDisabled();
 });
+it('[B3] once something is chosen, the request to choose is gone', () => {
+  renderUi(<Select label="ID number" value="123" placeholder="Choose an ID" options={options} onChange={() => {}} />);
+  expect(screen.getAllByRole('option').map((o) => o.textContent)).toEqual(['ID 123', 'ID 124']);
+});

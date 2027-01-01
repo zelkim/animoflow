@@ -13,6 +13,10 @@ describe('plural', () => {
 });
 
 describe('units', () => {
+  it('[B4] are academic unless told otherwise', () => {
+    expect(formatUnits(3)).toBe('3');
+    expect(describeUnits(3)).toBe('3 units');
+  });
   it.each([
     [3, false, '3'],
     [1.5, false, '1.5'],

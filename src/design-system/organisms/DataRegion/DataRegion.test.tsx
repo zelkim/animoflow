@@ -80,3 +80,7 @@ it('[B9] data that is not a list can say when it is empty', () => {
   expect(screen.getByText('no courses yet')).toBeVisible();
   expect(screen.queryByText('chart')).toBe(null);
 });
+it('[B10] once loaded, the region is not busy', () => {
+  renderUi(region({ data: ['BSA'] }));
+  expect(screen.getByRole('region', { name: 'Programs' })).toHaveAttribute('aria-busy', 'false');
+});

@@ -22,6 +22,11 @@ describe('theme', () => {
     expect(localStorage.getItem('theme')).toBe('dark');
     expect(switchTheme()).toBe('light');
   });
+  it('[B4] a choice already made wins over the device', () => {
+    device(true);
+    document.documentElement.dataset['theme'] = 'light';
+    expect(currentTheme()).toBe('light');
+  });
   it('[B3] when the browser blocks storage, switching still changes the page', () => {
     device(false);
     vi.spyOn(Storage.prototype, 'setItem').mockImplementationOnce(() => {

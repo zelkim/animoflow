@@ -64,6 +64,7 @@ export function checkDesignSystem(root) {
   return problems;
 }
 
+// Stryker disable all: the command line wrapper
 if (import.meta.main) {
   const problems = checkDesignSystem(process.cwd());
   for (const p of problems) console.log(`FAIL ${p}`);

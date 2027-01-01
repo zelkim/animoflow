@@ -72,6 +72,7 @@ export const preview: Preview = {
   writeFileSync(indexFile, `${readFileSync(indexFile, 'utf8')}export * from './${level}/${name}';\n`);
 }
 
+// Stryker disable all: the command line wrapper
 if (import.meta.main) {
   const [level, name] = process.argv.slice(2);
   try {

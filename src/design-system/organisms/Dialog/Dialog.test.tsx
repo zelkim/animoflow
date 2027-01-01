@@ -9,7 +9,7 @@ function Example() {
   return (
     <>
       <Button onClick={() => setOpen(true)}>Share</Button>
-      <Dialog open={open} onClose={() => setOpen(false)} title="Share this version" description="Anyone with the link can open a copy.">
+      <Dialog open={open} onClose={() => setOpen(false)} title="Share this version" description="Anyone with the link can open a copy." actions={<Button>Done</Button>}>
         <Button>Copy link</Button>
       </Dialog>
     </>
@@ -20,6 +20,7 @@ it('[B1] opens with its title and description announced', async () => {
   const { user } = renderUi(<Example />);
   await user.click(screen.getByRole('button', { name: 'Share' }));
   expect(await screen.findByRole('dialog', { name: 'Share this version' })).toHaveAccessibleDescription('Anyone with the link can open a copy.');
+  expect(screen.getByRole('button', { name: 'Done' })).toBeVisible();
 });
 it('[B2] Escape closes it and returns to the button that opened it', async () => {
   const { user } = renderUi(<Example />);

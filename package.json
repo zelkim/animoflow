@@ -15,7 +15,7 @@
     "types": "astro check",
     "test": "vitest run",
     "e2e": "playwright test",
-    "slop": "impeccable detect src dist/design/index.html",
+    "slop": "impeccable detect src dist/design/appshell-with-side-navigation/index.html dist/design/canvaspage-full/index.html",
     "ds:check": "node scripts/ds-check.mjs",
     "ds:new": "node scripts/ds-new.mjs",
     "prove": "node scripts/prove-tests.mjs",

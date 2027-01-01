@@ -22,8 +22,10 @@ it('[B2] clearing empties the box and puts the cursor back in it', async () => {
   expect(box()).toHaveValue('');
   expect(box()).toHaveFocus();
 });
-it('[B3] Escape clears the search', async () => {
+it('[B3] Escape clears the search, and no other key does', async () => {
   const { user } = renderUi(<Search />);
-  await user.type(box(), 'BSA{Escape}');
+  await user.type(box(), 'BSA{Enter}');
+  expect(box()).toHaveValue('BSA');
+  await user.keyboard('{Escape}');
   expect(box()).toHaveValue('');
 });

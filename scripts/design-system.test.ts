@@ -85,6 +85,7 @@ describe('ds-new', () => {
     const problems = checkDesignSystem(root);
     expect(problems).toContain('molecules/DatePicker: DatePicker.spec.md still says TODO');
     expect(problems.filter((p: string) => p.includes('missing'))).toEqual([]);
+    expect(JSON.parse(readFileSync(at('registry.json'), 'utf8'))[1]).toEqual({ name: 'DatePicker', level: 'molecules', summary: 'TODO', public: true, content: true });
     expect(readFileSync(at('index.ts'), 'utf8')).toBe("export * from './atoms/Chip';\nexport * from './molecules/DatePicker';\n");
   });
   it('[B13] refuses a name that is already registered, at any level', () => {
@@ -93,7 +94,7 @@ describe('ds-new', () => {
   });
   it('[B14] refuses an unknown level and a name that is not PascalCase', () => {
     expect(() => createComponent(root, 'pages', 'Card')).toThrow('Level must be one of: atoms, molecules, organisms, templates');
-    expect(() => createComponent(root, 'atoms', 'my-card')).toThrow('Name must be PascalCase');
+    for (const name of ['my-card', 'myCard', 'Card-x']) expect(() => createComponent(root, 'atoms', name)).toThrow('Name must be PascalCase');
   });
 });
 

@@ -30,3 +30,12 @@ it('[B6] a printed requirement is part of what is read out and is marked on the 
   expect(screen.getByRole('button', { name: 'PRCACTY, 6 units, CGPA of 2.0' })).toBeVisible();
   expect(container.querySelectorAll('svg')).toHaveLength(1);
 });
+it('[B7] when it cannot be chosen, it is not a button and a note still marks it', () => {
+  const { container } = renderUi(<CourseBox code="CCPROG1" units={3} />);
+  expect(screen.queryByRole('button')).toBe(null);
+  expect(container.querySelectorAll('svg')).toHaveLength(0);
+});
+it('[B8] a course nobody chose is announced as not pressed', () => {
+  renderUi(<CourseBox code="CCPROG1" units={3} onSelect={() => {}} />);
+  expect(screen.getByRole('button')).toHaveAttribute('aria-pressed', 'false');
+});

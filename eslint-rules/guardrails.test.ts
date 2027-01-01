@@ -1,9 +1,11 @@
 import path from 'node:path';
 import { ESLint } from 'eslint';
 import { describe, expect, it } from 'vitest';
+import config from '../eslint.config.js';
 
 // These run the real eslint.config.js, so they prove the rule and the wiring together.
-const eslint = new ESLint({ cwd: path.resolve(import.meta.dirname, '..') });
+// It is imported here, not loaded by ESLint, so mutation testing can reach the rules.
+const eslint = new ESLint({ cwd: path.resolve(import.meta.dirname, '..'), overrideConfigFile: true, baseConfig: config as never });
 
 /** Rule ids reported for `code` as if it were saved at `filePath`. */
 async function lint(filePath: string, code: string) {

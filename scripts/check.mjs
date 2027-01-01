@@ -31,6 +31,6 @@ const results = await Promise.all(Object.entries(FAST).map(([name, command]) => 
 if (mode === 'full') {
   // The browser tests build the site. The design detector then reads what was built.
   results.push(await run('browser', ['playwright', 'test']));
-  results.push(await run('design', ['impeccable', 'detect', 'src', 'dist/design/index.html']));
+  results.push(await run('design', ['impeccable', 'detect', 'src', 'dist/design/appshell-with-side-navigation/index.html', 'dist/design/canvaspage-full/index.html']));
 }
 process.exit(results.every(Boolean) ? 0 : 1);

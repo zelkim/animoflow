@@ -58,3 +58,11 @@ it('[B8] Enter runs the action', async () => {
   await user.keyboard('{Enter}');
   expect(save).toHaveBeenCalledTimes(1);
 });
+it('[B9] an action that finishes at once can be repeated at once', async () => {
+  const add = vi.fn();
+  const { user } = renderUi(<Button onClick={add}>Add a course</Button>);
+  expect(screen.getByRole('button')).not.toHaveAttribute('aria-busy');
+  await user.dblClick(screen.getByRole('button'));
+  expect(add).toHaveBeenCalledTimes(2);
+  expect(screen.getByRole('button')).not.toHaveAttribute('aria-busy');
+});

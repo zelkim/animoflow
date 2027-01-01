@@ -23,6 +23,7 @@ it('[B3] a double click on Try again sends one request', async () => {
 });
 it('[B4] the error ID can be copied, and it says when it has been', async () => {
   const { user } = renderUi(<ErrorState what="Loading failed" fault="us" errorId="af-7Q2" onRetry={() => {}} />);
+  expect(screen.queryByText('Copied')).toBe(null);
   await user.click(screen.getByRole('button', { name: 'Copy error ID af-7Q2' }));
   expect(await navigator.clipboard.readText()).toBe('af-7Q2');
   expect(await screen.findByText('Copied')).toBeVisible();

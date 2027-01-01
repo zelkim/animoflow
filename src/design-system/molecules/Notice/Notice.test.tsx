@@ -14,3 +14,7 @@ it.each(['info', 'success', 'warning', 'danger'] as const)('[B3] a %s notice has
   const { container } = renderUi(<Notice tone={tone} title="Saved" />);
   expect(container.querySelectorAll('svg')).toHaveLength(1);
 });
+it('[B4] its action can be used', () => {
+  renderUi(<Notice title="Refresh failed" action={<button type="button">Try again</button>} />);
+  expect(screen.getByRole('button', { name: 'Try again' })).toBeVisible();
+});
