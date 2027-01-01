@@ -1,0 +1,37 @@
+import { useState } from 'react';
+import { expect, it } from 'vitest';
+import { renderUi, screen } from '@tests/render';
+import { Button } from '../../atoms/Button';
+import { Dialog } from './Dialog';
+
+function Example() {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <Button onClick={() => setOpen(true)}>Share</Button>
+      <Dialog open={open} onClose={() => setOpen(false)} title="Share this version" description="Anyone with the link can open a copy.">
+        <Button>Copy link</Button>
+      </Dialog>
+    </>
+  );
+}
+
+it('[B1] opens with its title and description announced', async () => {
+  const { user } = renderUi(<Example />);
+  await user.click(screen.getByRole('button', { name: 'Share' }));
+  expect(await screen.findByRole('dialog', { name: 'Share this version' })).toHaveAccessibleDescription('Anyone with the link can open a copy.');
+});
+it('[B2] Escape closes it and returns to the button that opened it', async () => {
+  const { user } = renderUi(<Example />);
+  await user.click(screen.getByRole('button', { name: 'Share' }));
+  await screen.findByRole('dialog');
+  await user.keyboard('{Escape}');
+  expect(await screen.findByRole('button', { name: 'Share' })).toHaveFocus();
+  expect(screen.queryByRole('dialog')).toBe(null);
+});
+it('[B3] the Close button closes it', async () => {
+  const { user } = renderUi(<Example />);
+  await user.click(screen.getByRole('button', { name: 'Share' }));
+  await user.click(await screen.findByRole('button', { name: 'Close' }));
+  expect(screen.queryByRole('dialog')).toBe(null);
+});

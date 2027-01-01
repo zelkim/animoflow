@@ -1,0 +1,16 @@
+import { expect, it } from 'vitest';
+import { renderUi, screen } from '@tests/render';
+import { Notice } from './Notice';
+
+it('[B1] a problem is announced at once', () => {
+  renderUi(<Notice tone="danger" title="Could not refresh">Showing what loaded earlier.</Notice>);
+  expect(screen.getByRole('alert')).toHaveTextContent('Could not refreshShowing what loaded earlier.');
+});
+it('[B2] information waits for a pause', () => {
+  renderUi(<Notice title="Source is incomplete" />);
+  expect(screen.getByRole('status')).toHaveTextContent('Source is incomplete');
+});
+it.each(['info', 'success', 'warning', 'danger'] as const)('[B3] a %s notice has an icon, so color is not the only sign', (tone) => {
+  const { container } = renderUi(<Notice tone={tone} title="Saved" />);
+  expect(container.querySelectorAll('svg')).toHaveLength(1);
+});

@@ -96,3 +96,8 @@ describe('ds-new', () => {
     expect(() => createComponent(root, 'atoms', 'my-card')).toThrow('Name must be PascalCase');
   });
 });
+
+it('[B15] a registry entry without a real summary is reported', () => {
+  registry({ ...ENTRY, summary: 'TODO' });
+  expect(checkDesignSystem(root)).toEqual(['registry.json: Chip needs a summary']);
+});
