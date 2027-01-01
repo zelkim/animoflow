@@ -5,7 +5,7 @@ Flowcharts for DLSU programs, from animoAPI data. Astro, React, TypeScript, Tail
 Read before you work: [architecture](docs/architecture.md), [testing](docs/testing.md), [UX](docs/ux.md), [components](docs/design/components.md), [motion](docs/design/motion.md), [guardrails](docs/guardrails.md).
 
 ## UI
-- Load the `design-system` skill before any UI work. Use only components from `@/design-system`. If none fits, add one the way the skill says.
+- Load the `design-system` skill before any UI work. Look the component up in HeroUI first: `pnpm hero <name>`. Use only components from `@/design-system`. If none fits, add one the way the skill says.
 - Fetched data always goes through `DataRegion`. Every screen has loading, empty, error, overflow and loaded states.
 - `docs/` wins over every other skill.
 
@@ -33,3 +33,4 @@ Never:
 | `pnpm mutate` | Plants bugs in changed logic and checks that tests catch them |
 | `pnpm contracts` | Saves fresh animoAPI answers for the tests |
 | `pnpm ds:new <level> <Name>` | Starts a component |
+| `pnpm hero [name]` | Shows how HeroUI builds a component, our main inspiration |

@@ -32,6 +32,9 @@ TODO: role, name, keyboard, focus.
 
 ## Not for
 TODO: the nearest wrong use, and what to use instead.
+
+## Inspiration
+TODO: run \`pnpm hero ${name.replace(/(?!^)([A-Z])/g, '-$1').toLowerCase()}\`. Say what was taken from HeroUI, and what was left and why.
 `,
     [`${name}.tsx`]: `export interface ${name}Props {
   children?: React.ReactNode;

@@ -1,18 +1,21 @@
 # Select
 
-Picks one of a short list of options.
+Picks one option from a list.
 
 ## Purpose
-Choosing from about 15 options or fewer.
+The only dropdown in the app. It opens our own list, so it looks and works the same in every browser.
 
 ## States
-Nothing chosen, chosen, focus, disabled.
+Nothing chosen (shows what to choose), chosen, open, hover, focus, disabled, and waiting: it cannot be pressed until the page is ready. With the label above, or beside it (`inline`).
 
 ## Content
-Long options are cut in the box and complete in the list.
+The chosen option is cut when it is too long for the box. In the list it wraps. The list is as wide as the box or wider, scrolls inside, and never leaves the screen.
 
 ## Accessibility
-A native select, so the keyboard and phone pickers already work.
+Announced as a combobox with its label. Enter, Space or an arrow opens it, arrows and typing move, Enter chooses, Escape leaves it as it was. The chosen option has a check, not only a color.
 
 ## Not for
-Hundreds of options, such as all programs. Add a searchable picker with that feature.
+Two or three options that fit on the page, or finding something in a long list of things. Use SearchField for that.
+
+## Inspiration
+HeroUI `select`. Taken: no line but a fill that lightens under the pointer, 36 px rows with rounded highlights, a check at the end, the arrow that turns, the list scrolling inside its rounded frame, opening from 95% size. Left: its shadow, because our surfaces stand out by fill, and choosing several or clearing, because nothing needs it.

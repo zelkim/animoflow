@@ -12,7 +12,7 @@ export interface FileButtonProps {
 export function FileButton({ children, accept, onFile }: FileButtonProps) {
   const id = useId();
   return (
-    <label htmlFor={id} className="press relative inline-flex min-h-9 min-w-0 max-w-full cursor-pointer items-center justify-center gap-2 rounded-md border border-line-input bg-field px-4 py-1 text-sm font-medium text-ink hover:bg-hover has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent pointer-coarse:min-h-touch">
+    <label htmlFor={id} className="press relative inline-flex min-h-9 min-w-0 max-w-full cursor-pointer items-center justify-center gap-2 rounded-md border border-transparent bg-field px-4 py-1 text-sm font-medium text-ink hover:bg-field-hover has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent pointer-coarse:min-h-touch">
       <Icon name="upload" size="sm" />
       <span className="min-w-0 wrap-anywhere">{children}</span>
       <input

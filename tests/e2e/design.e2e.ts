@@ -134,7 +134,7 @@ test('[B13] in high-contrast mode, where fills disappear, controls and panels ge
   await page.emulateMedia({ forcedColors: 'active' });
   await open(page);
   const edge = (selector: string) => page.locator(selector).first().evaluate((el) => getComputedStyle(el).borderTopWidth);
-  for (const selector of ['#preview-button-small button', '#preview-input-filled input', '#preview-select-chosen select', '#preview-panel-default section', '#preview-coursebox-selectable button'])
+  for (const selector of ['#preview-button-small button', '#preview-input-filled input', '#preview-select-chosen [role=combobox]', '#preview-panel-default section', '#preview-coursebox-selectable button'])
     expect([selector, await edge(selector)]).toEqual([selector, '1px']);
 });
 
@@ -143,7 +143,7 @@ test('[B14] on a touch screen, every control is at least 44 pixels tall', async 
   const page = await context.newPage();
   await open(page);
   const small = await page.evaluate(() =>
-    [...document.querySelectorAll('button, input, select, nav a')]
+    [...document.querySelectorAll('button, input:not([aria-hidden=true]), [role=combobox], nav a')]
       .filter((el) => !el.closest('[id^="preview-coursebox"]')) // sized by the canvas, which zooms
       .map((el) => `${el.getAttribute('aria-label') ?? el.textContent} ${Math.round(el.getBoundingClientRect().height)}px`)
       .filter((text) => Number(/(\d+)px$/.exec(text)?.[1]) < 44),

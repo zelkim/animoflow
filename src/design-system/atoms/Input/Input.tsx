@@ -27,11 +27,11 @@ export function Input({ label, value, onChange, invalid = false, inset = false, 
       aria-label={label}
       aria-invalid={invalid}
       className={cx(
-        'block w-full min-w-0 border bg-field py-1 text-md text-ink placeholder:text-muted',
+        'block w-full min-w-0 border bg-field py-1 text-md text-ink transition-colors placeholder:text-muted hover:bg-field-hover',
         scale === 'lg' ? 'min-h-12 rounded-xl' : 'min-h-9 rounded-md md:text-sm pointer-coarse:min-h-touch',
         'disabled:cursor-not-allowed disabled:opacity-50',
         inset ? 'pr-10 pl-10 pointer-coarse:pr-12' : 'px-3',
-        invalid ? 'border-danger' : 'border-line-input',
+        invalid ? 'border-danger' : 'border-transparent',
       )}
     />
   );

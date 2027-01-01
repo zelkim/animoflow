@@ -23,7 +23,8 @@
     "check:fast": "node scripts/check.mjs fast",
     "check": "node scripts/check.mjs full",
     "contracts": "node scripts/refresh-contracts.mjs",
-    "start": "node dist/server/entry.mjs"
+    "start": "node dist/server/entry.mjs",
+    "hero": "node scripts/hero.mjs"
   },
   "dependencies": {
     "@astrojs/node": "11.2.3",

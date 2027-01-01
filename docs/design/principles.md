@@ -1,6 +1,8 @@
 # Design principles
 
-animoflow looks like [animo.li](https://animo.li). Font, surfaces, lines, text, accent, radii and control sizes are its exact values, from `src/app/globals.css` in `zelkim/animo.li`. A browser test compares the colors. When it changes there, change it here.
+Two sources. **Colors and font** come from [animo.li](https://animo.li), so all Animo projects match. **How components are shaped and behave** comes from [HeroUI](https://heroui.com): flat fills instead of lines, the same few sizes everywhere, quiet motion. Look a component up with `pnpm hero <name>` before building or changing it. Where the two or a skill disagree, this page decides.
+
+Font, surfaces, lines, text, accent, radii and control sizes are animo.li's exact values, from `src/app/globals.css` in `zelkim/animo.li`. A browser test compares the colors. When it changes there, change it here.
 
 Design guides call this style **borders-only, or flat**: the look of Linear, Vercel and Supabase. The idea under it is Gestalt's **proximity before common region**: group with space first, and draw a box only when space cannot do it.
 
@@ -12,7 +14,7 @@ Design guides call this style **borders-only, or flat**: the look of Linear, Ver
    4. A box (`Panel`, `line` and a faint fill), for an object someone can pick, move or repeat.
 3. **Two tones of text.** White is what matters, muted is the rest. If everything is white, nothing is.
 4. **Emerald means something.** The current page, links, the one main action and a chosen course. Decoration never uses it.
-5. **Lines are hairlines.** 1 px and nearly invisible. No thick borders, shadows, glows or gradients. Lint refuses them.
+5. **Lines are hairlines.** 1 px and nearly invisible. No thick borders, shadows, glows or gradients. Lint refuses them. **Fields, dropdowns and secondary buttons have none:** they stand out by their fill (`field`), which lightens under the pointer (`field-hover`). Only an error draws a line.
 6. **One typeface.** Geist for everything, codes included, 14 px by default. Codes stand out by weight, not by a mono font.
 7. **The flowchart is the page.** Controls stay small and out of its way.
 8. **Like the printed one.** Years and terms across the top, code and units in each box, right-angle arrows, unit totals, a legend.
@@ -37,7 +39,7 @@ More than one box of different kinds on a screen is a sign that space or a `Sect
 | Group | Tokens |
 |---|---|
 | Surfaces | `base` everywhere, `panel` objects, `raised` badges and placeholders, `field` inputs and secondary buttons, `hover` |
-| Lines | `line-faint` regions, `line` objects, `line-input` controls |
+| Lines | `line-faint` regions, `line` objects, `line-input` the empty color swatch |
 | Text | `ink`, `muted` |
 | Emerald | `accent`, `accent-hover`, `accent-soft`, `on-accent` |
 | Status | `danger`, `warning`, each with `-soft`, and `danger-fill` |

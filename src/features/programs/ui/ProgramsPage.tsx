@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
-import { AppHeader, AppShell, Box, Button, DataRegion, Disclosure, EmptyState, Grid, Heading, Link, SearchField, Select, Skeleton, Stack, Text } from '@/design-system';
+import { AppHeader, AppShell, Box, Button, DataRegion, Disclosure, EmptyState, Grid, Heading, Icon, Link, SearchField, Select, Skeleton, Stack, Text } from '@/design-system';
 import { ApiError, type Program } from '@/shared/animoapi';
 import { getAllPrograms } from '@/shared/flowcharts';
 import { plural } from '@/shared/format';
 import { flowchartPath, LINKS } from '@/shared/navigation';
 import { forgetOpened, recallId, recallOpened, rememberId, type Opened } from '@/shared/recall';
 import { useResource } from '@/shared/useResource';
+import { iconOf } from '../model/icons';
 import { allIds, browse, searchPrograms, type College, type Item } from '../model/filter';
 
 const ANY = '';
@@ -113,10 +114,13 @@ function ProgramLink({ item, withIds = false }: { item: Item; withIds?: boolean 
   return (
     <Box as="li">
       <Link kind="item" href={item.href}>
-        <Stack as="span" gap="none">
-          <Text as="span" weight="semibold">{item.program}</Text>
-          <Text as="span" tone="muted">{item.name}</Text>
-          {withIds && <Text as="span" size="xs" tone="muted">{item.ids}</Text>}
+        <Stack as="span" direction="row" gap="md">
+          <Icon name={iconOf(item.program)} size="lg" tone="muted" />
+          <Stack as="span" gap="none">
+            <Text as="span" weight="semibold">{item.program}</Text>
+            <Text as="span" tone="muted">{item.name}</Text>
+            {withIds && <Text as="span" size="xs" tone="muted">{item.ids}</Text>}
+          </Stack>
         </Stack>
       </Link>
     </Box>
@@ -140,7 +144,10 @@ function CollegePrograms({ college: { title, count, single, combined, legend } }
               <Stack as="ul" gap="md">
                 {combined.map(({ first, seconds }) => (
                   <Stack key={seconds[0]?.item.program ?? first} as="li" gap="xs">
-                    <Text weight="medium">{first}</Text>
+                    <Stack direction="row" gap="sm" align="center">
+                      <Icon name={iconOf(seconds[0]?.item.program ?? '')} size="md" tone="muted" />
+                      <Text weight="medium">{first}</Text>
+                    </Stack>
                     <Grid size="xs" gap="none">
                       {seconds.map(({ item }) => <Link key={item.program} kind="code" href={item.href} label={`${item.program}, ${item.name}`}>{item.program}</Link>)}
                     </Grid>

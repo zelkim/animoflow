@@ -1,7 +1,7 @@
-import { useId } from 'react';
+import { Select as Base } from '@base-ui/react/select';
+import { useId, useSyncExternalStore } from 'react';
 import { Icon } from '../../atoms/Icon';
 import { cx } from '../../lib/cx';
-import { useEarlyInput } from '../../lib/useEarlyInput';
 
 export interface SelectProps {
   label: string;
@@ -14,26 +14,43 @@ export interface SelectProps {
   inline?: boolean;
 }
 
-export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled, inline = false }: SelectProps) {
+const never = () => () => {};
+
+export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled = false, inline = false }: SelectProps) {
   const id = useId();
-  const control = useEarlyInput<HTMLSelectElement>(value ?? '', onChange);
+  // The page arrives as HTML first. Until its JavaScript runs, nothing would open, so it cannot be pressed.
+  const ready = useSyncExternalStore(never, () => true, () => false);
+  const chosen = options.find((o) => o.value === value);
   return (
     <div className={cx('flex min-w-0', inline ? 'flex-wrap items-center gap-2' : 'flex-col gap-1')}>
-      <label htmlFor={id} className="text-sm font-medium text-ink">{label}</label>
-      <span className="relative min-w-0">
-        <select
-          id={id}
-          ref={control}
-          value={value ?? ''}
-          disabled={disabled}
-          onChange={(event) => onChange(event.target.value)}
-          className="block min-h-9 pointer-coarse:min-h-touch w-full min-w-0 appearance-none truncate rounded-md border border-line-input bg-field py-1 pr-10 pl-3 text-md md:text-sm text-ink disabled:cursor-not-allowed disabled:opacity-50"
+      <span id={id} className="text-sm font-medium text-ink">{label}</span>
+      <Base.Root value={value} onValueChange={(next: string | null) => next !== null && onChange(next)} disabled={disabled || !ready}>
+        <Base.Trigger
+          aria-labelledby={id}
+          className={cx(
+            'flex min-h-9 min-w-0 items-center justify-between gap-2 rounded-md border border-transparent bg-field py-1 pr-2 pl-3 text-left text-md text-ink transition-colors hover:bg-field-hover md:text-sm pointer-coarse:min-h-touch',
+            !inline && 'w-full',
+            disabled && 'cursor-not-allowed opacity-50',
+          )}
         >
-          {value === null && <option value="" disabled>{placeholder}</option>}
-          {options.map((o) => <option key={o.value} value={o.value}>{o.label}</option>)}
-        </select>
-        <span className="pointer-events-none absolute inset-y-0 right-3 flex items-center text-muted"><Icon name="chevron-down" size="sm" /></span>
-      </span>
+          <span className={cx('min-w-0 truncate', !chosen && 'text-muted')}>{chosen?.label ?? placeholder}</span>
+          <Base.Icon className="flex shrink-0 text-muted motion-safe:transition-transform motion-safe:duration-quick motion-safe:ease-out data-popup-open:rotate-180"><Icon name="chevron-down" size="sm" /></Base.Icon>
+        </Base.Trigger>
+        <Base.Portal>
+          <Base.Positioner sideOffset={4} collisionPadding={8} alignItemWithTrigger={false} className="z-50 outline-none">
+            <Base.Popup className="popup-fit flex min-w-0 flex-col overflow-hidden rounded-lg bg-raised appear duration-quick ease-out outline-none data-ending-style:opacity-0 data-starting-style:opacity-0 motion-safe:data-starting-style:scale-95">
+              <Base.List aria-labelledby={id} className="min-h-0 overflow-y-auto overscroll-contain p-1">
+                {options.map((o) => (
+                  <Base.Item key={o.value} value={o.value} label={o.label} className="flex min-h-9 cursor-pointer items-center gap-3 rounded-md px-2 py-1 text-md text-ink outline-none data-highlighted:bg-field-hover md:text-sm pointer-coarse:min-h-touch">
+                    <Base.ItemText className="min-w-0 flex-1 wrap-anywhere">{o.label}</Base.ItemText>
+                    <Base.ItemIndicator className="flex shrink-0 text-accent"><Icon name="check" size="sm" /></Base.ItemIndicator>
+                  </Base.Item>
+                ))}
+              </Base.List>
+            </Base.Popup>
+          </Base.Positioner>
+        </Base.Portal>
+      </Base.Root>
     </div>
   );
 }

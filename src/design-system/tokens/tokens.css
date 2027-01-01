@@ -26,7 +26,9 @@
   --color-panel: oklch(0.17 0.005 260); /* --card, --popover */
   --color-raised: oklch(0.22 0.005 260); /* --secondary, --muted */
   --color-hover: oklch(0.22 0.01 160); /* --accent */
-  --color-field: oklch(1 0 0 / 3.6%); /* --input at 30% */
+  /* Ours, after HeroUI: fields have no line, so the fill has to carry them. It gets lighter under the pointer. */
+  --color-field: oklch(1 0 0 / 9%);
+  --color-field-hover: oklch(1 0 0 / 13%);
   --color-scrim: rgb(0 0 0 / 0.5);
 
   --color-line: oklch(1 0 0 / 10%); /* --border: around an object */
@@ -165,6 +167,13 @@
 @utility grid-fill-md {
   grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
 }
+@utility popup-fit {
+  /* A list that opens from a control: at least as wide, and never taller than the room there is. */
+  min-width: var(--anchor-width);
+  max-width: min(var(--spacing-dialog), var(--available-width));
+  max-height: min(var(--spacing-canvas), var(--available-height));
+  transform-origin: var(--transform-origin);
+}
 @utility appear {
   /* For things that enter and leave. Pair with a duration and ease-out. */
   transition-property: opacity, transform;
@@ -188,7 +197,7 @@
   :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
   @media (forced-colors: active) {
     /* High-contrast mode removes every fill, so anything you can operate gets an edge. */
-    button, input, select, [role='dialog'], [role='status'], [role='alert'] { border: 1px solid CanvasText; }
+    button, input, textarea, [role='listbox'], [role='dialog'], [role='status'], [role='alert'] { border: 1px solid CanvasText; }
     [aria-pressed='true'], [aria-current='page'] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
   }
 }

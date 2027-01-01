@@ -7,7 +7,7 @@ import { Spinner } from '../Spinner';
 const styles = {
   variant: {
     primary: 'border-transparent bg-accent text-on-accent hover:bg-accent-hover',
-    secondary: 'border-line-input bg-field text-ink hover:bg-hover',
+    secondary: 'border-transparent bg-field text-ink hover:bg-field-hover',
     ghost: 'border-transparent text-ink hover:bg-hover',
     danger: 'border-transparent bg-danger-fill text-ink hover:bg-danger-fill-hover',
   },
