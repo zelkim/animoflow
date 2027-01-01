@@ -1,0 +1,109 @@
+{
+  "skills": {
+    "animation-vocabulary": {
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "computedHash": "c26652dd1cac61193864108ff481e1f55e3f5943e462750362ad035033d6d81c",
+      "ref": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "skillPath": "skills/animation-vocabulary/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "bklit-ui": {
+      "commit": "a71feb4cd05a830388902c2e16de6d6e0a2345ec",
+      "computedHash": "95e68b21f8b9227f54017cd9d292f391d3f0bce92a847de6d4f7c5f28cb518ff",
+      "ref": "a71feb4cd05a830388902c2e16de6d6e0a2345ec",
+      "skillPath": "skills/bklit-ui/SKILL.md",
+      "source": "bklit/bklit-ui",
+      "sourceType": "github"
+    },
+    "bklit-ui-design": {
+      "commit": "a71feb4cd05a830388902c2e16de6d6e0a2345ec",
+      "computedHash": "804d28d780e92150c409abdf461222dcb4f49b5f267d007013ac22023cb3bd80",
+      "ref": "a71feb4cd05a830388902c2e16de6d6e0a2345ec",
+      "skillPath": "skills/bklit-ui-design/SKILL.md",
+      "source": "bklit/bklit-ui",
+      "sourceType": "github"
+    },
+    "break-ui": {
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "computedHash": "0c935c5466050f33881d3ee5fcd1a4f17d13372995d3c1171817066a770c8e72",
+      "ref": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "skillPath": "skills/break-ui/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "choreograph": {
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "computedHash": "0bc806df9290ab6f8f8a8838aecc45583516a92673044d7ea8acaf4106ab25a1",
+      "ref": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "skillPath": "skills/choreograph/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "emil-design-eng": {
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "computedHash": "cfc88d582afa9fc5bce16699a4f7c1cee1728e278cd433e6852f8164650e57ba",
+      "ref": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "fix-layout-shift": {
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "computedHash": "c940599357fc3b55033ec426070b2263bb49f9bb9768baeab876066c1bd0b747",
+      "ref": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "skillPath": "skills/fix-layout-shift/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "gestures": {
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "computedHash": "4183654d8e9c974c0c830052f8fb96e1cc9b179a648f6e27749419a592d2016f",
+      "ref": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "skillPath": "skills/gestures/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "9675a0585dc029209807bc9cf8ae61a3a0999ca2",
+      "computedHash": "d62a3e1c2444b2a21e23bb47384fe38b615616cecafe6026aea2fb78f0b8ed1a",
+      "ref": "9675a0585dc029209807bc9cf8ae61a3a0999ca2",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
+      "sourceType": "github"
+    },
+    "improve-animations": {
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "computedHash": "07f4fecb0a4b2de6dd90754ce566ed6251536846748c2a7441dd66bc37c50014",
+      "ref": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "skillPath": "skills/improve-animations/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "motion-design": {
+      "commit": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "computedHash": "be5bc38a720ec04b0c78ebf33b30e2bc8fde2d0cb3c5d4f37d383059d341802f",
+      "ref": "d77a9fc8cb371cab1ba5420df5bfd232cd14c9bb",
+      "skillPath": "skills/motion-design/SKILL.md",
+      "source": "LottieFiles/motion-design-skill",
+      "sourceType": "github"
+    },
+    "pick-ui-library": {
+      "commit": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "computedHash": "d2664d0251f9999baa0476119184c5dc2bdc8fb1b9173cfff87eee62e3967a13",
+      "ref": "68bb9f8d35d914dc699e2e2e0540ab88d80f3717",
+      "skillPath": "skills/pick-ui-library/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "react-bits": {
+      "commit": "4c1952cc331503abf366deb89df63eaca81f74d3",
+      "computedHash": "f5f636c3d819e80206837c3e55ba1a26c52fd6455c2fc738f4d464290c9edb49",
+      "ref": "4c1952cc331503abf366deb89df63eaca81f74d3",
+      "skillPath": "skills/react-bits/SKILL.md",
+      "source": "DavidHDev/react-bits",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
