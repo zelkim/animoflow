@@ -19,10 +19,12 @@ const tooWide = (page: Page) =>
     ...[...document.querySelectorAll('[id^="preview-"]')].filter((el) => el.scrollWidth > el.clientWidth).map((el) => el.id),
   ]);
 
-for (const colorScheme of ['light', 'dark'] as const)
+const choose = (page: Page, theme: 'light' | 'dark') => page.addInitScript((t) => localStorage.setItem('theme', t), theme);
+
+for (const theme of ['light', 'dark'] as const)
   for (const [name, viewport] of [['phone', PHONE], ['desktop', DESKTOP]] as const)
-    test(`[B1] the ${colorScheme} gallery has no accessibility violations on a ${name}`, async ({ page }) => {
-      await page.emulateMedia({ colorScheme });
+    test(`[B1] the ${theme} gallery has no accessibility violations on a ${name}`, async ({ page }) => {
+      await choose(page, theme);
       await page.setViewportSize(viewport);
       await open(page);
       await page.getByRole('region', { name: 'Loading example' }).locator('[data-skeleton]').first().waitFor();
@@ -61,12 +63,11 @@ test('[B5] a course box is 144 by 36 pixels, even with a 60-character code', asy
 });
 
 test('[B6] the chosen theme is still there after a reload', async ({ page }) => {
-  await page.emulateMedia({ colorScheme: 'light' });
   await open(page);
   await page.getByRole('button', { name: 'Dark theme' }).click();
   await page.reload();
-  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
-  await expect(page.getByRole('button', { name: 'Dark theme' })).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  await expect(page.getByRole('button', { name: 'Dark theme' })).toHaveAttribute('aria-pressed', 'false');
 });
 
 test('[B7] with reduced motion, a spinner fades instead of turning', async ({ page }) => {
@@ -126,4 +127,17 @@ test('[B11] an icon button gives its icon half of its size', async ({ page }) =>
   await open(page);
   const button = page.locator('#preview-iconbutton-default button');
   expect([(await button.boundingBox())?.height, (await button.locator('svg').boundingBox())?.height]).toEqual([40, 20]);
+});
+
+test('[B12] the page is near-black by default, even on a device set to light', async ({ page }) => {
+  await page.emulateMedia({ colorScheme: 'light' });
+  await open(page);
+  // Painted pixels, so this holds however the color is written.
+  const rgb = await page.evaluate(() => {
+    const ctx = document.createElement('canvas').getContext('2d')!;
+    ctx.fillStyle = getComputedStyle(document.body).backgroundColor;
+    ctx.fillRect(0, 0, 1, 1);
+    return [...ctx.getImageData(0, 0, 1, 1).data.slice(0, 3)];
+  });
+  expect(Math.max(...rgb)).toBeLessThanOrEqual(10);
 });
