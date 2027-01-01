@@ -6,7 +6,7 @@ import { useView } from '@/shared/useView';
 import { useResource } from '@/shared/useResource';
 import { layout, type Cell, type Moves, type PlacedBox, type Scene } from '../engine';
 import { ZoomTools } from './ZoomTools';
-import { Checklist } from './Checklist';
+import { Checklist, type ChecklistExtra } from './Checklist';
 import { details, type Details } from './details';
 import { FlowCanvas, type CanvasControls } from './FlowCanvas';
 import type { Marks } from './to-react-flow';
@@ -24,6 +24,8 @@ export interface WorkspaceProps {
   marks?: Marks;
   /** Given, the chart can be edited: courses can be dragged, and there are empty terms to drag them to. */
   onMove?: (box: PlacedBox, to: Cell) => void;
+  /** One more column in the checklist. */
+  extra?: (scene: Scene) => ChecklistExtra | undefined;
   /** Buttons before the zoom buttons. */
   tools?: ReactNode;
   /** Called once the flowchart is found. */
@@ -34,7 +36,7 @@ export interface WorkspaceProps {
 }
 
 /** A page with one flowchart: loads the checklist, draws it, and handles every way that can go wrong. */
-export function Workspace({ header, title, program, id, moves = NO_MOVES, marks, onMove, tools, onFound, sideLabel, side }: WorkspaceProps) {
+export function Workspace({ header, title, program, id, moves = NO_MOVES, marks, onMove, extra, tools, onFound, sideLabel, side }: WorkspaceProps) {
   const chart = useResource((signal) => getFlowchart(program, id, signal), `${program} ${id}`);
   const [selected, setSelected] = useState<string | null>(null);
   const canvas = useRef<CanvasControls>(null);
@@ -71,7 +73,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
               reads ? (
                 <Box padding="lg">
                   <DataRegion {...region} skeleton={<Skeleton shape="row" count={12} />} isEmpty={(s) => !s.boxes.length && !s.options.length} empty={<NoFlowchart why="This checklist has no courses." />}>
-                    {(s) => <Checklist scene={s} selected={selected} onSelect={setSelected} {...(marks && { marks })} />}
+                    {(s) => <Checklist scene={s} selected={selected} onSelect={setSelected} extra={extra?.(s)} {...(marks && { marks })} />}
                   </DataRegion>
                 </Box>
               ) : (

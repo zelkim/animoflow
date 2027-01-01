@@ -1,13 +1,14 @@
 import { z } from 'zod';
 import { COURSE_COLORS } from '@/design-system';
 import type { Cell, Moves, Scene } from '@/flowchart/engine';
+import { GRADES } from '@/shared/grades';
 
 export const NOTE_LIMIT = 280;
 const NAME_LIMIT = 60;
 
 // Strict on purpose: versions also come from links and files that anyone can write.
 const Place = z.object({ year: z.int().min(1).max(12), term: z.int().min(1).max(3), row: z.int().min(0).max(60) });
-const OneChange = z.object({ color: z.enum(COURSE_COLORS).optional(), note: z.string().max(NOTE_LIMIT).optional(), grade: z.any().optional(), at: Place.optional() });
+const OneChange = z.object({ color: z.enum(COURSE_COLORS).optional(), note: z.string().max(NOTE_LIMIT).optional(), grade: z.enum(GRADES).optional(), at: Place.optional() });
 const Whole = z.object({
   id: z.string().min(1).max(60),
   name: z.string().max(NAME_LIMIT),
@@ -30,8 +31,8 @@ export function newVersion(program: string, batchId: string): Version {
 
 /** Adds to what is changed about a course. An undefined value takes that change back. */
 export function withChange(version: Version, key: string, change: Change): Version {
-  const { color, note, at } = { ...version.changes[key], ...change };
-  const kept: Change = { ...(color && { color }), ...(note?.trim() && { note: note.slice(0, NOTE_LIMIT) }), ...(at && { at }) };
+  const { color, note, grade, at } = { ...version.changes[key], ...change };
+  const kept: Change = { ...(color && { color }), ...(note?.trim() && { note: note.slice(0, NOTE_LIMIT) }), ...(grade && { grade }), ...(at && { at }) };
   if (!Object.keys(kept).length) return withoutChanges(version, key);
   return { ...version, changes: { ...version.changes, [key]: kept } };
 }
@@ -53,4 +54,6 @@ export function parseVersion(data: unknown): Version | null {
   return Whole.safeParse(data).data ?? null;
 }
 
-export const hasGrades = (_version: Version): boolean => false;
+export const hasGrades = (version: Version) => Object.values(version.changes).some((c) => c.grade);
+export const withoutGrades = (version: Version): Version =>
+  Object.keys(version.changes).reduce((v, key) => withChange(v, key, { grade: undefined }), version);

@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AppHeader, AppShell, Button, EmptyState, Notice, Stack, Text } from '@/design-system';
 import { CourseDetails, Overview, Workspace } from '@/flowchart/react';
+import { gradeName } from '@/shared/grades';
 import { LINKS, versionPath } from '@/shared/navigation';
 import { decodeVersion } from '../model/share';
 import { saveVersion } from '../model/storage';
 import { movesOf, type Version } from '../model/version';
+import { gradeColumn } from './Grades';
 
 const header = <AppHeader links={LINKS} current="" />;
 
@@ -42,6 +44,7 @@ function Shared({ version }: { version: Version }) {
       id={version.batchId}
       moves={moves}
       marks={version.changes}
+      extra={(scene) => gradeColumn(scene, version)}
       tools={<Button size="sm" icon="copy" onClick={copy}>Save a copy</Button>}
       sideLabel="About this version"
       side={({ scene, picked, select }) => (
@@ -62,6 +65,11 @@ function Shared({ version }: { version: Version }) {
 }
 
 function Remark({ version, course }: { version: Version; course: string }) {
-  const note = version.changes[course]?.note;
-  return note ? <Stack gap="xs"><Text size="xs" tone="muted">Their note</Text><Text>{note}</Text></Stack> : null;
+  const { note, grade } = version.changes[course] ?? {};
+  return (
+    <>
+      {note && <Stack gap="xs"><Text size="xs" tone="muted">Their note</Text><Text>{note}</Text></Stack>}
+      {grade && <Stack gap="xs"><Text size="xs" tone="muted">Their grade</Text><Text>{gradeName(grade)}</Text></Stack>}
+    </>
+  );
 }

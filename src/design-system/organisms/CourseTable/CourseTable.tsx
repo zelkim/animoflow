@@ -44,10 +44,10 @@ export function CourseTable({ title, rows, total, selected = null, onSelect, ext
       <table aria-labelledby={id} className="w-full table-fixed border-separate border-spacing-0 text-sm">
         <thead className="text-xs">
           <tr>
-            <th scope="col" className={cx(styles.head, 'w-course-code')}>Code</th>
+            <th scope="col" className={cx(styles.head, extra ? 'w-course-code-tight md:w-course-code' : 'w-course-code')}>Code</th>
             <th scope="col" className={styles.head}>Course</th>
-            <th scope="col" className={cx(styles.head, 'w-course-units text-right')}>Units</th>
-            {extra && <th scope="col" className={cx(styles.head, 'w-course-extra')}>{extra.title}</th>}
+            <th scope="col" className={cx(styles.head, 'text-right', extra ? 'w-course-units-tight md:w-course-units' : 'w-course-units')}>Units</th>
+            {extra && <th scope="col" className={cx(styles.head, 'w-course-extra-tight md:w-course-extra')}>{extra.title}</th>}
           </tr>
         </thead>
         <tbody>
@@ -55,7 +55,8 @@ export function CourseTable({ title, rows, total, selected = null, onSelect, ext
             const picked = r.id === selected;
             // Muted text is too faint on a color.
             const quiet = r.color || picked ? 'text-ink' : 'text-muted';
-            const cell = cx('border-b border-line-faint px-2 py-1 align-top', r.color && styles.tint[r.color]);
+            const line = cx('border-b border-line-faint py-1 align-top', r.color && styles.tint[r.color]);
+            const cell = cx(line, 'px-2');
             return (
               <tr key={r.id} className={cx('transition-colors', picked ? 'bg-accent-soft' : onSelect && 'hover:bg-hover')}>
                 <th scope="row" className={cx(cell, 'text-left font-semibold wrap-anywhere text-ink')}>
@@ -70,7 +71,7 @@ export function CourseTable({ title, rows, total, selected = null, onSelect, ext
                   {r.comment && <span className="flex items-start gap-1 text-xs"><span className="flex h-lh items-center"><Icon name="comment" size="xs" /></span>{r.comment}</span>}
                 </td>
                 <td className={cx(cell, 'text-right', r.units === null ? cx('text-xs', quiet) : 'text-ink')}>{formatUnits(r.units, r.nonAcademic)}</td>
-                {extra && <td className={cell}>{extra.cell(r.id)}</td>}
+                {extra && <td className={cx(line, 'wrap-anywhere text-ink')}>{extra.cell(r.id)}</td>}
               </tr>
             );
           })}
@@ -80,7 +81,7 @@ export function CourseTable({ title, rows, total, selected = null, onSelect, ext
             <tr>
               <th scope="row" colSpan={2} className="px-2 py-2 text-left">Total</th>
               <td className="px-2 py-2 text-right wrap-anywhere">{total}</td>
-              {extra && <td className="px-2 py-2">{extra.total}</td>}
+              {extra && <td className="py-2 pl-3">{extra.total}</td>}
             </tr>
           </tfoot>
         )}

@@ -10,6 +10,7 @@ import { readVersion } from '../model/storage';
 import { useVersion, type Saved } from '../model/useVersion';
 import { movesOf, newVersion, unusedChanges, withChange, withName, type Version } from '../model/version';
 import { EditPanel } from './EditPanel';
+import { gradeColumn } from './Grades';
 import { ShareDialog } from './ShareDialog';
 
 const header = <AppHeader links={LINKS} current="/mine" />;
@@ -57,6 +58,7 @@ function Editor({ start }: { start: Version }) {
         moves={moves}
         marks={version.changes}
         onMove={(box, at) => change((v) => withChange(v, box.key, { at }))}
+        extra={(scene) => gradeColumn(scene, version, (key, grade) => change((v) => withChange(v, key, { grade })))}
         tools={
           <>
             <Button size="sm" icon="share" onClick={() => setSharing(true)}>Share</Button>
@@ -72,7 +74,7 @@ function Editor({ start }: { start: Version }) {
             ) : (
               <>
                 <Field label="Name" value={version.name} maxLength={60} hint={status(saved)} onChange={(name) => change((v) => withName(v, name), 'name')} />
-                <Text tone="muted">{`Based on ${version.program}, ID ${version.batchId}. Pick a course to color it, add a note or move it to another term. With a mouse, you can also drag it.`}</Text>
+                <Text tone="muted">{`Based on ${version.program}, ID ${version.batchId}. Pick a course to color it, add a note or a grade, or move it to another term. With a mouse, you can also drag it.`}</Text>
                 {scene && <Checks scene={scene} version={version} />}
                 {scene && <Overview scene={scene} />}
               </>

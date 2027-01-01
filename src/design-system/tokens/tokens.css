@@ -94,8 +94,11 @@
   --spacing-side: 20rem;
   --spacing-dialog: 30rem;
   --spacing-course-code: 6.5rem;
+  --spacing-course-code-tight: 5.5rem;
   --spacing-course-units: 3.5rem;
-  --spacing-course-extra: 7rem;
+  --spacing-course-units-tight: 2.75rem;
+  --spacing-course-extra: 7.5rem;
+  --spacing-course-extra-tight: 5.5rem;
   --spacing-reading: 48rem;
   --spacing-touch: 2.75rem;
   --spacing-measure: 42rem;

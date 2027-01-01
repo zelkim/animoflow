@@ -1,6 +1,7 @@
 import { Button, ColorPicker, Field, Select, Stack } from '@/design-system';
 import { freeRow, type Scene } from '@/flowchart/engine';
 import type { Details } from '@/flowchart/react';
+import { GradePicker } from './Grades';
 import { NOTE_LIMIT, withChange, withoutChanges, type Change, type Version } from '../model/version';
 
 export interface EditPanelProps {
@@ -29,7 +30,8 @@ export function EditPanel({ scene, details: { box }, version, change }: EditPane
         options={scene.columns.map((c) => ({ value: `${c.year}-${c.term}`, label: `Year ${c.year}, Term ${c.term}` }))}
         onChange={moveTo}
       />
-      {(mine.at || mine.color || mine.note) && (
+      <GradePicker label="Grade" grade={mine.grade} onChange={(grade) => change((v) => withChange(v, box.key, { grade }))} />
+      {(mine.at || mine.color || mine.note || mine.grade) && (
         <Stack direction="row" gap="sm" wrap>
           {mine.at && <Button size="sm" onClick={() => change((v) => withChange(v, box.key, { at: undefined }))}>Put it back</Button>}
           <Button size="sm" onClick={() => change((v) => withoutChanges(v, box.key))}>Clear everything</Button>

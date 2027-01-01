@@ -1,4 +1,4 @@
-import { newId, parseVersion, type Version } from './version';
+import { newId, parseVersion, withoutGrades, type Version } from './version';
 
 // Generous for 400 changed courses, and far below what would trouble a browser.
 const MAX_LINK = 200_000;
@@ -30,9 +30,9 @@ async function collect(stream: ReadableStream<Uint8Array>): Promise<Uint8Array<A
   return all;
 }
 
-/** Packs a version for the part of an address after #, which browsers never send to a server. */
-export async function encodeVersion(version: Version, _options: { grades?: boolean } = {}): Promise<string> {
-  return toText(await collect(pipe(new TextEncoder().encode(JSON.stringify(version)), new CompressionStream('deflate-raw'))));
+/** Packs a version for the part of an address after #, which browsers never send to a server. Grades are private, so they have to be asked for. */
+export async function encodeVersion(version: Version, { grades = false }: { grades?: boolean } = {}): Promise<string> {
+  return toText(await collect(pipe(new TextEncoder().encode(JSON.stringify(grades ? version : withoutGrades(version))), new CompressionStream('deflate-raw'))));
 }
 
 /** Unpacks a share link. It gets a new id, so saving it never replaces the version it came from. */

@@ -25,3 +25,4 @@ export function termTotals(courses: Course[]) {
     .filter((c) => c.count > 0)
     .map(({ year, term, units, nonAcademicUnits }): TermTotal => ({ year, term, academicUnits: units, nonAcademicUnits }));
 }
+export { addUp } from './units';

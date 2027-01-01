@@ -37,7 +37,7 @@ const styles = {
 };
 const never = () => () => {};
 
-export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled = false, inline = false }: SelectProps) {
+export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled = false, inline = false, hideLabel = false }: SelectProps) {
   const id = useId();
   // The page arrives as HTML first. Until its JavaScript runs, nothing would open, so it cannot be pressed.
   const ready = useSyncExternalStore(never, () => true, () => false);
@@ -45,8 +45,8 @@ export function Select({ label, value, options, onChange, placeholder = 'Choose 
   const longest = [placeholder, ...options.map((o) => o.label)].reduce((a, b) => (b.length > a.length ? b : a));
   const fill = chosen?.color ? styles.tint[chosen.color] : chosen?.quiet ? 'bg-transparent hover:bg-field-hover' : 'bg-field hover:bg-field-hover';
   return (
-    <div className={cx('flex min-w-0', inline ? 'flex-wrap items-center gap-2' : 'flex-col gap-1')}>
-      <span id={id} className="text-sm font-medium text-ink">{label}</span>
+    <div className={cx('relative flex min-w-0', inline ? 'flex-wrap items-center gap-2' : 'flex-col gap-1')}>
+      <span id={id} data-hidden-label={hideLabel || undefined} className={hideLabel ? 'sr-only' : 'text-sm font-medium text-ink'}>{label}</span>
       <Base.Root value={value} onValueChange={(next: string | null) => next !== null && onChange(next)} disabled={disabled || !ready}>
         <Base.Trigger
           aria-labelledby={id}
