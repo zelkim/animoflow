@@ -39,11 +39,11 @@ it('[B3] undo takes back a whole typed note, not one letter', () => {
   expect(text()).toBe(' saved false');
 });
 it('[B4] when storing fails, the change stays on screen and the failure is known', () => {
-  const full = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => { throw new Error('full'); });
+  vi.stubGlobal('localStorage', { setItem: () => { throw new Error('full'); } });
   renderUi(<Probe />);
   act(() => api.change((v) => withChange(v, 'A', { color: 'red' })));
   expect(text()).toBe('A failed true');
-  full.mockRestore();
+  vi.unstubAllGlobals();
 });
 it('[B5] a change made in another tab shows up here instead of being overwritten', () => {
   renderUi(<Probe />);

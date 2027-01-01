@@ -43,3 +43,7 @@ it('[B7] warns when the checklist prints a prerequisite in a later term', () => 
   const d = details(s, 'A@1-1');
   expect([d?.warning, d?.soft]).toEqual(['The checklist schedules B in a later term.', []]);
 });
+it('[B8] says it was you when a move caused the clash', () => {
+  const s = layout(checklist(course('A', '1-1'), course('B', '1-2', { pre: ['A'] })), { moves: { B: { year: 1, term: 1, row: 3 } } });
+  expect(details(s, 'B@1-2')?.warning).toBe('You placed A in the same term.');
+});

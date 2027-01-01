@@ -4,7 +4,7 @@ import { newVersion, type Version } from './version';
 
 const at = (day: number, name = `v${day}`): Version => ({ ...newVersion('BSA', '123'), name, updatedAt: `2027-01-0${day}T00:00:00.000Z` });
 beforeEach(() => localStorage.clear());
-afterEach(() => void vi.restoreAllMocks());
+afterEach(() => void vi.unstubAllGlobals());
 
 it('[B1] a saved version can be read again', () => {
   const v = at(1);
@@ -24,12 +24,12 @@ it('[B3] a deleted version is gone, and the others stay', () => {
 });
 it('[B4] a damaged entry is counted and left alone, and does not hide the rest', () => {
   saveVersion(at(1));
-  localStorage.setItem('animoflow:version:broken', '{oops');
+  localStorage.setItem('animoflow:version:broken', '{broken');
   localStorage.setItem('someone-else', 'x');
   expect(listVersions()).toEqual({ versions: [expect.objectContaining({ name: 'v1' })], unreadable: 1 });
-  expect(localStorage.getItem('animoflow:version:broken')).toBe('{oops');
+  expect(localStorage.getItem('animoflow:version:broken')).toBe('{broken');
 });
 it('[B5] when the browser refuses to store, saving says so', () => {
-  vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => { throw new DOMException('full', 'QuotaExceededError'); });
+  vi.stubGlobal('localStorage', { setItem: () => { throw new DOMException('full', 'QuotaExceededError'); } });
   expect(saveVersion(at(1))).toBe(false);
 });

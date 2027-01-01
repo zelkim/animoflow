@@ -55,7 +55,7 @@ test('[B4] a course can be moved without dragging, and put back', async ({ page 
   await api(page);
   await edit(page);
   await course(page, 'LCC..02').click();
-  await page.getByLabel('Term').selectOption({ label: 'Year 1, Term 3' });
+  await page.getByLabel('Term', { exact: true }).selectOption({ label: 'Year 1, Term 3' });
   await expect(column(page, '1-3')).toContainText('23 units');
   await page.getByRole('button', { name: 'Put it back' }).click();
   await expect(column(page, '1-1')).toContainText('14 units');
@@ -66,7 +66,7 @@ test('[B5] a course moved before its prerequisite is flagged, not refused', asyn
   await api(page);
   await edit(page);
   await course(page, 'CCPROG2').click();
-  await page.getByLabel('Term').selectOption({ label: 'Year 1, Term 1' });
+  await page.getByLabel('Term', { exact: true }).selectOption({ label: 'Year 1, Term 1' });
   await expect(page.getByText('You placed CCPROG1 in the same term.')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.getByText('1 prerequisite is out of order')).toBeVisible();
@@ -101,7 +101,7 @@ test('[B7] a share link opens on another device, read only, and can be copied in
   other.on('request', (r) => asked.push(r.url()));
   await other.goto(link);
   await course(other, 'CCPROG2').click();
-  await expect(other.getByText('Take in summer')).toBeVisible();
+  await expect(other.getByText('Take in summer', { exact: true })).toBeVisible();
   await expect(other.getByLabel('Your note')).toHaveCount(0);
   // What was written stays out of every request.
   expect(asked.filter((url) => url.includes(link.split('#')[1] ?? 'missing'))).toEqual([]);
@@ -158,7 +158,7 @@ test('[B10] a correction to the checklist reaches a saved version, and its chang
   await expect(page.locator('[data-arrow]')).toHaveCount(before + 1);
 });
 
-test('[B11] when the browser cannot store, the work stays on screen with a lasting warning', async ({ page }) => {
+test('[B11] when the browser cannot store, the changes stay on screen with a lasting warning', async ({ page }) => {
   await api(page);
   await page.addInitScript(() => { Storage.prototype.setItem = () => { throw new DOMException('full', 'QuotaExceededError'); }; });
   await edit(page);
@@ -182,6 +182,7 @@ for (const [name, viewport] of [['phone', { width: 375, height: 812 }], ['deskto
   test(`[B13] the editor, the share dialog and the list fit a ${name} and have no accessibility violations`, async ({ page }) => {
     await page.setViewportSize(viewport);
     await api(page);
+    const settled = () => page.evaluate(() => Promise.all(document.getAnimations().filter((a) => a.effect?.getTiming().iterations !== Infinity).map((a) => a.finished.catch(() => null))).then(() => null));
     const clean = async () => expect([await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth), await violations(page)]).toEqual([0, []]);
     await edit(page);
     await clean();
@@ -193,8 +194,20 @@ for (const [name, viewport] of [['phone', { width: 375, height: 812 }], ['deskto
     await clean();
     await page.getByRole('button', { name: 'Share' }).click();
     await page.getByRole('dialog').waitFor();
+    await settled();
     await clean();
     await page.goto('/mine');
     await page.getByRole('link', { name: 'Open My BSCS-ST' }).waitFor();
     await clean();
   });
+
+test('[B14] on a touch screen, a swipe that starts on a course moves the view and not the course', async ({ browser }) => {
+  const page = await (await browser.newContext({ hasTouch: true, isMobile: true, viewport: { width: 1280, height: 900 } })).newPage();
+  await api(page);
+  await edit(page);
+  const before = await course(page, 'CCPROG1').boundingBox();
+  await drag(page, 'LCC..02', 'LCC..03', { x: 0, y: -60 });
+  await expect(column(page, '1-1')).toContainText('14 units');
+  expect((await course(page, 'CCPROG1').boundingBox())?.x).toBeGreaterThan((before?.x ?? 0) + 50);
+  await expect(page.getByRole('button', { name: 'Undo' })).toBeDisabled();
+});
