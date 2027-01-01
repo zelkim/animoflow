@@ -22,7 +22,7 @@ Instructions guide. Checks stop. Every rule here has a check that fails.
 
 | Moment | What |
 |---|---|
-| Each agent edit | Lint on that file, and `ds:check` for design-system files |
+| Each agent edit | Lint on that file |
 | End of each agent turn | `pnpm check:fast`: lint, types, tests, `ds:check` |
 | Before a push | `pnpm check:fast` and `pnpm prove` |
 | CI | Everything, in parallel |
