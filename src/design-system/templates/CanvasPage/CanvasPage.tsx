@@ -14,7 +14,7 @@ export interface CanvasPageProps {
 
 export function CanvasPage({ title, canvas, canvasLabel, tools, side, sideLabel = 'Details' }: CanvasPageProps) {
   return (
-    <div className="flex h-full min-w-0 flex-col">
+    <div className="flex min-w-0 flex-1 flex-col">
       <div className="flex min-w-0 flex-wrap items-center justify-between gap-3 border-b border-line px-4 py-3">
         <Heading level={1} size="md">{title}</Heading>
         {tools && <div role="toolbar" aria-label={`${canvasLabel} tools`} className="flex flex-wrap items-center gap-1">{tools}</div>}

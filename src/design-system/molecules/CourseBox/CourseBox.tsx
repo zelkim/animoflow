@@ -22,20 +22,21 @@ export interface CourseBoxProps {
 }
 
 export function CourseBox({ code, title, units, nonAcademic = false, note, selected = false, onSelect }: CourseBoxProps) {
-  const details = [title, describeUnits(units, nonAcademic), note].filter(Boolean).join(', ');
+  const spoken = [code, title, describeUnits(units, nonAcademic), note].filter(Boolean).join(', ');
   const className = cx(styles.box, selected ? styles.selected : styles.rest);
   const content = (
     <>
-      <span className="flex min-w-0 flex-1 items-center gap-1 px-2">
-        <span className="min-w-0 truncate font-medium">{code}<span className="sr-only">, {details}</span></span>
+      <span className="sr-only">{spoken}</span>
+      <span aria-hidden="true" className="flex min-w-0 flex-1 items-center gap-1 px-2">
+        <span className="min-w-0 truncate font-medium">{code}</span>
         {note && <span className="shrink-0 text-warning"><Icon name="note" size="sm" /></span>}
       </span>
       <span aria-hidden="true" className="flex shrink-0 items-center border-l border-inherit px-2 text-muted">{formatUnits(units, nonAcademic)}</span>
     </>
   );
-  if (!onSelect) return <div className={className} title={`${code}, ${details}`}>{content}</div>;
+  if (!onSelect) return <div className={className} title={spoken}>{content}</div>;
   return (
-    <button type="button" className={cx(className, 'press hover:border-accent')} title={`${code}, ${details}`} aria-pressed={selected} onClick={onSelect}>
+    <button type="button" className={cx(className, 'press hover:border-accent')} title={spoken} aria-pressed={selected} onClick={onSelect}>
       {content}
     </button>
   );

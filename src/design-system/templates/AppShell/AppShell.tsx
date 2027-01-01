@@ -19,7 +19,7 @@ export function AppShell({ header, children, sidebar, sidebarLabel = 'Sections' 
             {sidebar}
           </nav>
         )}
-        <main id="content" tabIndex={-1} className="min-w-0 flex-1 outline-none">{children}</main>
+        <main id="content" tabIndex={-1} className="flex min-w-0 flex-1 flex-col outline-none">{children}</main>
       </div>
     </div>
   );
