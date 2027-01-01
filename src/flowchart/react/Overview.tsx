@@ -1,10 +1,10 @@
-import { Box, Icon, Notice, Section, Stack, Text } from '@/design-system';
+import { Box, Button, Icon, Notice, Section, Stack, Text } from '@/design-system';
 import { plural } from '@/shared/format';
 import type { Course, Scene } from '../engine';
 import { ArrowSample } from './Arrow';
 
 /** What the side of a flowchart says while no course is picked: how to read it, and the options. */
-export function Overview({ scene }: { scene: Scene }) {
+export function Overview({ scene, onOption }: { scene: Scene; /** Given, options can be picked too. */ onOption?: (code: string) => void }) {
   const has = { soft: scene.lines.some((l) => l.kind === 'soft'), odd: scene.lines.some((l) => l.direction !== 'forward'), notes: scene.boxes.some((b) => b.course.preNotes || b.unlinked.length) };
   return (
     <Box>
@@ -21,7 +21,7 @@ export function Overview({ scene }: { scene: Scene }) {
       </Section>
       {scene.options.length > 0 && (
         <Section title="Options" description={`${plural(scene.options.length, 'course', 'courses')} with no fixed term: electives, PE, and the choices behind codes such as LCC..01.`}>
-          <Stack as="ul" gap="sm">{scene.options.map((c) => <Option key={c.code} course={c} />)}</Stack>
+          <Stack as="ul" gap="sm">{scene.options.map((c) => <Option key={c.code} course={c} onPick={onOption} />)}</Stack>
         </Section>
       )}
     </Box>
@@ -32,11 +32,11 @@ function Key({ sample, children }: { sample: React.ReactNode; children: string }
   return <Stack direction="row" gap="sm" align="center">{sample}<Text>{children}</Text></Stack>;
 }
 
-function Option({ course }: { course: Course }) {
+function Option({ course, onPick }: { course: Course; onPick?: ((code: string) => void) | undefined }) {
   const needs = [...course.pre, ...course.softPre];
   return (
     <Stack as="li" gap="none">
-      <Text weight="medium">{course.code}</Text>
+      {onPick ? <Stack direction="row"><Button size="sm" onClick={() => onPick(course.code)}>{course.code}</Button></Stack> : <Text weight="medium">{course.code}</Text>}
       <Text size="xs" tone="muted">{course.title}{needs.length > 0 && `. Needs ${needs.join(', ')}`}{course.preNotes && `. ${course.preNotes}`}</Text>
     </Stack>
   );

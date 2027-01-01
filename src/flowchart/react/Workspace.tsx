@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { AppShell, Box, CanvasPage, DataRegion, EmptyState, IconButton, Skeleton, Tooltip } from '@/design-system';
-import { ApiError, getChecklist } from '@/shared/animoapi';
+import { AppShell, Box, CanvasPage, DataRegion, EmptyState, Skeleton } from '@/design-system';
+import { ApiError } from '@/shared/animoapi';
+import { getFlowchart } from '@/shared/flowcharts';
 import { useResource } from '@/shared/useResource';
 import { layout, type Cell, type Moves, type PlacedBox, type Scene } from '../engine';
+import { ZoomTools } from './ZoomTools';
 import { details, type Details } from './details';
 import { FlowCanvas, type CanvasControls } from './FlowCanvas';
 import type { Marks } from './to-react-flow';
@@ -22,13 +24,13 @@ export interface WorkspaceProps {
   /** Buttons before the zoom buttons. */
   tools?: ReactNode;
   sideLabel: string;
-  /** The side content. `scene` and `programName` are null until the checklist is here. */
-  side: (now: { scene: Scene | null; programName: string | null; picked: Details | null; select: (id: string | null) => void }) => ReactNode;
+  /** The side content. `submitted`: a student sent it in and a reviewer approved it. `scene` and `programName` are null until the checklist is here. */
+  side: (now: { scene: Scene | null; programName: string | null; submitted: boolean; picked: Details | null; select: (id: string | null) => void }) => ReactNode;
 }
 
 /** A page with one flowchart: loads the checklist, draws it, and handles every way that can go wrong. */
 export function Workspace({ header, title, program, id, moves = NO_MOVES, marks, onMove, tools, sideLabel, side }: WorkspaceProps) {
-  const chart = useResource((signal) => getChecklist(program, id, signal), `${program} ${id}`);
+  const chart = useResource((signal) => getFlowchart(program, id, signal), `${program} ${id}`);
   const [selected, setSelected] = useState<string | null>(null);
   const canvas = useRef<CanvasControls>(null);
   const editing = onMove !== undefined;
@@ -50,9 +52,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
         tools={
           <>
             {tools}
-            <Tooltip text="Zoom out"><IconButton icon="minus" label="Zoom out" onClick={() => canvas.current?.zoomOut()} /></Tooltip>
-            <Tooltip text="Zoom in"><IconButton icon="plus" label="Zoom in" onClick={() => canvas.current?.zoomIn()} /></Tooltip>
-            <Tooltip text="Fit to screen"><IconButton icon="fit" label="Fit to screen" onClick={() => canvas.current?.fit()} /></Tooltip>
+            <ZoomTools canvas={canvas} />
           </>
         }
         canvas={
@@ -71,7 +71,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
           </DataRegion>
         }
         sideLabel={sideLabel}
-        side={side({ scene, programName: chart.data?.found ? chart.data.value.programName : null, picked: scene && selected ? details(scene, selected) : null, select: setSelected })}
+        side={side({ scene, programName: chart.data?.found ? chart.data.value.programName : null, submitted: chart.data?.found ? chart.data.value.submitted : false, picked: scene && selected ? details(scene, selected) : null, select: setSelected })}
       />
     </AppShell>
   );

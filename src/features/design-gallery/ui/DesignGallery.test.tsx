@@ -11,7 +11,7 @@ it('[B1] shows every variant of a component, and its hostile-data preview', () =
 it('[B2] the side navigation links to each component', () => {
   renderUi(<DesignGallery />);
   const nav = within(screen.getByRole('navigation', { name: 'Components' }));
-  expect(nav.getAllByRole('link')).toHaveLength(32);
+  expect(nav.getAllByRole('link')).toHaveLength(34);
   expect(nav.getByRole('link', { name: 'CourseBox' })).toHaveAttribute('href', '#CourseBox');
 });
 it('[B3] page templates open on their own page instead of inside the gallery', () => {

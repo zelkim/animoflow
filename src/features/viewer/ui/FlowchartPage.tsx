@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
-import { AppHeader, AppShell, Button, Select, Stack, Text } from '@/design-system';
+import { AppHeader, AppShell, Button, Link, Notice, Select, Stack, Text } from '@/design-system';
 import { CourseDetails, NoFlowchart, Overview, Workspace } from '@/flowchart/react';
-import { getPrograms } from '@/shared/animoapi';
-import { flowchartPath, LINKS, newVersionPath } from '@/shared/navigation';
+import { getAllPrograms } from '@/shared/flowcharts';
+import { correctionPath, flowchartPath, LINKS, newVersionPath } from '@/shared/navigation';
 import { useResource } from '@/shared/useResource';
 import { readRequest } from '../model/request';
 
@@ -29,7 +29,7 @@ export function FlowchartPage() {
 }
 
 function Viewer({ program, id, onId }: Wanted & { onId: (id: string) => void }) {
-  const programs = useResource(getPrograms, 'programs');
+  const programs = useResource(getAllPrograms, 'programs');
   // The ID list is a convenience. If it fails, the flowchart still works.
   const ids = programs.data?.find((p) => p.program === program)?.batchIds.toReversed() ?? [id];
   return (
@@ -40,14 +40,16 @@ function Viewer({ program, id, onId }: Wanted & { onId: (id: string) => void }) 
       id={id}
       tools={<Button size="sm" icon="edit" onClick={() => window.location.assign(newVersionPath(program, id))}>Make my own</Button>}
       sideLabel="About this flowchart"
-      side={({ scene, programName, picked, select }) =>
+      side={({ scene, programName, submitted, picked, select }) =>
         picked ? (
           <CourseDetails details={picked} onSelect={select} />
         ) : (
           <Stack gap="lg">
             {programName && <Text weight="medium">{programName}</Text>}
             <Select label="ID number" value={id} options={ids.map((n) => ({ value: n, label: `ID ${n}` }))} onChange={onId} />
+            {submitted && <Notice title="Submitted by a student, reviewed">It replaces the flowchart read from the checklist, or fills in a missing one.</Notice>}
             {scene && <Overview scene={scene} />}
+            <Text tone="muted">Something wrong or out of date? <Link href={correctionPath(program, id)}>Suggest a correction</Link></Text>
           </Stack>
         )
       }

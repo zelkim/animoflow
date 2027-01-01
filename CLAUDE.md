@@ -26,7 +26,7 @@ Never:
 ## Commands
 | Command | Does |
 |---|---|
-| `pnpm dev` | Dev server. The gallery is at `/design` |
+| `pnpm dev` | Dev server with its own database and a test sign-in. The gallery is at `/design` |
 | `pnpm check:fast` | Lint, types, tests, `ds:check`, in parallel |
 | `pnpm check` | The above plus browser tests, the design detector and the build |
 | `pnpm prove` | Runs this branch's tests on the old code. Commit first |

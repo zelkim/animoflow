@@ -82,7 +82,7 @@ export function createApi({ db, origin, getUser, signIn }: ApiOptions) {
             'content-disposition': `inline; filename*=UTF-8''${encodeURIComponent(detail.source.name)}`,
             // It is a stranger's file: shown as the kind we found it to be, never guessed at, and only inside our own pages.
             'x-content-type-options': 'nosniff',
-            'content-security-policy': "default-src 'none'; style-src 'unsafe-inline'; frame-ancestors 'self'",
+            'content-security-policy': "frame-ancestors 'self'",
             'cache-control': 'no-store',
           },
         });

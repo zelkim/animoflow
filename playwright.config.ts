@@ -15,7 +15,9 @@ export default defineConfig({
     ...(process.env['CI'] ? {} : { channel: 'chrome' }),
   },
   webServer: {
-    command: `pnpm build && pnpm exec astro preview --ignore-lock --port ${port}`,
+    // A new, empty database for every run. The Google client is made up: no test signs in with Google for real.
+    command: `pnpm build && node scripts/with-db.mjs ${port} node_modules/.bin/astro preview --ignore-lock --port ${port}`,
+    env: { GOOGLE_CLIENT_ID: 'test-client', GOOGLE_CLIENT_SECRET: 'test-secret' },
     url: `http://localhost:${port}/design`,
     reuseExistingServer: false,
     timeout: 90_000,

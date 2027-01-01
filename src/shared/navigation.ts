@@ -2,6 +2,7 @@
 export const LINKS = [
   { label: 'Programs', href: '/' },
   { label: 'My versions', href: '/mine' },
+  { label: 'Submit', href: '/submit' },
   { label: 'Design', href: '/design' },
 ];
 const query = (values: Record<string, string>) => Object.entries(values).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
@@ -10,3 +11,9 @@ export const newVersionPath = (program: string, id: string) => `/mine/edit?${que
 export const versionPath = (version: string) => `/mine/edit?${query({ version })}`;
 /** After #, so what a student wrote never reaches a server. */
 export const sharedPath = (packed: string) => `/mine/shared#${packed}`;
+export const correctionPath = (program: string, id: string) => `/submit/edit?${query({ program, id })}`;
+export const draftPath = (draft: string) => `/submit/edit?${query({ draft })}`;
+/** Starts from a submission sent before, such as a declined one. */
+export const againPath = (submission: string) => `/submit/edit?${query({ again: submission })}`;
+export const sendPath = (draft: string) => `/submit/send?${query({ draft })}`;
+export const reviewPath = (submission: string) => `/review/one?${query({ id: submission })}`;

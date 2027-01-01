@@ -7,7 +7,7 @@
         "rule": "cramped-padding",
         "value": "*",
         "files": [
-          "dist/design/canvaspage-full/index.html"
+          "dist/client/design/canvaspage-full/index.html"
         ],
         "createdAt": "2027-01-01T13:40:25.324Z",
         "reason": "A course box is split into code and units edge to edge, like the printed flowchart"

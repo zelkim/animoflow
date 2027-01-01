@@ -1,16 +1,18 @@
 # SignIn
 
+Signing in, and who is signed in.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+The same few lines wherever something needs an account, so the choices and the words never differ.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Signed out, with the test sign-in, signed in, not set up, failed.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Says what signing in is for, in one sentence. Long addresses wrap.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Plain buttons in reading order. A failure is announced as an alert.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Asking for an account before it is needed. Everything except sending and reviewing works without one.

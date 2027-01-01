@@ -15,11 +15,13 @@ if (!process.env.DATABASE_URL) {
   const [{ PGlite }, { PGLiteSocketServer }] = await Promise.all([import('@electric-sql/pglite'), import('@electric-sql/pglite-socket')]);
   if (keep) mkdirSync('.data', { recursive: true });
   const db = await PGlite.create(keep ? '.data/db' : undefined);
-  const server = new PGLiteSocketServer({ db, port: 0, host: '127.0.0.1', maxConnections: 20 });
+  const server = new PGLiteSocketServer({ db, port: 0, host: '127.0.0.1' });
   const listening = new Promise((resolve) => server.addEventListener('listening', (event) => resolve(event.detail)));
   await server.start();
   const { port: dbPort } = await listening;
   process.env.DATABASE_URL = `postgres://postgres:postgres@127.0.0.1:${dbPort}/postgres`;
+  // All connections to PGlite share one session, so two queries at once would mix up. Real Postgres has no such limit.
+  process.env.DATABASE_POOL = '1';
   database = async () => {
     await server.stop();
     await db.close();

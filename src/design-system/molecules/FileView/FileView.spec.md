@@ -1,16 +1,18 @@
 # FileView
 
+Shows a PDF or a picture inside the page.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Lets a reviewer read the source beside what someone made from it. No other component shows a file.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+PDF, picture, and a picture that cannot be shown.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+The link above it carries the file's own name, which wraps. The file scrolls inside its own area.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+The frame is titled, and a picture described, with the file name. The link is for everyone whose browser shows PDFs badly or not at all.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Pictures that belong to the page itself.

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { AppHeader, AppShell, Box, DataRegion, EmptyState, Grid, Heading, Link, SearchField, Section, Select, Skeleton, Stack, Text } from '@/design-system';
-import { ApiError, getPrograms, type Program } from '@/shared/animoapi';
+import { ApiError, type Program } from '@/shared/animoapi';
+import { getAllPrograms } from '@/shared/flowcharts';
 import { plural } from '@/shared/format';
 import { LINKS } from '@/shared/navigation';
 import { useResource } from '@/shared/useResource';
@@ -9,7 +10,7 @@ import { allIds, filterPrograms } from '../model/filter';
 const ANY = '';
 
 export function ProgramsPage() {
-  const { data, error, refreshing, retry } = useResource(getPrograms, 'programs');
+  const { data, error, refreshing, retry } = useResource(getAllPrograms, 'programs');
   const [query, setQuery] = useState('');
   const [id, setId] = useState(ANY);
 

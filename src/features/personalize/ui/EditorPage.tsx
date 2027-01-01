@@ -4,6 +4,7 @@ import type { Scene } from '@/flowchart/engine';
 import { CourseDetails, Overview, Workspace } from '@/flowchart/react';
 import { plural } from '@/shared/format';
 import { LINKS, versionPath } from '@/shared/navigation';
+import { useUndoKey } from '@/shared/useSaved';
 import { readVersion } from '../model/storage';
 import { useVersion, type Saved } from '../model/useVersion';
 import { movesOf, newVersion, unusedChanges, withChange, withName, type Version } from '../model/version';
@@ -43,16 +44,7 @@ function Editor({ start }: { start: Version }) {
   const [sharing, setSharing] = useState(false);
   const moves = useMemo(() => movesOf(version), [version]);
 
-  useEffect(() => {
-    const onKey = (event: KeyboardEvent) => {
-      const typing = event.target instanceof HTMLTextAreaElement || (event.target instanceof HTMLInputElement && event.target.type !== 'radio');
-      if (typing || event.key.toLowerCase() !== 'z' || !(event.ctrlKey || event.metaKey) || event.shiftKey) return;
-      event.preventDefault();
-      undo();
-    };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  });
+  useUndoKey(undo);
 
   return (
     <>

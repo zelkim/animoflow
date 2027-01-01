@@ -33,10 +33,10 @@ export function Field({ label, value, onChange, onCommit, validate, serverError,
   const error = (left ? validate?.(value) : null) ?? serverError ?? null;
   const message = error ?? hint ?? (maxLength ? `${value.length} of ${maxLength} characters` : undefined);
   const Box = multiline ? TextArea : Input;
-  const committed = useRef(value);
+  const changed = useRef(false);
   const commit = () => {
-    if (!onCommit || validate?.(value) || value === committed.current) return;
-    committed.current = value;
+    if (!onCommit || !changed.current || validate?.(value)) return;
+    changed.current = false;
     onCommit(value);
   };
 
@@ -48,6 +48,7 @@ export function Field({ label, value, onChange, onCommit, validate, serverError,
         value={value}
         onChange={(next) => {
           setTyped(true);
+          changed.current = true;
           onChange(next);
         }}
         onBlur={() => {

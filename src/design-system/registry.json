@@ -226,14 +226,14 @@
   {
     "name": "FileView",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "Shows a PDF or a picture inside the page.",
     "public": true,
     "content": true
   },
   {
     "name": "SignIn",
     "level": "organisms",
-    "summary": "TODO",
+    "summary": "Signing in, and who is signed in.",
     "public": true,
     "content": true
   }

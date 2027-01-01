@@ -9,7 +9,7 @@ type Handler = (request: Request) => Promise<Response>;
 async function start(): Promise<Handler> {
   const settings = readSettings(process.env);
   if (typeof settings === 'string') throw new Error(settings);
-  const pool = new Pool({ connectionString: settings.databaseUrl, max: 10, connectionTimeoutMillis: 5000 });
+  const pool = new Pool({ connectionString: settings.databaseUrl, max: settings.databasePool, connectionTimeoutMillis: 10_000 });
   // A connection the database closes while idle is replaced. Without this, it would end the process.
   pool.on('error', (error) => console.error('[database]', error.message));
   try {

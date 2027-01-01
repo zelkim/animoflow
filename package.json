@@ -8,21 +8,22 @@
   },
   "packageManager": "pnpm@11.0.9",
   "scripts": {
-    "dev": "astro dev",
+    "dev": "node scripts/with-db.mjs --keep 4321 node_modules/.bin/astro dev --port 4321",
     "build": "astro build",
     "preview": "astro preview",
     "lint": "eslint . --max-warnings 0",
     "types": "astro check",
     "test": "vitest run",
     "e2e": "playwright test",
-    "slop": "impeccable detect src dist/design/appshell-with-side-navigation/index.html dist/design/canvaspage-full/index.html",
+    "slop": "impeccable detect src dist/client/design/appshell-with-side-navigation/index.html dist/client/design/canvaspage-full/index.html",
     "ds:check": "node scripts/ds-check.mjs",
     "ds:new": "node scripts/ds-new.mjs",
     "prove": "node scripts/prove-tests.mjs",
     "mutate": "node scripts/mutate-changed.mjs",
     "check:fast": "node scripts/check.mjs fast",
     "check": "node scripts/check.mjs full",
-    "contracts": "node scripts/refresh-contracts.mjs"
+    "contracts": "node scripts/refresh-contracts.mjs",
+    "start": "node dist/server/entry.mjs"
   },
   "dependencies": {
     "@astrojs/node": "11.2.3",

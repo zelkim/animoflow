@@ -8,7 +8,8 @@ Imports only go down this list. ESLint fails on anything else.
 
 | Layer | Holds | May import |
 |---|---|---|
-| `src/pages` | Routes only | A feature's `index.ts`, the design system |
+| `src/pages` | Routes only | A feature's `index.ts`, the design system, and in `src/pages/api` the server's `index.ts` |
+| `src/server` | Signing in, the database, and who may do what | Engine, shared |
 | `src/features/<name>` | One thing a person can do: `ui/`, `model/`, `api/`, `index.ts` | Everything below, never another feature |
 | `src/flowchart/react` | The React Flow canvas, the details of a course, and `Workspace`, the page around them. The only place that imports React Flow | Engine, design system, shared |
 | `src/flowchart/engine` | Layout and arrow routes, as plain functions | Nothing |
@@ -28,9 +29,13 @@ Imports only go down this list. ESLint fails on anything else.
 | `/mine` | A student's own versions, kept on this device |
 | `/mine/edit?version=…` | One version, open for editing. `?program=&id=` starts a new one |
 | `/mine/shared#…` | A version someone shared. Read only |
+| `/submit` | Start a flowchart, drafts on this device, and what someone sent |
+| `/submit/edit?program=&id=` | The full editor. `?draft=` opens a draft, `?again=` a submission sent before |
+| `/submit/send?draft=` | Sign in, add the source, send |
+| `/review`, `/review/one?id=` | The queue, and one submission beside its source. Reviewers only |
 | `/design` | The design system |
 
-The site is static. The browser asks animoAPI directly, so there is no server to run yet. Set `PUBLIC_API_URL` to use another animoAPI.
+Every page is a static file, and the browser asks animoAPI directly. Only `/api` runs on a server. When it is down, flowcharts and personal versions still open. Set `PUBLIC_API_URL` to use another animoAPI.
 
 ## Flowchart
 
@@ -66,6 +71,27 @@ animoAPI answer → normalize → rearrange → place → route → Scene → to
 - A share link holds the whole version after `#`, packed. Browsers never send that part, so notes reach no server.
 - Links and files can come from anyone: `parseVersion` checks every field and limit, and unpacking stops at 500 kB.
 - With a mouse, courses are dragged. With a finger a drag scrolls, and the Term field moves them. The keyboard uses the Term field too.
+
+## Official flowcharts from people
+
+```
+draft (this device) → findProblems → sign in, source → POST /api/submissions → queue → approve → GET /api/published → getFlowchart
+```
+
+- `getFlowchart` in `shared/flowcharts.ts` is how every page gets a flowchart: an approved submission if there is one, otherwise animoAPI. It waits at most 2.5 seconds for our server.
+- A submission holds a whole flowchart, not changes. `compare` shows a reviewer what differs from the one shown now.
+- `fingerprint` of the flowchart a draft started from goes along. When it no longer matches, the reviewer is warned.
+- **The server trusts nothing it is sent.** `api.ts` checks the sender, the origin, every field, the problems again, and what kind of file the source really is.
+- A submission is decided on once. Approving replaces the one before. Taking down removes all of them, so animoAPI's is back.
+- The five waiting per person are numbered slots with a unique index, so a burst of requests cannot pass the limit.
+- Names, emails, notes and sources go only to reviewers and the sender. `/api/published` has none of them.
+- Reviewers are the emails in `REVIEWERS`, confirmed by Google.
+
+## Running it
+
+- **This computer:** `pnpm dev`. It needs no database: `scripts/with-db.mjs` runs PGlite and keeps its data in `.data`. You can sign in as anyone with the test sign-in; `reviewer@test.local` is a reviewer. That sign-in only exists on localhost.
+- **A server:** copy `.env.example` to `.env`, fill it in, then `docker compose up -d --build`. Put a proxy with HTTPS in front. Tables are made at the first request.
+- **Backups:** the `data` volume holds every submission and source. Nothing else is stored.
 
 ## Contracts
 
