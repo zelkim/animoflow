@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { layout } from '@/flowchart/engine';
+import { layout } from '../engine';
 import { checklist, course } from '@tests/course';
 import { details } from './details';
 

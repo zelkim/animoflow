@@ -1,4 +1,4 @@
-import type { Course, Scene } from '@/flowchart/engine';
+import type { Course, Scene } from '../engine';
 
 export interface Related {
   code: string;

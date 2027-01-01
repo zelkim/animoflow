@@ -45,3 +45,8 @@ it('[B9] tells the canvas when the keyboard reaches it', async () => {
   await user.tab();
   expect(focus).toHaveBeenCalledTimes(1);
 });
+it('[B10] reads out its color and the personal note, and marks the note', () => {
+  const { container } = renderUi(<CourseBox code="CCPROG1" units={3} color="blue" comment="Retake with Ana" onSelect={() => {}} />);
+  expect(screen.getByRole('button', { name: 'CCPROG1, 3 units, blue, note: Retake with Ana' })).toBeVisible();
+  expect(container.querySelectorAll('svg')).toHaveLength(1);
+});

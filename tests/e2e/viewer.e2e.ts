@@ -1,32 +1,5 @@
-import { readFileSync } from 'node:fs';
-import AxeBuilder from '@axe-core/playwright';
-import { expect, test, type Page } from '@playwright/test';
-
-const contract = (name: string) => readFileSync(`tests/contracts/${name}.json`, 'utf8');
-const json = (body: string, status = 200) => ({ status, body, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' } });
-
-/** Answers animoAPI calls with its own saved responses, so these tests need no network. */
-async function api(page: Page, override: Record<string, () => { status?: number; body: string } | 'abort'> = {}) {
-  await page.route('https://api.animo.li/**', async (route) => {
-    const path = decodeURIComponent(new URL(route.request().url()).pathname);
-    const custom = override[path]?.();
-    if (custom === 'abort') return route.abort();
-    if (custom) return route.fulfill(json(custom.body, custom.status));
-    if (path === '/v1/programs') return route.fulfill(json(contract('programs')));
-    if (path === '/v1/checklists/BSCS-ST/123') return route.fulfill(json(contract('checklist-BSCS-ST-123')));
-    if (path === '/v1/checklists/BSA/123') return route.fulfill(json(contract('checklist-BSA-123')));
-    return route.fulfill(json(contract('not-found'), 404));
-  });
-}
-const violations = async (page: Page) => {
-  const { violations: found } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa']).analyze();
-  return found.flatMap((v) => v.nodes.map((n) => `${v.id}: ${n.target.join(' ')} ${n.failureSummary?.split('\n')[1]?.trim()}`));
-};
-const openChart = async (page: Page, program = 'BSCS-ST') => {
-  await page.goto(`/flowchart?program=${program}&id=123`);
-  await page.getByRole('button', { name: /^CCPROG1,|^FDNACCT,/ }).waitFor();
-};
-const course = (page: Page, code: string) => page.getByRole('button', { name: new RegExp(`^${code},`) });
+import { expect, test } from '@playwright/test';
+import { api, contract, course, openChart, violations } from './api';
 
 test('[B1] from the home page, a student finds their program and opens its flowchart', async ({ page }) => {
   await api(page);

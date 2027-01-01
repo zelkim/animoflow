@@ -27,3 +27,6 @@ export * from './templates/AppShell';
 export * from './templates/CanvasPage';
 export * from './organisms/Section';
 export * from './molecules/TermColumn';
+export * from './atoms/TextArea';
+export * from './molecules/ColorPicker';
+export * from './molecules/FileButton';

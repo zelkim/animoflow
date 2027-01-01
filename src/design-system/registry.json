@@ -201,5 +201,26 @@
     "summary": "The heading of one term on a flowchart.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "TextArea",
+    "level": "atoms",
+    "summary": "TODO",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "ColorPicker",
+    "level": "molecules",
+    "summary": "TODO",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "FileButton",
+    "level": "molecules",
+    "summary": "TODO",
+    "public": true,
+    "content": true
   }
 ]

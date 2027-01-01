@@ -1,6 +1,6 @@
 import { Button, IconButton, Notice, Section, Stack, Text } from '@/design-system';
 import { describeUnits } from '@/shared/format';
-import type { Details, Related } from '../model/details';
+import type { Details, Related } from './details';
 
 export function CourseDetails({ details, onSelect }: { details: Details; onSelect: (id: string | null) => void }) {
   const { course, when, hard, soft, together, opens, warning } = details;

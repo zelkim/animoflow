@@ -51,3 +51,17 @@ it('[B9] the lit arrows are drawn above the dimmed ones', () => {
 it('[B10] choosing a box that is not on this chart dims nothing', () => {
   expect(boxes('NOPE@1-1').some((n) => n.data['dimmed'])).toBe(false);
 });
+it('[B11] a version adds its colors and notes to the right boxes', () => {
+  const marks = { B: { color: 'red' as const, note: 'With Ana' } };
+  expect(toReactFlow(scene, null, { marks }).nodes.filter((n) => n.type === 'course').map((n) => [n.id, n.data['color'], n.data['comment']])).toEqual([
+    ['A@1-1', null, ''], ['B@1-2', 'red', 'With Ana'], ['C@1-3', null, ''], ['X@1-3', null, ''],
+  ]);
+});
+it('[B12] only an editable chart lets boxes be dragged, and never the terms', () => {
+  const { nodes } = toReactFlow(scene, null, { editable: true });
+  expect([...new Set(nodes.map((n) => `${n.type} ${n.draggable}`))]).toEqual(['term false', 'course true']);
+});
+it('[B13] an arrow that goes against the order of terms stands out, until a course is chosen', () => {
+  const odd = layout(checklist(course('A', '1-2'), course('B', '1-1', { pre: ['A'] })));
+  expect(toReactFlow(odd, null).edges.map((e) => e.data?.['tone'])).toEqual(['odd']);
+});

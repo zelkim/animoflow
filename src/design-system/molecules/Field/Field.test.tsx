@@ -60,3 +60,9 @@ it('[B8] a hint describes the input until an error replaces it', async () => {
   await user.tab();
   expect(input()).toHaveAccessibleDescription(ERROR);
 });
+it('[B9] a field for longer text says how much room is left', async () => {
+  const { user } = renderUi(<CodeField multiline maxLength={10} validate={() => null} />);
+  await user.type(input(), 'Hi');
+  expect(input().tagName).toBe('TEXTAREA');
+  expect(input()).toHaveAccessibleDescription('2 of 10 characters');
+});
