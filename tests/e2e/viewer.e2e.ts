@@ -148,3 +148,11 @@ for (const [name, viewport] of [['phone', { width: 375, height: 812 }], ['deskto
     await course(page, 'CCPROG2').click();
     expect([await wide(), await violations(page)]).toEqual([0, []]);
   });
+
+test('[R2] a course that is partly off screen can be picked with the mouse', async ({ page }) => {
+  await page.setViewportSize({ width: 1280, height: 720 });
+  await api(page);
+  await openChart(page);
+  await course(page, 'LCC..02').click();
+  await expect(course(page, 'LCC..02')).toHaveAttribute('aria-pressed', 'true');
+});
