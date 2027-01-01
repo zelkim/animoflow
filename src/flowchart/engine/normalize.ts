@@ -34,7 +34,7 @@ export function normalize({ courses }: Checklist): Flowchart {
   const inOptions = new Set(options.map((c) => c.code));
   const copies = new Map<string, Box[]>();
   const boxes = scheduled.flatMap((course) => {
-    const placed = course.terms.map((t): Box => ({ id: `${course.code}@${t.year}-${t.term}`, code: course.code, column: ordinal(t) - first, course, unlinked: [] }));
+    const placed = course.terms.map((t, i): Box => ({ key: i ? `${course.code}#${i + 1}` : course.code, moved: false, id: `${course.code}@${t.year}-${t.term}`, code: course.code, column: ordinal(t) - first, course, unlinked: [] }));
     copies.set(course.code, placed.toSorted((a, b) => a.column - b.column));
     return placed;
   });

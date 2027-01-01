@@ -32,10 +32,14 @@ export interface Unlinked {
 /** One course in one term. A course printed twice has two boxes, so the id carries the term. */
 export interface Box {
   id: string;
+  /** The code, or `CODE#2` for a second copy. Unlike the id, it survives when the checklist moves a course to another term. */
+  key: string;
   code: string;
   column: number;
   course: Course;
   unlinked: Unlinked[];
+  /** Someone put it somewhere else than the checklist does. */
+  moved: boolean;
 }
 export interface Link {
   id: string;
@@ -69,6 +73,20 @@ export interface PlacedBox extends Box, Point {
 export interface Line extends Link {
   points: Point[];
 }
+/** Where someone put a course in their own version. Rows count from 0. */
+export interface Cell {
+  year: number;
+  term: number;
+  row: number;
+}
+/** Moved courses, by box key. */
+export type Moves = Record<string, Cell>;
+export interface LayoutOptions {
+  moves?: Moves;
+  /** Adds a year of empty terms and an empty row, to have somewhere to move courses to. */
+  editing?: boolean;
+}
+
 /** Everything needed to draw the chart. Plain numbers, no library types. */
 export interface Scene {
   width: number;
@@ -76,6 +94,8 @@ export interface Scene {
   columns: PlacedColumn[];
   boxes: PlacedBox[];
   lines: Line[];
+  /** The top of every row. */
+  rows: number[];
   options: Course[];
   incomplete: boolean;
 }

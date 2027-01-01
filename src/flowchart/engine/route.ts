@@ -52,10 +52,10 @@ interface Plan {
   channel: number;
 }
 
-export function route(chart: Flowchart, rows: Map<string, number>): Scene {
+export function route(chart: Flowchart, rows: Map<string, number>, spareRows = 0): Scene {
   const { columns, boxes, links, options, incomplete } = chart;
   const row = (b: Box) => rows.get(b.id) ?? 0;
-  const rowCount = Math.max(0, ...boxes.map(row)) + 1;
+  const rowCount = Math.max(0, ...boxes.map(row)) + 1 + spareRows;
   const byId = new Map(boxes.map((b) => [b.id, b]));
   const filled = new Set(boxes.map((b) => `${b.column}:${row(b)}`));
   const clear = (r: number, a: number, z: number) => {
@@ -188,6 +188,7 @@ export function route(chart: Flowchart, rows: Map<string, number>): Scene {
     }),
     boxes: boxes.map((b) => ({ ...b, row: row(b), x: columnX[b.column] ?? 0, y: rowY[row(b)] ?? 0 })),
     lines,
+    rows: rowY,
     options,
     incomplete,
   };
