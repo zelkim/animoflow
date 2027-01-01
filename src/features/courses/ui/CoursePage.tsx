@@ -13,6 +13,8 @@ interface Where {
   id: string;
 }
 const FIRST = 24;
+/** Most other names differ by a comma or a shortened word. */
+const NAMES = 2;
 const header = <AppHeader links={LINKS} current="/courses" />;
 const faultOf = (error: Error) => (error instanceof ApiError ? error.fault : 'us');
 
@@ -53,7 +55,7 @@ function Course({ facts, start }: { facts: Facts; start: Where | null }) {
       <Stack gap="xs">
         <Heading level={1}>{code}</Heading>
         <Text size="md">{title || 'No title'}</Text>
-        {otherTitles.length > 0 && <Text tone="muted">{`Also printed as ${otherTitles.join('; ')}`}</Text>}
+        {otherTitles.length > 0 && <Text tone="muted">{`Also printed as ${otherTitles.slice(0, NAMES).join('; ')}${otherTitles.length > NAMES ? `, and ${otherTitles.length - NAMES} more ways` : ''}`}</Text>}
         <Text tone="muted">{units === null ? 'Units not set' : nonAcademic ? `${formatUnits(units, true)} non-academic units` : formatTotal(units, 0)}</Text>
         {firstId && <Text tone="muted">{`First appeared in ID ${firstId}`}</Text>}
       </Stack>
@@ -92,25 +94,27 @@ function Around({ place, where }: { place: Place; where: Where }) {
   const needs = place.hard.length + place.soft.length + place.together.length > 0 || place.notes !== '';
   const leads = place.opens.length + place.opensSoft.length > 0;
   return (
-    <Box>
+    <Stack gap="md">
       <Text tone="muted">{place.when.join(' and ') || 'No fixed term'}. <Link href={flowchartPath(where.program, where.id)}>Open this flowchart</Link></Text>
-      <Section title="Required to take">
-        <Stack gap="md">
-          <Courses title="Pass first" items={place.hard} where={where} />
-          <Courses title="Take first, passing is not needed" items={place.soft} where={where} />
-          <Courses title="Take together with" items={place.together} where={where} />
-          {place.notes && <Group title="Also printed on the checklist"><Text>{place.notes}</Text></Group>}
-          {!needs && <Text tone="muted">Nothing. It can be taken right away.</Text>}
-        </Stack>
-      </Section>
-      <Section title="Pre-requisite to">
-        <Stack gap="md">
-          <Courses title="Has to be passed for" items={place.opens} where={where} />
-          <Courses title="Has to be taken for" items={place.opensSoft} where={where} />
-          {!leads && <Text tone="muted">No other course in this program needs it.</Text>}
-        </Stack>
-      </Section>
-    </Box>
+      <Box>
+        <Section title="Required to take">
+          <Stack gap="md">
+            <Courses title="Pass first" items={place.hard} where={where} />
+            <Courses title="Take first, passing is not needed" items={place.soft} where={where} />
+            <Courses title="Take together with" items={place.together} where={where} />
+            {place.notes && <Group title="Also printed on the checklist"><Text>{place.notes}</Text></Group>}
+            {!needs && <Text tone="muted">Nothing. It can be taken right away.</Text>}
+          </Stack>
+        </Section>
+        <Section title="Pre-requisite to">
+          <Stack gap="md">
+            <Courses title="Has to be passed for" items={place.opens} where={where} />
+            <Courses title="Has to be taken for" items={place.opensSoft} where={where} />
+            {!leads && <Text tone="muted">No other course in this program needs it.</Text>}
+          </Stack>
+        </Section>
+      </Box>
+    </Stack>
   );
 }
 
