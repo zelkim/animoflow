@@ -14,3 +14,7 @@ it('[B3] a neutral badge has no icon', () => {
   const { container } = renderUi(<Badge>Draft</Badge>);
   expect(container.querySelectorAll('svg')).toHaveLength(0);
 });
+it('[B4] text that may be cut is complete in its title', () => {
+  renderUi(<Badge>Invitation expired 12 days ago</Badge>);
+  expect(screen.getByText('Invitation expired 12 days ago')).toHaveAttribute('title', 'Invitation expired 12 days ago');
+});

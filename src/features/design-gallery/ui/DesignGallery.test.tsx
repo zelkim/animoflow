@@ -22,9 +22,9 @@ it('[B3] page templates open on their own page instead of inside the gallery', (
   expect(panel.getByRole('link', { name: 'Without side navigation' })).toHaveAttribute('href', '/design/appshell-without-side-navigation');
   expect(screen.getAllByRole('main')).toHaveLength(1);
 });
-it('[B4] starts dark, and the theme button switches to light', async () => {
+it('[B4] starts dark, and the theme button says and does what comes next', async () => {
   const { user } = renderUi(<DesignGallery />);
-  expect(screen.getByRole('button', { name: 'Dark theme' })).toHaveAttribute('aria-pressed', 'true');
-  await user.click(screen.getByRole('button', { name: 'Dark theme' }));
-  expect(screen.getByRole('button', { name: 'Dark theme' })).toHaveAttribute('aria-pressed', 'false');
+  await user.click(screen.getByRole('button', { name: 'Use light theme' }));
+  expect(document.documentElement.dataset['theme']).toBe('light');
+  expect(screen.getByRole('button', { name: 'Use dark theme' })).toBeVisible();
 });

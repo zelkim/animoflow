@@ -64,10 +64,10 @@ test('[B5] a course box is 144 by 36 pixels, even with a 60-character code', asy
 
 test('[B6] the chosen theme is still there after a reload', async ({ page }) => {
   await open(page);
-  await page.getByRole('button', { name: 'Dark theme' }).click();
+  await page.getByRole('button', { name: 'Use light theme' }).click();
   await page.reload();
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
-  await expect(page.getByRole('button', { name: 'Dark theme' })).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.getByRole('button', { name: 'Use dark theme' })).toBeVisible();
 });
 
 test('[B7] with reduced motion, a spinner fades instead of turning', async ({ page }) => {
@@ -140,4 +140,73 @@ test('[B12] the page is near-black by default, even on a device set to light', a
     return [...ctx.getImageData(0, 0, 1, 1).data.slice(0, 3)];
   });
   expect(Math.max(...rgb)).toBeLessThanOrEqual(10);
+});
+
+test('[B13] in high-contrast mode, where fills disappear, controls and panels get an edge', async ({ page }) => {
+  await page.emulateMedia({ forcedColors: 'active' });
+  await open(page);
+  const edge = (selector: string) => page.locator(selector).first().evaluate((el) => getComputedStyle(el).borderTopWidth);
+  for (const selector of ['#preview-button-small button', '#preview-input-filled input', '#preview-select-chosen select', '#preview-panel-default section', '#preview-coursebox-selectable button'])
+    expect([selector, await edge(selector)]).toEqual([selector, '1px']);
+});
+
+test('[B14] on a touch screen, every control is at least 44 pixels tall', async ({ browser }) => {
+  const context = await browser.newContext({ viewport: PHONE, hasTouch: true, isMobile: true });
+  const page = await context.newPage();
+  await open(page);
+  const small = await page.evaluate(() =>
+    [...document.querySelectorAll('button, input, select, nav a')]
+      .filter((el) => !el.closest('[id^="preview-coursebox"]')) // sized by the canvas, which zooms
+      .map((el) => `${el.getAttribute('aria-label') ?? el.textContent} ${Math.round(el.getBoundingClientRect().height)}px`)
+      .filter((text) => Number(/(\d+)px$/.exec(text)?.[1]) < 44),
+  );
+  expect(small).toEqual([]);
+  await context.close();
+});
+
+test('[I1] nothing overflows at 320 pixels wide or with text at 200%', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 800 });
+  await open(page);
+  expect(await tooWide(page)).toEqual([]);
+  await page.setViewportSize(DESKTOP);
+  await page.addStyleTag({ content: 'html { font-size: 200% }' });
+  expect(await tooWide(page)).toEqual([]);
+});
+
+for (const theme of ['light', 'dark'] as const)
+  test(`[B15] in the ${theme} theme, each surface stands out from the one behind it`, async ({ page }) => {
+    await choose(page, theme);
+    await open(page);
+    const steps = await page.evaluate(() => {
+      const ctx = document.createElement('canvas').getContext('2d', { willReadFrequently: true })!;
+      const probe = document.body.appendChild(document.createElement('i'));
+      const luminance = (name: string) => {
+        probe.style.color = `var(--color-${name})`;
+        ctx.fillStyle = getComputedStyle(probe).color;
+        ctx.fillRect(0, 0, 1, 1);
+        const [r = 0, g = 0, b = 0] = [...ctx.getImageData(0, 0, 1, 1).data].map((v) => (v / 255 <= 0.04045 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4));
+        return 0.2126 * r + 0.7152 * g + 0.0722 * b + 0.05;
+      };
+      const ladder = ['base', 'panel', 'raised', 'control', 'control-strong'].map(luminance);
+      return ladder.slice(1).map((l, i) => Math.max(l, ladder[i]!) / Math.min(l, ladder[i]!));
+    });
+    expect(steps.filter((s) => s < 1.12)).toEqual([]);
+  });
+
+test('[B16] the longest real course codes are fully visible in their box', async ({ page }) => {
+  await open(page);
+  for (const code of ['NSTPCW2/LT2/RO2', 'THESIS WRITING 1']) {
+    const text = page.locator('#preview-coursebox-long-codes').getByText(code, { exact: true });
+    expect(await text.evaluate((el) => [el.scrollWidth <= el.clientWidth, el.scrollHeight <= el.clientHeight])).toEqual([true, true]);
+  }
+});
+
+test('[B17] copying an error ID does not move the page', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await open(page);
+  const box = page.locator('#preview-errorstate-our-fault');
+  const before = (await box.boundingBox())?.height;
+  await box.getByRole('button', { name: 'Copy error ID af-7Q2' }).click();
+  await expect(box.getByText('Copied')).toBeVisible();
+  expect((await box.boundingBox())?.height).toBe(before);
 });
