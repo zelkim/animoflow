@@ -5,6 +5,14 @@ import type { Page } from '@playwright/test';
 export const contract = (name: string) => readFileSync(`tests/contracts/${name}.json`, 'utf8');
 const json = (body: string, status = 200) => ({ status, body, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' } });
 
+const SAVED_COURSES = ['CCPROG2', 'CSMATH1', 'FDNACCT'];
+/** Searches the first 200 courses, and CCPROG2, the way animoAPI does. */
+function courses(query: URLSearchParams) {
+  const all = JSON.parse(contract('courses')).items.concat({ code: 'CCPROG2', title: 'Programming with Structured Data Types', otherTitles: [], colleges: ['CCS'], batchIds: ['119', '120', '121', '122', '123', '124', '125'], programCount: 6 });
+  const wanted = (query.get('q') ?? '').toLowerCase();
+  const found = all.filter((c: { code: string; title: string }) => `${c.code} ${c.title}`.toLowerCase().includes(wanted));
+  return JSON.stringify({ total: found.length, limit: 50, offset: 0, items: found.slice(0, Number(query.get('limit') ?? 50)) });
+}
 /** Answers animoAPI calls with its own saved responses, so these tests need no network. */
 export async function api(page: Page, override: Record<string, () => { status?: number; body: string } | 'abort'> = {}) {
   await page.route('https://api.animo.li/**', async (route) => {
@@ -15,6 +23,9 @@ export async function api(page: Page, override: Record<string, () => { status?: 
     if (path === '/v1/programs') return route.fulfill(json(contract('programs')));
     if (path === '/v1/checklists/BSCS-ST/123') return route.fulfill(json(contract('checklist-BSCS-ST-123')));
     if (path === '/v1/checklists/BSA/123') return route.fulfill(json(contract('checklist-BSA-123')));
+    if (path === '/v1/courses') return route.fulfill(json(courses(new URL(route.request().url()).searchParams)));
+    const one = /^\/v1\/courses\/([A-Z0-9]+)$/.exec(path)?.[1];
+    if (one && SAVED_COURSES.includes(one)) return route.fulfill(json(contract(`course-${one}`)));
     return route.fulfill(json(contract('not-found'), 404));
   });
 }

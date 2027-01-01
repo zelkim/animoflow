@@ -1,0 +1,3366 @@
+{
+  "total": 3018,
+  "limit": 200,
+  "offset": 0,
+  "items": [
+    {
+      "code": "ABPSYCH",
+      "title": "Abnormal Psychology",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 10
+    },
+    {
+      "code": "ABS514M",
+      "title": "Theories and Applications of Behavioral Sciences",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "124",
+        "125",
+        "126"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ABS531M",
+      "title": "Foundations of Social Development",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "124",
+        "125",
+        "126"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ABS676M",
+      "title": "Social Dimensions of Corporate Organization",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "124",
+        "125",
+        "126"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ABS679M",
+      "title": "Social and Organizational Change Management",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "124",
+        "125",
+        "126"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ABS686M",
+      "title": "Community, Organizational, & Academic Leadership",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "124",
+        "125",
+        "126"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ABS816M",
+      "title": "Program Planning, Management, and Evaluation",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "124",
+        "125",
+        "126"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ABS851M",
+      "title": "Thesis Writing 1 (and Proposal Defense)",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "124",
+        "125",
+        "126"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ABS852M",
+      "title": "Thesis Writing 2 (and Thesis Final Defense)",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "125",
+        "126"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ABSTALG",
+      "title": "Abstract Algebra 1",
+      "otherTitles": [],
+      "colleges": [
+        "BAGCED"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ACCBUS1",
+      "title": "Management Accounting",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "125"
+      ],
+      "programCount": 101
+    },
+    {
+      "code": "ACCBUS2",
+      "title": "Corporate Accounting and Control",
+      "otherTitles": [
+        "Corporation & Controls"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "125"
+      ],
+      "programCount": 101
+    },
+    {
+      "code": "ACCBUS3",
+      "title": "Accounting for Business Sustainability",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "125"
+      ],
+      "programCount": 98
+    },
+    {
+      "code": "ACCCOB1",
+      "title": "Accounting Essentials for Business 1",
+      "otherTitles": [
+        "ACCOUNTING ESSENTIALS FOR BUSINESS",
+        "Acccounting 1",
+        "Accounting 1",
+        "Accounting Essentials for Business"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "COS",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 147
+    },
+    {
+      "code": "ACCCOB2",
+      "title": "Accounting Essentials for Business 2",
+      "otherTitles": [
+        "Acccounting 2",
+        "Accounting 2",
+        "FINANCIAL ACCOUNTING",
+        "Financial Accounting"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "COS",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 147
+    },
+    {
+      "code": "ACCCOB3",
+      "title": "Accounting Essentials for Business 3",
+      "otherTitles": [
+        "Acccounting 3",
+        "Accounting 3",
+        "Basic Management Accounting"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 139
+    },
+    {
+      "code": "ACCREME",
+      "title": "Research Method",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "116",
+        "117"
+      ],
+      "programCount": 10
+    },
+    {
+      "code": "ACCRESM",
+      "title": "Research Methods",
+      "otherTitles": [],
+      "colleges": [
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ACCTAX1",
+      "title": "Income Taxation",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACCTAX2",
+      "title": "Business and Transfer Taxes",
+      "otherTitles": [
+        "Tax on Business"
+      ],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACCTBA1",
+      "title": "Fundamentals of Accounting",
+      "otherTitles": [
+        "Accountng (Fundamentals of Accounting)"
+      ],
+      "colleges": [
+        "CLA",
+        "COS"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 100
+    },
+    {
+      "code": "ACCTBA2",
+      "title": "Accounting for Partnerships & Corporation",
+      "otherTitles": [
+        "Accounting II (Partnership and Corporation Accounting)",
+        "Accounting for Partnership and Corporation"
+      ],
+      "colleges": [
+        "CLA",
+        "COS"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 100
+    },
+    {
+      "code": "ACCTBA3",
+      "title": "Fundamentals of Accounting 3",
+      "otherTitles": [
+        "Management Accounting"
+      ],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 98
+    },
+    {
+      "code": "ACCTREM",
+      "title": "Research Method",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACETHIC",
+      "title": "Ethics and Corporate Social Responsibility for BSA",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACFINA1",
+      "title": "Financial Mgt. for Accounting Majors",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACFINA2",
+      "title": "Financial Mgt. for Accounting Majors II",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACFINA3",
+      "title": "Financial Mgt. for Accounting Majors Ill",
+      "otherTitles": [
+        "Financial Mgt. for Accounting Majors III",
+        "Financial Mgt. for Accounting Majors Il]"
+      ],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACMBRES",
+      "title": "Business Research",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACMCOMM",
+      "title": "Mgmt. and Organizational Communication",
+      "otherTitles": [
+        "Management and Organizational Communication"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACMCRIT",
+      "title": "Critical Thinking",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACMDIGW",
+      "title": "Management in a Digital World",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACMELE1",
+      "title": "ACM Elective 1",
+      "otherTitles": [
+        "ACM Elective 1 (Sustainability Management 1)",
+        "Elective for ACM Students ***"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ACMELE2",
+      "title": "ACM Elective 2",
+      "otherTitles": [
+        "Elective for ACM Students ***"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ACMELE3",
+      "title": "ACM Elective 3",
+      "otherTitles": [
+        "Elective for ACM Students ***"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ACMELE4",
+      "title": "ACM Elective 4",
+      "otherTitles": [
+        "Elective for ACM Students ***"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ACMELE5",
+      "title": "ACM Elective 5",
+      "otherTitles": [
+        "Elective for ACM Students ***"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ACMHUMA",
+      "title": "Humanistic Management",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACMORGD",
+      "title": "Organizational Development",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACMPRC1",
+      "title": "Internship 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "121",
+        "122"
+      ],
+      "programCount": 11
+    },
+    {
+      "code": "ACMPRC2",
+      "title": "Internship 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "121",
+        "122"
+      ],
+      "programCount": 11
+    },
+    {
+      "code": "ACMPRC3",
+      "title": "Internship 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "121",
+        "122"
+      ],
+      "programCount": 11
+    },
+    {
+      "code": "ACMSERV",
+      "title": "Service Management",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACMSUST",
+      "title": "Sustainability Management",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACMSUST2",
+      "title": "Sustainability Management",
+      "otherTitles": [
+        "Sustainability Management 2"
+      ],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACMTHS2",
+      "title": "ACM Thesis Final Defense",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "121",
+        "122"
+      ],
+      "programCount": 12
+    },
+    {
+      "code": "ACTBAS",
+      "title": "Introductory Accountng Part-1 (Service)",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "116"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACTBAS1",
+      "title": "Introductory Accountng Part 1",
+      "otherTitles": [
+        "Introductory Accountng Part-1 (Service)"
+      ],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACTBAS2",
+      "title": "Introductory Accounting Part 2",
+      "otherTitles": [
+        "Introductory Acctng. Part-2 (Trading)"
+      ],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACTBAS3",
+      "title": "Introductory Accounting Part 3",
+      "otherTitles": [
+        "Introductory Accounting Part-3"
+      ],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACTBAS4",
+      "title": "Introductory Accounting Part 4",
+      "otherTitles": [
+        "Introductory Accounting Part-4"
+      ],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ACTBFAR",
+      "title": "Basic Financial Accounting and Reporting",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTCOB1",
+      "title": "Fundamentals of Accounting",
+      "otherTitles": [],
+      "colleges": [
+        "COS"
+      ],
+      "batchIds": [
+        "122",
+        "123"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ACTCOB2",
+      "title": "Accounting for Partnership and Corporation",
+      "otherTitles": [],
+      "colleges": [
+        "COS"
+      ],
+      "batchIds": [
+        "122",
+        "123"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ACTCOMM",
+      "title": "Business Communication for BSA",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ACTELEC",
+      "title": "Free elective",
+      "otherTitles": [
+        "Free Elective",
+        "Free Professional Elective"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ACTFMKT",
+      "title": "Financial Markets",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ACTREDE",
+      "title": "Action Research in Development",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 9
+    },
+    {
+      "code": "ACTREG1",
+      "title": "Regulatory Framework for Bus. Transactions 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTREG2",
+      "title": "Regulatory Framework for Bus. Transactions 2",
+      "otherTitles": [
+        "Regulatory Framework for Business Transactions 2"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTREG3",
+      "title": "Regulatory Framework for Bus. Transactions 3",
+      "otherTitles": [
+        "Regulatory Framework for Business Transactions 3"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTREMA",
+      "title": "Research Methods Proposal",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTREMB",
+      "title": "Reseach Methods Final",
+      "otherTitles": [
+        "Research Methods Final"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTREMF",
+      "title": "Reseach Methods Final",
+      "otherTitles": [
+        "Research Methods Final"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTREMP",
+      "title": "Research Methods Proposal",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTTAX1",
+      "title": "Taxation 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTTAX2",
+      "title": "Taxation 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTTAX3",
+      "title": "Taxation 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACTTXN1",
+      "title": "Taxation 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACTTXN2",
+      "title": "Taxation 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACTTXN3",
+      "title": "Taxation 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYAFAR",
+      "title": "Integrating: Advanced Financial Accounting and Reporting",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYAFR1",
+      "title": "Advanced Financial Accounting and Reporting 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYAFR2",
+      "title": "Advanced Financial Accounting and Reporting 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYAFR3",
+      "title": "Advanced Financial Accounting and Reporting 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYASP1",
+      "title": "Principles of Assurance",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYASP2",
+      "title": "Other Assurance and Non-Assurance Engagements",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYASR1",
+      "title": "Auditing and Assurance Services 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYASR2",
+      "title": "Auditing and Assurance Services 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYASR3",
+      "title": "Auditing and Assurance Services 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYASR4",
+      "title": "Auditing and Assurance Services 4",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYAUDI",
+      "title": "Integrating: Auditing",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYAVA1",
+      "title": "Advanced Financial Accounting and Reporting 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYAVA2",
+      "title": "Advanced Financial Accounting and Reporting 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYAVA3",
+      "title": "Advanced Financial Accounting and Reporting 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYCOS1",
+      "title": "Cost Accounting 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYCOS2",
+      "title": "Cost Accounting 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYCST1",
+      "title": "Cost Accounting 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYCST2",
+      "title": "Cost Accounting 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFAR1",
+      "title": "Financial Accounting and Reporting 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFAR2",
+      "title": "Financial Accounting and Reporting 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFAR3",
+      "title": "Financial Accounting and Reporting 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFAR4",
+      "title": "Financial Accounting and Reporting 4",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFAR5",
+      "title": "Financial Accounting and Reporting 5",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFARP",
+      "title": "Integrating: Financial Accounting and Reporting",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFDR1",
+      "title": "Financial Accounting and Reporting 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYFDR2",
+      "title": "Financial Accounting and Reporting 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYFDR3",
+      "title": "Financial Accounting and Reporting 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYFDR4",
+      "title": "Financial Accounting and Reporting 4",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYFDR5",
+      "title": "Financial Accounting and Reporting 5",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYFDR6",
+      "title": "Financial Accounting and Reporting 6",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYFMG1",
+      "title": "Financial Management 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFMG2",
+      "title": "Financial Management 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYFMT1",
+      "title": "Financial Management 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYFMT2",
+      "title": "Financial Management 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYFSA1",
+      "title": "Financial Statements Audit 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYFSA2",
+      "title": "Financial Statements Audit 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYGOVE",
+      "title": "Governance, Business Ethics, Risk Management and Internal Control",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYINT1",
+      "title": "Integrating: Financial Accounting and Reporting",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYINT2",
+      "title": "Integrating: Auditing and Assurance",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYINT3",
+      "title": "Integrating: Regulatory Framework for Business Transactions",
+      "otherTitles": [
+        "Integrating: Regulatory Framework for Business Transactions."
+      ],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYINT4",
+      "title": "Integrating: Taxation",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYINT5",
+      "title": "Integrating: Management Services",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYINT6",
+      "title": "Integrating: Information Systems and Control",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYISC1",
+      "title": "Information Systems and Control 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYISC2",
+      "title": "Information Systems and Control 1",
+      "otherTitles": [
+        "Information Systems and Control 2"
+      ],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYISC3",
+      "title": "Audit of Information Systems and Control",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 4
+    },
+    {
+      "code": "ACYITM1",
+      "title": "Information Technology Management 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYITM2",
+      "title": "Information Technology Management 2",
+      "otherTitles": [
+        "Information Technology Management 1"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYMAG1",
+      "title": "Management Accounting 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYMAG2",
+      "title": "Management Accounting 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYMANS",
+      "title": "Integrating: Management Advisory Services",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYMAS1",
+      "title": "Management Accounting 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYMAS2",
+      "title": "Management Accounting 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYREG1",
+      "title": "Regulatory Framework for Bus. Transactions 1",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYREG2",
+      "title": "Regulatory Framework for Bus. Transactions 2",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYREG3",
+      "title": "Regulatory Framework for Bus. Transactions 3",
+      "otherTitles": [],
+      "colleges": [
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "124",
+        "125"
+      ],
+      "programCount": 5
+    },
+    {
+      "code": "ACYRFBT",
+      "title": "Integrating: Regulatory Framework for Business Transactions",
+      "otherTitles": [
+        "Integrating: Regulatory Framework for Business Transactions."
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "ACYTAXN",
+      "title": "Integrating: Taxation",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ],
+      "programCount": 20
+    },
+    {
+      "code": "AD-FUND",
+      "title": "Game Art Fundamentals",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "AD-MOVE",
+      "title": "Fundamentals of Human Movement",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "AD-VSFX",
+      "title": "Lights, camera, and Visual Effects",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADANI-1",
+      "title": "Animation I: Modeling and Rigging",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADANI-2",
+      "title": "Animation II: Advanced Rigging and Animation Execution",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADANIM1",
+      "title": "Game Animation 1",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADANIM2",
+      "title": "Game Animation 2",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADART-1",
+      "title": "Drawing Art Foundations",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADART-2",
+      "title": "Figure Drawing of Human Anatomy",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADART-3",
+      "title": "Environment Art",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADARTS1",
+      "title": "Art Fundamentals 1",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADARTS2",
+      "title": "Art Fundamentals 2",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADARTS3",
+      "title": "Art Fundamentals 3",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADBROAP",
+      "title": "Broadcast Advertising, Production and Management",
+      "otherTitles": [
+        "Broadcast Advertising Production and Management"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ADCHAR1",
+      "title": "Character Design",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADCHAR2",
+      "title": "Advanced Game Character and Materials",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADCHR-1",
+      "title": "Character Design",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADCHR-2",
+      "title": "Advanced Game Character and Materials",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADCOMPU",
+      "title": "Computer Graphics in Advertising",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADCON-1",
+      "title": "Concept Art 1 (Characters and Props)",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADCON-2",
+      "title": "Concept Art 2 (Creatures and Environment)",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADE-COM",
+      "title": "E-Commerce in Advertising",
+      "otherTitles": [
+        "Advertising E-Commerce"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 22
+    },
+    {
+      "code": "ADELEC1",
+      "title": "Game Art and Design Elective 1",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADELEC2",
+      "title": "Game Art and Design Elective 2",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADELEC3",
+      "title": "Game Art and Design Elective 3",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADEVENT",
+      "title": "Events Advertising",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADEVMGT",
+      "title": "Events Management",
+      "otherTitles": [
+        "Events Advertising"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 22
+    },
+    {
+      "code": "ADFUNDA",
+      "title": "Game Art Fundamentals",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADGAM-1",
+      "title": "Introduction to 2D and 3D Game Art",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADGAM-2",
+      "title": "Advanced 2D and 3D Game Art",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADGAM-3",
+      "title": "Game Prop Modeling",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADGAM-4",
+      "title": "Game Environment and Level Design",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADGAME1",
+      "title": "Introduction to 2D and 3D Game Art",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADGAME2",
+      "title": "Advanced 2D and 3D Game Art",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADIRECT",
+      "title": "Direct Response Advertising and Sales Promotion",
+      "otherTitles": [
+        "Direct Response Advig. & Sales Promo",
+        "Direct Response Advtg. & Sales Promo"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 22
+    },
+    {
+      "code": "ADLEVEL",
+      "title": "Game Environment and Level Design",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADLIGHT",
+      "title": "Chiaroscuro",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADMEDIA",
+      "title": "Media Planning and Buying",
+      "otherTitles": [
+        "Multi-media Production"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ADMIPRO",
+      "title": "Administrative Law and Procedure",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "117"
+      ],
+      "programCount": 10
+    },
+    {
+      "code": "ADNARA1",
+      "title": "Basic Games Narratives",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADNARA2",
+      "title": "Visual Narratives",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADPRINS",
+      "title": "Principles of Advertising and Marketing Communication",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADPRINT",
+      "title": "Print Advertising Production and Management",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADPROPS",
+      "title": "Game Prop Modelling",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADRAPHO",
+      "title": "Advertising Photography",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADRAPTO",
+      "title": "Advertising Photography",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ADRENDR",
+      "title": "Introduction to Rendering Techniques",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADRIGGS",
+      "title": "Modeling and Rigging",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADRNDER",
+      "title": "Introduction to Rendering Techniques",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADRULES",
+      "title": "Game Mechanics",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADSALES",
+      "title": "Salesmanship in Advertising",
+      "otherTitles": [
+        "Salesmanship in Advertising (required ADVELES)",
+        "Salesmanship in Advertising (required Elective)"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ADSERCH",
+      "title": "Advertising, Consumer and Media Research",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADSTORY",
+      "title": "Game Story Essentials",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADSTRAT",
+      "title": "Strategic Planning and Account Management",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADSTUDY",
+      "title": "Art Studies and History",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADTXTUR",
+      "title": "Introduction to Textures and Materials",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADUIDGN",
+      "title": "User Interface and Design",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADVAFIN",
+      "title": "Advanced Financial Management",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADVASTA",
+      "title": "Advanced Statistics and Multivariate Research Techniques",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADVCRPS",
+      "title": "Advertising Creative Problem Solving",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "116"
+      ],
+      "programCount": 10
+    },
+    {
+      "code": "ADVELE1",
+      "title": "Advertising Elective 1",
+      "otherTitles": [
+        "Advertising Elective 1 ** (see Table 1)"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ADVELE2",
+      "title": "Advertising Elective 2",
+      "otherTitles": [
+        "Advertising Elective 2 ** (see Table 1)"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ADVELE3",
+      "title": "Advertising Elective 3 ** (see Table 1)",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADVELE4",
+      "title": "Advertising Elective 4 ** (see Table 1)",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADVELE5",
+      "title": "Advertising Elective 5 ** (see Table 1)",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "115"
+      ],
+      "programCount": 14
+    },
+    {
+      "code": "ADVFASH",
+      "title": "Fashion Advertising",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "116"
+      ],
+      "programCount": 10
+    },
+    {
+      "code": "ADVGRT",
+      "title": "Advertising Retail",
+      "otherTitles": [],
+      "colleges": [
+        "CLA"
+      ],
+      "batchIds": [
+        "116"
+      ],
+      "programCount": 10
+    },
+    {
+      "code": "ADVISFX",
+      "title": "Lights, Camera and Visual Effects",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADVISNA",
+      "title": "Visual Communication and Perception",
+      "otherTitles": [],
+      "colleges": [
+        "CCS"
+      ],
+      "batchIds": [
+        "119",
+        "120"
+      ],
+      "programCount": 1
+    },
+    {
+      "code": "ADVISUA",
+      "title": "Advertising Visualization and Art Direction",
+      "otherTitles": [],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    },
+    {
+      "code": "ADVOCPR",
+      "title": "Advocacy Advertising and Public Relations",
+      "otherTitles": [
+        "Advocacy Advertising and Public Relations (required ADVELE2)",
+        "Advocacy Advertising and Public Relations (required AW 2)",
+        "Advocacy Adving & Public Relations (required Elective)"
+      ],
+      "colleges": [
+        "CLA",
+        "CLTSOE",
+        "RVRCOB"
+      ],
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "programCount": 21
+    }
+  ]
+}

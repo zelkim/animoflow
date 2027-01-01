@@ -10,6 +10,10 @@ const FILES = {
   'checklist-BSCS-ST-123': '/checklists/BSCS-ST/123',
   'checklist-BSA-123': '/checklists/BSA/123',
   'not-found': '/checklists/BSCS-ST/99',
+  courses: '/courses?limit=200',
+  'course-CCPROG2': '/courses/CCPROG2',
+  'course-CSMATH1': '/courses/CSMATH1',
+  'course-FDNACCT': '/courses/FDNACCT',
 };
 const get = async (url) => {
   const response = await fetch(url);

@@ -69,3 +69,22 @@ export async function getChecklist(program: string, id: string, signal?: AbortSi
   }
   return { found: true, value: await read(response, Checklist) };
 }
+
+const Courses = z.object({ total: z.number(), items: z.array(z.object({ code: z.string(), title: z.string(), batchIds: z.array(z.string()), programCount: z.number() })) });
+export type CourseItem = z.infer<typeof Courses>['items'][number];
+const OneCourse = z.object({
+  code: z.string(),
+  /** Checklists that print it the same way, together. */
+  variants: z.array(z.object({
+    title: z.string(),
+    units: z.number().nullable(),
+    unitType: z.enum(['academic', 'non-academic', 'optional']).nullable(),
+    usedBy: z.array(z.object({ program: z.string(), batchIds: z.array(z.string()) })),
+  })),
+});
+export type ApiCourse = z.infer<typeof OneCourse>;
+/** What animoAPI gives at once at most. */
+export const MOST_COURSES = 200;
+
+export const getCourses = async (_query: string, _limit: number, _signal?: AbortSignal): Promise<z.infer<typeof Courses>> => ({ total: -1, items: [] });
+export const getCourse = async (_code: string, _signal?: AbortSignal): Promise<Found<ApiCourse>> => ({ found: false, message: '' });

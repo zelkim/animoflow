@@ -99,3 +99,12 @@ test('[B7] shows 6 matches at most and says how many there are, and the search s
   await popover.getByRole('searchbox').fill('no such thing');
   await expect(popover.getByText('No programs match “no such thing”')).toBeVisible();
 });
+
+test('[R1] the two other ways to start are full buttons side by side, with their words on one line', async ({ page }) => {
+  await api(page);
+  await page.goto('/mine');
+  await page.getByRole('button', { name: 'Create', exact: true }).first().click();
+  const blank = await page.getByRole('button', { name: 'Start blank' }).boundingBox();
+  const file = await page.getByText('Open a saved file').boundingBox();
+  expect([(blank?.height ?? 99) <= 44, (file?.height ?? 99) <= 24, (file?.x ?? 0) > (blank?.x ?? 0) + (blank?.width ?? 999)]).toEqual([true, true, true]);
+});

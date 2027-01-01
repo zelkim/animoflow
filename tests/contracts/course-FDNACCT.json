@@ -1,0 +1,3874 @@
+{
+  "code": "FDNACCT",
+  "variantCount": 7,
+  "variants": [
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgmt.",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 833,
+      "usedBy": [
+        {
+          "program": "CAM-ADV",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-MKT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-LGL",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CRW-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CRW-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-ADV",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-BSA",
+          "batchIds": [
+            "118",
+            "120",
+            "121",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "DSM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-FIN",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "DSM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-LGL",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "DSM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "DSM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-BSA",
+          "batchIds": [
+            "118",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-ENT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "HIM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "HIM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "HIM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISC-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISC-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-LGL",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISC-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-ENT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-LGL",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "LCS-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "LCS-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-ADV",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-APC",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-BSA",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-BSA",
+          "batchIds": [
+            "119",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-LGL",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-MKT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-ADV",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OSD-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "OSD-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "OSD-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OSD-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-MKT",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PHM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PHM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PHM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-BSA",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-ENT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-BSA",
+          "batchIds": [
+            "118",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "POM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "POM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "POM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-APC",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PSM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PSM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "PSM-ENT",
+          "batchIds": [
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "PSM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "PSM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PSM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "PSM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-BSA",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-ENT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ADV",
+          "batchIds": [
+            "119",
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "APC",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "BSA",
+          "batchIds": [
+            "119",
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ENT",
+          "batchIds": [
+            "119",
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "FIN",
+          "batchIds": [
+            "118",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "IBS",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LGL",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "MKT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accounting, Business & Mgmt.",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 97,
+      "usedBy": [
+        {
+          "program": "AEF-ADV",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-BSA",
+          "batchIds": [
+            "121",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-FIN",
+          "batchIds": [
+            "121",
+            "122",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-ADV",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-BSA",
+          "batchIds": [
+            "121",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-FIN",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-ADV",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-BSA",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-FIN",
+          "batchIds": [
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Management",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 29,
+      "usedBy": [
+        {
+          "program": "ADV",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "BSA",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "BSMA-BA",
+          "batchIds": [
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ENT",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "IBS",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "MGT",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "MGT-BAS",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "MKT",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgt.",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 15,
+      "usedBy": [
+        {
+          "program": "CAM-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "DSM-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "HIM-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISC-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OSD-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "POM-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "MGT",
+          "batchIds": [
+            "119",
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accounting, Business & Mgmt",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 5,
+      "usedBy": [
+        {
+          "program": "AEF-FIN",
+          "batchIds": [
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-MKT",
+          "batchIds": [
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-LGL",
+          "batchIds": [
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-FIN",
+          "batchIds": [
+            "121",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgmt",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 2,
+      "usedBy": [
+        {
+          "program": "IBS",
+          "batchIds": [
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accountanct, Business & Mgmt.",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 2,
+      "usedBy": [
+        {
+          "program": "MKT",
+          "batchIds": [
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

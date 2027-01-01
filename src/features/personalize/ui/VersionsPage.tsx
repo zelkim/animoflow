@@ -62,10 +62,10 @@ function Create({ onFile }: { onFile: (file: File) => unknown }) {
         ) : (
           <Stack gap="md">
             <ProgramFinder compact path={newVersionPath} />
-            <Grid size="xs" gap="sm">
+            <Stack direction="row" gap="sm" wrap>
               <Button icon="plus" onClick={() => setBlank(true)}>Start blank</Button>
               <FileButton accept=".json,application/json" onFile={onFile}>Open a saved file</FileButton>
-            </Grid>
+            </Stack>
           </Stack>
         )
       }

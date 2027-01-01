@@ -1,5 +1,6 @@
 import type { Program } from '@/shared/animoapi';
 import { collegeName } from '@/shared/colleges';
+import { formatIds } from '@/shared/format';
 import { flowchartPath } from '@/shared/navigation';
 
 export interface Item {
@@ -29,19 +30,8 @@ export function filterPrograms(programs: Program[], query: string, id: string, p
     title: collegeName(college),
     programs: matches
       .filter((p) => p.college === college)
-      .map((p) => ({ program: p.program, name: p.shortName, ids: `ID ${ranges(p.batchIds)}`, href: path(p.program, id || (allIds([p])[0] ?? '')) })),
+      .map((p) => ({ program: p.program, name: p.shortName, ids: `ID ${formatIds(p.batchIds)}`, href: path(p.program, id || (allIds([p])[0] ?? '')) })),
   }));
-}
-
-/** 119, 120, 121, 123 → "119–121, 123" */
-function ranges(ids: string[]) {
-  const runs: number[][] = [];
-  for (const n of ids.map(Number).sort((a, b) => a - b)) {
-    const run = runs.at(-1);
-    if (run && run.at(-1) === n - 1) run.push(n);
-    else runs.push([n]);
-  }
-  return runs.map((run) => (run.length > 1 ? `${run[0]}–${run.at(-1)}` : `${run[0]}`)).join(', ');
 }
 
 /** One first degree that can be combined with several second ones. */

@@ -33,3 +33,14 @@ export function describeTotal(academic: number, nonAcademic: number) {
   const extra = `${nonAcademic} non-academic ${unit(nonAcademic)}`;
   return academic ? `${plural(academic, 'unit', 'units')}, plus ${extra}` : extra;
 }
+
+/** 119, 120, 121, 123 → "119–121, 123" */
+export function formatIds(ids: readonly string[]) {
+  const runs: number[][] = [];
+  for (const n of ids.map(Number).sort((a, b) => a - b)) {
+    const run = runs.at(-1);
+    if (run && run.at(-1) === n - 1) run.push(n);
+    else runs.push([n]);
+  }
+  return runs.map((run) => (run.length > 1 ? `${run[0]}–${run.at(-1)}` : `${run[0]}`)).join(', ');
+}

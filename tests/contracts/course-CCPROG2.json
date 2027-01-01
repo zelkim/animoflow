@@ -1,0 +1,129 @@
+{
+  "code": "CCPROG2",
+  "variantCount": 1,
+  "variants": [
+    {
+      "title": "Programming with Structured Data Types",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [
+        "CCPROG1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 42,
+      "usedBy": [
+        {
+          "program": "BSCS-CSE",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSCS-NIS",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSCS-ST",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSIS",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSIT",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSMSCS",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
