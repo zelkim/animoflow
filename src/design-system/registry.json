@@ -243,5 +243,12 @@
     "summary": "A heading that opens and closes what is under it.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "Logo",
+    "level": "atoms",
+    "summary": "The mark of animoflow, small or large.",
+    "public": true,
+    "content": false
   }
 ]

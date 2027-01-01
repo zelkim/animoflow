@@ -19,7 +19,7 @@ test('[B1] before searching, the page shows colleges and no programs, and fits o
 
 test('[B2] the search is centered and the largest control on the page', async ({ page }) => {
   await home(page);
-  const [box, select, width] = [await search(page).boundingBox(), await page.getByLabel('Your ID number').boundingBox(), await page.evaluate(() => document.documentElement.clientWidth)];
+  const [box, select, width] = [await search(page).boundingBox(), await page.getByLabel('ID number').boundingBox(), await page.evaluate(() => document.documentElement.clientWidth)];
   if (!box || !select) throw new Error('not on screen');
   expect(Math.abs(box.x + box.width / 2 - width / 2)).toBeLessThan(2);
   expect(box.height).toBeGreaterThan(select.height);
@@ -53,7 +53,7 @@ test('[B4] Enter opens the first match, and does nothing when there is none', as
   await search(page).fill('zzz');
   await search(page).press('Enter');
   await expect(page.getByRole('heading', { name: 'No programs match “zzz”' })).toBeVisible();
-  await choose(page, 'Your ID number', 'ID 123');
+  await choose(page, 'ID number', 'ID 123');
   await search(page).fill('bscs-st');
   await search(page).press('Enter');
   await expect(page).toHaveURL(/\/flowchart\?program=BSCS-ST&id=123$/);
@@ -80,13 +80,13 @@ test('[B6] a double degree can be opened from the row of its first degree, by ke
 
 test('[B7] the ID number is remembered for the next visit, until any ID is chosen', async ({ page }) => {
   await home(page);
-  await choose(page, 'Your ID number', 'ID 123');
+  await choose(page, 'ID number', 'ID 123');
   await page.reload();
-  await expect(page.getByLabel('Your ID number')).toHaveText('ID 123');
-  await choose(page, 'Your ID number', 'Any, show the newest');
+  await expect(page.getByLabel('ID number')).toHaveText('ID 123');
+  await choose(page, 'ID number', 'Any, show the newest');
   await page.reload();
   await page.getByRole('button', { name: /^Computer Studies/ }).waitFor();
-  await expect(page.getByLabel('Your ID number')).toHaveText('Any, show the newest');
+  await expect(page.getByLabel('ID number')).toHaveText('Any, show the newest');
 });
 
 test('[B8] the last opened flowcharts are one click away, and can be forgotten', async ({ page }) => {
@@ -110,7 +110,7 @@ test('[B8] the last opened flowcharts are one click away, and can be forgotten',
 
 test('[B9] a program that exists, but not for the chosen ID number, says so and offers the others', async ({ page }) => {
   await home(page);
-  await choose(page, 'Your ID number', 'ID 126');
+  await choose(page, 'ID number', 'ID 126');
   await search(page).fill('bscs-st');
   await expect(page.getByRole('heading', { name: 'Not for ID 126' })).toBeVisible();
   await page.getByRole('button', { name: 'Search every ID number' }).click();

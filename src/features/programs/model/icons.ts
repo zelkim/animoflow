@@ -76,3 +76,4 @@ export function iconOf(program: string): IconName {
   const code = program.replace(/ \(.*\)$/, '');
   return single.get(code) ?? first.get(code.split('-')[0] ?? '') ?? 'graduation-cap';
 }
+export const collegeIcon = (_college: string): IconName => 'info';

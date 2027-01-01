@@ -21,3 +21,8 @@ it('[B3] is a heading, so people can jump to it', () => {
   renderUi(example);
   expect(screen.getByRole('heading', { level: 2, name: 'Computer Studies 11 programs' })).toBeVisible();
 });
+it('[B4] an icon stands before the title and is not read out', () => {
+  renderUi(<Disclosure title="Computer Studies" icon="laptop"><p>x</p></Disclosure>);
+  const button = screen.getByRole('button', { name: 'Computer Studies' });
+  expect(button.firstElementChild?.tagName).toBe('svg');
+});

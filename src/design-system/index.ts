@@ -35,3 +35,4 @@ export { saveFile } from './lib/save-file';
 export * from './molecules/FileView';
 export * from './organisms/SignIn';
 export * from './molecules/Disclosure';
+export * from './atoms/Logo';

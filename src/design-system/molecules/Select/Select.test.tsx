@@ -49,3 +49,9 @@ it('[B5] cannot be used before the page is ready, and can afterwards', () => {
   expect(page.querySelector('button')).toBeEnabled();
   page.remove();
 });
+it('[B6] a colored option has a dot in the list, and the others have none', async () => {
+  const { user } = renderUi(<Select label="ID number" value="124" options={[{ value: '', label: 'Any', quiet: true }, { value: '124', label: 'ID 124', color: 'blue' }]} onChange={() => {}} />);
+  await user.click(box());
+  await screen.findByRole('listbox');
+  expect(screen.getAllByRole('option').map((o) => o.querySelector('[data-dot]')?.getAttribute('data-dot') ?? null)).toEqual([null, 'blue']);
+});

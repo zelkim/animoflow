@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { api, course, violations } from './api';
 
-const id = (page: Page) => page.getByRole('combobox', { name: 'Your ID number' });
+const id = (page: Page) => page.getByRole('combobox', { name: 'ID number' });
 const list = (page: Page) => page.getByRole('listbox');
 const home = async (page: Page) => {
   await api(page);

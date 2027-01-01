@@ -1,11 +1,12 @@
 import { useState, type ReactNode } from 'react';
-import { Icon } from '../../atoms/Icon';
+import { Icon, type IconName } from '../../atoms/Icon';
 import { cx } from '../../lib/cx';
 
 export interface DisclosureProps {
   title: string;
   /** What is inside, in two or three words, such as "11 programs". */
   detail?: string;
+  icon?: IconName;
   children: ReactNode;
 }
 

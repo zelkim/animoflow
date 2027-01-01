@@ -1,12 +1,21 @@
 import { Select as Base } from '@base-ui/react/select';
 import { useId, useSyncExternalStore } from 'react';
 import { Icon } from '../../atoms/Icon';
+import type { CourseColor } from '../../lib/course-colors';
 import { cx } from '../../lib/cx';
 
+export interface SelectOption {
+  value: string;
+  label: string;
+  /** A dot in the list, and the tint of the box once chosen. */
+  color?: CourseColor;
+  /** Stands for no choice, such as "Any": the box has no fill while it is chosen. */
+  quiet?: boolean;
+}
 export interface SelectProps {
   label: string;
   value: string | null;
-  options: readonly { value: string; label: string }[];
+  options: readonly SelectOption[];
   onChange: (value: string) => void;
   placeholder?: string;
   disabled?: boolean;
