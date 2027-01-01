@@ -98,6 +98,7 @@ export default tseslint.config(
   },
   {
     files: ['src/flowchart/engine/**/*.ts'],
+    ignores: ['**/*.test.ts'],
     rules: {
       'no-restricted-imports': ['error', { patterns: [{ regex: '^[^.]', message: 'The engine is plain TypeScript with no dependencies.' }] }],
       'no-restricted-globals': ['error', 'window', 'document', 'fetch', 'localStorage', 'navigator'],

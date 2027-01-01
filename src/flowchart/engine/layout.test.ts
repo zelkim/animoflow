@@ -43,6 +43,10 @@ describe('layout', () => {
       expect(b.y + BOX.height).toBeLessThanOrEqual(s.height);
     }
   });
+  it('[B9] courses without arrows keep the order of the checklist', () => {
+    const s = scene(course('LCC..01', '1-1'), course('LCC..02', '1-1'), course('LCC..03', '1-1'));
+    expect(['LCC..01', 'LCC..02', 'LCC..03'].map((c) => find(s, c).row)).toEqual([2, 3, 4]);
+  });
   it('[B6] the same checklist always gives the same chart', () => {
     const make = () => scene(course('A', '1-1'), course('B', '1-1'), course('C', '1-2', { pre: ['A', 'B'] }));
     expect(make()).toEqual(make());
