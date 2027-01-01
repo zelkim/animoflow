@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
 import { AppHeader, AppShell, Button, Link, Notice, Select, Stack, Text } from '@/design-system';
 import { CourseDetails, NoFlowchart, Overview, Workspace } from '@/flowchart/react';
-import { getAllPrograms } from '@/shared/flowcharts';
+import { borrowingIds, closestId } from '@/shared/closest';
+import { getAllPrograms, newestId } from '@/shared/flowcharts';
 import { colorOfId } from '@/shared/id-color';
 import { correctionPath, flowchartPath, LINKS, newVersionPath } from '@/shared/navigation';
 import { rememberOpened } from '@/shared/recall';
@@ -34,7 +35,13 @@ export function FlowchartPage() {
 function Viewer({ program, id, onId }: Wanted & { onId: (id: string) => void }) {
   const programs = useResource(getAllPrograms, 'programs');
   // The ID list is a convenience. If it fails, the flowchart still works.
-  const ids = programs.data?.find((p) => p.program === program)?.batchIds.toReversed() ?? [id];
+  const own = programs.data?.find((p) => p.program === program)?.batchIds ?? [id];
+  const newest = newestId(programs.data ?? []);
+  const ids = [...own, ...borrowingIds(own, newest)].sort((a, b) => Number(b) - Number(a));
+  const caveat = (n: string) => {
+    const from = closestId(own, n, newest);
+    return from ? { caveat: `borrowed from ID ${from}` } : {};
+  };
   return (
     <Workspace
       header={header}
@@ -50,7 +57,7 @@ function Viewer({ program, id, onId }: Wanted & { onId: (id: string) => void }) 
         ) : (
           <Stack gap="lg">
             {programName && <Text weight="medium">{programName}</Text>}
-            <Select label="ID number" value={id} options={ids.map((n) => ({ value: n, label: `ID ${n}`, color: colorOfId(n) }))} onChange={onId} />
+            <Select label="ID number" value={id} options={ids.map((n) => ({ value: n, label: `ID ${n}`, color: colorOfId(n), ...caveat(n) }))} onChange={onId} />
             {submitted && <Notice title="Submitted by a student, reviewed">It replaces the flowchart read from the checklist, or fills in a missing one.</Notice>}
             {scene && <Overview scene={scene} />}
             <Text tone="muted">Something wrong or out of date? <Link href={correctionPath(program, id)}>Suggest a correction</Link></Text>

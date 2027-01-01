@@ -55,6 +55,7 @@ animoAPI answer → normalize → rearrange → place → route → Scene → to
 
 - `audit(scene, version)` adds up a student's own grades. Grades stay in the browser: `encodeVersion` drops them unless asked, and the backup file always has them.
 - `src/flowchart/document` draws printed pages. `compose(program, choices)` returns shapes and text. `toPdf` and `drawPage` only write them down, so the preview, the PDF and the PNG are the same. Fonts and jsPDF load when someone exports. Colors come from `--paper-*` in tokens.css. A sweep checks every checklist on both papers.
+- `getClosestFlowchart` borrows from the closest ID number when a program has none for the one asked for (`src/shared/closest.ts` has the rules). Submitting and reviewing use `getFlowchart`, which never borrows.
 - `toChecklist(scene)` turns the same scene into the table per term of an official document, so a moved course moves there too.
 - `layout(checklist)` is the whole engine. Plain data in, plain data out, no libraries, the same result every time.
 - We save our own document format, never React Flow's, so its upgrades cannot break saved flowcharts.

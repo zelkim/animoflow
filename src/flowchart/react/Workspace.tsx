@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { AppShell, Box, Button, CanvasPage, DataRegion, EmptyState, Skeleton, Tabs } from '@/design-system';
+import { AppShell, Box, Button, CanvasPage, DataRegion, EmptyState, Notice, Skeleton, Tabs } from '@/design-system';
 import { ApiError } from '@/shared/animoapi';
-import { getFlowchart } from '@/shared/flowcharts';
+import { getClosestFlowchart } from '@/shared/flowcharts';
+import { dismissBorrowed, isBorrowedDismissed } from '@/shared/recall';
 import { useView } from '@/shared/useView';
 import { useResource } from '@/shared/useResource';
 import { layout, type Cell, type Moves, type PlacedBox, type Scene } from '../engine';
@@ -39,7 +40,7 @@ export interface WorkspaceProps {
 
 /** A page with one flowchart: loads the checklist, draws it, and handles every way that can go wrong. */
 export function Workspace({ header, title, program, id, moves = NO_MOVES, marks, onMove, extra, tools, onFound, sideLabel, side }: WorkspaceProps) {
-  const chart = useResource((signal) => getFlowchart(program, id, signal), `${program} ${id}`);
+  const chart = useResource((signal) => getClosestFlowchart(program, id, signal), `${program} ${id}`);
   const [selected, setSelected] = useState<string | null>(null);
   const canvas = useRef<CanvasControls>(null);
   const [view, setView] = useView();
@@ -76,6 +77,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
             title={title}
             switcher={list}
             reads={reads}
+            notice={checklist?.standsInFor && <Borrowed key={`${program} ${id}`} program={program} id={id} from={checklist.batchId} />}
             canvasLabel={reads ? 'Checklist' : 'Flowchart'}
             tools={<>{tools}<Button size="sm" icon="download" disabled={!checklist} onClick={() => setExporting(true)}>Export</Button>{!reads && <ZoomTools canvas={canvas} />}</>}
             canvas={panel(
@@ -109,4 +111,18 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
 
 export function NoFlowchart({ why }: { why: string }) {
   return <EmptyState reason="first-use" icon="flow" title="No such flowchart" body={why} action={{ label: 'Pick a program', onClick: goHome }} />;
+}
+
+function Borrowed({ program, id, from }: { program: string; id: string; from: string }) {
+  const [dismissed, setDismissed] = useState(() => isBorrowedDismissed(program, id));
+  if (dismissed) return null;
+  const dismiss = () => {
+    dismissBorrowed(program, id);
+    setDismissed(true);
+  };
+  return (
+    <Notice tone="warning" title={`This is the ID ${from} flowchart`} onDismiss={dismiss}>
+      {`animoFlow does not have a copy of the ID ${id} flowchart yet, so we yoinked the one from the closest batch, ID ${from}. Some courses may be different.`}
+    </Notice>
+  );
 }

@@ -37,6 +37,7 @@ const styles = {
     teal: 'bg-tag-teal-soft', blue: 'bg-tag-blue-soft', violet: 'bg-tag-violet-soft', pink: 'bg-tag-pink-soft',
   },
 };
+const Caveat = () => <span data-caveat aria-hidden="true" className="flex shrink-0 text-warning"><Icon name="warning" size="xs" /></span>;
 const never = () => () => {};
 
 export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled = false, inline = false, hideLabel = false }: SelectProps) {
@@ -59,7 +60,8 @@ export function Select({ label, value, options, onChange, placeholder = 'Choose 
             disabled && 'cursor-not-allowed opacity-50',
           )}
         >
-          <span data-longest={inline ? longest : undefined} className={cx('min-w-0 truncate', inline && 'fits-longest', !chosen && 'text-muted')}>{chosen?.label ?? placeholder}</span>
+          <span data-longest={inline ? longest : undefined} className={cx('min-w-0 truncate', inline && 'fits-longest', !chosen && 'text-muted')}>{chosen?.label ?? placeholder}{chosen?.caveat && <span className="sr-only">{`, ${chosen.caveat}`}</span>}</span>
+          {chosen?.caveat && <Caveat />}
           <Base.Icon className="flex shrink-0 text-muted motion-safe:transition-transform motion-safe:duration-quick motion-safe:ease-out data-popup-open:rotate-180"><Icon name="chevron-down" size="sm" /></Base.Icon>
         </Base.Trigger>
         <Base.Portal>
@@ -67,9 +69,10 @@ export function Select({ label, value, options, onChange, placeholder = 'Choose 
             <Base.Popup className="popup-fit flex min-w-0 flex-col overflow-hidden rounded-lg bg-raised appear duration-quick ease-out outline-none data-ending-style:transition-none data-starting-style:opacity-0 motion-safe:data-starting-style:scale-95">
               <Base.List aria-labelledby={id} className="min-h-0 overflow-y-auto overscroll-contain p-1">
                 {options.map((o) => (
-                  <Base.Item key={o.value} value={o.value} label={o.label} className="flex min-h-8 cursor-pointer items-center gap-2 rounded-md px-2 py-0.5 text-sm font-semibold text-ink outline-none data-highlighted:bg-field-hover pointer-coarse:min-h-touch">
+                  <Base.Item key={o.value} value={o.value} label={o.label} aria-label={o.caveat && `${o.label}, ${o.caveat}`} className="flex min-h-8 cursor-pointer items-center gap-2 rounded-md px-2 py-0.5 text-sm font-semibold text-ink outline-none data-highlighted:bg-field-hover pointer-coarse:min-h-touch">
                     {o.color && <span data-dot={o.color} aria-hidden="true" className={cx('size-2 shrink-0 rounded-full', styles.dot[o.color])} />}
-                    <Base.ItemText className="min-w-0 flex-1 wrap-anywhere">{o.label}</Base.ItemText>
+                    <Base.ItemText className="min-w-0 flex-1 wrap-anywhere">{o.label}{o.caveat && <span className="sr-only">{`, ${o.caveat}`}</span>}</Base.ItemText>
+                    {o.caveat && <span title={o.caveat} className="flex shrink-0"><Caveat /></span>}
                     <Base.ItemIndicator className="flex shrink-0 text-accent"><Icon name="check" size="sm" /></Base.ItemIndicator>
                   </Base.Item>
                 ))}

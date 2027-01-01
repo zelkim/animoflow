@@ -26,5 +26,10 @@ export function rememberOpened(opened: Opened) {
 }
 export const forgetOpened = () => attempt(() => localStorage.removeItem(OPENED), undefined);
 
-export const dismissBorrowed = (_program: string, _id: string): void => {};
-export const isBorrowedDismissed = (_program: string, _id: string): boolean => false;
+const DISMISSED = 'animoflow:dismissed';
+const KEEP_DISMISSED = 50;
+const dismissed = () => attempt(() => z.array(z.string()).safeParse(JSON.parse(localStorage.getItem(DISMISSED) ?? '[]')).data ?? [], []);
+/** Someone has read that this flowchart is borrowed from another ID number. */
+export const dismissBorrowed = (program: string, id: string) =>
+  attempt(() => localStorage.setItem(DISMISSED, JSON.stringify([`${program} ${id}`, ...dismissed()].slice(0, KEEP_DISMISSED))), undefined);
+export const isBorrowedDismissed = (program: string, id: string) => dismissed().includes(`${program} ${id}`);

@@ -6,7 +6,7 @@ A message that stays until its cause is gone.
 Tells people about a lasting situation, such as an incomplete source or a failed refresh.
 
 ## States
-Info, success, warning, danger, with an optional action.
+Info, success, warning, danger, with an optional action or a Dismiss button.
 
 ## Content
 The title says what happened. The body says what it means for them.

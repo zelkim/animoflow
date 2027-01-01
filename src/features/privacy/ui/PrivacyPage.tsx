@@ -42,6 +42,7 @@ export function PrivacyPage() {
               <Item>Your own versions and your drafts are stored in your browser. We do not receive them unless you submit a draft.</Item>
               <Item>The ID number you choose and the last three flowcharts you opened are remembered in your browser only. Choose any ID number, or Forget these, to clear them.</Item>
               <Item>Grades you enter stay in your browser. They leave it only when you turn them on for a share link, or save your version to a file.</Item>
+              <Item>Notes you dismiss are remembered in your browser only, so they do not come back.</Item>
               <Item>A share link holds the whole version, notes included. Whoever has the link can read it, but it does not pass through us.</Item>
               <Item>Cookies only for signing in and keeping you signed in. None before that.</Item>
             </Stack>

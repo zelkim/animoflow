@@ -6,6 +6,7 @@ Picks one option from a list.
 The only dropdown in the app. It opens our own list, so it looks and works the same in every browser.
 
 ## States
+An option can carry a caveat: a warning sign, with the words for screen readers and on hover.
 Nothing chosen (shows what to choose), chosen, open, hover, focus, disabled, and waiting: it cannot be pressed until the page is ready. With the label above, or beside it (`inline`), where it is always as wide as its longest option, so choosing moves nothing. An option can have a `color`: a dot in the list, and the tint of the box once chosen. A `quiet` option, such as "Any", leaves the box without a fill.
 
 ## Content

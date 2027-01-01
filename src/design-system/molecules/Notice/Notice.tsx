@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Icon, type IconName } from '../../atoms/Icon';
+import { IconButton } from '../../atoms/IconButton';
 import { Text } from '../../atoms/Text';
 import { cx } from '../../lib/cx';
 
@@ -23,7 +24,7 @@ export interface NoticeProps {
   onDismiss?: () => void;
 }
 
-export function Notice({ title, children, tone = 'info', action }: NoticeProps) {
+export function Notice({ title, children, tone = 'info', action, onDismiss }: NoticeProps) {
   return (
     <div role={tone === 'danger' ? 'alert' : 'status'} className={cx('flex min-w-0 flex-wrap items-start gap-3 rounded-lg border border-transparent px-4 py-3 text-sm', styles.tone[tone])}>
       <span className="flex h-lh items-center"><Icon name={ICON[tone]} size="md" /></span>
@@ -32,6 +33,7 @@ export function Notice({ title, children, tone = 'info', action }: NoticeProps) 
         {children && <Text as="div" size="sm" tone="muted">{children}</Text>}
       </div>
       {action}
+      {onDismiss && <span className="flex h-lh items-center"><IconButton icon="x" label="Dismiss" size="sm" onClick={onDismiss} /></span>}
     </div>
   );
 }

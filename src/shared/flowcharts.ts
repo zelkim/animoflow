@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { closestId } from './closest';
 import { Checklist, getChecklist, getPrograms, type ApiChecklist, type Found, type Program } from './animoapi';
 
 /** Our server only adds to animoAPI. When it is slow or down, the page goes on without it. */
@@ -49,7 +50,16 @@ export type ClosestFlowchart = Flowchart & {
   /** The ID number that was asked for, when this is the flowchart of another one. */
   standsInFor: string | null;
 };
+/** The newest ID number any program has. */
+export const newestId = (programs: Program[]) => String(Math.max(0, ...programs.flatMap((p) => p.batchIds.map(Number))));
+
+/** The flowchart of an ID number or, when there is none yet, of the closest one. Only for looking at: submitting and reviewing need the real one. */
 export async function getClosestFlowchart(program: string, id: string, signal?: AbortSignal): Promise<Found<ClosestFlowchart>> {
   const own = await getFlowchart(program, id, signal);
-  return own.found ? { found: true, value: { ...own.value, standsInFor: null } } : own;
+  if (own.found) return { found: true, value: { ...own.value, standsInFor: null } };
+  const programs = await getAllPrograms(signal).catch(() => []);
+  const ids = programs.find((p) => p.program.toLowerCase() === program.toLowerCase())?.batchIds ?? [];
+  const closest = closestId(ids, id, newestId(programs));
+  const borrowed = closest && (await getFlowchart(program, closest, signal));
+  return borrowed && borrowed.found ? { found: true, value: { ...borrowed.value, standsInFor: id } } : own;
 }
