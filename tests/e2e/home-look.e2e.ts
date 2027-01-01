@@ -61,7 +61,7 @@ test('[B2] the logo is above the title and in the header of every page', async (
 });
 
 for (const width of [700, 1300])
-  test(`[B3] in a window ${width} pixels wide, a dropdown and its options have the type and height of a small button`, async ({ page }) => {
+  test(`[B3] in a window ${width} pixels wide, a dropdown has the type and height of a small button, and its options are semibold`, async ({ page }) => {
     await page.setViewportSize({ width, height: 800 });
     await page.goto('/design');
     await page.locator('#Select [role=combobox]').first().click();
@@ -72,5 +72,5 @@ for (const width of [700, 1300])
       return [fontFamily, fontSize, fontWeight, Math.round(el.getBoundingClientRect().height)];
     });
     const button = await look('#preview-button-small button');
-    expect([await look('#Select [role=combobox]'), await look('[role=option]')]).toEqual([button, button]);
+    expect([await look('#Select [role=combobox]'), await look('[role=option]')]).toEqual([button, [button[0], button[1], '600', button[3]]]);
   });

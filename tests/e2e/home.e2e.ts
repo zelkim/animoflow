@@ -83,10 +83,10 @@ test('[B7] the ID number is remembered for the next visit, until any ID is chose
   await choose(page, 'ID number', 'ID 123');
   await page.reload();
   await expect(page.getByLabel('ID number')).toHaveText('ID 123');
-  await choose(page, 'ID number', 'Any, show the newest');
+  await choose(page, 'ID number', 'Any');
   await page.reload();
   await page.getByRole('button', { name: /^Computer Studies/ }).waitFor();
-  await expect(page.getByLabel('ID number')).toHaveText('Any, show the newest');
+  await expect(page.getByLabel('ID number')).toHaveText('Any');
 });
 
 test('[B8] the last opened flowcharts are one click away, and can be forgotten', async ({ page }) => {
