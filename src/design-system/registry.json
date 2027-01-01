@@ -240,7 +240,7 @@
   {
     "name": "Disclosure",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "A heading that opens and closes what is under it.",
     "public": true,
     "content": true
   }

@@ -11,6 +11,7 @@ function Example({ start = '' }: { start?: string }) {
 export const preview: Preview = {
   variants: {
     Empty: () => <Example />,
+    'Large, with what it found': () => <SearchField label="Find a program" placeholder="Program code or name" size="lg" value="BSA" onChange={() => {}} status="18 programs. Enter opens BSA." />,
     "With text": () => <Example start="BSA" />,
   },
   hostile: () => <Example start={hostile.unbroken} />,

@@ -11,6 +11,7 @@ function Example({ start = null }: { start?: string | null }) {
 
 export const preview: Preview = {
   variants: {
+    'Label beside it': () => <Select label="ID number" inline value="123" options={[{ value: '123', label: 'ID 123' }]} onChange={() => {}} />,
     "Nothing chosen": () => <Example />,
     Chosen: () => <Example start="123" />,
     Disabled: () => <Select label="ID number" value="123" options={[{ value: '123', label: 'ID 123' }]} onChange={() => {}} disabled />,

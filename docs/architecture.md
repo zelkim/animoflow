@@ -24,7 +24,7 @@ Imports only go down this list. ESLint fails on anything else.
 
 | Address | Shows |
 |---|---|
-| `/` | Every program, by college, with a search and an ID number filter |
+| `/` | Search first. Before typing: the last opened flowcharts and the colleges, each closed. Double degrees share one row per first degree |
 | `/flowchart?program=BSCS-ST&id=123` | One flowchart. Read only |
 | `/mine` | A student's own versions, kept on this device |
 | `/mine/edit?version=…` | One version, open for editing. `?program=&id=` starts a new one |

@@ -3,6 +3,7 @@ import { AppHeader, AppShell, Button, Link, Notice, Select, Stack, Text } from '
 import { CourseDetails, NoFlowchart, Overview, Workspace } from '@/flowchart/react';
 import { getAllPrograms } from '@/shared/flowcharts';
 import { correctionPath, flowchartPath, LINKS, newVersionPath } from '@/shared/navigation';
+import { rememberOpened } from '@/shared/recall';
 import { useResource } from '@/shared/useResource';
 import { readRequest } from '../model/request';
 
@@ -39,6 +40,7 @@ function Viewer({ program, id, onId }: Wanted & { onId: (id: string) => void }) 
       program={program}
       id={id}
       tools={<Button size="sm" icon="edit" onClick={() => window.location.assign(newVersionPath(program, id))}>Make my own</Button>}
+      onFound={() => rememberOpened({ program, id })}
       sideLabel="About this flowchart"
       side={({ scene, programName, submitted, picked, select }) =>
         picked ? (

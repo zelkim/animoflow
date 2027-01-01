@@ -19,12 +19,16 @@ export interface LinkProps {
   kind?: keyof typeof styles.kind;
   current?: boolean;
   external?: boolean;
+  /** The full name, when the text is a short code. Shown on hover and read out. Has to contain the text. */
+  label?: string;
 }
 
-export function Link({ children, href, kind = 'text', current = false, external = false }: LinkProps) {
+export function Link({ children, href, kind = 'text', current = false, external = false, label }: LinkProps) {
   return (
     <a
       href={href}
+      aria-label={label}
+      title={label}
       aria-current={current ? 'page' : undefined}
       {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}
       className={cx('min-w-0 wrap-anywhere transition-colors', styles.kind[kind], kind === 'nav' && (current ? styles.current : styles.rest))}

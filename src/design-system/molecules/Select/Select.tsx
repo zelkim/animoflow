@@ -1,5 +1,6 @@
 import { useId } from 'react';
 import { Icon } from '../../atoms/Icon';
+import { cx } from '../../lib/cx';
 import { useEarlyInput } from '../../lib/useEarlyInput';
 
 export interface SelectProps {
@@ -9,13 +10,15 @@ export interface SelectProps {
   onChange: (value: string) => void;
   placeholder?: string;
   disabled?: boolean;
+  /** Puts the label beside it, for a small choice next to something larger. */
+  inline?: boolean;
 }
 
-export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled }: SelectProps) {
+export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled, inline = false }: SelectProps) {
   const id = useId();
   const control = useEarlyInput<HTMLSelectElement>(value ?? '', onChange);
   return (
-    <div className="flex min-w-0 flex-col gap-1">
+    <div className={cx('flex min-w-0', inline ? 'flex-wrap items-center gap-2' : 'flex-col gap-1')}>
       <label htmlFor={id} className="text-sm font-medium text-ink">{label}</label>
       <span className="relative min-w-0">
         <select

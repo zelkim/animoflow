@@ -16,11 +16,13 @@ export interface StackProps {
   align?: keyof typeof styles.align;
   justify?: keyof typeof styles.justify;
   wrap?: boolean;
+  /** Names a list for screen readers. */
+  label?: string;
 }
 
-export function Stack({ children, as: Tag = 'div', direction = 'column', gap = 'md', align = 'stretch', justify = 'start', wrap = false }: StackProps) {
+export function Stack({ children, as: Tag = 'div', direction = 'column', gap = 'md', align = 'stretch', justify = 'start', wrap = false, label }: StackProps) {
   return (
-    <Tag className={cx('flex min-w-0', styles.direction[direction], styles.gap[gap], styles.align[align], styles.justify[justify], wrap && 'flex-wrap')}>
+    <Tag aria-label={label} className={cx('flex min-w-0', styles.direction[direction], styles.gap[gap], styles.align[align], styles.justify[justify], wrap && 'flex-wrap')}>
       {children}
     </Tag>
   );

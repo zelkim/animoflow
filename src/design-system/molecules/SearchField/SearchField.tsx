@@ -17,7 +17,7 @@ export interface SearchFieldProps {
   status?: string;
 }
 
-export function SearchField({ label, value, onChange, placeholder, visibleLabel = false }: SearchFieldProps) {
+export function SearchField({ label, value, onChange, placeholder, visibleLabel = false, size = 'md', onEnter, status }: SearchFieldProps) {
   const input = useRef<HTMLInputElement>(null);
   const clear = () => {
     onChange('');
@@ -25,14 +25,18 @@ export function SearchField({ label, value, onChange, placeholder, visibleLabel 
   };
   const box = (
     <div className="relative min-w-0">
-      <span className="pointer-events-none absolute inset-y-0 left-3 flex items-center text-muted"><Icon name="search" size="sm" /></span>
+      <span className="pointer-events-none absolute inset-y-0 left-3 flex items-center text-muted"><Icon name="search" size={size === 'lg' ? 'md' : 'sm'} /></span>
       <Input
         ref={input}
         role="searchbox"
         label={label}
         value={value}
         onChange={onChange}
-        onKeyDown={(event) => event.key === 'Escape' && clear()}
+        onKeyDown={(event) => {
+          if (event.key === 'Escape') clear();
+          if (event.key === 'Enter') onEnter?.();
+        }}
+        scale={size}
         placeholder={placeholder}
         autoComplete="off"
         inset
@@ -40,11 +44,12 @@ export function SearchField({ label, value, onChange, placeholder, visibleLabel 
       {value && <span className="absolute inset-y-0 right-1 flex pointer-coarse:right-0 items-center"><IconButton icon="x" label="Clear search" size="sm" onClick={clear} /></span>}
     </div>
   );
-  if (!visibleLabel) return box;
+  if (!visibleLabel && status === undefined) return box;
   return (
     <div className="flex min-w-0 flex-col gap-1">
-      <span aria-hidden="true" className="text-sm font-medium text-ink">{label}</span>
+      {visibleLabel && <span aria-hidden="true" className="text-sm font-medium text-ink">{label}</span>}
       {box}
+      {status !== undefined && <span role="status" className="min-h-5 pt-2 text-center text-sm wrap-anywhere text-muted">{status}</span>}
     </div>
   );
 }

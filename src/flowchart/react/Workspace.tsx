@@ -23,19 +23,25 @@ export interface WorkspaceProps {
   onMove?: (box: PlacedBox, to: Cell) => void;
   /** Buttons before the zoom buttons. */
   tools?: ReactNode;
+  /** Called once the flowchart is found. */
+  onFound?: () => void;
   sideLabel: string;
   /** The side content. `submitted`: a student sent it in and a reviewer approved it. `scene` and `programName` are null until the checklist is here. */
   side: (now: { scene: Scene | null; programName: string | null; submitted: boolean; picked: Details | null; select: (id: string | null) => void }) => ReactNode;
 }
 
 /** A page with one flowchart: loads the checklist, draws it, and handles every way that can go wrong. */
-export function Workspace({ header, title, program, id, moves = NO_MOVES, marks, onMove, tools, sideLabel, side }: WorkspaceProps) {
+export function Workspace({ header, title, program, id, moves = NO_MOVES, marks, onMove, tools, onFound, sideLabel, side }: WorkspaceProps) {
   const chart = useResource((signal) => getFlowchart(program, id, signal), `${program} ${id}`);
   const [selected, setSelected] = useState<string | null>(null);
   const canvas = useRef<CanvasControls>(null);
   const editing = onMove !== undefined;
   const scene = useMemo(() => (chart.data?.found ? layout(chart.data.value, { moves, editing }) : null), [chart.data, moves, editing]);
 
+  const found = chart.data?.found === true;
+  useEffect(() => {
+    if (found) onFound?.();
+  }, [found]);
   useEffect(() => {
     const letGo = (event: KeyboardEvent) => event.key === 'Escape' && setSelected(null);
     window.addEventListener('keydown', letGo);

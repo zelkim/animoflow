@@ -57,5 +57,46 @@ export interface College {
   /** The second degrees, such as ADV for Advertising Management. */
   legend: { code: string; name: string }[];
 }
-export const searchPrograms = (_programs: Program[], _query: string, _id: string): Item[] => [];
-export const browse = (_programs: Program[], _id: string): College[] => [];
+
+/** The programs matching a search, best first: the code itself, codes that start with it, other codes, names. */
+export function searchPrograms(programs: Program[], query: string, id: string): Item[] {
+  const wanted = bare(query);
+  const distance = ({ program }: Item) => {
+    const at = bare(program).indexOf(wanted);
+    if (at < 0) return 3;
+    return at > 0 ? 2 : bare(program) === wanted ? 0 : 1;
+  };
+  return filterPrograms(programs, query, id)
+    .flatMap((g) => g.programs)
+    .sort((a, b) => distance(a) - distance(b) || a.program.localeCompare(b.program));
+}
+
+/** "Bachelor of Arts in Psychology and Bachelor of Science in Accountancy" → ["Psychology", "Accountancy"] */
+const degrees = (name: string) => name.split(/ and (?=Bachelor )/).map((part) => part.replace(/^Bachelor of \w+ in /, ''));
+
+/**
+ * Every program by college. Two thirds of them are double degrees that pair 17 first degrees with the same
+ * 8 second ones, so those become one row per first degree.
+ */
+export function browse(programs: Program[], id: string): College[] {
+  const names = new Map(programs.map((p) => [p.program, degrees(p.name)]));
+  return filterPrograms(programs, '', id).map(({ title, programs: items }) => {
+    const rows = new Map<string, Combination>();
+    const legend = new Map<string, string>();
+    const single: Item[] = [];
+    for (const item of items) {
+      const [first = '', second] = names.get(item.program) ?? [];
+      const split = item.program.lastIndexOf('-');
+      if (!second || split < 0) {
+        single.push(item);
+        continue;
+      }
+      const code = item.program.slice(split + 1);
+      const row = rows.get(item.program.slice(0, split)) ?? { first, seconds: [] };
+      row.seconds.push({ code, item });
+      rows.set(item.program.slice(0, split), row);
+      legend.set(code, second);
+    }
+    return { title, count: items.length, single, combined: [...rows.values()], legend: [...legend].map(([code, name]) => ({ code, name })) };
+  });
+}
