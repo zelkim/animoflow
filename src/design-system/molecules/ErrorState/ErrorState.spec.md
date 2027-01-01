@@ -6,7 +6,7 @@ Says what failed, whose fault it is, and offers a retry.
 Replaces content that could not be loaded.
 
 ## States
-Fault: us, network, source or you. With or without an error ID. Retrying. ID copied.
+Fault: us, network, source, busy or you. With or without an error ID. Retrying. ID copied.
 
 ## Content
 Plain words. Name the thing that failed.

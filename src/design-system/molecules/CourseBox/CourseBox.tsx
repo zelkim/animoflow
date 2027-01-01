@@ -1,4 +1,4 @@
-import { Fragment } from 'react';
+import { Fragment, type FocusEvent } from 'react';
 import { describeUnits, formatUnits } from '@/shared/format';
 import { Icon } from '../../atoms/Icon';
 import { cx } from '../../lib/cx';
@@ -7,6 +7,8 @@ const styles = {
   // One fixed size. The flowchart engine places boxes without measuring them.
   box: 'flex h-course-h w-course-w items-stretch overflow-hidden rounded-md border text-left text-sm',
   selected: 'border-accent bg-accent-soft text-ink',
+  // Quieter by color, not by fading, so it can still be read.
+  dimmed: 'border-line-faint bg-base text-muted',
   rest: 'border-line bg-panel text-ink',
 };
 
@@ -24,12 +26,15 @@ export interface CourseBoxProps {
   /** A printed requirement that is not a course, such as "CGPA of 2.0". */
   note?: string;
   selected?: boolean;
+  /** Not part of the chain being followed. */
+  dimmed?: boolean;
   onSelect?: () => void;
+  onFocus?: (event: FocusEvent<HTMLButtonElement>) => void;
 }
 
-export function CourseBox({ code, title, units, nonAcademic = false, note, selected = false, onSelect }: CourseBoxProps) {
+export function CourseBox({ code, title, units, nonAcademic = false, note, selected = false, dimmed = false, onSelect, onFocus }: CourseBoxProps) {
   const spoken = [code, title, describeUnits(units, nonAcademic), note].filter(Boolean).join(', ');
-  const className = cx(styles.box, selected ? styles.selected : styles.rest);
+  const className = cx(styles.box, selected ? styles.selected : dimmed ? styles.dimmed : styles.rest);
   const content = (
     <>
       <span className="sr-only">{spoken}</span>
@@ -42,7 +47,7 @@ export function CourseBox({ code, title, units, nonAcademic = false, note, selec
   );
   if (!onSelect) return <div className={className} title={spoken}>{content}</div>;
   return (
-    <button type="button" className={cx(className, 'press hover:border-accent/60')} title={spoken} aria-pressed={selected} onClick={onSelect}>
+    <button type="button" className={cx(className, 'press hover:border-accent/60')} title={spoken} aria-pressed={selected} onClick={onSelect} onFocus={onFocus}>
       {content}
     </button>
   );

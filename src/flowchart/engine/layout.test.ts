@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { checklist, course } from '../../../tests/course';
+import { sweep } from '../../../tests/sweep';
 import { BOX, HEADER, layout, related } from './index';
 
 const scene = (...courses: Parameters<typeof checklist>) => layout(checklist(...courses));
@@ -51,6 +52,10 @@ describe('layout', () => {
     const make = () => scene(course('A', '1-1'), course('B', '1-1'), course('C', '1-2', { pre: ['A', 'B'] }));
     expect(make()).toEqual(make());
   });
+});
+
+it('[B10] twelve real checklists from across the colleges lay out without a problem', () => {
+  expect(sweep(7, 125)).toEqual({ count: 12, found: [] });
 });
 
 describe('related', () => {

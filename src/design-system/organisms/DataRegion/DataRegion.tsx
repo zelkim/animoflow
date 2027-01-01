@@ -19,12 +19,14 @@ export interface DataRegionProps<T> {
   empty: ReactNode;
   /** When the answer counts as empty. Lists are handled already. */
   isEmpty?: (data: T) => boolean;
+  /** Takes all the height there is, for a canvas. */
+  fill?: boolean;
   children: (data: T) => ReactNode;
 }
 
 const emptyList = (data: unknown) => Array.isArray(data) && data.length === 0;
 
-export function DataRegion<T>({ label, data, error, refreshing = false, onRetry, skeleton, empty, isEmpty = emptyList, children }: DataRegionProps<T>) {
+export function DataRegion<T>({ label, data, error, refreshing = false, onRetry, skeleton, empty, isEmpty = emptyList, fill = false, children }: DataRegionProps<T>) {
   const loading = data === null && !error;
   const showSkeleton = useLoaderGate(loading);
 
@@ -38,12 +40,12 @@ export function DataRegion<T>({ label, data, error, refreshing = false, onRetry,
             Showing what loaded earlier.
           </Notice>
         )}
-        <div className={cx('min-w-0 transition-opacity duration-standard', refreshing && 'opacity-85')}>{isEmpty(data) ? empty : children(data)}</div>
+        <div className={cx('min-w-0 transition-opacity duration-standard', fill && 'min-h-0 flex-1', refreshing && 'opacity-85')}>{isEmpty(data) ? empty : children(data)}</div>
       </>
     );
   };
   return (
-    <section aria-label={label} aria-busy={loading || refreshing} className="flex min-w-0 flex-col gap-3">
+    <section aria-label={label} aria-busy={loading || refreshing} className={cx('flex min-w-0 flex-col gap-3', fill && 'h-full')}>
       {content()}
     </section>
   );

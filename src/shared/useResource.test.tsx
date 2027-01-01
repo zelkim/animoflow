@@ -20,7 +20,7 @@ it('[B2] a failure is an error, and never looks like empty data', async () => {
   await act(async () => {});
   expect(text()).toBe('null | offline | idle');
 });
-it('[B3] trying again clears the error once it works', async () => {
+it('[B3] trying again clears the error once the data arrives', async () => {
   const load = vi.fn<() => Promise<string>>().mockRejectedValueOnce(new Error('offline')).mockResolvedValueOnce('BSA');
   const { user } = renderUi(<Show name="a" load={load} />);
   await act(async () => {});

@@ -198,7 +198,7 @@
   {
     "name": "TermColumn",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "The heading of one term on a flowchart.",
     "public": true,
     "content": true
   }

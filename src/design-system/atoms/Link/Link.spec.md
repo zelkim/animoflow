@@ -3,7 +3,7 @@
 Goes to another page or place.
 
 ## Purpose
-Navigation, in sentences (`text`) or menus (`nav`).
+Navigation, in sentences (`text`), menus (`nav`) or a list of things to open (`item`).
 
 ## States
 Default, hover, focus, current page, external.

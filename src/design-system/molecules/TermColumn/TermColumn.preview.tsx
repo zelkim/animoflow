@@ -1,9 +1,11 @@
-import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { TermColumn } from './TermColumn';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <TermColumn>Ready</TermColumn> },
-  hostile: () => <TermColumn>{hostile.unbroken}</TermColumn>,
+  variants: {
+    'First term of a year': () => <TermColumn year={1} term={1} academicYear="2023-2024" units={14} count={5} />,
+    'Another term': () => <TermColumn term={2} academicYear="2023-2024" units={20} count={8} />,
+    'Left blank': () => <TermColumn term={3} academicYear="2023-2024" units={0} count={0} />,
+  },
+  hostile: () => <TermColumn year={7} term={3} academicYear={null} units={10000.5} count={199} />,
 };

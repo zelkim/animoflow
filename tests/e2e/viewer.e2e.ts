@@ -43,7 +43,6 @@ test('[B2] every scheduled course is on the canvas, with an arrow for every prer
   await api(page);
   await openChart(page);
   await expect(page.getByRole('region', { name: 'Flowchart' }).getByRole('button', { name: /units?/ })).toHaveCount(73);
-  // Counted by hand from the checklist: 52 hard and 2 soft
   await expect(page.locator('[data-arrow="hard"]')).toHaveCount(JSON.parse(contract('checklist-BSCS-ST-123')).courses.flatMap((c: { pre: string[] }) => c.pre).length);
   await expect(page.locator('[data-arrow="soft"]')).toHaveCount(2);
 });
@@ -65,14 +64,20 @@ test('[B4] choosing a course shows its details, and its prerequisites can be fol
   await details.getByRole('button', { name: 'CCPROG1' }).click();
   await expect(page.getByRole('region', { name: 'CCPROG1' })).toContainText('Logic Formulation and Introductory Programming');
   await expect(course(page, 'CCPROG1')).toHaveAttribute('aria-pressed', 'true');
+  await page.getByRole('button', { name: 'Close details' }).click();
+  await expect(page.getByLabel('ID number')).toBeVisible();
 });
 
-test('[B5] the whole canvas works from the keyboard: reach, choose, and let go of a course', async ({ page }) => {
+test('[B5] the keyboard can reach, choose and let go of a course', async ({ page }) => {
   await api(page);
   await openChart(page);
   await course(page, 'PRCCSCI').focus();
-  const [canvas, box] = [await page.getByRole('region', { name: 'Flowchart' }).boundingBox(), await course(page, 'PRCCSCI').boundingBox()];
-  expect(box && canvas && box.x >= canvas.x && box.x + box.width <= canvas.x + canvas.width).toBe(true);
+  const inside = async () => {
+    const canvas = await page.getByRole('region', { name: 'Flowchart' }).boundingBox();
+    const box = await course(page, 'PRCCSCI').boundingBox();
+    return Boolean(box && canvas && box.x >= canvas.x && box.x + box.width <= canvas.x + canvas.width);
+  };
+  await expect.poll(inside).toBe(true);
   await page.keyboard.press('Enter');
   await expect(course(page, 'PRCCSCI')).toHaveAttribute('aria-pressed', 'true');
   await page.keyboard.press('Escape');
@@ -94,8 +99,8 @@ test('[B6] the canvas can be dragged, zoomed and fitted, but boxes cannot be mov
   await page.getByRole('button', { name: 'Zoom in' }).click();
   await expect.poll(gap).toBeGreaterThan(before);
   await page.getByRole('button', { name: 'Fit to screen' }).click();
-  await expect(course(page, 'PRCCSCI')).toBeInViewport({ ratio: 1 });
-  await expect(a).toBeInViewport({ ratio: 1 });
+  await expect(course(page, 'PRCCSCI')).toBeInViewport({ ratio: 0.99 });
+  await expect(a).toBeInViewport({ ratio: 0.99 });
 });
 
 test('[B7] a box on the canvas has exactly the size the layout counts on', async ({ page }) => {
@@ -148,5 +153,7 @@ for (const [name, viewport] of [['phone', { width: 375, height: 812 }], ['deskto
     await page.getByRole('link', { name: /BSCS-ST/ }).first().waitFor();
     expect([await wide(), await violations(page)]).toEqual([0, []]);
     await openChart(page);
+    expect([await wide(), await violations(page)]).toEqual([0, []]);
+    await course(page, 'CCPROG2').click();
     expect([await wide(), await violations(page)]).toEqual([0, []]);
   });

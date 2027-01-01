@@ -6,7 +6,7 @@ A text box for finding things, with a clear button.
 Filters or searches a list.
 
 ## States
-Empty, with text (shows Clear), focus.
+With or without a visible label. Empty, with text (shows Clear), focus.
 
 ## Content
 Long searches scroll inside the box.

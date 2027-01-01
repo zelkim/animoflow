@@ -33,6 +33,8 @@
   --color-line-faint: oklch(1 0 0 / 6%); /* between regions and sections */
   --color-line-input: oklch(1 0 0 / 12%); /* --input */
 
+  --color-wire: oklch(0.5 0.01 260); /* ours: prerequisite arrows, 3:1 on the canvas */
+
   /* Hierarchy is two tones: what matters is white, the rest is muted. */
   --color-ink: oklch(0.985 0 0); /* --foreground */
   --color-muted: oklch(0.65 0.01 260); /* --muted-foreground */
@@ -70,6 +72,7 @@
   --spacing-course-h: 2.25rem;
   --spacing-header: 3.5rem;
   --spacing-sidebar: 15rem;
+  --spacing-side: 20rem;
   --spacing-dialog: 30rem;
   --spacing-reading: 48rem;
   --spacing-touch: 2.75rem;

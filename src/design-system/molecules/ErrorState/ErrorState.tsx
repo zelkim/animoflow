@@ -7,6 +7,7 @@ const FAULT = {
   us: 'This is a problem on our side, not yours.',
   network: 'Your device seems to be offline. Check your connection.',
   source: 'animoAPI, where the course data comes from, did not answer.',
+  busy: 'animoAPI is getting many requests. Wait a minute, then try again.',
   you: 'Check the details below and try again.',
 };
 

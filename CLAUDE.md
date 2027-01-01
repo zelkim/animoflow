@@ -31,4 +31,5 @@ Never:
 | `pnpm check` | The above plus browser tests, the design detector and the build |
 | `pnpm prove` | Runs this branch's tests on the old code. Commit first |
 | `pnpm mutate` | Plants bugs in changed logic and checks that tests catch them |
+| `pnpm contracts` | Saves fresh animoAPI answers for the tests |
 | `pnpm ds:new <level> <Name>` | Starts a component |

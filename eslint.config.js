@@ -116,7 +116,7 @@ export default tseslint.config(
       'animoflow/no-nested-panels': 'error',
     },
   },
-  { files: ['src/design-system/**/*.{ts,tsx,astro}'], rules: { 'animoflow/no-raw-ui': 'off' } },
+  { files: ['src/design-system/**/*.{ts,tsx,astro}', 'src/**/*.test.tsx'], rules: { 'animoflow/no-raw-ui': 'off' } },
   { files: ['src/flowchart/react/**/*.tsx'], rules: { 'animoflow/no-raw-ui': ['error', { allowSvg: true }] } },
   {
     files: ['src/design-system/**/*.tsx'],

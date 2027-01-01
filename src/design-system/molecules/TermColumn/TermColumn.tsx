@@ -1,8 +1,29 @@
+import { plural } from '@/shared/format';
+import { Heading } from '../../atoms/Heading';
+import { Text } from '../../atoms/Text';
+import { cx } from '../../lib/cx';
+
 export interface TermColumnProps {
-  children?: React.ReactNode;
+  /** Only on the first term of a year. */
+  year?: number;
+  term: number;
+  academicYear: string | null;
+  units: number;
+  count: number;
 }
 
-// TODO: build it from tokens and lower levels only.
-export function TermColumn(_props: TermColumnProps) {
-  return null;
+/** Fills its parent. The course boxes lie on top, from 96 px down. */
+export function TermColumn({ year, term, academicYear, units, count }: TermColumnProps) {
+  return (
+    <div className={cx('flex h-full w-full flex-col items-center gap-2 pt-4 text-center', year !== undefined && 'border-l border-line-faint')}>
+      <div className="h-6">{year !== undefined && <Heading level={2} size="sm">{`Year ${year}`}</Heading>}</div>
+      <div>
+        <Text weight="medium">{`Term ${term}`}</Text>
+        <div className="flex justify-center gap-2">
+          {academicYear && <Text as="span" size="xs" tone="muted">{academicYear}</Text>}
+          <Text as="span" size="xs" tone="muted">{count ? plural(units, 'unit', 'units') : 'No courses'}</Text>
+        </div>
+      </div>
+    </div>
+  );
 }

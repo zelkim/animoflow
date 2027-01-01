@@ -1,16 +1,18 @@
 # TermColumn
 
+The heading of one term on a flowchart.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Names a term the way the printed charts do. Course boxes are drawn on top of it.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+First term of a year (names the year, with a line before it), another term, left blank by the checklist.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Term, school year and total units. Units that are not printed are left out of the total. A term with no courses says so instead of showing zero.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+The year is a level 2 heading.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Grouping anything outside the canvas. Use Section.

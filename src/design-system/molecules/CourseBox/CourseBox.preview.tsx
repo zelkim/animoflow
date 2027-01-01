@@ -11,6 +11,7 @@ function Example() {
 
 export const preview: Preview = {
   variants: {
+    Dimmed: () => <CourseBox code="CCPROG1" units={3} dimmed />,
     Plain: () => <CourseBox code="CCPROG1" units={3} />,
     Selectable: () => <Example />,
     "Non-academic": () => <CourseBox code="NSTP-01" units={3} nonAcademic />,

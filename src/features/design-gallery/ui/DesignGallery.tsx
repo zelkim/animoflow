@@ -1,5 +1,6 @@
 import { AppHeader, AppShell, Box, Grid, Heading, Link, Section, Stack, Text } from '@/design-system';
 import { plural } from '@/shared/format';
+import { LINKS } from '@/shared/navigation';
 import { components } from '../model/gallery';
 
 const LEVELS = [
@@ -23,7 +24,7 @@ const sidebar = (
 export function DesignGallery() {
   return (
     <AppShell
-      header={<AppHeader links={[{ label: 'Design', href: '/design' }]} current="/design" />}
+      header={<AppHeader links={LINKS} current="/design" />}
       sidebar={sidebar}
       sidebarLabel="Components"
     >

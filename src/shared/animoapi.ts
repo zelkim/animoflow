@@ -1,7 +1,66 @@
-export type Fault = 'network' | 'busy' | 'source';
-export class ApiError extends Error { constructor(public fault: Fault, message: string) { super(message); } }
-export interface Program { program: string; college: string; batchIds: string[] }
-export interface ApiChecklist { program: string; batchId: string; college: string; readMethod: string; courses: { code: string; title: string; units: number | null; terms: { year: number; term: number; academicYear?: string | undefined }[]; pre: string[]; softPre: string[]; coreq: string[]; preNotes: string }[] }
+import { z } from 'zod';
+
+/** Docs: https://docs.animo.li. One request gets a whole checklist, so the 120 a minute limit is far away. */
+const API_URL: string = import.meta.env.PUBLIC_API_URL ?? 'https://api.animo.li';
+
+const Programs = z.object({ items: z.array(z.object({ program: z.string(), college: z.string(), batchIds: z.array(z.string()) })) });
+const Checklist = z.object({
+  program: z.string(),
+  batchId: z.string(),
+  college: z.string(),
+  readMethod: z.string(),
+  courses: z.array(
+    z.object({
+      code: z.string(),
+      title: z.string(),
+      units: z.number().nullable(),
+      terms: z.array(z.object({ year: z.number(), term: z.number(), academicYear: z.string().optional() })),
+      pre: z.array(z.string()),
+      softPre: z.array(z.string()),
+      coreq: z.array(z.string()),
+      preNotes: z.string(),
+    }),
+  ),
+});
+export type Program = z.infer<typeof Programs>['items'][number];
+export type ApiChecklist = z.infer<typeof Checklist>;
 export type Found<T> = { found: true; value: T } | { found: false; message: string };
-export const getPrograms = async (_signal?: AbortSignal): Promise<Program[]> => [];
-export const getChecklist = async (_program: string, _id: string, _signal?: AbortSignal): Promise<Found<ApiChecklist>> => ({ found: false, message: '' });
+
+/** Who has to act: `network` the person, `busy` nobody, `source` animoAPI. Matches ErrorState. */
+export type Fault = 'network' | 'busy' | 'source';
+export class ApiError extends Error {
+  readonly fault: Fault;
+  constructor(fault: Fault, message: string) {
+    super(message);
+    this.fault = fault;
+  }
+}
+
+async function request(path: string, signal?: AbortSignal) {
+  try {
+    return await fetch(`${API_URL}${path}`, signal ? { signal } : {});
+  } catch (error) {
+    if (error instanceof DOMException && error.name === 'AbortError') throw error;
+    throw new ApiError('network', 'animoAPI could not be reached');
+  }
+}
+async function read<T>(response: Response, schema: z.ZodType<T>): Promise<T> {
+  if (!response.ok) throw new ApiError(response.status === 429 ? 'busy' : 'source', `animoAPI answered ${response.status}`);
+  const parsed = schema.safeParse(await response.json().catch(() => null));
+  if (!parsed.success) throw new ApiError('source', 'animoAPI answered in an unknown shape');
+  return parsed.data;
+}
+
+export async function getPrograms(signal?: AbortSignal): Promise<Program[]> {
+  return (await read(await request('/v1/programs', signal), Programs)).items;
+}
+
+/** A missing checklist is a normal answer, not an error. animoAPI's message says which IDs exist. */
+export async function getChecklist(program: string, id: string, signal?: AbortSignal): Promise<Found<ApiChecklist>> {
+  const response = await request(`/v1/checklists/${encodeURIComponent(program)}/${encodeURIComponent(id)}`, signal);
+  if (response.status === 404) {
+    const body = z.object({ error: z.object({ message: z.string() }) }).safeParse(await response.json().catch(() => null));
+    return { found: false, message: body.data?.error.message ?? `There is no ${program} checklist for ID ${id}.` };
+  }
+  return { found: true, value: await read(response, Checklist) };
+}

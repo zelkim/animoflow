@@ -21,7 +21,8 @@
     "prove": "node scripts/prove-tests.mjs",
     "mutate": "node scripts/mutate-changed.mjs",
     "check:fast": "node scripts/check.mjs fast",
-    "check": "node scripts/check.mjs full"
+    "check": "node scripts/check.mjs full",
+    "contracts": "node scripts/refresh-contracts.mjs"
   },
   "dependencies": {
     "@astrojs/react": "7.1.13",
