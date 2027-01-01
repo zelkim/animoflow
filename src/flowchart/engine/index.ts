@@ -27,3 +27,4 @@ export function termTotals(courses: Course[]) {
     .map(({ year, term, units, nonAcademicUnits }): TermTotal => ({ year, term, academicUnits: units, nonAcademicUnits }));
 }
 export { addUp } from './units';
+export { addCourse, codeProblem, moveCourse, parseUnits, relate, removeCourse, renameCourse, setTerm, unrelate, updateCourse, type Editable, type Relation } from './edit';

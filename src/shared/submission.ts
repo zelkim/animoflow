@@ -11,23 +11,24 @@ export const SOURCE_DAYS = 30;
 const Code = z.string().trim().min(1).max(40);
 const Codes = z.array(Code).max(60);
 // Strict on purpose: the server uses it on everything that comes in.
+export const CourseList = z.array(z.object({
+  code: Code,
+  title: z.string().max(200),
+  units: z.number().min(0).max(30).nullable(),
+  unitType: z.enum(['academic', 'non-academic', 'optional']).nullable(),
+  sharesUnitsWith: Codes,
+  terms: z.array(z.object({ year: z.int().min(1).max(10), term: z.int().min(1).max(3), academicYear: z.string().max(20).optional() })).max(2),
+  pre: Codes,
+  softPre: Codes,
+  coreq: Codes,
+  preNotes: z.string().max(300),
+})).max(400);
 const Document = z.object({
   program: z.string().trim().regex(/^[\p{L}\p{N}][\p{L}\p{N} .,()&/-]{1,39}$/u),
   programName: z.string().trim().min(3).max(200),
   college: z.enum(COLLEGES),
   batchId: z.string().regex(/^\d{3}$/),
-  courses: z.array(z.object({
-    code: Code,
-    title: z.string().max(200),
-    units: z.number().min(0).max(30).nullable(),
-    unitType: z.enum(['academic', 'non-academic', 'optional']).nullable(),
-    sharesUnitsWith: Codes,
-    terms: z.array(z.object({ year: z.int().min(1).max(10), term: z.int().min(1).max(3), academicYear: z.string().max(20).optional() })).max(2),
-    pre: Codes,
-    softPre: Codes,
-    coreq: Codes,
-    preNotes: z.string().max(300),
-  })).min(1).max(400),
+  courses: CourseList.min(1),
 });
 /** An official flowchart as a person submits it. */
 export type FlowchartDocument = z.infer<typeof Document>;

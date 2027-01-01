@@ -1,7 +1,6 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Button, Field, IconButton, Section, Select, Stack, Text } from '@/design-system';
-import type { Course } from '@/flowchart/engine';
-import { codeProblem, parseUnits, relate, removeCourse, renameCourse, setTerm, unrelate, updateCourse, type Draft, type Relation } from '../model/draft';
+import { codeProblem, parseUnits, relate, removeCourse, renameCourse, setTerm, unrelate, updateCourse, type Course, type Editable, type Relation } from '../engine';
 import { CommitField } from './CommitField';
 
 const RELATIONS: { value: Relation; label: string }[] = [
@@ -19,17 +18,22 @@ const toTerm = (value: string) => {
   return value === NONE ? null : { year, term };
 };
 
-export interface CourseEditorProps {
-  draft: Draft;
+export interface CourseEditorProps<T extends Editable> {
+  draft: T;
   course: Course;
-  change: (edit: (draft: Draft) => Draft, label?: string) => void;
+  change: (edit: (draft: T) => T, label?: string) => void;
+  /** How to rename and remove, when more than the courses has to follow. */
+  rename?: (draft: T, code: string, to: string) => T;
+  remove?: (draft: T, code: string) => T;
+  /** Above the fields. */
+  children?: ReactNode;
   /** The course has a new code. */
   onRename: (code: string) => void;
   onClose: () => void;
 }
 
 /** Everything the checklist prints about one course. */
-export function CourseEditor({ draft, course, change, onRename, onClose }: CourseEditorProps) {
+export function CourseEditor<T extends Editable>({ draft, course, change, rename = renameCourse, remove = removeCourse, children, onRename, onClose }: CourseEditorProps<T>) {
   const [relation, setRelation] = useState<Relation>('pre');
   const { code } = course;
   const term = (copy: 0 | 1) => (course.terms[copy] ? `${course.terms[copy].year}-${course.terms[copy].term}` : NONE);
@@ -38,6 +42,7 @@ export function CourseEditor({ draft, course, change, onRename, onClose }: Cours
   return (
     <Section title={code} description={course.title || 'No title yet'} actions={<IconButton icon="x" label="Close details" size="sm" onClick={onClose} />}>
       <Stack gap="md">
+        {children}
         <CommitField
           label="Course code"
           value={code}
@@ -45,7 +50,7 @@ export function CourseEditor({ draft, course, change, onRename, onClose }: Cours
           hint="Arrows follow when you change it."
           validate={(text) => codeProblem(draft, code, text)}
           onCommit={(text) => {
-            change((d) => renameCourse(d, code, text));
+            change((d) => rename(d, code, text));
             onRename(text.trim().toUpperCase());
           }}
         />
@@ -85,7 +90,7 @@ export function CourseEditor({ draft, course, change, onRename, onClose }: Cours
             icon="trash"
             onClick={() => {
               onClose();
-              change((d) => removeCourse(d, code));
+              change((d) => remove(d, code));
             }}
           >
             Remove this course

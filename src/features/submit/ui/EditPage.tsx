@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AppHeader, AppShell, Box, Button, CanvasPage, DataRegion, EmptyState, Field, IconButton, Notice, Select, Skeleton, Stack, Text, Tooltip } from '@/design-system';
 import { layout, type Problem } from '@/flowchart/engine';
-import { FlowCanvas, Overview, ZoomTools, type CanvasControls } from '@/flowchart/react';
+import { FlowCanvas, Overview, ZoomTools, type CanvasControls, CourseEditor } from '@/flowchart/react';
 import { ApiError } from '@/shared/animoapi';
 import { COLLEGES, collegeName } from '@/shared/colleges';
 import { getFlowchart } from '@/shared/flowcharts';
@@ -13,7 +13,6 @@ import { useSaved, useUndoKey } from '@/shared/useSaved';
 import { addCourse, moveCourse, newDraft, relate, type Draft } from '../model/draft';
 import { describeChanges, draftProblems } from '../model/problems';
 import { draftKey, readDraft, saveDraft } from '../model/storage';
-import { CourseEditor } from './CourseEditor';
 
 const header = <AppHeader links={LINKS} current="/submit" />;
 type Wanted = { program: string; id: string } | { again: string };

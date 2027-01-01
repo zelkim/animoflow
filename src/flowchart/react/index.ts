@@ -8,3 +8,4 @@ export { Overview } from './Overview';
 export type { Marks } from './to-react-flow';
 export { NoFlowchart, Workspace } from './Workspace';
 export { ProgramFinder } from './ProgramFinder';
+export { CourseEditor } from './CourseEditor';

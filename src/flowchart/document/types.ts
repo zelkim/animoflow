@@ -33,6 +33,8 @@ export interface PaperInput {
   /** What the grades color, by box key. Only shown together with the grades. */
   gradeColors?: Record<string, PaperColor>;
   grades?: PaperGrades;
+  /** Made from nothing by a student, not from a real program. */
+  own?: boolean;
   /** As printed in the footer. */
   date: string;
 }

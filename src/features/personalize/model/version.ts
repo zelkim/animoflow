@@ -2,6 +2,7 @@ import { z } from 'zod';
 import { COURSE_COLORS } from '@/design-system';
 import type { Cell, Moves, Scene } from '@/flowchart/engine';
 import { GRADES } from '@/shared/grades';
+import { CourseList } from '@/shared/submission';
 
 export const NOTE_LIMIT = 280;
 const NAME_LIMIT = 60;
@@ -15,6 +16,8 @@ const Whole = z.object({
   program: z.string().min(1).max(60),
   batchId: z.string().regex(/^\d{1,4}$/),
   updatedAt: z.string().max(40),
+  /** The courses themselves, for a flowchart that is not based on a real program. */
+  courses: CourseList.optional(),
   changes: z.record(z.string().max(60), OneChange).refine((c) => Object.keys(c).length <= 400),
 });
 
