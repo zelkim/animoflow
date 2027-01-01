@@ -45,7 +45,7 @@ export function EditPage() {
   if (start === null)
     return (
       <AppShell header={header}>
-        <EmptyState reason="first-use" title="No such draft" body="Drafts are kept on the device they were made on. It may have been sent or deleted." action={{ label: 'See my flowcharts', onClick: () => window.location.assign('/submit') }} />
+        <EmptyState reason="first-use" icon="edit" title="No such draft" body="Drafts are kept on the device they were made on. It may have been sent or deleted." action={{ label: 'See my flowcharts', onClick: () => window.location.assign('/submit') }} />
       </AppShell>
     );
   return 'courses' in start ? <Editor start={start} /> : <Begin wanted={start} />;
@@ -133,7 +133,7 @@ function Editor({ start }: { start: Draft }) {
               onConnect={(from, to) => change((d) => relate(d, to.code, 'pre', from.code))}
             />
           ) : (
-            <EmptyState reason="first-use" title={draft.courses.length ? 'No course has a term' : 'No courses yet'} body="Add the courses of the checklist one by one. Arrows and totals follow by themselves." action={{ label: 'Add a course', onClick: add }} />
+            <EmptyState reason="first-use" icon="flow" title={draft.courses.length ? 'No course has a term' : 'No courses yet'} body="Add the courses of the checklist one by one. Arrows and totals follow by themselves." action={{ label: 'Add a course', onClick: add }} />
           )
         }
         sideLabel="About this flowchart"

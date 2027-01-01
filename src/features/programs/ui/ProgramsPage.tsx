@@ -175,5 +175,5 @@ interface NothingProps {
 function Nothing({ programs, query, id, onClear, onAnyId }: NothingProps) {
   const elsewhere = id ? searchPrograms(programs, query, ANY).length : 0;
   if (!elsewhere) return <EmptyState reason="no-results" things="programs" query={query} onClear={onClear} />;
-  return <EmptyState reason="first-use" title={`Not for ID ${id}`} body={`${plural(elsewhere, 'program matches', 'programs match')}, but only for other ID numbers.`} action={{ label: 'Search every ID number', onClick: onAnyId }} />;
+  return <EmptyState reason="first-use" icon="search" title={`Not for ID ${id}`} body={`${plural(elsewhere, 'program matches', 'programs match')}, but only for other ID numbers.`} action={{ label: 'Search every ID number', onClick: onAnyId }} />;
 }

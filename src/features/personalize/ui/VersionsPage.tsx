@@ -45,7 +45,7 @@ export function VersionsPage() {
             data={found?.versions ?? null}
             onRetry={refresh}
             skeleton={<Skeleton shape="row" count={3} />}
-            empty={<EmptyState reason="first-use" title="No versions yet" body="Open the flowchart of your program and choose Make my own." action={{ label: 'Pick a program', onClick: () => window.location.assign('/') }} />}
+            empty={<EmptyState reason="first-use" icon="layers" title="No versions yet" body="Open the flowchart of your program and choose Make my own." action={{ label: 'Pick a program', onClick: () => window.location.assign('/') }} />}
           >
             {(versions) => <Grid as="ul">{versions.map((v) => <Box key={v.id} as="li"><Card version={v} onDelete={() => setDeleting(v)} /></Box>)}</Grid>}
           </DataRegion>

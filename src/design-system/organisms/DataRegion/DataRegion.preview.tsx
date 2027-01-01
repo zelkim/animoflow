@@ -14,7 +14,7 @@ function Example(props: Pick<DataRegionProps<string[]>, 'label' | 'data' | 'erro
       {...props}
       onRetry={() => {}}
       skeleton={<Skeleton shape="text" count={2} />}
-      empty={<EmptyState reason="all-done" title="All caught up" body="Every submission has been reviewed." />}
+      empty={<EmptyState reason="all-done" icon="check" title="All caught up" body="Every submission has been reviewed." />}
     >
       {(items) => items.map((item) => <Text key={item}>{item}</Text>)}
     </DataRegion>

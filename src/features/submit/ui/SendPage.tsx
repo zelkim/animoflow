@@ -18,7 +18,7 @@ export function SendPage() {
   if (draft === null)
     return (
       <AppShell header={header}>
-        <EmptyState reason="first-use" title="No such draft" body="Drafts are kept on the device they were made on. It may have been sent or deleted." action={{ label: 'See my flowcharts', onClick: () => window.location.assign('/submit') }} />
+        <EmptyState reason="first-use" icon="edit" title="No such draft" body="Drafts are kept on the device they were made on. It may have been sent or deleted." action={{ label: 'See my flowcharts', onClick: () => window.location.assign('/submit') }} />
       </AppShell>
     );
   return <Send draft={draft} />;
@@ -37,7 +37,7 @@ function Send({ draft }: { draft: Draft }) {
             {!sent && <Text tone="muted">{describeChanges(draft)}. <Link href={draftPath(draft.id)}>Back to the editor</Link></Text>}
           </Stack>
           {sent ? (
-            <EmptyState reason="all-done" title="Sent for review" body="A reviewer compares it with your source. You can follow it under Submit." />
+            <EmptyState reason="all-done" icon="check" title="Sent for review" body="A reviewer compares it with your source. You can follow it under Submit." />
           ) : problems.length ? (
             <Problems problems={problems} />
           ) : (

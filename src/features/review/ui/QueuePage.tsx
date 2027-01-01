@@ -33,7 +33,7 @@ function Queue() {
       {({ waiting, published }) => (
         <>
           <Section title="Waiting" description="The one that waits longest comes first.">
-            {waiting.length ? <List items={waiting} verb="Review" /> : <EmptyState reason="all-done" title="Nothing is waiting" body="Every submission has an answer." />}
+            {waiting.length ? <List items={waiting} verb="Review" /> : <EmptyState reason="all-done" icon="check" title="Nothing is waiting" body="Every submission has an answer." />}
           </Section>
           {published.length > 0 && <Section title="Published" description="Shown to everyone instead of the animoAPI flowchart."><List items={published} verb="Open" /></Section>}
         </>

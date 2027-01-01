@@ -33,7 +33,7 @@ export function EditorPage() {
   if (version === null)
     return (
       <AppShell header={header}>
-        <EmptyState reason="first-use" title="No such version" body="Versions are kept on the device they were made on. It may have been deleted, or made on another one." action={{ label: 'See my versions', onClick: () => window.location.assign('/mine') }} />
+        <EmptyState reason="first-use" icon="layers" title="No such version" body="Versions are kept on the device they were made on. It may have been deleted, or made on another one." action={{ label: 'See my versions', onClick: () => window.location.assign('/mine') }} />
       </AppShell>
     );
   return <Editor start={version} />;

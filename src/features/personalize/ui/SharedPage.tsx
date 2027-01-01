@@ -24,7 +24,7 @@ export function SharedPage() {
   if (version === null)
     return (
       <AppShell header={header}>
-        <EmptyState reason="first-use" title="This link is damaged" body="Part of it is missing, often because a chat app cut it. Ask for the link again, or for the file." action={{ label: 'Pick a program', onClick: () => window.location.assign('/') }} />
+        <EmptyState reason="first-use" icon="share" title="This link is damaged" body="Part of it is missing, often because a chat app cut it. Ask for the link again, or for the file." action={{ label: 'Pick a program', onClick: () => window.location.assign('/') }} />
       </AppShell>
     );
   return <Shared key={version.id} version={version} />;

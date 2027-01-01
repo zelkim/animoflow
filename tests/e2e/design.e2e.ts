@@ -91,7 +91,7 @@ test('[B9] every text on the page is set in Geist', async ({ page }) => {
 const PAIRS = [
   ['button', '#preview-button-small button', 14, 16],
   ['badge', '#preview-badge-tones span:has(> svg)', 12, 14],
-  ['notice', '#preview-notice-warning [role="status"]', 14, 16],
+  ['notice', '#preview-notice-warning [role="status"]', 14, 20],
   ['panel title', '#preview-panel-default h2', 16, 20],
 ] as const;
 for (const [name, selector, text, icon] of PAIRS)

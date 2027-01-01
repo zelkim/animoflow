@@ -63,7 +63,7 @@ function Review({ id }: { id: string }) {
           >
             {({ submission }) =>
               view === 'source' && !submission.source.name ? (
-                <EmptyState reason="all-done" title="The source file was erased" body={`Files are kept for ${SOURCE_DAYS} days after a decision, or until the person deletes their account.`} />
+                <EmptyState reason="all-done" icon="note" title="The source file was erased" body={`Files are kept for ${SOURCE_DAYS} days after a decision, or until the person deletes their account.`} />
               ) : view === 'source' ? (
                 <FileView src={sourcePath(submission.id)} name={submission.source.name} type={submission.source.type} />
               ) : scene && difference ? (
@@ -154,7 +154,7 @@ function Side({ submission: s, current, difference: { added, removed, changed },
               <Stack as="ul" gap="sm">{removed.map((c) => <Entry key={c.code} code={c.code} lines={[c.title]} />)}</Stack>
             </Section>
           )}
-          {!added.length && !changed.length && !removed.length && <EmptyState reason="all-done" title="Nothing is different" body="This is the same as the flowchart shown now." />}
+          {!added.length && !changed.length && !removed.length && <EmptyState reason="all-done" icon="copy" title="Nothing is different" body="This is the same as the flowchart shown now." />}
         </Box>
       )}
       <Stack gap="none"><CanvasKeys /></Stack>

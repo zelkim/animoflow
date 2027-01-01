@@ -113,7 +113,7 @@ function Sent() {
         refreshing={refreshing}
         onRetry={retry}
         skeleton={<Skeleton shape="row" count={3} />}
-        empty={<EmptyState reason="all-done" title="Nothing sent yet" body="What you send shows up here, with what the reviewer decided." />}
+        empty={<EmptyState reason="all-done" icon="upload" title="Nothing sent yet" body="What you send shows up here, with what the reviewer decided." />}
       >
         {(items) => (
           <Grid as="ul">

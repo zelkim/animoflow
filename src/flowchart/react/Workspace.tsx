@@ -108,5 +108,5 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
 }
 
 export function NoFlowchart({ why }: { why: string }) {
-  return <EmptyState reason="first-use" title="No such flowchart" body={why} action={{ label: 'Pick a program', onClick: goHome }} />;
+  return <EmptyState reason="first-use" icon="flow" title="No such flowchart" body={why} action={{ label: 'Pick a program', onClick: goHome }} />;
 }
