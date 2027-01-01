@@ -15,7 +15,7 @@ describe('columns', () => {
     const c = chart(course('A', '1-1'), course('B', '1-3'));
     expect(c.columns.map((x) => x.count)).toEqual([1, 0, 1]);
   });
-  it('[B3] work out the academic year of a term with no courses from its neighbors', () => {
+  it('[B3] take the academic year of a term with no courses from its neighbors', () => {
     const c = chart(course('A', '1-1'), course('B', '2-1'));
     expect(c.columns.map((x) => x.academicYear)).toEqual(['2023-2024', '2023-2024', '2023-2024', '2024-2025']);
   });

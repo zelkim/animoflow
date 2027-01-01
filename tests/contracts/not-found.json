@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "not_found",
+    "message": "No BSCS-ST checklist for ID 99. Available IDs: 119, 120, 121, 122, 123, 124, 125."
+  }
+}

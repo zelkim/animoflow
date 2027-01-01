@@ -194,5 +194,12 @@
     "summary": "A titled part of a page, without a box.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "TermColumn",
+    "level": "molecules",
+    "summary": "TODO",
+    "public": true,
+    "content": true
   }
 ]

@@ -39,3 +39,9 @@ it('[B8] a course nobody chose is announced as not pressed', () => {
   renderUi(<CourseBox code="CCPROG1" units={3} onSelect={() => {}} />);
   expect(screen.getByRole('button')).toHaveAttribute('aria-pressed', 'false');
 });
+it('[B9] tells the canvas when the keyboard reaches it', async () => {
+  const focus = vi.fn();
+  const { user } = renderUi(<CourseBox code="CCPROG1" units={3} onSelect={() => {}} onFocus={focus} />);
+  await user.tab();
+  expect(focus).toHaveBeenCalledTimes(1);
+});

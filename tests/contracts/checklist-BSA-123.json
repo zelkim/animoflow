@@ -1,0 +1,1854 @@
+{
+  "college": "RVRCOB",
+  "program": "BSA",
+  "batchId": "123",
+  "readMethod": "text layer",
+  "courseCount": 118,
+  "courses": [
+    {
+      "code": "FDNECON",
+      "title": "Applied Economics",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "FDNBUSF",
+      "title": "Business Mathematics and Finance",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "FDNMANP",
+      "title": "Organization and Management",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "FDNMARK",
+      "title": "Principles of Marketing",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "FDNACCT",
+      "title": "Fundamentals of Accountancy, Business & Management",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTCOMM",
+      "title": "Business Communication for BSA",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCLSONE",
+      "title": "Lasallian Studies 1",
+      "units": 1,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LASARE1",
+      "title": "Lasallian Recollection 1",
+      "units": 0,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "NSTP101",
+      "title": "National Service Training Program - General Orientation",
+      "units": 0,
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYFAR3",
+      "title": "Financial Accounting and Reporting 3",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYFAR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYFAR4",
+      "title": "Financial Accounting and Reporting 4",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYFAR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "COBOBLI",
+      "title": "Obligations and Contracts",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "DSIMGTS",
+      "title": "Prescriptive Analytics (Optimization)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "DSILYTC"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..07",
+      "title": "Lasallian Core Curriculum 7 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..08",
+      "title": "Lasallian Core Curriculum 8 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE1CRDO",
+      "title": "Cardio Fitness",
+      "units": 2,
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCLSTWO",
+      "title": "Lasallian Studies 2",
+      "units": 1,
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "LCLSONE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTTAX1",
+      "title": "Taxation 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "ACYAVA3"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "COBGOVE",
+      "title": "Governance, Business Ethics, Risk Management and Internal Control",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "FDNMANP"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYMAG1",
+      "title": "Management Accounting 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "ACYCST1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYMAG2",
+      "title": "Management Accounting 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "ACYCST1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTFMKT",
+      "title": "Financial Markets",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "ACYFMG2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTREG1",
+      "title": "Regulatory Framework for Bus. Transactions 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "COBOBLI"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTBFAR",
+      "title": "Basic Financial Accounting and Reporting",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "FDNACCT"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "COBMECO",
+      "title": "Managerial Economics",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "DSILYTC",
+      "title": "Introduction to Analytics (Descriptive & Predictive)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..01",
+      "title": "Lasallian Core Curriculum 1 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..02",
+      "title": "Lasallian Core Curriculum 2 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..03",
+      "title": "Lasallian Core Curriculum 3 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..04",
+      "title": "Lasallian Core Curriculum 4 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "NSTP-01",
+      "title": "Civic Welfare Training/Literacy Training/Reserve Officer's Training",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "SAS1000",
+      "title": "Student Affairs Services 1000",
+      "units": 0,
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYFAR5",
+      "title": "Financial Accounting and Reporting 5",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYFAR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYAVA1",
+      "title": "Advanced Financial Accounting and Reporting 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYFAR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYCST1",
+      "title": "Cost Accounting 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYFAR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYCST2",
+      "title": "Cost Accounting 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYFAR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..09",
+      "title": "Lasallian Core Curriculum 9 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..10",
+      "title": "Lasallian Core Curriculum 10 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE2FTEX",
+      "title": "Functional Exercises",
+      "units": 2,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "PE1CRDO"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LASARE2",
+      "title": "Lasallian Recollection 2",
+      "units": 0,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "LASARE1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "SAS2000",
+      "title": "Student Affairs Services 2000",
+      "units": 0,
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "SAS1000"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYASR1",
+      "title": "Auditing and Assurance Services 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "COBGOVE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYASR2",
+      "title": "Auditing and Assurance Services 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "COBGOVE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYASR3",
+      "title": "Auditing and Assurance Services 3",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "COBGOVE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYASR4",
+      "title": "Auditing and Assurance Services 4",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "COBGOVE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "COBEDEV",
+      "title": "Contemporary National Economic Development",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..13",
+      "title": "Lasallian Core Curriculum 13 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYFAR1",
+      "title": "Financial Accounting and Reporting 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "ACTBFAR"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYFAR2",
+      "title": "Financial Accounting and Reporting 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "ACTBFAR"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "MADFUND",
+      "title": "Marketing Fundamentals",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "FDNMARK"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "COBSHUR",
+      "title": "Human Resource Management with Organizational Behavior",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..05",
+      "title": "Lasallian Core Curriculum 5 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..06",
+      "title": "Lasallian Core Curriculum 6 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "NSTP-02",
+      "title": "Civic Welfare Training/Literacy Training/Reserve Officer's Training",
+      "units": 3,
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYAVA2",
+      "title": "Advanced Financial Accounting and Reporting 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYAVA1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYAVA3",
+      "title": "Advanced Financial Accounting and Reporting 3",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYAVA1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYFMG1",
+      "title": "Financial Management 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYFAR4"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYFMG2",
+      "title": "Financial Management 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "ACYFAR4"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..11",
+      "title": "Lasallian Core Curriculum 11 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..12",
+      "title": "Lasallian Core Curriculum 12 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PETHREE",
+      "title": "Physical Fitness and Wellness in Individual Sports (Please see Table 2)",
+      "units": 2,
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTTAX2",
+      "title": "Taxation 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "ACTTAX1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYITM1",
+      "title": "Information Technology Management 1",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "ACYASR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYITM2",
+      "title": "Information Technology Management 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "ACYASR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTELEC",
+      "title": "Free elective",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTREG2",
+      "title": "Regulatory Framework for Bus. Transactions 2",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "ACTREG1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "COBSTRM",
+      "title": "Strategic Management",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "DSIOPMA",
+      "title": "Operations and Technology Management",
+      "units": 3,
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "DSIMGTS"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LASARE3",
+      "title": "Lasallian Recollection 3",
+      "units": 0,
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "LASARE2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "SAS3000",
+      "title": "Student Affairs Services 3000",
+      "units": 0,
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "SAS2000"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PEDFOUR",
+      "title": "Physical Fitness and Wellness in Team Sports (Please see Table 2)",
+      "units": 2,
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "PETHREE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCLSTRI",
+      "title": "Lasallian Studies 3",
+      "units": 1,
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "LCLSTWO"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTREG3",
+      "title": "Regulatory Framework for Bus. Transactions 3",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "ACTREG2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTREMA",
+      "title": "Research Methods Proposal",
+      "units": 1.5,
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "ACYITM1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "THSBSAA",
+      "title": "Thesis Proposal",
+      "units": 1.5,
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "ACYITM1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTTAX3",
+      "title": "Taxation 3",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "ACTTAX2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LBYCISA",
+      "title": "Auditing in CIS Environment",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "ACYASR1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LBYSACS",
+      "title": "Statistics for Accountants Using Computer Software",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "ACYITM1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..14",
+      "title": "Lasallian Core Curriculum 14 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCC..15",
+      "title": "Lasallian Core Curriculum 15 (Please see Table 1)",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PRCACTY",
+      "title": "Accounting Internship",
+      "units": 6,
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "LBYCISA",
+        "ACTTAX2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACTREMB",
+      "title": "Research Methods Final",
+      "units": 1.5,
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "THSBSAA"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "COBIBAC",
+      "title": "International Business and Trade",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "FDNMANP"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "THSBSAB",
+      "title": "Thesis Final",
+      "units": 1.5,
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "THSBSAA"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCFILIA",
+      "title": "Introduksyon Sa Filipinolohiya At Araling Pilipinas",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCENWRD",
+      "title": "Encountering the Word in the World",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCFILIB",
+      "title": "Komunikasyon ng Pananaliksik",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GEPCOMM",
+      "title": "Purposive Communication",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GEUSELF",
+      "title": "Understanding the Self",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GERPHIS",
+      "title": "Readings in the Philippine History",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCASEAN",
+      "title": "The Filipino and ASEAN",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GEETHIC",
+      "title": "Ethics",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GESTSOC",
+      "title": "Science, Technology and Society",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GERIZAL",
+      "title": "Life and Works of Rizal",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GELECAH",
+      "title": "G.E. Arts and Humanities",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GEWORLD",
+      "title": "Contemporary World",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "ACYFARP",
+      "title": "Integrating: Financial Accounting and Reporting",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 3,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "Refer to list of integrating module course prerequisites"
+    },
+    {
+      "code": "ACYAFAR",
+      "title": "Integrating: Advanced Financial Accounting and Reporting",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 3,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "Refer to list of integrating module course prerequisites"
+    },
+    {
+      "code": "ACYAUDI",
+      "title": "Integrating: Auditing",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 3,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "Refer to list of integrating module course prerequisites"
+    },
+    {
+      "code": "ACYRFBT",
+      "title": "Integrating: Regulatory Framework for Business Transactions.",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 3,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "Refer to list of integrating module course prerequisites"
+    },
+    {
+      "code": "ACYTAXN",
+      "title": "Integrating: Taxation",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 3,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "Refer to list of integrating module course prerequisites"
+    },
+    {
+      "code": "ACYMANS",
+      "title": "Integrating: Management Advisory Services",
+      "units": 3,
+      "terms": [
+        {
+          "year": 4,
+          "term": 3,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "Refer to list of integrating module course prerequisites"
+    },
+    {
+      "code": "PE3ADTT",
+      "title": "Advanced Table Tennis",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE3ARCY",
+      "title": "Archery",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE3TAEK",
+      "title": "Taekwando",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE3DNCE",
+      "title": "Dance",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE3DART",
+      "title": "Dart",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE3PICB",
+      "title": "Pickleball",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE3SPKB",
+      "title": "Spikeball",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE3SWIM",
+      "title": "Swimming",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PETHREE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE4BIG3",
+      "title": "3 On 3 Basketball",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PETHREE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE4HNDB",
+      "title": "Handball",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PETHREE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GEARTAP",
+      "title": "Art Appreciation",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "GEMATMW",
+      "title": "Mathematics in the Modern World",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "LCFAITH",
+      "title": "A Faith Worth Living",
+      "units": 3,
+      "terms": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE4ESPT",
+      "title": "Esports",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PETHREE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE4ULTD",
+      "title": "Ultimate Disc",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PETHREE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    },
+    {
+      "code": "PE4WBOB",
+      "title": "Waboba",
+      "units": 2,
+      "terms": [],
+      "pre": [
+        "PETHREE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": ""
+    }
+  ]
+}

@@ -32,3 +32,7 @@ it('[B5] without an error ID there is nothing to copy', () => {
   renderUi(<ErrorState what="Loading failed" fault="us" onRetry={() => {}} />);
   expect(screen.getAllByRole('button')).toHaveLength(1);
 });
+it('[B6] too many requests asks for a moment, and blames nobody', () => {
+  renderUi(<ErrorState what="Loading failed" fault="busy" onRetry={() => {}} />);
+  expect(screen.getByText('animoAPI is getting many requests. Wait a minute, then try again.')).toBeVisible();
+});
