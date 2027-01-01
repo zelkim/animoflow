@@ -91,13 +91,13 @@ test('[B8] a dialog with hostile data fits a phone, and closes with the keyboard
   await expect(opener).toBeFocused();
 });
 
-test('[B9] every text on the page is set in Roboto', async ({ page }) => {
+test('[B9] every text on the page is set in IBM Plex Sans', async ({ page }) => {
   await open(page);
   const fonts = await page.evaluate(() => [...new Set([...document.querySelectorAll('body *')].map((el) => getComputedStyle(el).fontFamily.split(',')[0]))]);
-  expect(fonts).toEqual(['"Roboto Variable"']);
+  expect(fonts).toEqual(['"IBM Plex Sans Variable"']);
   await page.evaluate(() => document.fonts.ready.then(() => undefined));
   const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family.replaceAll('"', '')));
-  expect([...new Set(loaded)]).toEqual(['Roboto Variable']);
+  expect([...new Set(loaded)]).toEqual(['IBM Plex Sans Variable']);
 });
 
 const PAIRS = [
