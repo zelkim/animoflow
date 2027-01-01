@@ -1,10 +1,8 @@
 export type Theme = 'light' | 'dark';
 
-/** The chosen theme, or the device's when nothing was chosen. Document.astro applies a saved choice before first paint. */
+/** Dark unless someone chose light. Document.astro applies a saved choice before first paint. */
 export function currentTheme(): Theme {
-  const chosen = document.documentElement.dataset['theme'];
-  if (chosen === 'light' || chosen === 'dark') return chosen;
-  return matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  return document.documentElement.dataset['theme'] === 'light' ? 'light' : 'dark';
 }
 
 export function switchTheme(): Theme {
