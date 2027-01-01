@@ -24,7 +24,7 @@ test('[B2] Create finds a program in a small window and starts an own copy of it
   await page.goto('/mine');
   await page.getByRole('button', { name: 'Create', exact: true }).first().click();
   const popover = page.getByRole('dialog', { name: 'New flowchart' });
-  await expect(popover.getByRole('button', { name: /^Computer Studies/ })).toBeVisible();
+  await expect(popover.getByRole('link')).toHaveCount(0); // nothing to scroll through before searching
   await choose(page, 'ID number', 'ID 123');
   await popover.getByRole('searchbox').fill('software technology');
   await popover.getByRole('link', { name: /^BSCS-ST/ }).click();
@@ -65,9 +65,37 @@ for (const [name, viewport] of [['phone', { width: 375, height: 700 }], ['deskto
     await page.goto('/mine');
     await page.getByRole('button', { name: 'Create', exact: true }).first().click();
     const popover = page.getByRole('dialog', { name: 'New flowchart' });
-    await popover.getByRole('button', { name: /^Liberal Arts/ }).click();
+    await popover.getByRole('searchbox').fill('bachelor');
     await popover.getByRole('link').first().waitFor();
     const box = await popover.boundingBox();
     expect([(box?.x ?? -1) >= 0, (box?.x ?? 0) + (box?.width ?? 9999) <= viewport.width, (box?.y ?? 0) + (box?.height ?? 9999) <= viewport.height]).toEqual([true, true, true]);
     expect(await violations(page)).toEqual([]);
   });
+
+test('[B6] the Create window starts at its button, and its choices sit right under the search', async ({ page }) => {
+  await api(page);
+  await page.goto('/mine');
+  const button = page.getByRole('button', { name: 'Create', exact: true }).first();
+  await button.click();
+  const popover = page.getByRole('dialog', { name: 'New flowchart' });
+  const [from, window, search, id] = await Promise.all([button, popover, popover.getByRole('searchbox'), popover.getByRole('combobox', { name: 'ID number' })].map((l) => l.boundingBox()));
+  expect(Math.abs((from?.x ?? 0) - (window?.x ?? 99))).toBeLessThanOrEqual(1);
+  expect((id?.y ?? 999) - ((search?.y ?? 0) + (search?.height ?? 0))).toBeLessThanOrEqual(12);
+});
+
+test('[B7] shows 6 matches at most and says how many there are, and the search stays in view while they scroll', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 560 });
+  await api(page);
+  await page.goto('/mine');
+  await page.getByRole('button', { name: 'Create', exact: true }).first().click();
+  const popover = page.getByRole('dialog', { name: 'New flowchart' });
+  await popover.getByRole('searchbox').fill('bachelor');
+  await expect(popover.getByRole('link')).toHaveCount(6);
+  await expect(popover.getByText('6 of 203 programs. Type more to narrow it down.')).toBeVisible();
+  await popover.getByRole('link').last().scrollIntoViewIfNeeded();
+  await expect(popover.getByRole('searchbox')).toBeInViewport({ ratio: 1 });
+  await expect(popover.getByRole('combobox', { name: 'ID number' })).toBeInViewport({ ratio: 1 });
+  await popover.getByRole('searchbox').fill('accountancy');
+  await popover.getByRole('searchbox').fill('no such thing');
+  await expect(popover.getByText('No programs match “no such thing”')).toBeVisible();
+});
