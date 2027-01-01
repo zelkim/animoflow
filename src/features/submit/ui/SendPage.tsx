@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AppHeader, AppShell, Box, Button, DataRegion, EmptyState, Field, FileButton, Heading, Link, Notice, Section, SignIn, Skeleton, Stack, Text } from '@/design-system';
-import { draftPath, LINKS } from '@/shared/navigation';
+import { draftPath, LINKS, PRIVACY } from '@/shared/navigation';
 import { MAX_SOURCE_MB, NOTE_LIMIT, sendSubmission } from '@/shared/submission';
 import { useAccount } from '@/shared/useAccount';
 import { baseOf, type Draft } from '../model/draft';
@@ -85,7 +85,7 @@ function SourceForm({ draft, onSent }: { draft: Draft; onSent: () => void }) {
         </Stack>
         {tooLarge && <Notice tone="warning" title={`This file is over ${MAX_SOURCE_MB} MB`}>Choose a smaller one, or only the pages with the courses.</Notice>}
         <Field label="Note for the reviewer" multiline maxLength={NOTE_LIMIT} value={note} onChange={setNote} />
-        <Text tone="muted">Reviewers see your name, email, note and file. None of it is ever public. Cover your own name and ID number if they are in the file.</Text>
+        <Text tone="muted">Reviewers see your name, email, note and file. None of it is ever public. Cover your own name and ID number if they are in the file. <Link href={PRIVACY}>What we keep about you</Link></Text>
         <Stack direction="row"><Button variant="primary" disabled={!file || tooLarge} onClick={send}>Send for review</Button></Stack>
       </Stack>
     </Section>

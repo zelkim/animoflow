@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Button } from '../../atoms/Button';
+import { Link } from '../../atoms/Link';
 import { Text } from '../../atoms/Text';
 import { Field } from '../../molecules/Field';
 import { Notice } from '../../molecules/Notice';
@@ -42,6 +43,7 @@ export function SignIn({ why, email, google, test, problem, onGoogle, onTest, on
           <Button onClick={() => onTest(testEmail.trim())} disabled={!testEmail.trim()}>Sign in for testing</Button>
         </div>
       )}
+      <Text><Link href="/privacy">What we keep about you</Link></Text>
       {!google && !test && <Notice tone="warning" title="Signing in is not set up">The server has no Google client yet. Flowcharts and your own versions still open.</Notice>}
       {failed}
     </div>

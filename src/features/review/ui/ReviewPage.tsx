@@ -5,7 +5,7 @@ import { FlowCanvas, ZoomTools, type CanvasControls, type Marks } from '@/flowch
 import { getFlowchart } from '@/shared/flowcharts';
 import { plural } from '@/shared/format';
 import { LINKS } from '@/shared/navigation';
-import { decide, getSubmission, NOTE_LIMIT, sourcePath, STATUS, takeDown, type Detail, type Status } from '@/shared/submission';
+import { decide, getSubmission, NOTE_LIMIT, SOURCE_DAYS, sourcePath, STATUS, takeDown, type Detail, type Status } from '@/shared/submission';
 import { useAccount } from '@/shared/useAccount';
 import { useResource } from '@/shared/useResource';
 import { Gate } from './Gate';
@@ -62,7 +62,9 @@ function Review({ id }: { id: string }) {
             empty={null}
           >
             {({ submission }) =>
-              view === 'source' ? (
+              view === 'source' && !submission.source.name ? (
+                <EmptyState reason="all-done" title="The source file was erased" body={`Files are kept for ${SOURCE_DAYS} days after a decision, or until the person deletes their account.`} />
+              ) : view === 'source' ? (
                 <FileView src={sourcePath(submission.id)} name={submission.source.name} type={submission.source.type} />
               ) : scene && difference ? (
                 <FlowCanvas scene={scene} selected={selected} onSelect={setSelected} controls={canvas} marks={submission.status === 'waiting' ? marksOf(difference) : {}} />
@@ -116,8 +118,7 @@ function Side({ submission: s, current, difference: { added, removed, changed },
         <Text weight="medium">{s.programName}</Text>
         <Stack gap="none">
           <Text size="xs" tone="muted">Sent by</Text>
-          <Text>{s.submitter.name}</Text>
-          <Text tone="muted">{s.submitter.email}</Text>
+          {s.submitter.email ? <><Text>{s.submitter.name}</Text><Text tone="muted">{s.submitter.email}</Text></> : <Text tone="muted">This person deleted their account</Text>}
         </Stack>
         {s.note && <Stack gap="none"><Text size="xs" tone="muted">Note</Text><Text>{s.note}</Text></Stack>}
         {s.reason && <Stack gap="none"><Text size="xs" tone="muted">Why it was declined</Text><Text>{s.reason}</Text></Stack>}

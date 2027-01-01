@@ -9,7 +9,7 @@ The same few lines wherever something needs an account, so the choices and the w
 Signed out, with the test sign-in, signed in, not set up, failed.
 
 ## Content
-Says what signing in is for, in one sentence. Long addresses wrap.
+Says what signing in is for, in one sentence, and links to the privacy page before anyone signs in. Long addresses wrap.
 
 ## Accessibility
 Plain buttons in reading order. A failure is announced as an alert.

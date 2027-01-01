@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { AppHeader, AppShell, Badge, Box, Button, DataRegion, Dialog, EmptyState, Field, Grid, Heading, IconButton, Link, Notice, Panel, Section, SignIn, Skeleton, Stack, Text, type BadgeProps } from '@/design-system';
-import { againPath, correctionPath, draftPath, LINKS } from '@/shared/navigation';
-import { getMine, STATUS, withdraw, type Status, type Summary } from '@/shared/submission';
+import { againPath, correctionPath, draftPath, LINKS, PRIVACY } from '@/shared/navigation';
+import { deleteAccount, getMine, STATUS, withdraw, type Status, type Summary } from '@/shared/submission';
 import { useAccount } from '@/shared/useAccount';
 import { useResource } from '@/shared/useResource';
 import type { Draft } from '../model/draft';
@@ -14,6 +14,7 @@ const named = (s: { program: string; batchId: string }) => `${s.program}, ID ${s
 
 export function SubmitPage() {
   const account = useAccount();
+  const [deleted, setDeleted] = useState(false);
   return (
     <AppShell header={<AppHeader links={LINKS} current="/submit" />}>
       <Box padding="lg">
@@ -33,6 +34,8 @@ export function SubmitPage() {
               {account.user && <Sent key={account.user.email} />}
             </Stack>
           </Section>
+          {deleted && <Notice title="Your account is deleted">Everything that said who you are is erased. Drafts and your own versions are still on this device.</Notice>}
+          {account.user && <DeleteAccount onDeleted={() => { setDeleted(true); return account.retry(); }} />}
         </Stack>
       </Box>
     </AppShell>
@@ -130,5 +133,36 @@ function Sent() {
         )}
       </DataRegion>
     </Stack>
+  );
+}
+
+function DeleteAccount({ onDeleted }: { onDeleted: () => Promise<void> }) {
+  const [asking, setAsking] = useState(false);
+  const [problem, setProblem] = useState<string | null>(null);
+  const remove = async () => {
+    setProblem(null);
+    try {
+      await deleteAccount();
+      await onDeleted();
+    } catch (error) {
+      setProblem(error instanceof Error ? error.message : String(error));
+    }
+    setAsking(false);
+  };
+  return (
+    <Section title="Your account" description="You can leave at any time.">
+      <Stack gap="md" align="start">
+        {problem && <Notice tone="danger" title="Your account was not deleted">{problem}</Notice>}
+        <Text tone="muted"><Link href={PRIVACY}>What we keep about you</Link></Text>
+        <Button icon="trash" onClick={() => setAsking(true)}>Delete my account</Button>
+      </Stack>
+      <Dialog
+        open={asking}
+        onClose={() => setAsking(false)}
+        title="Delete your account?"
+        description="Your name, email, notes, files and everything not approved are erased at once. Approved flowcharts stay public, without your name. This cannot be undone."
+        actions={<><Button onClick={() => setAsking(false)}>Keep my account</Button><Button variant="danger" onClick={remove}>Delete for good</Button></>}
+      />
+    </Section>
   );
 }

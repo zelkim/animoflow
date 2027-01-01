@@ -5,6 +5,8 @@ import { COLLEGES } from './colleges';
 export const MAX_SOURCE_MB = 10;
 export const MAX_WAITING = 5;
 export const NOTE_LIMIT = 500;
+/** How long a source is kept after the decision. The privacy page promises this. */
+export const SOURCE_DAYS = 30;
 
 const Code = z.string().trim().min(1).max(40);
 const Codes = z.array(Code).max(60);
@@ -122,6 +124,7 @@ export async function signInWithGoogle(returnTo: string) {
   const { url } = await ask('auth/sign-in/social', z.object({ url: z.string() }), post({ provider: 'google', callbackURL: returnTo, errorCallbackURL: returnTo }));
   window.location.assign(url);
 }
+export const deleteAccount = () => ask('account', Done, { method: 'DELETE' });
 export const signOut = () => ask('auth/sign-out', z.unknown(), post());
 /** Only answers on localhost, with TEST_SIGN_IN set. See src/server/settings.ts. */
 export async function signInForTesting(email: string) {

@@ -1,5 +1,5 @@
 import { findProblems } from '@/flowchart/engine';
-import { MAX_SOURCE_MB, MAX_WAITING, NOTE_LIMIT, parseDocument } from '@/shared/submission';
+import { MAX_SOURCE_MB, MAX_WAITING, NOTE_LIMIT, parseDocument, SOURCE_DAYS } from '@/shared/submission';
 import type { Db } from './db';
 import { sniff } from './source';
 import { createStore } from './store';
@@ -62,6 +62,10 @@ export function createApi({ db, origin, getUser, signIn }: ApiOptions) {
       reviewersOnly();
       return reply(await store.queue());
     }
+    if (asked === 'DELETE account') {
+      await store.erasePerson(user.id);
+      return reply(OK);
+    }
     if (asked === 'GET submissions') return reply({ items: await store.mine(user.id) });
     if (asked === 'POST submissions') return submit(request, user);
 
@@ -76,7 +80,8 @@ export function createApi({ db, origin, getUser, signIn }: ApiOptions) {
         return reply(detail);
       case 'GET submissions/:id/source': {
         const bytes = await store.source(id);
-        return new Response(bytes && new Uint8Array(bytes), {
+        if (!bytes?.length) throw new Refusal(410, `This file was erased. We keep files for ${SOURCE_DAYS} days after a decision.`);
+        return new Response(new Uint8Array(bytes), {
           headers: {
             'content-type': detail.source.type,
             'content-disposition': `inline; filename*=UTF-8''${encodeURIComponent(detail.source.name)}`,

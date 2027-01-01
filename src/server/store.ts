@@ -1,5 +1,5 @@
 import { termTotals } from '@/flowchart/engine';
-import { MAX_WAITING, type Detail, type FlowchartDocument, type Status, type Summary } from '@/shared/submission';
+import { MAX_WAITING, SOURCE_DAYS, type Detail, type FlowchartDocument, type Status, type Summary } from '@/shared/submission';
 import type { Db } from './db';
 
 export interface NewSubmission {
@@ -68,7 +68,7 @@ export function createStore(db: Db) {
     async source(id: string) {
       return (await db.query<{ source: Uint8Array<ArrayBuffer> }>('select source from submission where id = $1', [id])).rows[0]?.source ?? null;
     },
-    withdraw: (id: string) => changed("update submission set status = 'withdrawn' where id = $1 and status = 'waiting' returning id", [id]),
+    withdraw: (id: string) => changed("update submission set status = 'withdrawn', decided_at = now() where id = $1 and status = 'waiting' returning id", [id]),
     decline: (id: string, reviewerId: string, reason: string) =>
       changed("update submission set status = 'declined', reason = $3, reviewer_id = $2, decided_at = now() where id = $1 and status = 'waiting' returning id", [id, reviewerId, reason]),
     /** Publishes it. The one shown until now is replaced. */
@@ -89,7 +89,32 @@ export function createStore(db: Db) {
          where t.id = $1 and t.status = 'approved' and lower(s.program) = lower(t.program) and s.batch_id = t.batch_id and s.status = 'approved' returning s.id`,
         [id],
       ),
-    async eraseOldSources() {},
+    /**
+     * Erases a person: their account, sign-ins, and everything they sent. An approved flowchart stays, without them.
+     * One statement, so it happens completely or not at all.
+     */
+    async erasePerson(userId: string) {
+      await db.query(
+        `with erased as (
+           delete from submission where user_id = $1 and status <> 'approved'
+         ), kept as (
+           update submission set
+             reviewer_id = case when reviewer_id = $1 then null else reviewer_id end,
+             user_id = case when user_id = $1 then '' else user_id end,
+             user_name = case when user_id = $1 then '' else user_name end,
+             user_email = case when user_id = $1 then '' else user_email end,
+             note = case when user_id = $1 then '' else note end,
+             source_name = case when user_id = $1 then '' else source_name end,
+             source = case when user_id = $1 then ''::bytea else source end
+           where (user_id = $1 and status = 'approved') or (reviewer_id = $1 and user_id <> $1)
+         ) delete from "user" where id = $1`,
+        [userId],
+      );
+    },
+    /** Sources are only for the review. They can hold a student's name or ID number, so they go soon after it. */
+    async eraseOldSources() {
+      await db.query("update submission set source = ''::bytea, source_name = '' where decided_at < now() - make_interval(days => $1) and length(source) > 0", [SOURCE_DAYS]);
+    },
     async publishedList() {
       const { rows } = await db.query<Row & { college: string }>("select distinct program, program_name, college, batch_id from submission where status = 'approved' order by program, batch_id");
       return rows.map((r) => ({ program: r.program, programName: r.program_name, college: r.college, batchId: r.batch_id }));

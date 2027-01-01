@@ -4,6 +4,8 @@ import type { Pool } from 'pg';
 import type { User } from './api';
 import { isReviewer, type Settings } from './settings';
 
+/** They would let us act at Google in someone's name. We only need to know who signed in. */
+const NO_TOKENS = { accessToken: null, refreshToken: null, idToken: null, accessTokenExpiresAt: null, refreshTokenExpiresAt: null };
 const WEEK = 60 * 60 * 24 * 7;
 
 /** Signing in, the same way animo.li does it: better-auth, with Google. */
@@ -18,6 +20,15 @@ export async function createAuth(settings: Settings, database: Pool) {
     emailAndPassword: { enabled: settings.testSignIn },
     rateLimit: { enabled: !settings.testSignIn },
     telemetry: { enabled: false },
+    // better-auth would keep these. Nothing here uses them, so they are never written down.
+    databaseHooks: {
+      user: { create: { before: async (user: object) => ({ data: { ...user, image: null } }) } },
+      session: { create: { before: async (session: object) => ({ data: { ...session, ipAddress: null, userAgent: null } }) } },
+      account: {
+        create: { before: async (account: object) => ({ data: { ...account, ...NO_TOKENS } }) },
+        update: { before: async (account: object) => ({ data: { ...account, ...NO_TOKENS } }) },
+      },
+    },
   };
   await (await getMigrations(options)).runMigrations();
   const auth = betterAuth(options);

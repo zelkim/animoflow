@@ -3,6 +3,7 @@ import { createApi } from './api';
 import { createAuth } from './auth';
 import { SCHEMA } from './db';
 import { readSettings } from './settings';
+import { createStore } from './store';
 
 type Handler = (request: Request) => Promise<Response>;
 
@@ -17,6 +18,10 @@ async function start(): Promise<Handler> {
     const auth = await createAuth(settings, pool);
     const db = { query: async <T>(sql: string, values?: unknown[]) => ({ rows: (await pool.query(sql, values)).rows as T[] }) };
     const api = createApi({ db, origin: settings.url, getUser: auth.getUser, signIn: { google: settings.google !== null, test: settings.testSignIn } });
+    // At the start and every hour. A failure is tried again at the next round.
+    const tidy = () => createStore(db).eraseOldSources().catch((error: unknown) => console.error('[files]', error));
+    await tidy();
+    setInterval(tidy, 60 * 60 * 1000).unref();
     return (request) => (new URL(request.url).pathname.startsWith('/api/auth/') ? auth.handler(request) : api(request));
   } catch (error) {
     await pool.end();

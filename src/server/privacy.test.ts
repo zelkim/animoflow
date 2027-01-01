@@ -129,6 +129,7 @@ describe('deleting an account', () => {
     await pool.query('create table holds (user_id text references "user" (id))');
     await pool.query('insert into holds select id from "user"');
     expect((await erase(ana)).status).toBe(500);
+    await pool.query('select 1').catch(() => null); // PGlite drops the connection after a refused query, Postgres does not
     expect([await count('"user"'), await count('session'), await count('submission')]).toEqual([1, 1, 1]);
     quiet.mockRestore();
   });

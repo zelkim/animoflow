@@ -13,6 +13,7 @@ export const versionPath = (version: string) => `/mine/edit?${query({ version })
 export const sharedPath = (packed: string) => `/mine/shared#${packed}`;
 export const correctionPath = (program: string, id: string) => `/submit/edit?${query({ program, id })}`;
 export const draftPath = (draft: string) => `/submit/edit?${query({ draft })}`;
+export const PRIVACY = '/privacy';
 /** Starts from a submission sent before, such as a declined one. */
 export const againPath = (submission: string) => `/submit/edit?${query({ again: submission })}`;
 export const sendPath = (draft: string) => `/submit/send?${query({ draft })}`;

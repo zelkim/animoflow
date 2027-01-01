@@ -33,6 +33,7 @@ Imports only go down this list. ESLint fails on anything else.
 | `/submit/edit?program=&id=` | The full editor. `?draft=` opens a draft, `?again=` a submission sent before |
 | `/submit/send?draft=` | Sign in, add the source, send |
 | `/review`, `/review/one?id=` | The queue, and one submission beside its source. Reviewers only |
+| `/privacy` | What is stored, who sees it, how long. **Change it in the same commit as what it describes** |
 | `/design` | The design system |
 
 Every page is a static file, and the browser asks animoAPI directly. Only `/api` runs on a server. When it is down, flowcharts and personal versions still open. Set `PUBLIC_API_URL` to use another animoAPI.
@@ -85,13 +86,16 @@ draft (this device) → findProblems → sign in, source → POST /api/submissio
 - A submission is decided on once. Approving replaces the one before. Taking down removes all of them, so animoAPI's is back.
 - The five waiting per person are numbered slots with a unique index, so a burst of requests cannot pass the limit.
 - Names, emails, notes and sources go only to reviewers and the sender. `/api/published` has none of them.
+- Sign-in keeps no IP address, browser details, picture or Google tokens (`databaseHooks` in `auth.ts`).
+- Deleting an account is one SQL statement, so it cannot stop halfway. Approved flowcharts stay, without the person.
+- Sources are erased 30 days after a decision (`SOURCE_DAYS`), checked every hour.
 - Reviewers are the emails in `REVIEWERS`, confirmed by Google.
 
 ## Running it
 
 - **This computer:** `pnpm dev`. It needs no database: `scripts/with-db.mjs` runs PGlite and keeps its data in `.data`. You can sign in as anyone with the test sign-in; `reviewer@test.local` is a reviewer. That sign-in only exists on localhost.
 - **A server:** copy `.env.example` to `.env`, fill it in, then `docker compose up -d --build`. Put a proxy with HTTPS in front. Tables are made at the first request.
-- **Backups:** the `data` volume holds every submission and source. Nothing else is stored.
+- **Backups:** the `data` volume holds every submission and source. Nothing else is stored. A backup also holds people who have since deleted their account, so do not keep backups longer than 30 days.
 
 ## Contracts
 
