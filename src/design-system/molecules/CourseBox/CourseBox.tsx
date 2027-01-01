@@ -34,7 +34,7 @@ export function CourseBox({ code, title, units, nonAcademic = false, note, selec
     <>
       <span className="sr-only">{spoken}</span>
       <span aria-hidden="true" className="flex min-w-0 flex-1 items-center gap-1 px-2">
-        <span className={cx('min-w-0 font-medium', code.length > LONG_CODE ? 'line-clamp-2 text-xs wrap-anywhere' : 'truncate')}>{breakAfterSlash(code)}</span>
+        <span className={cx('min-w-0 font-medium', code.length > LONG_CODE ? 'line-clamp-2 text-xs text-balance wrap-anywhere' : 'truncate')}>{breakAfterSlash(code)}</span>
         {note && <span className={cx('shrink-0', !selected && 'text-warning')}><Icon name="note" size="xs" /></span>}
       </span>
       <span aria-hidden="true" className={cx('flex shrink-0 items-center px-2 text-xs', selected ? 'bg-accent-fill-hover' : 'bg-control-strong')}>{formatUnits(units, nonAcademic)}</span>

@@ -4,7 +4,7 @@ The colors come from [animo.li](https://animo.li): a black page, near-black surf
 
 1. **Flat. Fills separate, outlines do not.** Each surface stands out from the one behind it by color alone. No borders, dividers, rings, shadows, glows or gradients. ESLint refuses them. The exceptions are keyboard focus, and Windows high-contrast mode, which removes fills and so gets plain edges.
 2. **Black first, one color.** Dark is the default for everyone; light is a choice. Grays are neutral, never tinted green. Emerald marks the current page, links, the one main action and a chosen course. Decoration never uses it.
-3. **One typeface.** Roboto for everything, codes included. Codes stand out by weight, never by a mono font.
+3. **One typeface.** IBM Plex Sans for everything, codes included, because its `I`, `l` and `1` cannot be confused in a code like `LBY1PSA`. Codes stand out by weight, never by a mono font. Text is antialiased, which keeps light text on black from looking heavy on macOS.
 4. **The flowchart is the page.** Controls stay small and out of its way.
 5. **Like the printed one.** Years and terms across the top, code and units in each box, right-angle arrows, unit totals, a legend. A student should recognize it.
 6. **Both themes are equal.** Every token has a light and a dark value.
