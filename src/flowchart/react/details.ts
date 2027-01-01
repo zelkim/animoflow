@@ -1,3 +1,4 @@
+import { describeUnits } from '@/shared/format';
 import type { Course, PlacedBox, Scene } from '../engine';
 
 export interface Related {
@@ -44,8 +45,8 @@ export function details(scene: Scene, id: string): Details | null {
   return {
     box,
     course,
-    units: '',
-    either: '',
+    units: describeUnits(course.units, course.unitType === 'non-academic') + (course.unitType === 'optional' ? ', optional, not in the term total' : ''),
+    either: course.sharesUnitsWith.length ? `Take this or ${course.sharesUnitsWith.join(' or ')}. Their units count once.` : '',
     when: `Year ${column.year}, Term ${column.term}${column.academicYear ? ` (${column.academicYear})` : ''}`,
     hard: course.pre.map(one),
     soft: course.softPre.filter((c) => !course.pre.includes(c)).map(one),

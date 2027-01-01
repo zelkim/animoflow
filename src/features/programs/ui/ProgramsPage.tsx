@@ -28,7 +28,7 @@ export function ProgramsPage() {
               options={[{ value: ANY, label: 'Any, show the newest' }, ...allIds(data ?? []).map((n) => ({ value: n, label: `ID ${n}` }))]}
               onChange={setId}
             />
-            <SearchField label="Find a program" visibleLabel placeholder="BSCS-ST" value={query} onChange={setQuery} />
+            <SearchField label="Find a program" visibleLabel placeholder="BSCS-ST or Computer Science" value={query} onChange={setQuery} />
           </Grid>
           <DataRegion
             label="Programs"
@@ -51,12 +51,13 @@ export function ProgramsPage() {
 function Groups({ programs, query, id }: { programs: Program[]; query: string; id: string }) {
   return filterPrograms(programs, query, id).map((group) => (
     <Section key={group.college} title={group.title} description={plural(group.programs.length, 'program', 'programs')}>
-      <Grid as="ul" size="sm" gap="sm">
+      <Grid as="ul" size="md" gap="sm">
         {group.programs.map((p) => (
           <Box key={p.program} as="li">
             <Link kind="item" href={p.href}>
               <Stack as="span" gap="none">
                 <Text as="span" weight="medium">{p.program}</Text>
+                <Text as="span" lines={3}>{p.name}</Text>
                 <Text as="span" size="xs" tone="muted">{p.ids}</Text>
               </Stack>
             </Link>

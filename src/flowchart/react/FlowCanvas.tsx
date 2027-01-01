@@ -36,13 +36,13 @@ function CourseNode({ id, data }: NodeProps<Node<CourseNodeData, 'course'>>) {
   return (
     <>
       <Handle type="target" position={Position.Left} style={hidden} isConnectable={false} />
-      <CourseBox code={course.code} title={course.title} units={course.units} note={note} color={color} comment={comment} selected={selected} dimmed={dimmed} onSelect={() => select(id)} onFocus={(event) => reveal(event, id)} />
+      <CourseBox code={course.code} title={course.title} units={course.units} nonAcademic={course.unitType === 'non-academic'} note={note} color={color} comment={comment} selected={selected} dimmed={dimmed} onSelect={() => select(id)} onFocus={(event) => reveal(event, id)} />
       <Handle type="source" position={Position.Right} style={hidden} isConnectable={false} />
     </>
   );
 }
 function TermNode({ data: { column, startsYear } }: NodeProps<Node<TermNodeData, 'term'>>) {
-  return <TermColumn {...(startsYear ? { year: column.year } : {})} term={column.term} academicYear={column.academicYear} units={column.units} count={column.count} />;
+  return <TermColumn {...(startsYear ? { year: column.year } : {})} term={column.term} academicYear={column.academicYear} units={column.units} nonAcademicUnits={column.nonAcademicUnits} count={column.count} />;
 }
 /** Shows where a dragged course will land. */
 function SlotNode() {

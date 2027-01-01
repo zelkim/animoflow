@@ -1,6 +1,5 @@
 import type { ReactNode } from 'react';
 import { Button, IconButton, Notice, Section, Stack, Text } from '@/design-system';
-import { describeUnits } from '@/shared/format';
 import type { Details, Related } from './details';
 
 export interface CourseDetailsProps {
@@ -11,7 +10,7 @@ export interface CourseDetailsProps {
 }
 
 export function CourseDetails({ details, onSelect, children }: CourseDetailsProps) {
-  const { course, when, hard, soft, together, opens, warning } = details;
+  const { course, units, either, when, hard, soft, together, opens, warning } = details;
   const nothing = !hard.length && !soft.length && !together.length && !course.preNotes;
   return (
     <Section title={course.code} description={course.title} actions={<IconButton icon="x" label="Close details" size="sm" onClick={() => onSelect(null)} />}>
@@ -19,7 +18,8 @@ export function CourseDetails({ details, onSelect, children }: CourseDetailsProp
         {children}
         <Stack gap="none">
           <Text>{when}</Text>
-          <Text tone="muted">{describeUnits(course.units)}</Text>
+          <Text tone="muted">{units}</Text>
+          {either && <Text tone="muted">{either}</Text>}
         </Stack>
         <Courses title="Pass first" items={hard} onSelect={onSelect} />
         <Courses title="Take first, passing is not needed" items={soft} onSelect={onSelect} />

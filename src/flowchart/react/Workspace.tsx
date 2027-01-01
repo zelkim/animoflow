@@ -22,8 +22,8 @@ export interface WorkspaceProps {
   /** Buttons before the zoom buttons. */
   tools?: ReactNode;
   sideLabel: string;
-  /** The side content. `scene` is null until the checklist is here. */
-  side: (now: { scene: Scene | null; picked: Details | null; select: (id: string | null) => void }) => ReactNode;
+  /** The side content. `scene` and `programName` are null until the checklist is here. */
+  side: (now: { scene: Scene | null; programName: string | null; picked: Details | null; select: (id: string | null) => void }) => ReactNode;
 }
 
 /** A page with one flowchart: loads the checklist, draws it, and handles every way that can go wrong. */
@@ -71,7 +71,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
           </DataRegion>
         }
         sideLabel={sideLabel}
-        side={side({ scene, picked: scene && selected ? details(scene, selected) : null, select: setSelected })}
+        side={side({ scene, programName: chart.data?.found ? chart.data.value.programName : null, picked: scene && selected ? details(scene, selected) : null, select: setSelected })}
       />
     </AppShell>
   );

@@ -20,5 +20,16 @@ export function describeUnits(units: number | null, nonAcademic = false) {
   return `${units} ${nonAcademic ? 'non-academic ' : ''}${units === 1 ? 'unit' : 'units'}`;
 }
 
-export const formatTotal = (_academic: number, _nonAcademic: number) => '';
-export const describeTotal = (_academic: number, _nonAcademic: number) => '';
+const unit = (units: number) => (units === 1 ? 'unit' : 'units');
+
+/** The units of a term as printed on a flowchart: 17(3) is 17 academic and 3 non-academic. */
+export function formatTotal(academic: number, nonAcademic: number) {
+  if (!nonAcademic) return plural(academic, 'unit', 'units');
+  return `${academic || ''}(${nonAcademic}) ${unit(academic || nonAcademic)}`;
+}
+/** The same, as a screen reader should say it. */
+export function describeTotal(academic: number, nonAcademic: number) {
+  if (!nonAcademic) return plural(academic, 'unit', 'units');
+  const extra = `${nonAcademic} non-academic ${unit(nonAcademic)}`;
+  return academic ? `${plural(academic, 'unit', 'units')}, plus ${extra}` : extra;
+}

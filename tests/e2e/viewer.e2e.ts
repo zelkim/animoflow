@@ -160,6 +160,7 @@ test('[R2] a course that is partly off screen can be picked with the mouse', asy
 test('[B13] a program can be found by its name, and its flowchart carries that name', async ({ page }) => {
   await api(page);
   await page.goto('/');
+  await page.getByLabel('Your ID number').selectOption('123');
   await page.getByLabel('Find a program').fill('software technology');
   await page.getByRole('link', { name: /^BSCS-ST Computer Science Major in Software Technology/ }).click();
   await expect(page.getByText('Bachelor of Science in Computer Science Major in Software Technology')).toBeVisible();

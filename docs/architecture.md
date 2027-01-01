@@ -50,6 +50,7 @@ animoAPI answer → normalize → rearrange → place → route → Scene → to
 - We save our own document format, never React Flow's, so its upgrades cannot break saved flowcharts.
 - A course box has one fixed size, so layout never measures the page. A browser test compares it with the real box.
 - The app never guesses a term. A course with empty `terms` is an option, listed beside the chart.
+- Term totals are animoAPI's `termTotals`, as printed: `17(3)` is 17 academic and 3 non-academic units. Only when a student moves a course are its two terms added up again, by the same rules (`units.ts`).
 - A course can have two terms, so a box is identified by code, year and term. Its arrows come from the latest earlier copy.
 - A prerequisite printed in the same or a later term is drawn as printed and flagged, never fixed silently.
 - Each course that arrows come from gets its own lane, so arrows of different courses cross but never overlap.

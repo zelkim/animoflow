@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { AppHeader, AppShell, Button, Select, Stack } from '@/design-system';
+import { AppHeader, AppShell, Button, Select, Stack, Text } from '@/design-system';
 import { CourseDetails, NoFlowchart, Overview, Workspace } from '@/flowchart/react';
 import { getPrograms } from '@/shared/animoapi';
 import { flowchartPath, LINKS, newVersionPath } from '@/shared/navigation';
@@ -40,11 +40,12 @@ function Viewer({ program, id, onId }: Wanted & { onId: (id: string) => void }) 
       id={id}
       tools={<Button size="sm" icon="edit" onClick={() => window.location.assign(newVersionPath(program, id))}>Make my own</Button>}
       sideLabel="About this flowchart"
-      side={({ scene, picked, select }) =>
+      side={({ scene, programName, picked, select }) =>
         picked ? (
           <CourseDetails details={picked} onSelect={select} />
         ) : (
           <Stack gap="lg">
+            {programName && <Text weight="medium">{programName}</Text>}
             <Select label="ID number" value={id} options={ids.map((n) => ({ value: n, label: `ID ${n}` }))} onChange={onId} />
             {scene && <Overview scene={scene} />}
           </Stack>

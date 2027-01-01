@@ -1,4 +1,5 @@
 import { shiftYear } from './normalize';
+import { addUp } from './units';
 import type { Box, Column, Flowchart, Moves } from './types';
 
 const TERMS_PER_YEAR = 3;
@@ -28,17 +29,19 @@ export function rearrange(chart: Flowchart, rows: Map<string, number>, moves: Mo
     placed.set(box.id, row);
   }
 
+  const changed = new Set(boxes.flatMap((b, i) => (b.column === chart.boxes[i]?.column ? [] : [b.column, chart.boxes[i]?.column])));
   const last = Math.max(chart.columns.length - 1 + spareTerms, ...boxes.map((b) => b.column));
   const columns = Array.from({ length: last + 1 }, (_, c): Column => {
     const ordinal = first.term - 1 + c;
     const year = first.year + Math.floor(ordinal / TERMS_PER_YEAR);
     const here = boxes.filter((b) => b.column === c);
+    const official = chart.columns[c];
     return {
       year,
       term: (ordinal % TERMS_PER_YEAR) + 1,
       academicYear: first.academicYear && shiftYear(first.academicYear, year - first.year),
-      units: here.reduce((sum, b) => sum + (b.course.units ?? 0), 0),
-      nonAcademicUnits: 0,
+      // The printed totals hold until a course comes or goes.
+      ...(official && !changed.has(c) ? { units: official.units, nonAcademicUnits: official.nonAcademicUnits } : addUp(here.map((b) => b.course))),
       count: here.length,
     };
   });

@@ -3,12 +3,15 @@ import { z } from 'zod';
 /** Docs: https://docs.animo.li. One request gets a whole checklist, so the 120 a minute limit is far away. */
 const API_URL: string = import.meta.env.PUBLIC_API_URL ?? 'https://api.animo.li';
 
-const Programs = z.object({ items: z.array(z.object({ program: z.string(), college: z.string(), batchIds: z.array(z.string()) })) });
+const Programs = z.object({ items: z.array(z.object({ program: z.string(), name: z.string(), shortName: z.string(), college: z.string(), batchIds: z.array(z.string()) })) });
 const Checklist = z.object({
   program: z.string(),
+  programName: z.string(),
   batchId: z.string(),
   college: z.string(),
   readMethod: z.string(),
+  /** As printed. Use these, not a sum: some courses share one units cell. */
+  termTotals: z.array(z.object({ year: z.number(), term: z.number(), academicYear: z.string().optional(), academicUnits: z.number(), nonAcademicUnits: z.number() })),
   courses: z.array(
     z.object({
       code: z.string(),
@@ -19,6 +22,8 @@ const Checklist = z.object({
       softPre: z.array(z.string()),
       coreq: z.array(z.string()),
       preNotes: z.string(),
+      unitType: z.enum(['academic', 'non-academic', 'optional']).nullable(),
+      sharesUnitsWith: z.array(z.string()),
     }),
   ),
 });
