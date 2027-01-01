@@ -18,16 +18,18 @@ export interface BoxProps {
   label?: string;
   /** Centers its text. Only for a short opening, never for a list or a paragraph. */
   centered?: boolean;
+  /** Stays at the top of a popover while the rest scrolls. */
+  pinned?: boolean;
   id?: string;
 }
 
-export function Box({ children, as: Tag = 'div', padding = 'none', surface = 'none', width = 'auto', scroll = false, centered = false, label, id }: BoxProps) {
+export function Box({ children, as: Tag = 'div', padding = 'none', surface = 'none', width = 'auto', scroll = false, centered = false, pinned = false, label, id }: BoxProps) {
   return (
     <Tag
       id={id}
       aria-label={label}
       {...(scroll ? { role: 'region', tabIndex: 0 } : {})}
-      className={cx('min-w-0', styles.padding[padding], styles.surface[surface], styles.width[width], scroll && 'overflow-x-auto', centered && 'text-center')}
+      className={cx('min-w-0', styles.padding[padding], styles.surface[surface], styles.width[width], scroll && 'overflow-x-auto', centered && 'text-center', pinned && 'sticky top-0 z-10 bg-raised py-2')}
     >
       {children}
     </Tag>

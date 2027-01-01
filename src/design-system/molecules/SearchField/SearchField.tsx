@@ -15,9 +15,11 @@ export interface SearchFieldProps {
   onEnter?: () => void;
   /** What the search found, such as "12 programs". Read out when it changes. */
   status?: string;
+  /** Only read out, where the page already shows it. */
+  hideStatus?: boolean;
 }
 
-export function SearchField({ label, value, onChange, placeholder, visibleLabel = false, size = 'md', onEnter, status }: SearchFieldProps) {
+export function SearchField({ label, value, onChange, placeholder, visibleLabel = false, size = 'md', onEnter, status, hideStatus = false }: SearchFieldProps) {
   const input = useRef<HTMLInputElement>(null);
   const clear = () => {
     onChange('');
@@ -49,7 +51,7 @@ export function SearchField({ label, value, onChange, placeholder, visibleLabel 
     <div className="flex min-w-0 flex-col gap-1">
       {visibleLabel && <span aria-hidden="true" className="text-sm font-medium text-ink">{label}</span>}
       {box}
-      {status !== undefined && <span role="status" className="min-h-5 pt-2 text-center text-sm wrap-anywhere text-muted">{status}</span>}
+      {status !== undefined && <span role="status" className={hideStatus ? 'sr-only' : 'min-h-5 pt-2 text-center text-sm wrap-anywhere text-muted'}>{status}</span>}
     </div>
   );
 }

@@ -12,6 +12,8 @@ import { allIds, browse, searchPrograms, type College, type Item } from './progr
 
 const ANY = '';
 const FIRST = 8;
+/** A small window shows the best matches only. Typing more is faster than scrolling. */
+const FIRST_COMPACT = 6;
 
 export interface ProgramFinderProps {
   /** Where a program leads. */
@@ -39,28 +41,31 @@ export function ProgramFinder({ path = flowchartPath, compact = false, children 
   const ids = allIds(data ?? []);
 
   return (
-    <Stack gap={compact ? 'md' : 'lg'}>
-      <Stack gap="sm">
-        <SearchField
-          label="Find a program"
-          placeholder="Program code or name"
-          size={compact ? 'md' : 'lg'}
-          value={query}
-          onChange={setQuery}
-          onEnter={() => best && window.location.assign(best.href)}
-          status={best ? `${plural(matches.length, 'program', 'programs')}. Enter opens ${best.program}.` : ''}
-        />
-        <Stack direction="row" justify={compact ? 'start' : 'center'}>
-          <Select
-            label="ID number"
-            inline
-            value={id}
-            // A remembered number is shown before the list of numbers arrives.
-            options={[{ value: ANY, label: 'Any', quiet: true }, ...(id && !ids.includes(id) ? [id] : []).concat(ids).map((n) => ({ value: n, label: `ID ${n}`, color: colorOfId(n) }))]}
-            onChange={chooseId}
+    <Stack gap={compact ? 'sm' : 'lg'}>
+      <Box pinned={compact}>
+        <Stack gap="sm">
+          <SearchField
+            label="Find a program"
+            placeholder="Program code or name"
+            size={compact ? 'md' : 'lg'}
+            value={query}
+            onChange={setQuery}
+            onEnter={() => best && window.location.assign(best.href)}
+            hideStatus={compact}
+            status={best ? `${plural(matches.length, 'program', 'programs')}. Enter opens ${best.program}.` : ''}
           />
+          <Stack direction="row" justify={compact ? 'start' : 'center'}>
+            <Select
+              label="ID number"
+              inline
+              value={id}
+              // A remembered number is shown before the list of numbers arrives.
+              options={[{ value: ANY, label: 'Any', quiet: true }, ...(id && !ids.includes(id) ? [id] : []).concat(ids).map((n) => ({ value: n, label: `ID ${n}`, color: colorOfId(n) }))]}
+              onChange={chooseId}
+            />
+          </Stack>
         </Stack>
-      </Stack>
+      </Box>
       {!searching && children}
       <DataRegion
         label="Programs"
@@ -72,20 +77,22 @@ export function ProgramFinder({ path = flowchartPath, compact = false, children 
         isEmpty={() => searching && !best}
         empty={<Nothing programs={data ?? []} query={query} id={id} onClear={() => setQuery('')} onAnyId={() => chooseId(ANY)} />}
       >
-        {(programs) => (searching ? <Results key={`${query} ${id}`} items={matches} /> : <Box>{browse(programs, id, path).map((c) => <CollegePrograms key={c.title} college={c} />)}</Box>)}
+        {(programs) => (searching ? <Results key={`${query} ${id}`} items={matches} compact={compact} /> : compact ? <Text tone="muted">Search by code or name, such as BSCS or accountancy.</Text> : <Box>{browse(programs, id, path).map((c) => <CollegePrograms key={c.title} college={c} />)}</Box>)}
       </DataRegion>
     </Stack>
   );
 }
 
-function Results({ items }: { items: Item[] }) {
+function Results({ items, compact }: { items: Item[]; compact: boolean }) {
   const [all, setAll] = useState(false);
+  const first = compact ? FIRST_COMPACT : FIRST;
   return (
     <Stack gap="sm">
       <Stack as="ul" gap="none" label="Matching programs">
-        {(all ? items : items.slice(0, FIRST)).map((p) => <ProgramLink key={p.program} item={p} withIds />)}
+        {(all ? items : items.slice(0, first)).map((p) => <ProgramLink key={p.program} item={p} withIds />)}
       </Stack>
-      {!all && items.length > FIRST && <Stack direction="row" justify="center"><Button onClick={() => setAll(true)}>{`Show all ${items.length}`}</Button></Stack>}
+      {compact && items.length > first && <Text tone="muted">{`${first} of ${items.length} programs. Type more to narrow it down.`}</Text>}
+      {!compact && !all && items.length > first && <Stack direction="row" justify="center"><Button onClick={() => setAll(true)}>{`Show all ${items.length}`}</Button></Stack>}
     </Stack>
   );
 }

@@ -22,7 +22,7 @@ export function Popover({ trigger, title, hideTitle = false, size = 'sm', childr
     <Base.Root open={open} onOpenChange={(next) => setOpen(next)}>
       <Base.Trigger render={trigger} />
       <Base.Portal>
-        <Base.Positioner sideOffset={4} collisionPadding={8} className="z-30 outline-none">
+        <Base.Positioner align="start" sideOffset={4} collisionPadding={8} className="z-30 outline-none">
           <Base.Popup className={cx(styles.size[size], 'popup-fit flex min-w-0 flex-col gap-3 overflow-y-auto overscroll-contain rounded-lg bg-raised p-3 appear duration-quick ease-out outline-none data-ending-style:transition-none data-starting-style:opacity-0 motion-safe:data-starting-style:scale-95')}>
             <Base.Title className={hideTitle ? 'sr-only' : 'text-sm font-medium wrap-anywhere text-ink'}>{title}</Base.Title>
             {children(() => setOpen(false))}
