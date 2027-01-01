@@ -1,5 +1,6 @@
 import { useId } from 'react';
 import { Icon } from '../../atoms/Icon';
+import { useEarlyInput } from '../../lib/useEarlyInput';
 
 export interface SelectProps {
   label: string;
@@ -12,12 +13,14 @@ export interface SelectProps {
 
 export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled }: SelectProps) {
   const id = useId();
+  const control = useEarlyInput<HTMLSelectElement>(value ?? '', onChange);
   return (
     <div className="flex min-w-0 flex-col gap-1">
       <label htmlFor={id} className="text-sm font-medium text-ink">{label}</label>
       <span className="relative min-w-0">
         <select
           id={id}
+          ref={control}
           value={value ?? ''}
           disabled={disabled}
           onChange={(event) => onChange(event.target.value)}

@@ -1,5 +1,6 @@
 import type { Ref, TextareaHTMLAttributes } from 'react';
 import { cx } from '../../lib/cx';
+import { useEarlyInput } from '../../lib/useEarlyInput';
 
 export interface TextAreaProps extends Omit<TextareaHTMLAttributes<HTMLTextAreaElement>, 'className' | 'style' | 'onChange' | 'value'> {
   /** Accessible name, when no visible label points at it. Prefer Field. */
@@ -10,10 +11,12 @@ export interface TextAreaProps extends Omit<TextareaHTMLAttributes<HTMLTextAreaE
   ref?: Ref<HTMLTextAreaElement>;
 }
 
-export function TextArea({ label, value, onChange, invalid = false, rows = 3, ...rest }: TextAreaProps) {
+export function TextArea({ label, value, onChange, invalid = false, rows = 3, ref, ...rest }: TextAreaProps) {
+  const control = useEarlyInput(value, onChange, ref);
   return (
     <textarea
       {...rest}
+      ref={control}
       rows={rows}
       value={value}
       onChange={(event) => onChange(event.target.value)}

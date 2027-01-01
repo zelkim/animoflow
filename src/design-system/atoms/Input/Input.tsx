@@ -1,5 +1,6 @@
 import type { InputHTMLAttributes, Ref } from 'react';
 import { cx } from '../../lib/cx';
+import { useEarlyInput } from '../../lib/useEarlyInput';
 
 export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'className' | 'style' | 'onChange' | 'value'> {
   /** Accessible name, when no visible label points at it. Prefer Field. */
@@ -12,10 +13,12 @@ export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 
   ref?: Ref<HTMLInputElement>;
 }
 
-export function Input({ label, value, onChange, invalid = false, inset = false, type = 'text', ...rest }: InputProps) {
+export function Input({ label, value, onChange, invalid = false, inset = false, type = 'text', ref, ...rest }: InputProps) {
+  const control = useEarlyInput(value, onChange, ref);
   return (
     <input
       {...rest}
+      ref={control}
       type={type}
       value={value}
       onChange={(event) => onChange(event.target.value)}
