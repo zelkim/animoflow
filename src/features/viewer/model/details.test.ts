@@ -34,3 +34,12 @@ it('[B4] warns when the checklist prints a prerequisite in the same term', () =>
 it('[B5] a box that is not on this chart has no details', () => {
   expect(details(scene, 'NOPE@1-1')).toBe(null);
 });
+it('[B6] points to the copy of a co-requisite closest to the course', () => {
+  const s = layout(checklist(course('LAB', ['1-1', '2-1']), course('A', '2-2', { coreq: ['LAB', 'GONE'] })));
+  expect(details(s, 'A@2-2')?.together).toEqual([{ code: 'LAB', id: 'LAB@2-1' }, { code: 'GONE', id: null, why: 'not on this chart' }]);
+});
+it('[B7] warns when the checklist prints a prerequisite in a later term', () => {
+  const s = layout(checklist(course('A', '1-1', { pre: ['B'], softPre: ['B'] }), course('B', '1-2')));
+  const d = details(s, 'A@1-1');
+  expect([d?.warning, d?.soft]).toEqual(['The checklist schedules B in a later term.', []]);
+});

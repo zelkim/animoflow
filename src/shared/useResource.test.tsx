@@ -37,3 +37,19 @@ it('[B4] asking for something else drops the old answer, even if it arrives last
   expect(text()).toBe('B | ok | idle');
   expect(load.mock.calls[0]?.[0].aborted).toBe(true);
 });
+it('[B5] leaving the page stops the request', async () => {
+  const load = vi.fn<(s: AbortSignal) => Promise<string>>().mockReturnValue(deferred<string>().promise);
+  const { unmount } = renderUi(<Show name="a" load={load} />);
+  unmount();
+  expect(load.mock.calls[0]?.[0].aborted).toBe(true);
+});
+it('[B6] asking again keeps the old data on screen and says it is refreshing', async () => {
+  const second = deferred<string>();
+  const load = vi.fn<() => Promise<string>>().mockResolvedValueOnce('BSA').mockReturnValueOnce(second.promise);
+  const { user } = renderUi(<Show name="a" load={load} />);
+  await act(async () => {});
+  await user.click(screen.getByRole('button'));
+  expect(text()).toBe('BSA | ok | busy');
+  await act(async () => second.reject(new Error('offline')));
+  expect(text()).toBe('BSA | offline | idle');
+});

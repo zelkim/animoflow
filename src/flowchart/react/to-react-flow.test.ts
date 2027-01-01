@@ -30,3 +30,24 @@ it('[B4] choosing a course dims everything that is not before or after it', () =
 it('[B5] with nothing chosen, nothing is dimmed', () => {
   expect(boxes(null).some((n) => n.data['dimmed'])).toBe(false);
 });
+it('[B6] nothing on a read-only chart can be moved, focused twice, connected or deleted', () => {
+  const { nodes, edges } = toReactFlow(scene, null);
+  for (const n of nodes) expect([n.draggable, n.selectable, n.focusable, n.connectable, n.deletable]).toEqual([false, false, false, false, false]);
+  for (const e of edges) expect([e.focusable, e.selectable]).toEqual([false, false]);
+});
+it('[B7] only the first term of each year names the year, and columns start at the top', () => {
+  const two = layout(checklist(course('A', '1-3'), course('B', '2-2')));
+  const terms = toReactFlow(two, null).nodes.filter((n) => n.type === 'term');
+  expect(terms.map((n) => [n.data['startsYear'], n.position])).toEqual(two.columns.map((c, i) => [[true, true, false][i], { x: c.x, y: 0 }]));
+});
+it('[B8] the box carries printed notes and prerequisites that have no arrow', () => {
+  const noted = layout(checklist(course('A', '1-1', { preNotes: 'CGPA of 2.0', pre: ['GONE', 'LOST'] }), course('B', '1-1', { preNotes: 'With consent' }), course('C', '1-1')));
+  expect(toReactFlow(noted, null).nodes.filter((n) => n.type === 'course').map((n) => n.data['note'])).toEqual(['CGPA of 2.0; also needs GONE, LOST', 'With consent', '']);
+});
+it('[B9] the lit arrows are drawn above the dimmed ones', () => {
+  const split = layout(checklist(course('A', '1-1'), course('B', '1-2', { pre: ['A'] }), course('C', '1-2'), course('D', '1-3', { pre: ['C'] })));
+  expect(toReactFlow(split, 'B@1-2').edges.map((e) => [e.source, e.zIndex])).toEqual([['A@1-1', 1], ['C@1-2', 0]]);
+});
+it('[B10] choosing a box that is not on this chart dims nothing', () => {
+  expect(boxes('NOPE@1-1').some((n) => n.data['dimmed'])).toBe(false);
+});

@@ -1,7 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { checklist, course } from '../../../tests/course';
-import { sweep } from '../../../tests/sweep';
+import { allChecklists, effort, sweep } from '../../../tests/sweep';
 import { BOX, HEADER, layout, related } from './index';
+import { assign } from './place';
 
 const scene = (...courses: Parameters<typeof checklist>) => layout(checklist(...courses));
 const find = (s: ReturnType<typeof scene>, code: string) => {
@@ -56,6 +57,35 @@ describe('layout', () => {
 
 it('[B10] twelve real checklists from across the colleges lay out without a problem', () => {
   expect(sweep(7, 125)).toEqual({ count: 12, found: [] });
+});
+
+describe('tidiness, which may only get better', () => {
+  const all = allChecklists();
+  // Measured on 1 January 2027. Lower the limits when the engine improves, never raise them.
+  it.each([
+    ['BSCS-ST 123', (i: number) => `${all[i]?.program} ${all[i]?.batchId}` === 'BSCS-ST 123', { straight: 25, corners: 98, climb: 3338 }],
+    ['BSA 123', (i: number) => `${all[i]?.program} ${all[i]?.batchId}` === 'BSA 123', { straight: 21, corners: 90, climb: 2527 }],
+    ['a sample of twelve', (i: number) => i % 125 === 7, { straight: 305, corners: 1552, climb: 47100 }],
+  ])('[B11] %s keeps its straight arrows and adds no corners or climbs', (_name, chosen, limit) => {
+    const now = effort(all.filter((_, i) => chosen(i)));
+    expect(now.straight).toBeGreaterThanOrEqual(limit.straight);
+    expect(now.corners).toBeLessThanOrEqual(limit.corners);
+    expect(now.climb).toBeLessThanOrEqual(limit.climb);
+  });
+  it('[B12] rows are given out at the lowest total cost, even when the first choice has to give way', () => {
+    // Alone, both want row 0. Together, 0 + 1 + 2 by hand: first takes row 1, second row 0, third row 2.
+    expect(assign([[1, 2, 9], [1, 9, 9], [9, 2, 3]])).toEqual([1, 0, 2]);
+  });
+  it('[B13] a small chart takes exactly the room it needs', () => {
+    const s = scene(course('A', '1-1'), course('B', '1-2', { pre: ['A'] }));
+    // Left margin 32, two boxes of 144, one gutter of 40 between them and one after.
+    expect([s.width, s.columns.map((c) => [c.x, c.width])]).toEqual([400, [[16, 180], [196, 184]]]);
+  });
+  it('[B14] two pairs of co-requisites in one term both stay together', () => {
+    const s = scene(course('A', '1-1', { coreq: ['LABA'] }), course('B', '1-1', { coreq: ['LABB'] }), course('LABB', '1-1'), course('LABA', '1-1'));
+    expect([Math.abs(find(s, 'A').row - find(s, 'LABA').row), Math.abs(find(s, 'B').row - find(s, 'LABB').row)]).toEqual([1, 1]);
+    expect(new Set(s.boxes.map((b) => b.row)).size).toBe(4);
+  });
 });
 
 describe('related', () => {

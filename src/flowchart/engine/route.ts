@@ -12,6 +12,7 @@ const LANE = 8;
 const GUTTER = 40; // the least room between two columns
 const CHANNEL = 12; // the least room between two rows
 const PORT = 7;
+const PORT_RANGE = BOX.height / 2 - 2; // how far from the middle an arrow may enter a box
 
 /** Positions along a gutter or channel as whole numbers: rows are odd, the channels around them even. */
 const rowAt = (row: number) => 2 * row + 1;
@@ -123,11 +124,16 @@ export function route(chart: Flowchart, rows: Map<string, number>): Scene {
       const below = plansHere.filter((p) => comesFrom(p) >= rowAt(row(b)));
       // Half steps on the right side, so lines into neighboring columns never meet in the gutter.
       const shift = side ? PORT / 2 : 0;
-      const step = Math.min(PORT, (BOX.height / 2 - 4) / Math.max(above.length, below.length, 1));
+      const step = Math.min(PORT, PORT_RANGE / Math.max(above.length, below.length, 1));
       if (plansHere.length === 1 && !busy) ports.set(plansHere[0]?.link.id ?? '', 0);
-      else {
+      else if (step >= PORT / 2) {
         above.forEach((p, i) => ports.set(p.link.id, -(above.length - i) * step + shift));
         below.forEach((p, i) => ports.set(p.link.id, (i + 1) * step - shift));
+      } else {
+        // Too many from one side: use the whole height, and leave the middle slot to the line that runs there.
+        const slots = plansHere.length + (plansHere.length % 2 ? 2 : 1);
+        const middleSlot = (slots - 1) / 2;
+        plansHere.forEach((p, i) => ports.set(p.link.id, ((i < middleSlot ? i : i + 1) - middleSlot) * ((2 * PORT_RANGE) / (slots - 1))));
       }
     }
   }

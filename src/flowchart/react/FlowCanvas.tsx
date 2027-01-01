@@ -1,9 +1,10 @@
 import '@xyflow/react/dist/base.css';
-import { Background, Handle, Position, ReactFlow, type Node, type NodeProps, type ReactFlowInstance } from '@xyflow/react';
-import { createContext, use, useImperativeHandle, useMemo, useRef, useState, type CSSProperties, type FocusEvent, type Ref } from 'react';
+import { Background, Handle, Position, ReactFlow, type Node, type NodeProps, type ReactFlowInstance, type Viewport } from '@xyflow/react';
+import { createContext, use, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type FocusEvent, type Ref } from 'react';
 import { CourseBox, TermColumn } from '@/design-system';
 import { BOX, type Scene } from '../engine';
 import { Arrow, ArrowHeads } from './Arrow';
+import { firstView, PADDING } from './first-view';
 import { toReactFlow, type CourseNodeData, type FlowEdge, type FlowNode, type TermNodeData } from './to-react-flow';
 
 export interface CanvasControls {
@@ -19,9 +20,9 @@ export interface FlowCanvasProps {
   controls?: Ref<CanvasControls>;
 }
 
-const ZOOM = { min: 0.15, max: 2, readable: 0.6, start: 0.8 };
+const ZOOM = { min: 0.15, max: 2 };
 const LOOK = { background: 'transparent', '--xy-attribution-background-color': 'transparent' } as CSSProperties;
-const FIT = { padding: 0.04 };
+const FIT = { padding: PADDING };
 const Actions = createContext<{ select: (id: string) => void; reveal: (event: FocusEvent<HTMLElement>, id: string) => void }>({ select: () => {}, reveal: () => {} });
 
 const hidden = { opacity: 0, pointerEvents: 'none' } as const;
@@ -45,7 +46,6 @@ const edgeTypes = { arrow: Arrow };
 
 /** A read-only flowchart: drag to move around, scroll or pinch to zoom, pick a course to follow its chain. */
 export function FlowCanvas({ scene, selected, onSelect, controls }: FlowCanvasProps) {
-  const [ready, setReady] = useState(false);
   const flow = useRef<ReactFlowInstance<FlowNode, FlowEdge>>(null);
   const { nodes, edges } = useMemo(() => toReactFlow(scene, selected), [scene, selected]);
 
@@ -70,13 +70,14 @@ export function FlowCanvas({ scene, selected, onSelect, controls }: FlowCanvasPr
     },
   }), [onSelect, scene, selected]);
 
-  /** Shows the whole chart if it stays readable. If not, starts at Year 1 in a readable size. */
-  const start = async (instance: ReactFlowInstance<FlowNode, FlowEdge>) => {
-    flow.current = instance;
-    await instance.fitView({ ...FIT, duration: 0 });
-    if (instance.getZoom() < ZOOM.readable) await instance.setViewport({ x: 0, y: 0, zoom: ZOOM.start }, { duration: 0 });
-    setReady(true);
-  };
+  // Measured before anything is drawn, so the chart appears in its place and never jumps.
+  const room = useRef<SVGSVGElement>(null);
+  const [view, setView] = useState<Viewport | null>(null);
+  useLayoutEffect(() => {
+    const size = room.current?.getBoundingClientRect();
+    if (size) setView(firstView(scene, size));
+  }, [scene]);
+  if (!view) return <svg ref={room} width="100%" height="100%" aria-hidden="true" />;
 
   return (
     <Actions value={actions}>
@@ -86,7 +87,10 @@ export function FlowCanvas({ scene, selected, onSelect, controls }: FlowCanvasPr
         edges={edges}
         nodeTypes={nodeTypes}
         edgeTypes={edgeTypes}
-        onInit={start}
+        defaultViewport={view}
+        onInit={(instance) => {
+          flow.current = instance;
+        }}
         onPaneClick={() => onSelect(null)}
         // Without a handler, React Flow lets clicks fall through nodes that cannot be dragged.
         onNodeClick={() => {}}
@@ -99,8 +103,7 @@ export function FlowCanvas({ scene, selected, onSelect, controls }: FlowCanvasPr
         elementsSelectable={false}
         zoomOnDoubleClick={false}
         deleteKeyCode={null}
-        // Hidden until it is in its first position, so it never jumps.
-        style={{ ...LOOK, visibility: ready ? 'visible' : 'hidden' }}
+        style={LOOK}
       >
         <Background color="var(--color-line)" bgColor="transparent" gap={18} size={1} />
       </ReactFlow>

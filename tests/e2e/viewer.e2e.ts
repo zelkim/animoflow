@@ -109,6 +109,24 @@ test('[B7] a box on the canvas has exactly the size the layout counts on', async
   expect(await course(page, 'CCPROG1').evaluate((el) => [(el as HTMLElement).offsetWidth, (el as HTMLElement).offsetHeight])).toEqual([144, 36]);
 });
 
+test('[R1] the chart appears in its place and does not jump', async ({ page }) => {
+  await api(page);
+  await page.addInitScript(() => {
+    const seen = new Set<string>();
+    Object.assign(window, { seen });
+    const look = () => {
+      const view = document.querySelector<HTMLElement>('.react-flow__viewport');
+      if (view) seen.add(view.style.transform);
+      requestAnimationFrame(look);
+    };
+    look();
+  });
+  await openChart(page);
+  await page.getByRole('button', { name: 'Zoom in' }).hover(); // a few more frames
+  await expect(page.getByText('Zoom in', { exact: true })).toBeVisible();
+  expect(await page.evaluate(() => [...(window as unknown as { seen: Set<string> }).seen])).toEqual(['translate(0px, 0px) scale(0.8)']);
+});
+
 test('[B8] changing the ID number opens that flowchart', async ({ page }) => {
   await api(page, { '/v1/checklists/BSCS-ST/124': () => ({ body: contract('checklist-BSCS-ST-123').replace('"batchId": "123"', '"batchId": "124"') }) });
   await openChart(page);

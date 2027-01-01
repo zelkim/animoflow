@@ -23,6 +23,21 @@ export function allChecklists(): Checklist[] {
   }));
 }
 
+/** A final course can have 17 prerequisites. This is what 36 pixels of height leave for each. */
+const CLOSEST = 1.5;
+
+/** How much an eye has to follow: arrows that run straight, and the corners and climbs of the rest. */
+export function effort(charts: Checklist[]) {
+  const total = { straight: 0, corners: 0, climb: 0 };
+  for (const { lines } of charts.map(layout))
+    for (const { points } of lines) {
+      if (points.length === 2) total.straight++;
+      total.corners += points.length - 2;
+      points.slice(1).forEach((q, i) => (total.climb += Math.abs(q.y - (points[i]?.y ?? q.y))));
+    }
+  return total;
+}
+
 /** What is wrong with a finished chart, one line per problem. */
 export function problems(c: Checklist, s: Scene): string[] {
   const out: string[] = [];
@@ -57,6 +72,17 @@ export function problems(c: Checklist, s: Scene): string[] {
     lane.push({ from, id, a, z });
     lanes.set(key, lane);
   }
+  // Side by side is fine, but not so close that two arrows look like one.
+  for (const [i, u] of segments.entries())
+    for (const w of segments.slice(i + 1)) {
+      if (u.from === w.from) continue;
+      for (const [along, across] of [['x', 'y'], ['y', 'x']] as const) {
+        if (u.p[across] !== u.q[across] || w.p[across] !== w.q[across]) continue;
+        const shared = Math.min(Math.max(u.p[along], u.q[along]), Math.max(w.p[along], w.q[along])) - Math.max(Math.min(u.p[along], u.q[along]), Math.min(w.p[along], w.q[along]));
+        const gap = Math.abs(u.p[across] - w.p[across]);
+        if (shared > 0.5 && gap > 0 && gap < CLOSEST) out.push(`${u.id} and ${w.id} are ${gap.toFixed(1)} px apart`);
+      }
+    }
   for (const l of s.lines) {
     const [a, b, first, last] = [at(l.from), at(l.to), l.points[0], l.points.at(-1)];
     if (!a || !b || first?.x !== a.x + BOX.width || (last?.x !== b.x && last?.x !== b.x + BOX.width) || last.y < b.y || last.y > b.y + BOX.height) out.push(`${l.id} does not connect its boxes`);
