@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { cx } from '../../lib/cx';
 
 const styles = {
-  size: { xs: 'grid-fill-xs', sm: 'grid-fill-sm', md: 'grid-fill-md' },
+  size: { xs: 'grid-fill-xs', sm: 'grid-fill-sm', md: 'grid-fill-md', lg: 'grid-fill-lg' },
   gap: { none: 'gap-0', sm: 'gap-2', md: 'gap-4', lg: 'gap-6' },
 };
 

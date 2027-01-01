@@ -6,6 +6,7 @@ import { colorOfId } from '@/shared/id-color';
 import { correctionPath, flowchartPath, LINKS, newVersionPath } from '@/shared/navigation';
 import { rememberOpened } from '@/shared/recall';
 import { useResource } from '@/shared/useResource';
+import { keepView } from '@/shared/useView';
 import { readRequest } from '../model/request';
 
 type Wanted = { program: string; id: string };
@@ -24,7 +25,7 @@ export function FlowchartPage() {
   if (wanted === undefined) return <AppShell header={header}>{null}</AppShell>;
   if (wanted === null) return <AppShell header={header}><NoFlowchart why="This address does not name a program and an ID number." /></AppShell>;
   const openId = (id: string) => {
-    window.history.pushState(null, '', flowchartPath(wanted.program, id));
+    window.history.pushState(null, '', keepView(flowchartPath(wanted.program, id)));
     setWanted({ ...wanted, id });
   };
   return <Viewer key={`${wanted.program} ${wanted.id}`} {...wanted} onId={openId} />;

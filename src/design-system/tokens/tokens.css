@@ -93,6 +93,9 @@
   --spacing-sidebar: 15rem;
   --spacing-side: 20rem;
   --spacing-dialog: 30rem;
+  --spacing-course-code: 6.5rem;
+  --spacing-course-units: 3.5rem;
+  --spacing-course-extra: 7rem;
   --spacing-reading: 48rem;
   --spacing-touch: 2.75rem;
   --spacing-measure: 42rem;
@@ -163,6 +166,9 @@
 }
 @utility grid-fill-sm {
   grid-template-columns: repeat(auto-fill, minmax(min(11rem, 100%), 1fr));
+}
+@utility grid-fill-lg {
+  grid-template-columns: repeat(auto-fill, minmax(min(24rem, 100%), 1fr));
 }
 @utility grid-fill-md {
   grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));

@@ -37,4 +37,24 @@ export interface ChecklistTable extends Units {
   years: ChecklistYear[];
   options: ChecklistRow[];
 }
-export const toChecklist = (_source: Source): ChecklistTable => ({ years: [], options: [], units: 0, nonAcademicUnits: 0 });
+const without = (codes: string[], ...others: string[][]) => codes.filter((c) => !others.some((o) => o.includes(c)));
+function requisites({ pre, softPre, coreq }: Course): Requisite[] {
+  const all: Requisite[] = [{ kind: 'h', codes: pre }, { kind: 's', codes: without(softPre, pre) }, { kind: 'c', codes: without(coreq, pre, softPre) }];
+  return all.filter((r) => r.codes.length > 0);
+}
+
+/** The second half of an official program document: a table per term. Made from the chart, so moved courses follow. */
+export function toChecklist({ columns, boxes, options }: Source): ChecklistTable {
+  const years = new Map<number, ChecklistYear>();
+  const total = { units: 0, nonAcademicUnits: 0 };
+  columns.forEach(({ year, term, academicYear, units, nonAcademicUnits }, i) => {
+    const rows = boxes.filter((b) => b.column === i).map(({ id, key, course }) => ({ id, key, course, requisites: requisites(course) }));
+    if (!rows.length) return;
+    const into = years.get(year) ?? { year, academicYear, terms: [] };
+    into.terms.push({ year, term, units, nonAcademicUnits, rows });
+    years.set(year, into);
+    total.units += units;
+    total.nonAcademicUnits += nonAcademicUnits;
+  });
+  return { ...total, years: [...years.values()], options: options.map((course) => ({ id: course.code, key: course.code, course, requisites: requisites(course) })) };
+}

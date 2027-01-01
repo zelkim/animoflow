@@ -26,6 +26,7 @@ Imports only go down this list. ESLint fails on anything else.
 |---|---|
 | `/` | Search first. Before typing: the last opened flowcharts and the colleges, each closed. Double degrees share one row per first degree |
 | `/flowchart?program=BSCS-ST&id=123` | One flowchart. Read only |
+| `&view=checklist` | On a flowchart, a version or a shared one: the same courses as a table per term |
 | `/mine` | A student's own versions, kept on this device |
 | `/mine/edit?version=…` | One version, open for editing. `?program=&id=` starts a new one |
 | `/mine/shared#…` | A version someone shared. Read only |
@@ -52,6 +53,7 @@ animoAPI answer → normalize → rearrange → place → route → Scene → to
 | `route` | The path of every arrow, through the gutters between columns and the channels between rows |
 | `toReactFlow` | Which boxes and arrows are lit or dimmed. Changes no position |
 
+- `toChecklist(scene)` turns the same scene into the table per term of an official document, so a moved course moves there too.
 - `layout(checklist)` is the whole engine. Plain data in, plain data out, no libraries, the same result every time.
 - We save our own document format, never React Flow's, so its upgrades cannot break saved flowcharts.
 - A course box has one fixed size, so layout never measures the page. A browser test compares it with the real box.

@@ -4,6 +4,7 @@ import type { Scene } from '@/flowchart/engine';
 import { CourseDetails, Overview, Workspace } from '@/flowchart/react';
 import { plural } from '@/shared/format';
 import { LINKS, versionPath } from '@/shared/navigation';
+import { keepView } from '@/shared/useView';
 import { useUndoKey } from '@/shared/useSaved';
 import { readVersion } from '../model/storage';
 import { useVersion, type Saved } from '../model/useVersion';
@@ -39,7 +40,7 @@ export function EditorPage() {
 function Editor({ start }: { start: Version }) {
   const { version, saved, change, undo, canUndo } = useVersion(start, {
     // Nothing is stored for a version that was only looked at. Once it is, reloading must bring it back.
-    onFirstSave: (v) => window.history.replaceState(null, '', versionPath(v.id)),
+    onFirstSave: (v) => window.history.replaceState(null, '', keepView(versionPath(v.id))),
   });
   const [sharing, setSharing] = useState(false);
   const moves = useMemo(() => movesOf(version), [version]);

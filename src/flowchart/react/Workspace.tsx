@@ -1,14 +1,17 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { AppShell, Box, CanvasPage, DataRegion, EmptyState, Skeleton } from '@/design-system';
+import { AppShell, Box, CanvasPage, DataRegion, EmptyState, Skeleton, Tabs } from '@/design-system';
 import { ApiError } from '@/shared/animoapi';
 import { getFlowchart } from '@/shared/flowcharts';
+import { useView } from '@/shared/useView';
 import { useResource } from '@/shared/useResource';
 import { layout, type Cell, type Moves, type PlacedBox, type Scene } from '../engine';
 import { ZoomTools } from './ZoomTools';
+import { Checklist } from './Checklist';
 import { details, type Details } from './details';
 import { FlowCanvas, type CanvasControls } from './FlowCanvas';
 import type { Marks } from './to-react-flow';
 
+const VIEWS = [{ value: 'flowchart', label: 'Flowchart' }, { value: 'checklist', label: 'Checklist' }];
 const NO_MOVES: Moves = {};
 const goHome = () => window.location.assign('/');
 
@@ -35,6 +38,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
   const chart = useResource((signal) => getFlowchart(program, id, signal), `${program} ${id}`);
   const [selected, setSelected] = useState<string | null>(null);
   const canvas = useRef<CanvasControls>(null);
+  const [view, setView] = useView();
   const editing = onMove !== undefined;
   const scene = useMemo(() => (chart.data?.found ? layout(chart.data.value, { moves, editing }) : null), [chart.data, moves, editing]);
 
@@ -50,35 +54,43 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
 
   if (chart.data && !chart.data.found) return <AppShell header={header}><NoFlowchart why={chart.data.message} /></AppShell>;
 
+  const reads = view === 'checklist';
+  const failure = chart.error && { what: 'The flowchart could not be loaded', fault: chart.error instanceof ApiError ? chart.error.fault : ('us' as const) };
+  const region = { label: 'Courses by term', data: scene, error: failure, refreshing: chart.refreshing, onRetry: chart.retry };
   return (
     <AppShell header={header} fill>
-      <CanvasPage
-        title={title}
-        canvasLabel="Flowchart"
-        tools={
-          <>
-            {tools}
-            <ZoomTools canvas={canvas} />
-          </>
-        }
-        canvas={
-          <DataRegion
-            fill
-            label="Courses by term"
-            data={scene}
-            error={chart.error && { what: 'The flowchart could not be loaded', fault: chart.error instanceof ApiError ? chart.error.fault : 'us' }}
-            refreshing={chart.refreshing}
-            onRetry={chart.retry}
-            skeleton={<Box padding="lg"><Skeleton shape="course" count={24} /></Box>}
-            isEmpty={(s) => s.boxes.length === 0}
-            empty={<NoFlowchart why="This checklist has no courses with a term, so there is nothing to draw." />}
-          >
-            {(s) => <FlowCanvas scene={s} selected={selected} onSelect={setSelected} controls={canvas} onMove={onMove} {...(marks && { marks })} />}
-          </DataRegion>
-        }
-        sideLabel={sideLabel}
-        side={side({ scene, programName: chart.data?.found ? chart.data.value.programName : null, submitted: chart.data?.found ? chart.data.value.submitted : false, picked: scene && selected ? details(scene, selected) : null, select: setSelected })}
-      />
+      <Tabs label="View" value={view} options={VIEWS} onChange={setView}>
+        {({ list, panel }) => (
+          <CanvasPage
+            title={title}
+            switcher={list}
+            reads={reads}
+            canvasLabel={reads ? 'Checklist' : 'Flowchart'}
+            tools={<>{tools}{!reads && <ZoomTools canvas={canvas} />}</>}
+            canvas={panel(
+              reads ? (
+                <Box padding="lg">
+                  <DataRegion {...region} skeleton={<Skeleton shape="row" count={12} />} isEmpty={(s) => !s.boxes.length && !s.options.length} empty={<NoFlowchart why="This checklist has no courses." />}>
+                    {(s) => <Checklist scene={s} selected={selected} onSelect={setSelected} {...(marks && { marks })} />}
+                  </DataRegion>
+                </Box>
+              ) : (
+                <DataRegion
+                  {...region}
+                  fill
+                  skeleton={<Box padding="lg"><Skeleton shape="course" count={24} /></Box>}
+                  isEmpty={(s) => s.boxes.length === 0}
+                  empty={<NoFlowchart why="This checklist has no courses with a term, so there is nothing to draw." />}
+                >
+                  {(s) => <FlowCanvas scene={s} selected={selected} onSelect={setSelected} controls={canvas} onMove={onMove} {...(marks && { marks })} />}
+                </DataRegion>
+              ),
+            )}
+            sideLabel={sideLabel}
+            side={side({ scene, programName: chart.data?.found ? chart.data.value.programName : null, submitted: chart.data?.found ? chart.data.value.submitted : false, picked: scene && selected ? details(scene, selected) : null, select: setSelected })}
+          />
+        )}
+      </Tabs>
     </AppShell>
   );
 }
