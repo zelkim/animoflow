@@ -52,3 +52,26 @@ it('[B5] a change made in another tab shows up here instead of being overwritten
   act(() => void window.dispatchEvent(new StorageEvent('storage', { key: `animoflow:version:${start.id}` })));
   expect(text()).toBe('Z saved false');
 });
+it('[B6] a first save that fails is not reported as stored', () => {
+  const first = vi.fn();
+  vi.stubGlobal('localStorage', { setItem: () => { throw new Error('full'); } });
+  renderUi(<Probe onFirstSave={first} />);
+  act(() => api.change((v) => withChange(v, 'A', { color: 'red' })));
+  vi.unstubAllGlobals();
+  expect(first).not.toHaveBeenCalled();
+});
+it('[B7] a change to another version, or deleting this one in another tab, keeps the changes here', () => {
+  renderUi(<Probe />);
+  act(() => api.change((v) => withChange(v, 'A', { color: 'red' })));
+  const tell = (id: string) => act(() => void window.dispatchEvent(new StorageEvent('storage', { key: `animoflow:version:${id}` })));
+  tell('another');
+  expect(text()).toBe('A saved true');
+  localStorage.clear();
+  tell(start.id);
+  expect(text()).toBe('A saved true');
+});
+it('[B8] undo with nothing to undo stores nothing', () => {
+  renderUi(<Probe />);
+  act(() => api.undo());
+  expect([text(), readVersion(start.id)]).toEqual([' unchanged false', null]);
+});

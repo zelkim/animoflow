@@ -40,3 +40,16 @@ describe('a file', () => {
     expect([fromFile('{'), fromFile('[]'), fromFile('{"program":1}')]).toEqual([null, null, null]);
   });
 });
+
+describe('the limits of a share link', () => {
+  it('[B9] a valid version padded to 50 MB is refused', async () => {
+    const padded = deflateRawSync(JSON.stringify(mine) + ' '.repeat(50_000_000)).toString('base64url');
+    expect(padded.length).toBeLessThan(200_000);
+    expect(await decodeVersion(padded)).toBe(null);
+  });
+  it('[B10] the largest version someone can make still fits', async () => {
+    let v = newVersion('BSA', '123');
+    for (let i = 0; i < 400; i++) v = withChange(v, `COURSE${i}`, { note: Array.from({ length: 280 }, (_, j) => String.fromCharCode(97 + ((i * 31 + j * j * 7) % 26))).join('') });
+    expect((await decodeVersion(await encodeVersion(v)))?.changes).toEqual(v.changes);
+  });
+});

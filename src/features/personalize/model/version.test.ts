@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { layout } from '@/flowchart/engine';
 import { checklist, course } from '@tests/course';
-import { movesOf, newVersion, NOTE_LIMIT, parseVersion, unusedChanges, withChange, withoutChanges } from './version';
+import { movesOf, newVersion, NOTE_LIMIT, parseVersion, unusedChanges, withChange, withName, withoutChanges } from './version';
 
 const fresh = newVersion('BSCS-ST', '123');
 
@@ -50,4 +50,13 @@ describe('reading a version from outside', () => {
   ])('[B8] refuses one with %s', (_what, data) => {
     expect(parseVersion(data)).toBe(null);
   });
+});
+
+it('[B9] clearing one course leaves the others as they were', () => {
+  const v = withChange(withChange(fresh, 'A', { color: 'red' }), 'B', { note: 'x' });
+  expect(withoutChanges(v, 'A').changes).toEqual({ B: { note: 'x' } });
+});
+it('[B10] a new name is cut at 60 letters and keeps the changes', () => {
+  const v = withName(withChange(fresh, 'A', { color: 'red' }), 'x'.repeat(61));
+  expect([v.name, v.changes]).toEqual(['x'.repeat(60), { A: { color: 'red' } }]);
 });

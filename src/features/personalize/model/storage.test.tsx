@@ -33,3 +33,8 @@ it('[B5] when the browser refuses to store, saving says so', () => {
   vi.stubGlobal('localStorage', { setItem: () => { throw new DOMException('full', 'QuotaExceededError'); } });
   expect(saveVersion(at(1))).toBe(false);
 });
+it('[B6] when the browser blocks storage altogether, there are no versions and no crash', () => {
+  const blocked = () => { throw new DOMException('blocked', 'SecurityError'); };
+  vi.stubGlobal('localStorage', new Proxy({}, { get: blocked, ownKeys: blocked }));
+  expect([readVersion('x'), listVersions()]).toEqual([null, { versions: [], unreadable: 0 }]);
+});
