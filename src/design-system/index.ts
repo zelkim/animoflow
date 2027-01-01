@@ -25,3 +25,4 @@ export * from './organisms/Dialog';
 export * from './organisms/DataRegion';
 export * from './templates/AppShell';
 export * from './templates/CanvasPage';
+export * from './organisms/Section';

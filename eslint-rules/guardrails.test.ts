@@ -192,7 +192,7 @@ describe('known ways around', () => {
 });
 
 describe('flat and one typeface', () => {
-  it.each(['border', 'border-2 border-danger', 'lg:border-t', 'divide-y', 'shadow-md', 'ring-2'])('[B38] the class "%s" fails: fills separate things, not outlines', async (cls) => {
+  it.each(['border-2', 'border-t-4', 'shadow-md', 'ring-2', 'lg:shadow-lg'])('[B38] the class "%s" fails: lines are hairlines, and nothing casts a shadow', async (cls) => {
     expect(await lint(ATOM, tsx(`<div className="${cls}" />`))).toContain('animoflow/no-off-system-values');
   });
   it('[B39] a sentence that mentions a border passes', async () => {
@@ -200,5 +200,16 @@ describe('flat and one typeface', () => {
   });
   it('[B40] a mono font fails as unknown', async () => {
     expect(await lint(ATOM, tsx('<div className="font-mono" />'))).toEqual(['tailwind/no-unknown-classes']);
+  });
+});
+
+describe('space before boxes', () => {
+  it('[B41] a hairline passes', async () => {
+    expect(await lint(ATOM, tsx('<div className="border border-line lg:border-r" />'))).toEqual([]);
+  });
+  it('[B42] a Panel inside a Panel fails, at any depth', async () => {
+    const code = (inner: string) => `import { Panel, Stack } from '@/design-system';\nexport const x = [Stack, <Panel key="a" title="A">${inner}</Panel>];\n`;
+    expect(await lint(FEATURE, code('<Stack><Panel title="B">b</Panel></Stack>'))).toEqual(['animoflow/no-nested-panels']);
+    expect(await lint(FEATURE, code('<Stack>b</Stack>'))).toEqual([]);
   });
 });

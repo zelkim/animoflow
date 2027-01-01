@@ -19,17 +19,13 @@ const tooWide = (page: Page) =>
     ...[...document.querySelectorAll('[id^="preview-"]')].filter((el) => el.scrollWidth > el.clientWidth).map((el) => el.id),
   ]);
 
-const choose = (page: Page, theme: 'light' | 'dark') => page.addInitScript((t) => localStorage.setItem('theme', t), theme);
-
-for (const theme of ['light', 'dark'] as const)
-  for (const [name, viewport] of [['phone', PHONE], ['desktop', DESKTOP]] as const)
-    test(`[B1] the ${theme} gallery has no accessibility violations on a ${name}`, async ({ page }) => {
-      await choose(page, theme);
-      await page.setViewportSize(viewport);
-      await open(page);
-      await page.getByRole('region', { name: 'Loading example' }).locator('[data-skeleton]').first().waitFor();
-      expect(await violations(page)).toEqual([]);
-    });
+for (const [name, viewport] of [['phone', PHONE], ['desktop', DESKTOP]] as const)
+  test(`[B1] the gallery has no accessibility violations on a ${name}`, async ({ page }) => {
+    await page.setViewportSize(viewport);
+    await open(page);
+    await page.getByRole('region', { name: 'Loading example' }).locator('[data-skeleton]').first().waitFor();
+    expect(await violations(page)).toEqual([]);
+  });
 
 for (const [name, viewport] of [['phone', PHONE], ['desktop', DESKTOP]] as const) {
   test(`[B2] hostile data never spills out of a component on a ${name}`, async ({ page }) => {
@@ -60,14 +56,6 @@ test('[B5] a course box is 144 by 36 pixels, even with a 60-character code', asy
   await open(page);
   const box = await page.locator('#preview-coursebox-hostile-data [title^="XXXX"]').boundingBox();
   expect([box?.width, box?.height]).toEqual([144, 36]);
-});
-
-test('[B6] the chosen theme is still there after a reload', async ({ page }) => {
-  await open(page);
-  await page.getByRole('button', { name: 'Use light theme' }).click();
-  await page.reload();
-  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
-  await expect(page.getByRole('button', { name: 'Use dark theme' })).toBeVisible();
 });
 
 test('[B7] with reduced motion, a spinner fades instead of turning', async ({ page }) => {
@@ -173,25 +161,15 @@ test('[I1] nothing overflows at 320 pixels wide or with text at 200%', async ({ 
   expect(await tooWide(page)).toEqual([]);
 });
 
-for (const theme of ['light', 'dark'] as const)
-  test(`[B15] in the ${theme} theme, each surface stands out from the one behind it`, async ({ page }) => {
-    await choose(page, theme);
-    await open(page);
-    const steps = await page.evaluate(() => {
-      const ctx = document.createElement('canvas').getContext('2d', { willReadFrequently: true })!;
-      const probe = document.body.appendChild(document.createElement('i'));
-      const luminance = (name: string) => {
-        probe.style.color = `var(--color-${name})`;
-        ctx.fillStyle = getComputedStyle(probe).color;
-        ctx.fillRect(0, 0, 1, 1);
-        const [r = 0, g = 0, b = 0] = [...ctx.getImageData(0, 0, 1, 1).data].map((v) => (v / 255 <= 0.04045 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4));
-        return 0.2126 * r + 0.7152 * g + 0.0722 * b + 0.05;
-      };
-      const ladder = ['base', 'panel', 'raised', 'control', 'control-strong'].map(luminance);
-      return ladder.slice(1).map((l, i) => Math.max(l, ladder[i]!) / Math.min(l, ladder[i]!));
-    });
-    expect(steps.filter((s) => s < 1.12)).toEqual([]);
-  });
+test('[B15] the page, header and side navigation share one background', async ({ page }) => {
+  await page.setViewportSize(DESKTOP);
+  await open(page);
+  const fills = await page.evaluate(() =>
+    [...document.querySelectorAll('header, nav[aria-label="Components"], main, main > div, main section:not([id^="preview-"] section)')].map((el) => getComputedStyle(el).backgroundColor),
+  );
+  const own = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
+  expect([...new Set(fills)].filter((c) => c !== 'rgba(0, 0, 0, 0)' && c !== own)).toEqual([]);
+});
 
 test('[B16] the longest real course codes are fully visible in their box', async ({ page }) => {
   await open(page);
@@ -238,19 +216,32 @@ test('[B19] each weight is really drawn differently, not faked by the browser', 
   expect(widths).toEqual([...new Set(widths)].sort((a, b) => a - b));
 });
 
-test('[B20] the accent, text and error colors are exactly animo.li\'s', async ({ page }) => {
+test('[B20] every surface, line and text color is exactly animo.li\'s', async ({ page }) => {
   await open(page);
-  // From src/app/globals.css in zelkim/animo.li: --primary, --primary-foreground, --foreground, --muted-foreground, --destructive
+  // From src/app/globals.css in zelkim/animo.li
   const same = await page.evaluate(() => {
     const ctx = document.createElement('canvas').getContext('2d', { willReadFrequently: true })!;
     const probe = document.body.appendChild(document.createElement('i'));
     const pixel = (color: string) => {
       probe.style.color = color;
+      ctx.clearRect(0, 0, 1, 1);
       ctx.fillStyle = getComputedStyle(probe).color;
       ctx.fillRect(0, 0, 1, 1);
       return ctx.getImageData(0, 0, 1, 1).data.join();
     };
-    const pairs = { 'accent-fill': 'oklch(0.696 0.17 162.48)', 'on-accent': 'oklch(0.13 0.02 160)', ink: 'oklch(0.985 0 0)', muted: 'oklch(0.65 0.01 260)', danger: 'oklch(0.704 0.191 22.216)' };
+    const pairs = {
+      base: 'oklch(0.13 0.005 260)', // --background
+      panel: 'oklch(0.17 0.005 260)', // --card
+      raised: 'oklch(0.22 0.005 260)', // --secondary
+      hover: 'oklch(0.22 0.01 160)', // --accent
+      line: 'oklch(1 0 0 / 10%)', // --border
+      'line-input': 'oklch(1 0 0 / 12%)', // --input
+      ink: 'oklch(0.985 0 0)', // --foreground
+      muted: 'oklch(0.65 0.01 260)', // --muted-foreground
+      accent: 'oklch(0.696 0.17 162.48)', // --primary
+      'on-accent': 'oklch(0.13 0.02 160)', // --primary-foreground
+      danger: 'oklch(0.704 0.191 22.216)', // --destructive
+    };
     return Object.entries(pairs).filter(([ours, theirs]) => pixel(`var(--color-${ours})`) !== pixel(theirs)).map(([name]) => name);
   });
   expect(same).toEqual([]);

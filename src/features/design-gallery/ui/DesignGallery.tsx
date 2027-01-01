@@ -1,7 +1,6 @@
 import { AppHeader, AppShell, Box, Grid, Heading, Link, Panel, Stack, Text } from '@/design-system';
 import { plural } from '@/shared/format';
 import { components } from '../model/gallery';
-import { ThemeButton } from './ThemeButton';
 
 const LEVELS = [
   { id: 'atoms', title: 'Atoms' },
@@ -24,7 +23,7 @@ const sidebar = (
 export function DesignGallery() {
   return (
     <AppShell
-      header={<AppHeader links={[{ label: 'Design', href: '/design' }]} current="/design" actions={<ThemeButton />} />}
+      header={<AppHeader links={[{ label: 'Design', href: '/design' }]} current="/design" />}
       sidebar={sidebar}
       sidebarLabel="Components"
     >

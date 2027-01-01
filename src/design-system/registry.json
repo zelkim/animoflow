@@ -187,5 +187,12 @@
     "summary": "A title, tools, a large canvas and side content.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "Section",
+    "level": "organisms",
+    "summary": "TODO",
+    "public": true,
+    "content": true
   }
 ]
