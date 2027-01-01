@@ -26,7 +26,7 @@ interface Fit {
   pad: number;
 }
 /** From the easiest to read to the tightest. */
-const FITS: Fit[] = [{ names: 0.56, line: 7.8, pad: 1.6 }, { names: 0.64, line: 7.8, pad: 1.6 }, { names: 0.64, line: 7.2, pad: 1 }, { names: 0.68, line: 7, pad: 0.7 }];
+const FITS: Fit[] = [{ names: 0.56, line: 7.8, pad: 1.6 }, { names: 0.64, line: 7.8, pad: 1.6 }, { names: 0.64, line: 7.2, pad: 1 }, { names: 0.65, line: 7, pad: 0.7 }];
 
 interface Table {
   title: string;
