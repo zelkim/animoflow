@@ -18,14 +18,18 @@ function chop(word: string, width: number, size: number, bold: boolean): string[
 export function wrap(text: string, width: number, size: number, bold = false): string[] {
   const lines: string[] = [];
   let line = '';
+  let used = 0; // the width of the line, so that no letter is measured twice
   for (const word of text.split(/(?<=[ /])/)) {
-    if (widthOf((line + word).trimEnd(), size, bold) <= width) {
+    const visible = widthOf(word.trimEnd(), size, bold);
+    if (used + visible <= width) {
       line += word;
+      used += widthOf(word, size, bold);
       continue;
     }
     if (line) lines.push(line.trimEnd());
-    const parts = chop(word, width, size, bold);
+    const parts = visible <= width ? [word] : chop(word, width, size, bold);
     line = parts.pop() ?? '';
+    used = widthOf(line, size, bold);
     lines.push(...parts);
   }
   if (line.trim()) lines.push(line.trimEnd());

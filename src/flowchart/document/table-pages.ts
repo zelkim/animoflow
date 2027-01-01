@@ -37,7 +37,13 @@ interface Table {
 
 /** The checklist, drawn in the most readable way that needs the fewest pages. */
 export function tablePages(...input: [table: ChecklistTable, paper: Paper, colors: Record<string, PaperColor>, grades: PaperGrades | undefined]): Sheet[] {
-  return FITS.map((fit) => flow(fit, ...input)).reduce((best, next) => (next.length < best.length ? next : best));
+  let best: Sheet[] = [];
+  for (const fit of FITS) {
+    const next = flow(fit, ...input);
+    if (!best.length || next.length < best.length) best = next;
+    if (best.length === 1) break; // no fit needs less than one page
+  }
+  return best;
 }
 
 /** A column per year, a table per term, then the options. What does not fit flows to the next column and page. */

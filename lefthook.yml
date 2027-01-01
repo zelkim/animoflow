@@ -1,5 +1,6 @@
 pre-push:
-  parallel: true
+  # One after the other: together they run every test three times at once, which is too much for a laptop.
+  parallel: false
   jobs:
     - name: checks
       run: pnpm check:fast

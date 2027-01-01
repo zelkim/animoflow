@@ -1,4 +1,4 @@
-import { layout, toChecklist, type Checklist, type ChecklistTable } from '../engine';
+import { layout, toChecklist, type Checklist, type ChecklistTable, type Moves, type Scene } from '../engine';
 import { formatTotal } from '@/shared/format';
 import { chartPages } from './chart-pages';
 import { MARGIN, type Sheet } from './sheet';
@@ -7,11 +7,22 @@ import { clamp, wrap } from './text';
 import type { Page, PaperChoices, PaperInput } from './types';
 import { widthOf } from './widths';
 
+/** Turning colors, grades or paper on and off in the preview keeps the courses where they are. */
+const placed = new WeakMap<Checklist, { moves: Moves; scene: Scene }>();
+function place(checklist: Checklist, moves: Moves): Scene {
+  const known = placed.get(checklist);
+  if (known?.moves === moves) return known.scene;
+  const scene = layout(checklist, { moves, paper: true });
+  placed.set(checklist, { moves, scene });
+  return scene;
+}
+
+const NO_MOVES: Moves = {};
 const isEmpty = (record: object) => Object.keys(record).length === 0;
 
 /** Draws a program as pages of shapes and text. What prints them, a PDF or a picture, only follows along. */
-export function compose({ checklist, programName, moves = {}, colors = {}, grades, date }: PaperInput, choices: PaperChoices): Page[] {
-  const scene = layout(checklist, { moves, paper: true });
+export function compose({ checklist, programName, moves = NO_MOVES, colors = {}, grades, date }: PaperInput, choices: PaperChoices): Page[] {
+  const scene = place(checklist, moves);
   const table = toChecklist(scene);
   const tints = choices.colors ? colors : {};
   const marks = choices.grades ? grades : undefined;
