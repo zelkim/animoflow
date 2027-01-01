@@ -10,7 +10,18 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "lint": "eslint . --max-warnings 0",
+    "types": "astro check",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "slop": "impeccable detect src dist/design/index.html",
+    "ds:check": "node scripts/ds-check.mjs",
+    "ds:new": "node scripts/ds-new.mjs",
+    "prove": "node scripts/prove-tests.mjs",
+    "mutate": "node scripts/mutate-changed.mjs",
+    "check:fast": "node scripts/check.mjs fast",
+    "check": "node scripts/check.mjs full"
   },
   "dependencies": {
     "@astrojs/react": "7.1.13",

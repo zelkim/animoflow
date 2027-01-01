@@ -1,0 +1,34 @@
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: fast checks, run: 'pnpm check:fast' }
+          - { name: browser and design, run: 'pnpm exec playwright install --with-deps chromium && pnpm e2e && pnpm slop' }
+          - { name: proof, run: 'pnpm prove origin/main', pr: true }
+          - { name: mutation, run: 'pnpm mutate origin/main', pr: true }
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with: { node-version-file: .nvmrc, cache: pnpm }
+      - run: pnpm install --frozen-lockfile
+      # Proof and mutation compare a branch with main, so they only run on pull requests.
+      - if: ${{ !matrix.pr || github.event_name == 'pull_request' }}
+        run: ${{ matrix.run }}
