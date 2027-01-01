@@ -1,9 +1,12 @@
+import { Badge } from '../Badge';
 import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { Stack } from './Stack';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <Stack>Ready</Stack> },
-  hostile: () => <Stack>{hostile.unbroken}</Stack>,
+  variants: {
+    Row: () => <Stack direction="row" gap="sm"><Badge>One</Badge><Badge>Two</Badge></Stack>,
+    Column: () => <Stack gap="sm" align="start"><Badge>One</Badge><Badge>Two</Badge></Stack>,
+  },
+  hostile: () => <Stack direction="row" gap="sm" wrap><Badge>{hostile.unbroken}</Badge><Badge>{hostile.unbroken}</Badge></Stack>,
 };

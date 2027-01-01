@@ -1,16 +1,18 @@
 # Stack
 
+Places items in a row or column with an even gap.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+All spacing between siblings comes from a Stack, never from margins.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Row or column, five gaps, alignment, optional wrapping.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Items may shrink. Turn on `wrap` for rows that can run out of space.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Use `as="ul"` with `as="li"` when the items are a list.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Equal-width columns. Use Grid.

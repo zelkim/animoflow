@@ -1,16 +1,18 @@
 # Icon
 
+The project's icon set.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+One place for every icon, so the same idea always looks the same.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Three sizes. Takes the color of the text around it.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Names describe meaning (`retry`), not shape.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Hidden from screen readers unless it has a `label`.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+A button. Use IconButton.

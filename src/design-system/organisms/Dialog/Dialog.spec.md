@@ -1,16 +1,18 @@
 # Dialog
 
+Asks for a decision or a few details on top of the page.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Short tasks that must be finished or dropped before going on.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Closed, opening, open, closing. Fades only when motion is reduced.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Title, one sentence, then the content. Long content scrolls inside.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Keeps focus inside, closes with Escape, and returns focus to what opened it.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Messages that need no answer. Use Notice.

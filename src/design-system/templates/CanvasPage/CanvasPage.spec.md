@@ -1,16 +1,18 @@
 # CanvasPage
 
+A title, tools, a large canvas and side content.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+The viewer, the editor and the submission pages.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+With or without tools and side content, which moves below the canvas on small screens.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Long titles wrap above the canvas.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+The canvas is a named region and the tools are a toolbar.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Reading pages. Use AppShell with a `reading` Box.

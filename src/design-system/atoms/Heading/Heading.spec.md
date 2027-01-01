@@ -1,16 +1,18 @@
 # Heading
 
+Page and section titles.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Gives the page an outline that people and screen readers can follow.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Levels 1 to 4, four sizes. Size follows level unless set.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Short. Long titles wrap.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Pick the level from the outline, then change `size` if it looks wrong. Never the other way round.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Bold text inside a paragraph. Use Text.

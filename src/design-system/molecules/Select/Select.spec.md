@@ -1,16 +1,18 @@
 # Select
 
+Picks one of a short list of options.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Choosing from about 15 options or fewer.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Nothing chosen, chosen, focus, disabled.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Long options are cut in the box and complete in the list.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+A native select, so the keyboard and phone pickers already work.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Hundreds of options, such as all programs. Add a searchable picker with that feature.

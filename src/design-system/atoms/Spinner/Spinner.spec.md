@@ -1,16 +1,18 @@
 # Spinner
 
+A small busy sign. Private: features get it through Button and DataRegion.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Shows that a small action is running.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Turning, or fading when motion is reduced.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+With a `label`, says what is happening.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+A labelled spinner is a status. Without a label its parent must be announced as busy.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Loading a page or panel. Use DataRegion with a skeleton.

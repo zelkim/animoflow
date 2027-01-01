@@ -1,9 +1,11 @@
+import { IconButton } from '../../atoms/IconButton';
 import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { Tooltip } from './Tooltip';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <Tooltip>Ready</Tooltip> },
-  hostile: () => <Tooltip>{hostile.unbroken}</Tooltip>,
+  variants: {
+    "Hover or focus": () => <Tooltip text="Copy link"><IconButton icon="copy" label="Copy" /></Tooltip>,
+  },
+  hostile: () => <Tooltip text={hostile.unbroken}><IconButton icon="info" label="Long tip" /></Tooltip>,
 };

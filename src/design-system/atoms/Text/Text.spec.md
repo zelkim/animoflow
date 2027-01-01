@@ -1,16 +1,18 @@
 # Text
 
+Every piece of text that is not a heading.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Keeps size, tone and wrapping consistent.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Six tones, four sizes, three weights, mono for codes, cut after 1 to 3 lines.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Unbroken text wraps instead of overflowing. Cut text keeps the full version in its title.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Tone never carries meaning alone: pair danger and warning with an icon or words.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Titles. Use Heading.

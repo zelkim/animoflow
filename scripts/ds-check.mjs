@@ -52,7 +52,10 @@ export function checkDesignSystem(root) {
     }
   }
 
-  for (const r of registry) if (!found.has(r.name)) problems.push(`registry.json: ${r.name} has no folder in ${r.level}`);
+  for (const r of registry) {
+    if (!found.has(r.name)) problems.push(`registry.json: ${r.name} has no folder in ${r.level}`);
+    if (!r.summary || r.summary === 'TODO') problems.push(`registry.json: ${r.name} needs a summary`);
+  }
 
   for (const file of readdirSync(path.join(root, 'src'), { recursive: true }))
     if (file.endsWith('.css') && file !== path.join('design-system', 'tokens', 'tokens.css'))

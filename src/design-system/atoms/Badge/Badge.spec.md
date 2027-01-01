@@ -1,16 +1,18 @@
 # Badge
 
+A short status word.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Marks one thing with its state.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Neutral, accent, warning, danger.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+One or two words. Longer text is cut.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Warning and danger add an icon, so color is not the only sign.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+A message that needs reading. Use Notice.

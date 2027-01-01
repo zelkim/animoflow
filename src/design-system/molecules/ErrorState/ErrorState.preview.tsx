@@ -2,8 +2,10 @@ import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { ErrorState } from './ErrorState';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <ErrorState>Ready</ErrorState> },
-  hostile: () => <ErrorState>{hostile.unbroken}</ErrorState>,
+  variants: {
+    "Our fault": () => <ErrorState what="The flowchart could not be loaded" fault="us" errorId="af-7Q2" onRetry={() => {}} />,
+    Offline: () => <ErrorState what="The programs could not be loaded" fault="network" onRetry={() => {}} />,
+  },
+  hostile: () => <ErrorState what={hostile.longTitle} fault="source" errorId={hostile.unbroken} onRetry={() => {}} />,
 };

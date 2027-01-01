@@ -1,9 +1,10 @@
-import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { Skeleton } from './Skeleton';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <Skeleton>Ready</Skeleton> },
-  hostile: () => <Skeleton>{hostile.unbroken}</Skeleton>,
+  variants: {
+    Text: () => <Skeleton shape="text" count={3} />,
+    Courses: () => <Skeleton shape="course" count={4} />,
+    Rows: () => <Skeleton shape="row" count={2} />,
+  },
 };

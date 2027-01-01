@@ -1,8 +1,22 @@
+import type { ReactNode } from 'react';
+import { Link } from '../../atoms/Link';
+
 export interface AppHeaderProps {
-  children?: React.ReactNode;
+  links: readonly { label: string; href: string }[];
+  /** The path of the page being shown. */
+  current: string;
+  /** Buttons at the end, such as the theme switch. */
+  actions?: ReactNode;
 }
 
-// TODO: build it from tokens and lower levels only.
-export function AppHeader(_props: AppHeaderProps) {
-  return null;
+export function AppHeader({ links, current, actions }: AppHeaderProps) {
+  return (
+    <div className="flex min-w-0 flex-wrap items-center gap-x-6 gap-y-1 px-4 py-2">
+      <a href="/" className="text-md font-semibold tracking-tight text-ink">animoflow</a>
+      <nav aria-label="Main" className="flex min-w-0 flex-1 flex-wrap gap-1">
+        {links.map((l) => <Link key={l.href} href={l.href} kind="nav" current={l.href === current}>{l.label}</Link>)}
+      </nav>
+      {actions && <div className="flex shrink-0 items-center gap-1">{actions}</div>}
+    </div>
+  );
 }

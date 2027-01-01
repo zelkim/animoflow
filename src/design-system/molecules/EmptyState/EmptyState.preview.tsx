@@ -2,8 +2,11 @@ import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { EmptyState } from './EmptyState';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <EmptyState>Ready</EmptyState> },
-  hostile: () => <EmptyState>{hostile.unbroken}</EmptyState>,
+  variants: {
+    "First use": () => <EmptyState reason="first-use" title="No versions yet" body="Your own copies of a flowchart are kept here. Pick a program to start one." action={{ label: 'Pick a program', onClick: () => {} }} />,
+    "Search found none": () => <EmptyState reason="no-results" things="programs" query="BSXX" onClear={() => {}} />,
+    "All done": () => <EmptyState reason="all-done" title="All caught up" body="Every submission has been reviewed." />,
+  },
+  hostile: () => <EmptyState reason="no-results" things="programs" query={hostile.unbroken} onClear={() => {}} />,
 };

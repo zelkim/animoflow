@@ -1,9 +1,12 @@
+import { Box } from '../Box';
+import { Text } from '../Text';
 import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { Grid } from './Grid';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <Grid>Ready</Grid> },
-  hostile: () => <Grid>{hostile.unbroken}</Grid>,
+  variants: {
+    Small: () => <Grid size="sm">{[1, 2, 3].map((n) => <Box key={n} border padding="sm"><Text>Item {n}</Text></Box>)}</Grid>,
+  },
+  hostile: () => <Grid size="sm">{[1, 2].map((n) => <Box key={n} border padding="sm"><Text>{hostile.unbroken}</Text></Box>)}</Grid>,
 };

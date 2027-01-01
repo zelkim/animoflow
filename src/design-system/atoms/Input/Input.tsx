@@ -1,8 +1,32 @@
-export interface InputProps {
-  children?: React.ReactNode;
+import type { InputHTMLAttributes, Ref } from 'react';
+import { cx } from '../../lib/cx';
+
+export interface InputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'className' | 'style' | 'onChange' | 'value'> {
+  /** Accessible name, when no visible label points at it. Prefer Field. */
+  label?: string;
+  value: string;
+  onChange: (value: string) => void;
+  invalid?: boolean;
+  /** Leaves room for an icon at the start. */
+  inset?: boolean;
+  ref?: Ref<HTMLInputElement>;
 }
 
-// TODO: build it from tokens and lower levels only.
-export function Input(_props: InputProps) {
-  return null;
+export function Input({ label, value, onChange, invalid = false, inset = false, type = 'text', ...rest }: InputProps) {
+  return (
+    <input
+      {...rest}
+      type={type}
+      value={value}
+      onChange={(event) => onChange(event.target.value)}
+      aria-label={label}
+      aria-invalid={invalid}
+      className={cx(
+        'block min-h-10 w-full min-w-0 rounded-md border bg-base py-2 text-md text-ink placeholder:text-muted',
+        'disabled:cursor-not-allowed disabled:opacity-50',
+        inset ? 'pr-10 pl-10' : 'px-3',
+        invalid ? 'border-danger' : 'border-control',
+      )}
+    />
+  );
 }

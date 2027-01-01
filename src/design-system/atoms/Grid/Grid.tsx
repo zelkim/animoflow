@@ -1,8 +1,19 @@
+import type { ReactNode } from 'react';
+import { cx } from '../../lib/cx';
+
+const styles = {
+  size: { sm: 'grid-fill-sm', md: 'grid-fill-md' },
+  gap: { sm: 'gap-2', md: 'gap-4', lg: 'gap-6' },
+};
+
 export interface GridProps {
-  children?: React.ReactNode;
+  children?: ReactNode;
+  as?: 'div' | 'ul';
+  /** The smallest width an item may have. The number of columns follows from the space. */
+  size?: keyof typeof styles.size;
+  gap?: keyof typeof styles.gap;
 }
 
-// TODO: build it from tokens and lower levels only.
-export function Grid(_props: GridProps) {
-  return null;
+export function Grid({ children, as: Tag = 'div', size = 'md', gap = 'md' }: GridProps) {
+  return <Tag className={cx('grid min-w-0', styles.size[size], styles.gap[gap])}>{children}</Tag>;
 }

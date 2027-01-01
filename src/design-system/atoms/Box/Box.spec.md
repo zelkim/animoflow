@@ -1,16 +1,18 @@
 # Box
 
+A plain container: surface, padding, border, sideways scroll.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Groups content on a surface. The lowest-level layout piece.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Surfaces: none, base, panel, raised, canvas. Optional border and sideways scroll.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Shrinks below its content, so long text inside can be cut or wrapped.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+A scrolling box takes keyboard focus and must have a `label`. Use `as` for landmarks.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+A titled section. Use Panel.

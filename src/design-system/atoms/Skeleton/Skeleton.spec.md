@@ -1,16 +1,18 @@
 # Skeleton
 
+A placeholder the size of the content to come.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Holds the space so nothing moves when content arrives.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Shapes: text, heading, course, row. Fades gently.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Use the same count and shape as the real content.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Hidden from screen readers. DataRegion announces the loading.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Labels and controls that are already known. Show the real ones.

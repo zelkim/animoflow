@@ -1,16 +1,18 @@
 # Field
 
+A labelled text box with hint and validation.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Every text input in a form.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Untouched, typing, invalid, refused by the server, disabled.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Errors say what is wrong and how to fix it. Long errors wrap.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Judges only after someone typed and left, then clears on the keystroke that fixes it. The message is tied to the input. Errors have an icon and words.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Searching. Use SearchField.

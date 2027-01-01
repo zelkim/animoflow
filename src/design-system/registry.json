@@ -2,189 +2,189 @@
   {
     "name": "Box",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "A plain container: surface, padding, border, sideways scroll.",
     "public": true,
     "content": true
   },
   {
     "name": "Stack",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "Places items in a row or column with an even gap.",
     "public": true,
     "content": true
   },
   {
     "name": "Grid",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "Equal-width columns that follow the available space.",
     "public": true,
     "content": true
   },
   {
     "name": "Text",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "Every piece of text that is not a heading.",
     "public": true,
     "content": true
   },
   {
     "name": "Heading",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "Page and section titles.",
     "public": true,
     "content": true
   },
   {
     "name": "Icon",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "The project's icon set.",
     "public": true,
-    "content": true
+    "content": false
   },
   {
     "name": "Link",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "Goes to another page or place.",
     "public": true,
     "content": true
   },
   {
     "name": "Button",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "Runs an action, and guards against double clicks.",
     "public": true,
     "content": true
   },
   {
     "name": "IconButton",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "A square button that shows only an icon.",
     "public": true,
-    "content": true
+    "content": false
   },
   {
     "name": "Input",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "A bare text box.",
     "public": true,
     "content": true
   },
   {
     "name": "Badge",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "A short status word.",
     "public": true,
     "content": true
   },
   {
     "name": "Spinner",
     "level": "atoms",
-    "summary": "TODO",
-    "public": true,
-    "content": true
+    "summary": "A small busy sign. Private: features get it through Button and DataRegion.",
+    "public": false,
+    "content": false
   },
   {
     "name": "Skeleton",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "A placeholder the size of the content to come.",
     "public": true,
-    "content": true
+    "content": false
   },
   {
     "name": "Field",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "A labelled text box with hint and validation.",
     "public": true,
     "content": true
   },
   {
     "name": "SearchField",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "A text box for finding things, with a clear button.",
     "public": true,
     "content": true
   },
   {
     "name": "Select",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "Picks one of a short list of options.",
     "public": true,
     "content": true
   },
   {
     "name": "Tooltip",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "A few words that name or explain a control.",
     "public": true,
     "content": true
   },
   {
     "name": "Notice",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "A message that stays until its cause is gone.",
     "public": true,
     "content": true
   },
   {
     "name": "EmptyState",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "Explains why there is nothing here, and what to do.",
     "public": true,
     "content": true
   },
   {
     "name": "ErrorState",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "Says what failed, whose fault it is, and offers a retry.",
     "public": true,
     "content": true
   },
   {
     "name": "CourseBox",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "One course on a flowchart: code and units.",
     "public": true,
     "content": true
   },
   {
     "name": "AppHeader",
     "level": "organisms",
-    "summary": "TODO",
+    "summary": "App name, main links and page-wide buttons.",
     "public": true,
     "content": true
   },
   {
     "name": "Panel",
     "level": "organisms",
-    "summary": "TODO",
+    "summary": "A titled section with a border.",
     "public": true,
     "content": true
   },
   {
     "name": "Dialog",
     "level": "organisms",
-    "summary": "TODO",
+    "summary": "Asks for a decision or a few details on top of the page.",
     "public": true,
     "content": true
   },
   {
     "name": "DataRegion",
     "level": "organisms",
-    "summary": "TODO",
+    "summary": "The only way to show fetched data. Handles loading, empty, error and refresh.",
     "public": true,
     "content": true
   },
   {
     "name": "AppShell",
     "level": "templates",
-    "summary": "TODO",
+    "summary": "The frame of every page: header, optional side navigation, content.",
     "public": true,
     "content": true
   },
   {
     "name": "CanvasPage",
     "level": "templates",
-    "summary": "TODO",
+    "summary": "A title, tools, a large canvas and side content.",
     "public": true,
     "content": true
   }

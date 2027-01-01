@@ -1,16 +1,18 @@
 # AppShell
 
+The frame of every page: header, optional side navigation, content.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Keeps navigation in place while content changes.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+With or without side navigation, which moves above the content on small screens.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Content may be any length.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+The first Tab offers "Skip to content". Header, navigation and main are landmarks.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Parts of a page.

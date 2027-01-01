@@ -1,16 +1,18 @@
 # ErrorState
 
+Says what failed, whose fault it is, and offers a retry.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Replaces content that could not be loaded.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Fault: us, network, source or you. With or without an error ID. Retrying. ID copied.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Plain words. Name the thing that failed.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Announced at once. Try again ignores double clicks.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+A failed refresh while old data is still shown. DataRegion shows a Notice.

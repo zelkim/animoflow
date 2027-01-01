@@ -1,8 +1,40 @@
+import type { ReactNode } from 'react';
+import { cx } from '../../lib/cx';
+import { Icon } from '../Icon';
+
+const styles = {
+  kind: {
+    text: 'text-accent underline decoration-line-strong underline-offset-4 hover:decoration-accent',
+    nav: 'rounded-sm px-2 py-1 text-sm font-medium',
+  },
+  current: 'bg-accent-soft text-accent',
+  rest: 'text-muted hover:bg-hover hover:text-ink',
+};
+
 export interface LinkProps {
-  children?: React.ReactNode;
+  children: ReactNode;
+  href: string;
+  /** `nav` for menus, `text` inside sentences. */
+  kind?: keyof typeof styles.kind;
+  current?: boolean;
+  external?: boolean;
 }
 
-// TODO: build it from tokens and lower levels only.
-export function Link(_props: LinkProps) {
-  return null;
+export function Link({ children, href, kind = 'text', current = false, external = false }: LinkProps) {
+  return (
+    <a
+      href={href}
+      aria-current={current ? 'page' : undefined}
+      {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}
+      className={cx('min-w-0 wrap-anywhere transition-colors', styles.kind[kind], kind === 'nav' && (current ? styles.current : styles.rest))}
+    >
+      {children}
+      {external && (
+        <>
+          <span className="ml-0.5 inline-block align-middle"><Icon name="external" size="sm" /></span>
+          <span className="sr-only"> (opens in a new tab)</span>
+        </>
+      )}
+    </a>
+  );
 }

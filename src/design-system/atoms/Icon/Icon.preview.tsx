@@ -1,9 +1,9 @@
-import { hostile } from '../../lib/hostile';
+import { Stack } from '../Stack';
 import type { Preview } from '../../lib/preview';
 import { Icon } from './Icon';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <Icon>Ready</Icon> },
-  hostile: () => <Icon>{hostile.unbroken}</Icon>,
+  variants: {
+    Set: () => <Stack direction="row" gap="md" wrap>{(['search', 'x', 'check', 'copy', 'retry', 'external', 'chevron-down', 'info', 'success', 'warning', 'alert', 'note', 'layers', 'flow', 'sun', 'moon'] as const).map((n) => <Icon key={n} name={n} size="lg" />)}</Stack>,
+  },
 };

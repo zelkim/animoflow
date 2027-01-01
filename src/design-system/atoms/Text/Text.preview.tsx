@@ -1,9 +1,13 @@
+import { Stack } from '../Stack';
 import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { Text } from './Text';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <Text>Ready</Text> },
-  hostile: () => <Text>{hostile.unbroken}</Text>,
+  variants: {
+    Tones: () => <Stack gap="xs">{(['ink', 'body', 'muted', 'accent', 'warning', 'danger'] as const).map((t) => <Text key={t} tone={t}>Tone: {t}</Text>)}</Stack>,
+    Sizes: () => <Stack gap="xs">{(['xs', 'sm', 'md', 'lg'] as const).map((s) => <Text key={s} size={s}>Size: {s}</Text>)}</Stack>,
+    Code: () => <Text mono>CCPROG1</Text>,
+  },
+  hostile: () => <Stack gap="sm"><Text>{hostile.unbroken}</Text><Text lines={2}>{hostile.longTitle}</Text></Stack>,
 };

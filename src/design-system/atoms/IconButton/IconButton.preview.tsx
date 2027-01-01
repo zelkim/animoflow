@@ -1,9 +1,11 @@
-import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { IconButton } from './IconButton';
 
-// TODO: one variant per state in the spec.
 export const preview: Preview = {
-  variants: { Default: () => <IconButton>Ready</IconButton> },
-  hostile: () => <IconButton>{hostile.unbroken}</IconButton>,
+  variants: {
+    Default: () => <IconButton icon="x" label="Close" />,
+    On: () => <IconButton icon="moon" label="Dark theme" pressed />,
+    Busy: () => <IconButton icon="retry" label="Refresh" pending />,
+    Disabled: () => <IconButton icon="copy" label="Copy" disabled />,
+  },
 };

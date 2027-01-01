@@ -1,16 +1,18 @@
 # Panel
 
+A titled section with a border.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Groups one topic, such as options, a legend or a canvas.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+With or without icon, actions and padding.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+The title is short. Long titles wrap.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+A region named by its title, which is a level 2 heading.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Panels inside panels. Use Box or Stack inside.

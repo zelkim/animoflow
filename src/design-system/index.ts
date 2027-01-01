@@ -1,3 +1,4 @@
+// The only way into the design system. Features import from '@/design-system'.
 export * from './atoms/Box';
 export * from './atoms/Stack';
 export * from './atoms/Grid';
@@ -9,7 +10,6 @@ export * from './atoms/Button';
 export * from './atoms/IconButton';
 export * from './atoms/Input';
 export * from './atoms/Badge';
-export * from './atoms/Spinner';
 export * from './atoms/Skeleton';
 export * from './molecules/Field';
 export * from './molecules/SearchField';

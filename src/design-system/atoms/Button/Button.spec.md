@@ -1,16 +1,18 @@
 # Button
 
+Runs an action, and guards against double clicks.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+The only way to trigger an action with a text label.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Primary, secondary, ghost, danger; hover, pressed, focus, disabled, busy. One primary button per view.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+A verb and an object, such as "Save version". The label stays in place while busy, so the width never changes.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Stays focusable while busy and is announced as busy. `type` is `button` unless set to `submit`.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Going to another page. Use Link.

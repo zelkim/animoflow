@@ -1,16 +1,18 @@
 # IconButton
 
+A square button that shows only an icon.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Compact, repeated actions where the icon is well known.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Default, hover, pressed, focus, disabled, busy, and on/off with `pressed`.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+No visible text. `label` is required.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+`label` is its name. Wrap it in Tooltip when the icon is not obvious.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+The main action on a page. Use Button.

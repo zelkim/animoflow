@@ -1,16 +1,18 @@
 # Grid
 
+Equal-width columns that follow the available space.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Lays out cards or tiles without choosing a column count.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Two minimum widths: sm (11rem) and md (18rem). One column on a phone.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Items may shrink below their content.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Keeps reading order. Use `as="ul"` for lists.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+A single row or column. Use Stack.

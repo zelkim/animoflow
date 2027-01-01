@@ -1,16 +1,18 @@
 # Link
 
+Goes to another page or place.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Navigation, in sentences (`text`) or menus (`nav`).
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Default, hover, focus, current page, external.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Say where it goes. Never "click here". Long text wraps.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+The current page has `aria-current`. External links say they open a new tab.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Doing something on this page. Use Button.

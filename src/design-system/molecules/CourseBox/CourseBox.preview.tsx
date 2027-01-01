@@ -1,9 +1,21 @@
+import { useState } from 'react';
+import { Stack } from '../../atoms/Stack';
 import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { CourseBox } from './CourseBox';
 
-// TODO: one variant per state in the spec.
+function Example() {
+  const [selected, setSelected] = useState(true);
+  return <CourseBox code="CSSWENG" title="Software Engineering" units={3} selected={selected} onSelect={() => setSelected(!selected)} />;
+}
+
 export const preview: Preview = {
-  variants: { Default: () => <CourseBox>Ready</CourseBox> },
-  hostile: () => <CourseBox>{hostile.unbroken}</CourseBox>,
+  variants: {
+    Plain: () => <CourseBox code="CCPROG1" units={3} />,
+    Selectable: () => <Example />,
+    "Non-academic": () => <CourseBox code="NSTP-01" units={3} nonAcademic />,
+    "Units not set": () => <CourseBox code="STELEC1" units={null} />,
+    "With a requirement": () => <CourseBox code="PRCACTY" units={6} note="CGPA of 2.0" />,
+  },
+  hostile: () => <Stack gap="sm"><CourseBox code={hostile.unbroken} units={null} note={hostile.longTitle} /><CourseBox code={hostile.longCode} units={1.5} nonAcademic /></Stack>,
 };

@@ -1,16 +1,18 @@
 # AppHeader
 
+App name, main links and page-wide buttons.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+The same top bar on every page.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+One link is current. Wraps on phones.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Link labels are one word when possible.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+The main navigation landmark, with the current page announced.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Links inside one page. Use the AppShell sidebar.

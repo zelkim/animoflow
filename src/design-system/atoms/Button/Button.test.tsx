@@ -16,7 +16,7 @@ it('[B2] while an action runs, the label stays and the button is announced as bu
   expect(button).toHaveAttribute('aria-busy', 'true');
   expect(button).toHaveAttribute('aria-disabled', 'true');
 });
-it('[B3] when the action finishes, the button works again', async () => {
+it('[B3] when the action finishes, the button can be used again', async () => {
   const request = deferred<void>();
   const save = vi.fn(() => request.promise);
   const { user } = renderUi(<Button onClick={save}>Save</Button>);
@@ -25,7 +25,7 @@ it('[B3] when the action finishes, the button works again', async () => {
   await user.click(screen.getByRole('button'));
   expect(save).toHaveBeenCalledTimes(2);
 });
-it('[B4] when the action fails, the button works again', async () => {
+it('[B4] when the action fails, the button can be used again', async () => {
   const request = deferred<void>();
   const save = vi.fn(() => request.promise.catch(() => undefined));
   const { user } = renderUi(<Button onClick={save}>Save</Button>);

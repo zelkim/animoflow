@@ -122,6 +122,10 @@
 @utility grid-fill-md {
   grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
 }
+@utility appear {
+  /* For things that enter and leave. Pair with a duration and ease-out. */
+  transition-property: opacity, transform;
+}
 @utility press {
   /* The shared press response: 0.97, and nothing when motion is reduced. */
   transition: transform 120ms var(--ease-out), background-color 120ms var(--ease-out), border-color 120ms var(--ease-out);

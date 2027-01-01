@@ -1,16 +1,18 @@
 # Notice
 
+A message that stays until its cause is gone.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Tells people about a lasting situation, such as an incomplete source or a failed refresh.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Info, success, warning, danger, with an optional action.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+The title says what happened. The body says what it means for them.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Danger is announced at once, the rest at a pause. Always an icon and words.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+A failure that replaces the content. Use ErrorState.

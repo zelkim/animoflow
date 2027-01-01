@@ -1,16 +1,18 @@
 # SearchField
 
+A text box for finding things, with a clear button.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Filters or searches a list.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Empty, with text (shows Clear), focus.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Long searches scroll inside the box.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Escape and the clear button empty it and keep the cursor in it.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Entering data. Use Field.

@@ -1,16 +1,18 @@
 # Tooltip
 
+A few words that name or explain a control.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Names an icon or adds a shortcut.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Closed, open after 500 ms on hover, open at once on keyboard focus.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+A few words. Long text wraps.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Describes its control even while closed. Escape closes it. Phones have no hover, so never put needed information only here.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Instructions or errors. Use Text or Notice.

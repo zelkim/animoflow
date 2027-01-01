@@ -1,16 +1,18 @@
 # EmptyState
 
+Explains why there is nothing here, and what to do.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Replaces a list or chart that has no items.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+First use (with an action), no results (with the search and Clear), all done.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Title of three or four words, then one sentence. `reason` is required so the words fit the cause.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+The title is a heading.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Loading or failed requests. DataRegion handles both.

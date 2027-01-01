@@ -1,16 +1,18 @@
 # DataRegion
 
+The only way to show fetched data. Handles loading, empty, error and refresh.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Makes the five states impossible to forget: loading, empty, failed, refreshing, loaded.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Loading: nothing for 500 ms, then the skeleton for at least 200 ms. Empty. Failed first load. Refreshing: rows stay, dimmed. Failed refresh: rows stay, with a notice. Loaded.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+`null` means not loaded yet. An empty list means there are none. Never turn a failure into an empty list.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Announced as busy while loading or refreshing.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Data that is already on the page.

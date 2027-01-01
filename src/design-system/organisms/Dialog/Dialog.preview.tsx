@@ -1,9 +1,23 @@
+import { useState } from 'react';
+import { Button } from '../../atoms/Button';
 import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { Dialog } from './Dialog';
 
-// TODO: one variant per state in the spec.
+function Example({ title = 'Share this version', description = 'Anyone with the link can open a copy.' }: { title?: string; description?: string }) {
+  const [open, setOpen] = useState(false);
+  const close = () => setOpen(false);
+  return (
+    <>
+      <Button onClick={() => setOpen(true)}>Open dialog</Button>
+      <Dialog open={open} onClose={close} title={title} description={description} actions={<Button variant="primary" onClick={close}>Done</Button>} />
+    </>
+  );
+}
+
 export const preview: Preview = {
-  variants: { Default: () => <Dialog>Ready</Dialog> },
-  hostile: () => <Dialog>{hostile.unbroken}</Dialog>,
+  variants: {
+    "Open it": () => <Example />,
+  },
+  hostile: () => <Example title={hostile.longTitle} description={hostile.unbroken} />,
 };

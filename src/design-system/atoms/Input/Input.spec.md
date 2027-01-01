@@ -1,16 +1,18 @@
 # Input
 
+A bare text box.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+The building block for Field and SearchField.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Default, focus, invalid, disabled.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Long values scroll inside the box.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Needs a `label`, or a visible label pointing at its `id`.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Forms. Use Field, which adds the label, hint and error.
