@@ -278,5 +278,19 @@
     "summary": "Shows pages the way they will be printed.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "Popover",
+    "level": "molecules",
+    "summary": "A few controls that open beside their button.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "BadgePicker",
+    "level": "organisms",
+    "summary": "Picks one short value, shown as a colored badge.",
+    "public": true,
+    "content": true
   }
 ]

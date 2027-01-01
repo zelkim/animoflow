@@ -18,3 +18,4 @@ export function withHalf(choices: PaperChoices, half: 'flowchart' | 'checklist',
   const next = { ...choices, [half]: on };
   return next.flowchart || next.checklist ? next : choices;
 }
+export const gradeColorsOf = (_marks: Marks): Record<string, PaperColor> => ({});

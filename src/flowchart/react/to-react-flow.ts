@@ -3,7 +3,7 @@ import type { CourseColor } from '@/design-system';
 import { BOX, related, type Course, type PlacedColumn, type Scene } from '../engine';
 
 /** A student's own color and note, by box key. */
-export type Marks = Record<string, { color?: CourseColor | undefined; note?: string | undefined }>;
+export type Marks = Record<string, { color?: CourseColor | undefined; note?: string | undefined; /** The color says how it was graded. Nobody picked it. */ fromGrade?: boolean }>;
 export type CourseNodeData = { course: Course; note: string; color: CourseColor | null; comment: string; selected: boolean; dimmed: boolean };
 export type TermNodeData = { column: PlacedColumn; startsYear: boolean };
 /** `odd`: the prerequisite comes in the same or a later term. */

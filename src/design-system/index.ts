@@ -40,3 +40,5 @@ export * from './molecules/Tabs';
 export * from './organisms/CourseTable';
 export * from './atoms/Switch';
 export * from './molecules/PagePreview';
+export * from './molecules/Popover';
+export * from './organisms/BadgePicker';

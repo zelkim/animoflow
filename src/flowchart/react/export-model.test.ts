@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import type { PaperChoices } from '../document';
-import { colorsOf, fileNames, withHalf } from './export-model';
+import { colorsOf, fileNames, gradeColorsOf, withHalf } from './export-model';
 
 const both: PaperChoices = { flowchart: true, checklist: true, colors: true, grades: false, paper: 'long' };
 
@@ -20,4 +20,8 @@ it('[B4] one half can be turned off, but not both', () => {
   expect([chart.flowchart, chart.checklist]).toEqual([true, false]);
   expect(withHalf(chart, 'flowchart', false)).toEqual(chart);
   expect(withHalf(chart, 'checklist', true)).toEqual(both);
+});
+it('[B5] keeps the colors of grades apart from the ones someone picked, so a page cannot give grades away', () => {
+  const marks = { A: { color: 'lime' as const, fromGrade: true }, B: { color: 'pink' as const } };
+  expect([colorsOf(marks), gradeColorsOf(marks)]).toEqual([{ B: 'pink' }, { A: 'lime' }]);
 });

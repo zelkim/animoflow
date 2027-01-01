@@ -33,3 +33,10 @@ export async function choose(page: Page, label: string, option: string) {
   await page.getByRole('option', { name: option, exact: true }).click();
   await page.getByRole('listbox').waitFor({ state: 'hidden' });
 }
+/** Opens a grade badge and picks a grade by its full name. */
+export async function giveGrade(page: Page, label: string, grade: string) {
+  await page.getByRole('button', { name: new RegExp(`^${label}, `) }).click();
+  const popover = page.getByRole('dialog', { name: label, exact: true });
+  await popover.getByRole('button', { name: grade, exact: true }).click();
+  await popover.waitFor({ state: 'hidden' });
+}

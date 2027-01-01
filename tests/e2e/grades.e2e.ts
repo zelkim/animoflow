@@ -1,13 +1,13 @@
 import { expect, test, type Page } from '@playwright/test';
-import { api, choose, violations } from './api';
+import { api, giveGrade, violations } from './api';
 
 const open = async (page: Page) => {
   await api(page);
   await page.goto('/mine/edit?program=BSCS-ST&id=123&view=checklist');
   await page.getByRole('table').first().waitFor();
 };
-const grade = (page: Page, code: string) => page.getByRole('combobox', { name: `Grade for ${code}`, exact: true });
-const give = (page: Page, code: string, value: string) => choose(page, `Grade for ${code}`, value);
+const grade = (page: Page, code: string) => page.getByRole('button', { name: new RegExp(`^Grade for ${code}, `) });
+const give = (page: Page, code: string, value: string) => giveGrade(page, `Grade for ${code}`, value);
 
 test('[B1] a grade is saved at once, adds up, can be undone, and is there after a reload', async ({ page }) => {
   await open(page);
@@ -20,7 +20,7 @@ test('[B1] a grade is saved at once, adds up, can be undone, and is there after 
   await expect(page.getByText('GPA 2.750')).toBeVisible();
   await expect(page.getByRole('table', { name: 'Year 1, Term 1' }).getByRole('row', { name: /^Total/ })).toContainText('2.750');
   await page.getByRole('button', { name: 'Undo' }).click();
-  await expect(grade(page, 'NSTP101')).toHaveText('None');
+  await expect(page.getByRole('button', { name: 'Grade for NSTP101, none' })).toBeVisible();
   await page.reload();
   await expect(grade(page, 'CCPROG1')).toHaveText('4.0');
   await expect(page.getByText('not an official record')).toBeVisible();
@@ -30,7 +30,7 @@ test('[B2] a grade can also be given in the details of a course, on the flowchar
   await api(page);
   await page.goto('/mine/edit?program=BSCS-ST&id=123');
   await page.getByRole('button', { name: /^CCPROG1,/ }).click();
-  await choose(page, 'Grade', '3.5');
+  await giveGrade(page, 'Grade', '3.5');
   await page.getByRole('tab', { name: 'Checklist' }).click();
   await expect(grade(page, 'CCPROG1')).toHaveText('3.5');
 });
@@ -54,7 +54,7 @@ test('[B3] a share link has no grades until the switch is turned on', async ({ p
     await other.goto(address.replace('#', '?view=checklist#'));
     await other.getByRole('table').first().waitFor();
     await expect(other.getByRole('table', { name: 'Year 1, Term 1' }).getByRole('cell', { name: '4.0', exact: true })).toHaveCount(shown);
-    await expect(other.getByRole('combobox')).toHaveCount(0);
+    await expect(other.getByRole('button', { name: /^Grade for/ })).toHaveCount(0);
   }
 });
 

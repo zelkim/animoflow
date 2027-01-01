@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test, type Download, type Page } from '@playwright/test';
-import { api, choose, openChart, violations } from './api';
+import { api, choose, giveGrade, openChart, violations } from './api';
 
 const open = (page: Page) => page.getByRole('button', { name: 'Export', exact: true }).click();
 const toggle = (page: Page, name: string) => page.getByRole('switch', { name, exact: true });
@@ -14,7 +14,7 @@ const saved = async (page: Page, button: string) => {
 };
 const mine = async (page: Page) => {
   await page.goto('/mine/edit?program=BSCS-ST&id=123&view=checklist');
-  await choose(page, 'Grade for CCPROG1', '4.0');
+  await giveGrade(page, 'Grade for CCPROG1', '4.0');
   await page.getByRole('row').getByRole('button', { name: 'CCPROG1', exact: true }).click();
   await page.getByRole('radio', { name: 'Blue' }).check({ force: true });
 };

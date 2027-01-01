@@ -30,6 +30,8 @@ export interface PaperInput {
   moves?: Moves;
   /** By box key. */
   colors?: Record<string, PaperColor>;
+  /** What the grades color, by box key. Only shown together with the grades. */
+  gradeColors?: Record<string, PaperColor>;
   grades?: PaperGrades;
   /** As printed in the footer. */
   date: string;
