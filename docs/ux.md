@@ -17,7 +17,7 @@ Every screen that shows data has five states: **loading, empty, error, overflow,
 
 | Rule | How |
 |---|---|
-| Show small, reversible changes at once. Undo them with a message if saving fails | With the first feature that saves |
+| Show small, reversible changes at once. Undo them with a message if saving fails | `useVersion` keeps the change and shows a lasting warning instead, because the work exists nowhere else |
 | Never do that for deleting, submitting or approving | Wait for the answer, `Button` busy |
 | One click, one request. The button keeps its width | Return the promise from `Button onClick` |
 | A refused save keeps everything typed, and says why at the top | `Field serverError` and `Notice` |
@@ -58,4 +58,4 @@ Title of three or four words, then one sentence. `EmptyState` asks for the reaso
 
 ## Keyboard and screen readers
 
-Everything works without a mouse. Focus is always visible. Text contrast is at least 4.5:1. Control lines are faint, so each control also has a visible label or icon. Controls are 32 or 36 px tall with a mouse and at least 44 px on a touch screen. The components do this. Layouts must survive 320 px and text at 200%.
+Everything works without a mouse. Focus is always visible. Text contrast is at least 4.5:1. Control lines are faint, so each control also has a visible label or icon. Color swatches are 24 px. Other controls are 32 or 36 px tall with a mouse and at least 44 px on a touch screen. The components do this. Layouts must survive 320 px and text at 200%.

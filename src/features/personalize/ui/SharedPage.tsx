@@ -1,1 +1,67 @@
-export const SharedPage = () => null;
+import { useEffect, useMemo, useState } from 'react';
+import { AppHeader, AppShell, Button, EmptyState, Notice, Stack, Text } from '@/design-system';
+import { CourseDetails, Overview, Workspace } from '@/flowchart/react';
+import { LINKS, versionPath } from '@/shared/navigation';
+import { decodeVersion } from '../model/share';
+import { saveVersion } from '../model/storage';
+import { movesOf, type Version } from '../model/version';
+
+const header = <AppHeader links={LINKS} current="" />;
+
+export function SharedPage() {
+  const [version, setVersion] = useState<Version | null | undefined>(undefined);
+  useEffect(() => {
+    const read = () => void decodeVersion(window.location.hash.slice(1)).then(setVersion);
+    read();
+    window.addEventListener('hashchange', read);
+    return () => window.removeEventListener('hashchange', read);
+  }, []);
+
+  if (version === undefined) return <AppShell header={header}>{null}</AppShell>;
+  if (version === null)
+    return (
+      <AppShell header={header}>
+        <EmptyState reason="first-use" title="This link is damaged" body="Part of it is missing, often because a chat app cut it. Ask for the link again, or for the file." action={{ label: 'Pick a program', onClick: () => window.location.assign('/') }} />
+      </AppShell>
+    );
+  return <Shared key={version.id} version={version} />;
+}
+
+function Shared({ version }: { version: Version }) {
+  const [refused, setRefused] = useState(false);
+  const moves = useMemo(() => movesOf(version), [version]);
+  const copy = () => {
+    if (saveVersion({ ...version, updatedAt: new Date().toISOString() })) window.location.assign(versionPath(version.id));
+    else setRefused(true);
+  };
+  return (
+    <Workspace
+      header={header}
+      title={version.name || 'Untitled version'}
+      program={version.program}
+      id={version.batchId}
+      moves={moves}
+      marks={version.changes}
+      tools={<Button size="sm" icon="copy" onClick={copy}>Save a copy</Button>}
+      sideLabel="About this version"
+      side={({ scene, picked, select }) => (
+        <Stack gap="lg">
+          {refused && <Notice tone="danger" title="The copy could not be saved">Your browser is out of room or blocks storage.</Notice>}
+          {picked ? (
+            <CourseDetails details={picked} onSelect={select}><Remark version={version} course={picked.box.key} /></CourseDetails>
+          ) : (
+            <>
+              <Notice title="Someone shared this version">{`It is their own plan for ${version.program}, ID ${version.batchId}, not an official flowchart.`}</Notice>
+              {scene && <Overview scene={scene} />}
+            </>
+          )}
+        </Stack>
+      )}
+    />
+  );
+}
+
+function Remark({ version, course }: { version: Version; course: string }) {
+  const note = version.changes[course]?.note;
+  return note ? <Stack gap="xs"><Text size="xs" tone="muted">Their note</Text><Text>{note}</Text></Stack> : null;
+}

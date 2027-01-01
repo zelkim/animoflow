@@ -1,6 +1,7 @@
 import { useId, useState } from 'react';
 import { Icon } from '../../atoms/Icon';
 import { Input } from '../../atoms/Input';
+import { TextArea } from '../../atoms/TextArea';
 import { Text } from '../../atoms/Text';
 
 export interface FieldProps {
@@ -14,20 +15,27 @@ export interface FieldProps {
   hint?: string;
   placeholder?: string;
   disabled?: boolean;
+  /** Can be selected and copied, not changed. */
+  readOnly?: boolean;
+  /** For a few lines of text. */
+  multiline?: boolean;
+  /** Stops at this length and shows how much is used. */
+  maxLength?: number;
 }
 
-export function Field({ label, value, onChange, validate, serverError, hint, placeholder, disabled }: FieldProps) {
+export function Field({ label, value, onChange, validate, serverError, hint, placeholder, disabled, readOnly, multiline = false, maxLength }: FieldProps) {
   const id = useId();
   const [typed, setTyped] = useState(false);
   const [left, setLeft] = useState(false);
   // Only judge what someone has finished typing. After that, follow every keystroke so a fix clears it.
   const error = (left ? validate?.(value) : null) ?? serverError ?? null;
-  const message = error ?? hint;
+  const message = error ?? hint ?? (maxLength ? `${value.length} of ${maxLength} characters` : undefined);
+  const Box = multiline ? TextArea : Input;
 
   return (
     <div className="flex min-w-0 flex-col gap-1">
       <label htmlFor={id} className="text-sm font-medium text-ink">{label}</label>
-      <Input
+      <Box
         id={id}
         value={value}
         onChange={(next) => {
@@ -39,6 +47,8 @@ export function Field({ label, value, onChange, validate, serverError, hint, pla
         aria-describedby={message ? `${id}-message` : undefined}
         placeholder={placeholder}
         disabled={disabled}
+        readOnly={readOnly}
+        maxLength={maxLength}
       />
       {message && (
         <span id={`${id}-message`} className="flex min-w-0 items-start gap-1 text-sm">

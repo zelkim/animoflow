@@ -33,6 +33,23 @@
   --color-line-faint: oklch(1 0 0 / 6%); /* between regions and sections */
   --color-line-input: oklch(1 0 0 / 12%); /* --input */
 
+  /* Ours: what students color their courses with. Bright enough for a line, and as a tint behind white text. */
+  --color-tag-red: oklch(0.72 0.17 22);
+  --color-tag-red-soft: color-mix(in srgb, var(--color-tag-red) 26%, var(--color-base));
+  --color-tag-orange: oklch(0.76 0.16 55);
+  --color-tag-orange-soft: color-mix(in srgb, var(--color-tag-orange) 26%, var(--color-base));
+  --color-tag-yellow: oklch(0.84 0.16 95);
+  --color-tag-yellow-soft: color-mix(in srgb, var(--color-tag-yellow) 26%, var(--color-base));
+  --color-tag-lime: oklch(0.84 0.19 128);
+  --color-tag-lime-soft: color-mix(in srgb, var(--color-tag-lime) 26%, var(--color-base));
+  --color-tag-teal: oklch(0.79 0.12 195);
+  --color-tag-teal-soft: color-mix(in srgb, var(--color-tag-teal) 26%, var(--color-base));
+  --color-tag-blue: oklch(0.72 0.14 250);
+  --color-tag-blue-soft: color-mix(in srgb, var(--color-tag-blue) 26%, var(--color-base));
+  --color-tag-violet: oklch(0.72 0.16 295);
+  --color-tag-violet-soft: color-mix(in srgb, var(--color-tag-violet) 26%, var(--color-base));
+  --color-tag-pink: oklch(0.76 0.16 350);
+  --color-tag-pink-soft: color-mix(in srgb, var(--color-tag-pink) 26%, var(--color-base));
   --color-wire: oklch(0.5 0.01 260); /* ours: prerequisite arrows, 3:1 on the canvas */
 
   /* Hierarchy is two tones: what matters is white, the rest is muted. */
@@ -150,10 +167,11 @@
   transition-property: opacity, transform;
 }
 @utility press {
-  /* The shared press response: 0.97, and nothing when motion is reduced. */
+  /* The shared press response: 0.97, and nothing when motion is reduced.
+     Something being dragged is held, not pressed, so it goes back to its real size. */
   transition: transform 120ms var(--ease-out), background-color 120ms var(--ease-out), border-color 120ms var(--ease-out);
   @media (prefers-reduced-motion: no-preference) {
-    &:active:not([aria-disabled='true']) { transform: scale(0.97); }
+    &:active:not([aria-disabled='true'], .dragging *) { transform: scale(0.97); }
   }
 }
 

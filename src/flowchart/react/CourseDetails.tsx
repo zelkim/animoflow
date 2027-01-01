@@ -1,13 +1,22 @@
+import type { ReactNode } from 'react';
 import { Button, IconButton, Notice, Section, Stack, Text } from '@/design-system';
 import { describeUnits } from '@/shared/format';
 import type { Details, Related } from './details';
 
-export function CourseDetails({ details, onSelect }: { details: Details; onSelect: (id: string | null) => void }) {
+export interface CourseDetailsProps {
+  details: Details;
+  onSelect: (id: string | null) => void;
+  /** What can be done with the course, above what is known about it. */
+  children?: ReactNode;
+}
+
+export function CourseDetails({ details, onSelect, children }: CourseDetailsProps) {
   const { course, when, hard, soft, together, opens, warning } = details;
   const nothing = !hard.length && !soft.length && !together.length && !course.preNotes;
   return (
     <Section title={course.code} description={course.title} actions={<IconButton icon="x" label="Close details" size="sm" onClick={() => onSelect(null)} />}>
       <Stack gap="md">
+        {children}
         <Stack gap="none">
           <Text>{when}</Text>
           <Text tone="muted">{describeUnits(course.units)}</Text>

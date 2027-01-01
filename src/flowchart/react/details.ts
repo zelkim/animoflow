@@ -1,4 +1,4 @@
-import type { Course, Scene } from '../engine';
+import type { Course, PlacedBox, Scene } from '../engine';
 
 export interface Related {
   code: string;
@@ -7,6 +7,7 @@ export interface Related {
   why?: string;
 }
 export interface Details {
+  box: PlacedBox;
   course: Course;
   when: string;
   hard: Related[];
@@ -36,13 +37,15 @@ export function details(scene: Scene, id: string): Details | null {
     return near ? { code, id: near.id } : { code, id: null, why: 'not on this chart' };
   };
   const odd = before.find((l) => l.direction !== 'forward');
+  const byHand = box.moved || scene.boxes.some((b) => b.id === odd?.from && b.moved);
   return {
+    box,
     course,
     when: `Year ${column.year}, Term ${column.term}${column.academicYear ? ` (${column.academicYear})` : ''}`,
     hard: course.pre.map(one),
     soft: course.softPre.filter((c) => !course.pre.includes(c)).map(one),
     together: course.coreq.map(together),
     opens: scene.lines.filter((l) => l.from === id).map((l) => ({ code: codeOf(l.to), id: l.to })),
-    warning: odd ? `The checklist schedules ${codeOf(odd.from)} in ${odd.direction === 'same' ? 'the same' : 'a later'} term.` : null,
+    warning: odd ? `${byHand ? 'You placed' : 'The checklist schedules'} ${codeOf(odd.from)} in ${odd.direction === 'same' ? 'the same' : 'a later'} term.` : null,
   };
 }

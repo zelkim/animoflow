@@ -1,16 +1,18 @@
 # FileButton
 
+Opens a file from the device.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Brings in something saved earlier. Looks like a secondary Button.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Default, hover, pressed, focus.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+A verb and an object, such as "Open a file". Long text wraps.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+A real file input with its label, so the keyboard and screen readers treat it as one.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Any other action. Use Button.

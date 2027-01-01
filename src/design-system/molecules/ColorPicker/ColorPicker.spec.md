@@ -1,16 +1,18 @@
 # ColorPicker
 
+Picks one of eight colors for a course, or none.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+Lets students color their own flowchart with colors that are readable on black.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+None chosen, one chosen (marked with a check), hover, focus.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Fixed: no color and the eight `tag` colors. There is no free color, because most would be unreadable.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+A radio group. Each color is read out by name, and arrow keys move between them. The check means color is not the only sign.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Anything with a meaning of its own, such as errors. Use a tone.

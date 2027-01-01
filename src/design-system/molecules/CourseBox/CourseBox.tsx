@@ -1,6 +1,7 @@
 import { Fragment, type FocusEvent } from 'react';
 import { describeUnits, formatUnits } from '@/shared/format';
 import { Icon } from '../../atoms/Icon';
+import type { CourseColor } from '../../lib/course-colors';
 import { cx } from '../../lib/cx';
 
 const styles = {
@@ -9,6 +10,12 @@ const styles = {
   selected: 'border-accent bg-accent-soft text-ink',
   // Quieter by color, not by fading, so it can still be read.
   dimmed: 'border-line-faint bg-base text-muted',
+  color: {
+    red: 'border-tag-red bg-tag-red-soft text-ink', orange: 'border-tag-orange bg-tag-orange-soft text-ink',
+    yellow: 'border-tag-yellow bg-tag-yellow-soft text-ink', lime: 'border-tag-lime bg-tag-lime-soft text-ink',
+    teal: 'border-tag-teal bg-tag-teal-soft text-ink', blue: 'border-tag-blue bg-tag-blue-soft text-ink',
+    violet: 'border-tag-violet bg-tag-violet-soft text-ink', pink: 'border-tag-pink bg-tag-pink-soft text-ink',
+  },
   rest: 'border-line bg-panel text-ink',
 };
 
@@ -25,6 +32,9 @@ export interface CourseBoxProps {
   nonAcademic?: boolean;
   /** A printed requirement that is not a course, such as "CGPA of 2.0". */
   note?: string;
+  /** A student's own color and note. */
+  color?: CourseColor | null;
+  comment?: string;
   selected?: boolean;
   /** Not part of the chain being followed. */
   dimmed?: boolean;
@@ -32,17 +42,18 @@ export interface CourseBoxProps {
   onFocus?: (event: FocusEvent<HTMLButtonElement>) => void;
 }
 
-export function CourseBox({ code, title, units, nonAcademic = false, note, selected = false, dimmed = false, onSelect, onFocus }: CourseBoxProps) {
-  const spoken = [code, title, describeUnits(units, nonAcademic), note].filter(Boolean).join(', ');
-  const className = cx(styles.box, selected ? styles.selected : dimmed ? styles.dimmed : styles.rest);
+export function CourseBox({ code, title, units, nonAcademic = false, note, color = null, comment, selected = false, dimmed = false, onSelect, onFocus }: CourseBoxProps) {
+  const spoken = [code, title, describeUnits(units, nonAcademic), note, color, comment && `note: ${comment}`].filter(Boolean).join(', ');
+  const className = cx(styles.box, color && !(dimmed && !selected) ? cx(styles.color[color], selected && 'outline-2 outline-offset-2 outline-accent') : selected ? styles.selected : dimmed ? styles.dimmed : styles.rest);
   const content = (
     <>
       <span className="sr-only">{spoken}</span>
       <span aria-hidden="true" className="flex min-w-0 flex-1 items-center gap-1 px-2">
         <span className={cx('min-w-0 font-semibold', code.length > LONG_CODE ? 'line-clamp-2 text-xs text-balance wrap-anywhere' : 'truncate')}>{breakAfterSlash(code)}</span>
         {note && <span className="shrink-0 text-warning"><Icon name="note" size="xs" /></span>}
+        {comment && <span className="shrink-0"><Icon name="comment" size="xs" /></span>}
       </span>
-      <span aria-hidden="true" className={cx('flex shrink-0 items-center border-l px-2 text-xs', selected ? 'border-accent/40 text-accent' : 'border-line text-muted')}>{formatUnits(units, nonAcademic)}</span>
+      <span aria-hidden="true" className={cx('flex shrink-0 items-center border-l px-2 text-xs', color && !(dimmed && !selected) ? 'border-inherit text-ink' : selected ? 'border-accent/40 text-accent' : 'border-line text-muted')}>{formatUnits(units, nonAcademic)}</span>
     </>
   );
   if (!onSelect) return <div className={className} title={spoken}>{content}</div>;

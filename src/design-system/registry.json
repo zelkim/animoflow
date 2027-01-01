@@ -205,21 +205,21 @@
   {
     "name": "TextArea",
     "level": "atoms",
-    "summary": "TODO",
+    "summary": "A bare box for a few lines of text.",
     "public": true,
     "content": true
   },
   {
     "name": "ColorPicker",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "Picks one of eight colors for a course, or none.",
     "public": true,
-    "content": true
+    "content": false
   },
   {
     "name": "FileButton",
     "level": "molecules",
-    "summary": "TODO",
+    "summary": "Opens a file from the device.",
     "public": true,
     "content": true
   }

@@ -10,7 +10,7 @@ Imports only go down this list. ESLint fails on anything else.
 |---|---|---|
 | `src/pages` | Routes only | A feature's `index.ts`, the design system |
 | `src/features/<name>` | One thing a person can do: `ui/`, `model/`, `api/`, `index.ts` | Everything below, never another feature |
-| `src/flowchart/react` | The React Flow canvas. The only place that imports React Flow | Engine, design system, shared |
+| `src/flowchart/react` | The React Flow canvas, the details of a course, and `Workspace`, the page around them. The only place that imports React Flow | Engine, design system, shared |
 | `src/flowchart/engine` | Layout and arrow routes, as plain functions | Nothing |
 | `src/design-system` | Everything visible | Shared |
 | `src/shared` | Formatting, API client, browser settings | Nothing |
@@ -25,6 +25,9 @@ Imports only go down this list. ESLint fails on anything else.
 |---|---|
 | `/` | Every program, by college, with a search and an ID number filter |
 | `/flowchart?program=BSCS-ST&id=123` | One flowchart. Read only |
+| `/mine` | A student's own versions, kept on this device |
+| `/mine/edit?version=…` | One version, open for editing. `?program=&id=` starts a new one |
+| `/mine/shared#…` | A version someone shared. Read only |
 | `/design` | The design system |
 
 The site is static. The browser asks animoAPI directly, so there is no server to run yet. Set `PUBLIC_API_URL` to use another animoAPI.
@@ -32,12 +35,13 @@ The site is static. The browser asks animoAPI directly, so there is no server to
 ## Flowchart
 
 ```
-animoAPI answer → normalize → place → route → Scene → toReactFlow → React Flow
+animoAPI answer → normalize → rearrange → place → route → Scene → toReactFlow → React Flow
 ```
 
 | Step | Decides |
 |---|---|
 | `normalize` | Columns, boxes, which prerequisite gets which arrow, and what cannot have one |
+| `rearrange` | In a student's version: which courses go to another term and row, and what arrow direction that gives |
 | `place` | The row of every box. Keeps chains straight, co-requisites together, and courses without arrows at the bottom |
 | `route` | The path of every arrow, through the gutters between columns and the channels between rows |
 | `toReactFlow` | Which boxes and arrows are lit or dimmed. Changes no position |
@@ -51,6 +55,16 @@ animoAPI answer → normalize → place → route → Scene → toReactFlow → 
 - Each course that arrows come from gets its own lane, so arrows of different courses cross but never overlap.
 
 **Every change to the engine is checked on all 1,496 checklists** (`sweep-*.test.ts`): each course in its printed term, no overlapping boxes, no arrow through a box or on top of another.
+
+## Personal versions
+
+- A version holds **only the changes**: color, note and place, by box key. The chart always comes from animoAPI, so corrections reach saved versions.
+- A box key is the code (`CCPROG1`, or `CODE#2` for a later copy), without the term, so changes survive when a checklist moves a course.
+- Changes to a course that is no longer on the checklist are kept and named, never dropped silently.
+- Stored in `localStorage`, one entry per version, at every change. There is no save button. Two tabs with the same version stay in step.
+- A share link holds the whole version after `#`, packed. Browsers never send that part, so notes reach no server.
+- Links and files can come from anyone: `parseVersion` checks every field and limit, and unpacking stops at 500 kB.
+- With a mouse, courses are dragged. With a finger a drag scrolls, and the Term field moves them. The keyboard uses the Term field too.
 
 ## Contracts
 

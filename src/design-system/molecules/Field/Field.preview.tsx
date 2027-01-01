@@ -10,6 +10,7 @@ function Example({ start = '', ...rest }: { start?: string; hint?: string; serve
 
 export const preview: Preview = {
   variants: {
+    'Several lines': () => <Field label="Your note" value="Retake with Ana" onChange={() => {}} multiline maxLength={280} />,
     "Try it": () => <Example />,
     Hint: () => <Example hint="As printed on the checklist" />,
     Refused: () => <Example start="CCPROG1" serverError="CCPROG1 is already in this term" />,

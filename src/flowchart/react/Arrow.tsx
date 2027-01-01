@@ -1,7 +1,7 @@
 import type { EdgeProps } from '@xyflow/react';
 import type { FlowEdge, Tone } from './to-react-flow';
 
-const STROKE: Record<Tone, string> = { plain: 'var(--color-wire)', strong: 'var(--color-accent)', dimmed: 'var(--color-line)' };
+const STROKE: Record<Tone, string> = { plain: 'var(--color-wire)', odd: 'var(--color-warning)', strong: 'var(--color-accent)', dimmed: 'var(--color-line)' };
 const DOTS = '2 4';
 
 /** Arrow heads, one per tone. Drawn once per canvas. */
@@ -37,11 +37,11 @@ export function Arrow({ data }: EdgeProps<FlowEdge>) {
 }
 
 /** One arrow for the legend, drawn exactly as on the canvas. */
-export function ArrowSample({ soft = false }: { soft?: boolean }) {
+export function ArrowSample({ soft = false, odd = false }: { soft?: boolean; odd?: boolean }) {
   return (
     <svg width="40" height="12" viewBox="0 0 40 12" aria-hidden="true" style={{ flexShrink: 0 }}>
-      <path d="M0 6H32" stroke={STROKE.plain} strokeWidth="1.25" strokeDasharray={soft ? DOTS : undefined} />
-      <path d="M32 2.5L39.5 6L32 9.5z" fill={STROKE.plain} />
+      <path d="M0 6H32" stroke={STROKE[odd ? 'odd' : 'plain']} strokeWidth="1.25" strokeDasharray={soft ? DOTS : undefined} />
+      <path d="M32 2.5L39.5 6L32 9.5z" fill={STROKE[odd ? 'odd' : 'plain']} />
     </svg>
   );
 }

@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Stack } from '../../atoms/Stack';
+import { COURSE_COLORS } from '../../lib/course-colors';
 import { hostile } from '../../lib/hostile';
 import type { Preview } from '../../lib/preview';
 import { CourseBox } from './CourseBox';
@@ -11,6 +12,9 @@ function Example() {
 
 export const preview: Preview = {
   variants: {
+    Colors: () => <Stack gap="sm">{COURSE_COLORS.map((c) => <CourseBox key={c} code="CCPROG1" units={3} color={c} />)}</Stack>,
+    'With a personal note': () => <CourseBox code="CCPROG2" units={3} color="blue" comment="Retake with Ana" />,
+    'Colored and selected': () => <CourseBox code="CCPROG2" units={3} color="blue" selected onSelect={() => {}} />,
     Dimmed: () => <CourseBox code="CCPROG1" units={3} dimmed />,
     Plain: () => <CourseBox code="CCPROG1" units={3} />,
     Selectable: () => <Example />,

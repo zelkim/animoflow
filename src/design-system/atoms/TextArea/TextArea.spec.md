@@ -1,16 +1,18 @@
 # TextArea
 
+A bare box for a few lines of text.
+
 ## Purpose
-TODO: the one job it does, and why no existing component or combination does it.
+The building block for a multi-line Field.
 
 ## States
-TODO: every state it can be in, and what each looks like.
+Default, focus, invalid (a red line), disabled.
 
 ## Content
-TODO: what text it takes, how long text, missing values and plurals behave.
+Grows with the text up to 24 rem, then scrolls. Unbroken text wraps.
 
 ## Accessibility
-TODO: role, name, keyboard, focus.
+Needs a `label`, or a visible label pointing at its `id`.
 
 ## Not for
-TODO: the nearest wrong use, and what to use instead.
+Forms. Use Field with `multiline`, which adds the label, hint and error.

@@ -30,3 +30,5 @@ export * from './molecules/TermColumn';
 export * from './atoms/TextArea';
 export * from './molecules/ColorPicker';
 export * from './molecules/FileButton';
+export { COURSE_COLORS, type CourseColor } from './lib/course-colors';
+export { saveFile } from './lib/save-file';
