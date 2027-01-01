@@ -17,6 +17,8 @@ export interface FieldProps {
   disabled?: boolean;
   /** Can be selected and copied, not changed. */
   readOnly?: boolean;
+  /** Called with the finished text, on Enter or when leaving the field, unless it is wrong. For changes that should not follow every keystroke. */
+  onCommit?: (value: string) => void;
   /** For a few lines of text. */
   multiline?: boolean;
   /** Stops at this length and shows how much is used. */

@@ -36,6 +36,7 @@ export default tseslint.config(
         layer('engine', 'src/flowchart/engine'),
         layer('flowchart-react', 'src/flowchart/react'),
         layer('shared', 'src/shared'),
+        layer('server', 'src/server'),
         layer('page', 'src/pages'),
         layer('test-support', 'tests'),
       ],
@@ -51,7 +52,8 @@ export default tseslint.config(
           message:
             'Layers: "{{ from.element.type }}" may not import "{{ to.element.type }}" this way. See docs/architecture.md.',
           policies: [
-            { from: { element: { type: 'page' } }, allow: [only('feature', 'index.ts'), only('ds', 'index.ts', 'Document.astro')] },
+            { from: { element: { type: 'page' } }, allow: [only('feature', 'index.ts'), only('ds', 'index.ts', 'Document.astro'), only('server', 'index.ts')] },
+            { from: { element: { type: 'server' } }, allow: [only('engine', 'index.ts'), { to: { element: { type: 'shared' } } }] },
             {
               from: { element: { type: 'feature' } },
               allow: [only('engine', 'index.ts'), only('flowchart-react', 'index.ts'), only('ds', 'index.ts', 'previews.ts'), { to: { element: { type: 'shared' } } }],
@@ -75,6 +77,7 @@ export default tseslint.config(
               group: ['@base-ui/*', 'lucide-react', 'lucide-react/*', 'motion', 'motion/*', '@paper-design/*', '@bklit/*', '@react-bits/*', 'recharts', 'd3*'],
               message: 'Wrap this in a design-system component first. See .claude/skills/design-system.',
             },
+            { group: ['pg', 'better-auth', 'better-auth/*'], message: 'The server belongs in src/server. Pages and features reach it through src/shared/submission.ts.' },
             { group: ['*.css'], message: 'tokens.css is the only stylesheet.' },
           ],
         },
@@ -94,6 +97,12 @@ export default tseslint.config(
         'error',
         { patterns: [{ group: ['@base-ui/*', 'lucide-react', 'motion', 'motion/*', '@paper-design/*', '@bklit/*', '@react-bits/*'], message: 'Use a design-system component.' }] },
       ],
+    },
+  },
+  {
+    files: ['src/server/**/*.ts'],
+    rules: {
+      'no-restricted-imports': ['error', { patterns: [{ group: ['react', 'react-dom', 'astro:*'], message: 'The server holds rules and data. Routes live in src/pages/api.' }] }],
     },
   },
   {

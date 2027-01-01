@@ -13,7 +13,7 @@ export type FlowNode = Node<CourseNodeData, 'course'> | Node<TermNodeData, 'term
 export type FlowEdge = Edge<ArrowData, 'arrow'>;
 
 /** The engine's scene as React Flow nodes and edges. Positions and routes are passed on untouched. */
-export function toReactFlow(scene: Scene, selected: string | null, { marks = {}, editable = false }: { marks?: Marks; editable?: boolean } = {}): { nodes: FlowNode[]; edges: FlowEdge[] } {
+export function toReactFlow(scene: Scene, selected: string | null, { marks = {}, editable = false }: { marks?: Marks; editable?: boolean; connectable?: boolean } = {}): { nodes: FlowNode[]; edges: FlowEdge[] } {
   const chosen = selected && scene.boxes.some((b) => b.id === selected) ? related(scene.lines, selected) : null;
   const still = { draggable: false, selectable: false, focusable: false, connectable: false, deletable: false };
 

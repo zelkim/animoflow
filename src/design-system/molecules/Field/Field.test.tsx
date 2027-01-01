@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
 import { renderUi, screen } from '@tests/render';
 import { Field, type FieldProps } from './Field';
 
@@ -65,4 +65,16 @@ it('[B9] a field for longer text says how much room is left', async () => {
   await user.type(input(), 'Hi');
   expect(input().tagName).toBe('TEXTAREA');
   expect(input()).toHaveAccessibleDescription('2 of 10 characters');
+});
+it('[B10] a field that commits reports the text on Enter and on leaving, but not while it is wrong', async () => {
+  const commit = vi.fn();
+  const { user } = renderUi(<CodeField validate={(v) => (v === 'BAD' ? 'Not this' : null)} onCommit={commit} />);
+  await user.type(input(), 'OK{Enter}');
+  await user.tab();
+  expect(commit.mock.calls).toEqual([['OK']]);
+  await user.clear(input());
+  await user.type(input(), 'BAD');
+  await user.tab();
+  expect(commit).toHaveBeenCalledTimes(1);
+  expect(input()).toHaveAccessibleDescription('Not this');
 });

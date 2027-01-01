@@ -65,3 +65,7 @@ it('[B13] an arrow that goes against the order of terms stands out, until a cour
   const odd = layout(checklist(course('A', '1-2'), course('B', '1-1', { pre: ['A'] })));
   expect(toReactFlow(odd, null).edges.map((e) => e.data?.['tone'])).toEqual(['odd']);
 });
+it('[B14] arrows can be drawn between courses only when asked for', () => {
+  const can = (connectable: boolean) => [...new Set(toReactFlow(scene, null, { connectable }).nodes.map((n) => `${n.type} ${n.connectable}`))];
+  expect([can(true), can(false)]).toEqual([['term false', 'course true'], ['term false', 'course false']]);
+});
