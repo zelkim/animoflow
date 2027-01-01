@@ -154,3 +154,39 @@ describe('no way around', () => {
     expect(await lint(FEATURE, code)).toContain('animoflow/no-raw-ui');
   });
 });
+
+describe('known ways around', () => {
+  const panel = 'declare const Panel: (p: object) => null;\n';
+  it('[B30] className or style spread onto a component fails in a feature', async () => {
+    expect(await lint(FEATURE, panel + tsx("<Panel {...{ className: 'p-2' }} />"))).toEqual(['animoflow/no-raw-ui']);
+    expect(await lint(FEATURE, panel + tsx('<Panel {...{ style: { top: 1 } }} />'))).toEqual(['animoflow/no-raw-ui']);
+    expect(await lint(FEATURE, panel + tsx("<Panel {...{ title: 'Notes' }} />"))).toEqual([]);
+  });
+  it('[B31] React.createElement with a tag name fails, and with a component passes', async () => {
+    const code = (arg: string) => `import React from 'react';\nconst Panel = () => null;\nexport const x = [Panel, React.createElement(${arg})];\n`;
+    expect(await lint(FEATURE, code("'button'"))).toEqual(['animoflow/no-raw-ui']);
+    expect(await lint(FEATURE, code('Panel'))).toEqual([]);
+  });
+  it('[B32] raw HTML strings fail', async () => {
+    expect(await lint(FEATURE, panel + tsx("<Panel dangerouslySetInnerHTML={{ __html: '' }} />"))).toEqual(['animoflow/no-raw-ui']);
+  });
+  it.each(['class:list={["p-2"]}', 'set:html="x"'])('[B33] %s fails in an Astro page', async (attr) => {
+    const page = `---\nimport Document from '@/design-system/Document.astro';\n---\n<Document title="x" ${attr} />\n`;
+    expect(await lint('src/pages/x.astro', page)).toEqual(['animoflow/no-raw-ui']);
+  });
+  it('[B34] an arbitrary value inside a template string fails', async () => {
+    expect(await lint(ATOM, 'export const c = (n: string) => `p-[13px] ${n}`;\n')).toEqual(['animoflow/no-off-system-values']);
+  });
+  it('[B35] vague text in an Astro page fails', async () => {
+    const page = "---\nimport Document from '@/design-system/Document.astro';\n---\n<Document title=\"x\">Something went wrong</Document>\n";
+    expect(await lint('src/pages/x.astro', page)).toEqual(['animoflow/no-vague-copy']);
+  });
+  it('[B36] waiting for time in a browser test fails', async () => {
+    const body = "it('[B12] opens', async () => { const page = { waitForTimeout: async (_: number) => {} }; await page.waitForTimeout(9); expect(1).toBe(1); });";
+    expect(await lint(TEST, spec(body))).toEqual(['animoflow/test-standard']);
+  });
+  it('[B37] a title built from a template string is held to the same rules', async () => {
+    expect(await lint(TEST, spec('it(`[B12] adds ${1}`, () => { expect(1).toBe(1); });'))).toEqual([]);
+    expect(await lint(TEST, spec('it(`adds ${1}`, () => { expect(1).toBe(1); });'))).toEqual(['animoflow/test-standard']);
+  });
+});
