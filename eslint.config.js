@@ -14,7 +14,7 @@ const DS_LIB = ['ds-lib', 'shared'];
 
 export default tseslint.config(
   { ignores: ['dist', '.astro', 'node_modules', '.claude', 'reports', '.stryker-tmp', 'test-results', 'playwright-report'] },
-  { linterOptions: { reportUnusedDisableDirectives: 'error', noInlineConfig: false } },
+  { linterOptions: { reportUnusedDisableDirectives: 'error', noInlineConfig: true } },
   ...tseslint.configs.recommended,
   ...astro.configs['flat/base'],
 
