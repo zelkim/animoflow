@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
 import { renderUi, screen } from '@tests/render';
 import { SearchField } from './SearchField';
 
@@ -28,4 +28,11 @@ it('[B3] Escape clears the search, and no other key does', async () => {
   expect(box()).toHaveValue('BSA');
   await user.keyboard('{Escape}');
   expect(box()).toHaveValue('');
+});
+it('[B4] Enter reports what was typed, and the status under the box is announced', async () => {
+  const enter = vi.fn();
+  const { user } = renderUi(<SearchField label="Find a program" value="BSA" onChange={() => {}} onEnter={enter} status="18 programs" />);
+  await user.type(box(), '{Enter}');
+  expect(enter).toHaveBeenCalledTimes(1);
+  expect(screen.getByRole('status')).toHaveTextContent('18 programs');
 });

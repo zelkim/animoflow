@@ -1,5 +1,7 @@
+import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
-import { allIds, filterPrograms } from './filter';
+import type { Program } from '@/shared/animoapi';
+import { allIds, browse, filterPrograms, searchPrograms } from './filter';
 
 const programs = [
   { program: 'BSA', name: 'Bachelor of Science in Accountancy', shortName: 'Accountancy', college: 'RVRCOB', batchIds: ['119', '120', '121', '123', '125'] },
@@ -37,4 +39,35 @@ it('[B7] finds a program from words of its name, in any order', () => {
 });
 it('[B8] lists each program with its short name', () => {
   expect(filterPrograms(programs, 'bsa', '')[0]?.programs[0]).toEqual(expect.objectContaining({ program: 'BSA', name: 'Accountancy' }));
+});
+
+const real: Program[] = JSON.parse(readFileSync(new URL('../../../../tests/contracts/programs.json', import.meta.url), 'utf8')).items;
+const codes = (query: string, id = '') => searchPrograms(real, query, id).map((p) => p.program);
+
+it('[B9] a search puts the exact code first, then codes that start with it, then the rest', () => {
+  expect(codes('bscs').slice(0, 4)).toEqual(['BSCS', 'BSCS-CSE', 'BSCS-NIS', 'BSCS-ST']);
+  const bsa = codes('bsa');
+  expect([bsa[0], bsa.indexOf('CAM-BSA') > 0]).toEqual(['BSA', true]);
+  expect(codes('accountancy')[0]).toBe('BSA');
+});
+it('[B10] a search with an ID number only finds programs that have it', () => {
+  expect(codes('bscs', '119')).toEqual(['BSCS-CSE', 'BSCS-NIS', 'BSCS-ST']);
+});
+it('[B11] browsing groups the double degrees by their first degree, and leaves out no program', () => {
+  const colleges = browse(real, '');
+  expect(colleges.map((c) => [c.title, c.count, c.single.length, c.combined.length])).toEqual([
+    ['Education (BAGCED)', 9, 9, 0], ['Computer Studies (CCS)', 11, 11, 0], ['Liberal Arts (CLA)', 172, 36, 17], ['Business (RVRCOB)', 11, 11, 0],
+  ]);
+  const all = colleges.flatMap((c) => [...c.single, ...c.combined.flatMap((x) => x.seconds.map((s) => s.item))].map((i) => i.program));
+  expect(all.sort()).toEqual(real.map((p) => p.program).sort());
+});
+it('[B12] a double degree row names the first degree, and the legend names the second ones', () => {
+  const cla = browse(real, '').find((c) => c.title.startsWith('Liberal'));
+  expect(cla?.combined[0]?.first).toBe('Communication Arts');
+  expect(cla?.combined[0]?.seconds.map((s) => [s.code, s.item.program]).slice(0, 2)).toEqual([['ADV', 'CAM-ADV'], ['APC', 'CAM-APC']]);
+  expect(cla?.legend).toHaveLength(8);
+  expect(cla?.legend[0]).toEqual({ code: 'ADV', name: 'Advertising Management' });
+});
+it('[B13] browsing with an ID number leaves out colleges that have nothing for it', () => {
+  expect(browse(programs, '118').map((c) => c.title)).toEqual(['Liberal Arts (CLA)']);
 });

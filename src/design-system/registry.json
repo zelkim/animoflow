@@ -236,5 +236,12 @@
     "summary": "Signing in, and who is signed in.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "Disclosure",
+    "level": "molecules",
+    "summary": "TODO",
+    "public": true,
+    "content": true
   }
 ]

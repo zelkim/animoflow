@@ -34,3 +34,4 @@ export { COURSE_COLORS, type CourseColor } from './lib/course-colors';
 export { saveFile } from './lib/save-file';
 export * from './molecules/FileView';
 export * from './organisms/SignIn';
+export * from './molecules/Disclosure';

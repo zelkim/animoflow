@@ -10,6 +10,11 @@ export interface SearchFieldProps {
   placeholder?: string;
   /** Shows the label above the box, to line up with other fields. */
   visibleLabel?: boolean;
+  /** `lg` when searching is what the page is for. */
+  size?: 'md' | 'lg';
+  onEnter?: () => void;
+  /** What the search found, such as "12 programs". Read out when it changes. */
+  status?: string;
 }
 
 export function SearchField({ label, value, onChange, placeholder, visibleLabel = false }: SearchFieldProps) {

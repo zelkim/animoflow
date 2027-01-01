@@ -2,10 +2,16 @@ import type { Program } from '@/shared/animoapi';
 import { collegeName } from '@/shared/colleges';
 import { flowchartPath } from '@/shared/navigation';
 
+export interface Item {
+  program: string;
+  name: string;
+  ids: string;
+  href: string;
+}
 export interface Group {
   college: string;
   title: string;
-  programs: { program: string; name: string; ids: string; href: string }[];
+  programs: Item[];
 }
 
 /** Every ID number any program has, newest first. */
@@ -37,3 +43,19 @@ function ranges(ids: string[]) {
   }
   return runs.map((run) => (run.length > 1 ? `${run[0]}–${run.at(-1)}` : `${run[0]}`)).join(', ');
 }
+
+/** One first degree that can be combined with several second ones. */
+export interface Combination {
+  first: string;
+  seconds: { code: string; item: Item }[];
+}
+export interface College {
+  title: string;
+  count: number;
+  single: Item[];
+  combined: Combination[];
+  /** The second degrees, such as ADV for Advertising Management. */
+  legend: { code: string; name: string }[];
+}
+export const searchPrograms = (_programs: Program[], _query: string, _id: string): Item[] => [];
+export const browse = (_programs: Program[], _id: string): College[] => [];

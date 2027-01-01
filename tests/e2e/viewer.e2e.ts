@@ -132,6 +132,7 @@ test('[B11] a search that finds nothing repeats the search and can be cleared', 
   await page.getByRole('searchbox', { name: 'Find a program' }).fill('BSXX');
   await expect(page.getByRole('heading', { name: 'No programs match “BSXX”' })).toBeVisible();
   await page.getByRole('button', { name: 'Clear search' }).last().click();
+  await page.getByRole('button', { name: /^Computer Studies/ }).click();
   await expect(page.getByRole('link', { name: /BSCS-ST/ }).first()).toBeVisible();
 });
 
@@ -141,6 +142,7 @@ for (const [name, viewport] of [['phone', { width: 375, height: 812 }], ['deskto
     await api(page);
     const wide = () => page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     await page.goto('/');
+    await page.getByRole('button', { name: /^Computer Studies/ }).click();
     await page.getByRole('link', { name: /BSCS-ST/ }).first().waitFor();
     expect([await wide(), await violations(page)]).toEqual([0, []]);
     await openChart(page);

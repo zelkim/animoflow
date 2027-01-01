@@ -260,6 +260,7 @@ test('[I1] when our server is down, flowcharts and personal versions still open'
   await page.goto('/mine/edit?program=BSCS-ST&id=123');
   await expect(course(page, 'CCPROG1')).toBeVisible();
   await page.goto('/');
+  await page.getByLabel('Find a program').fill('bscs-st');
   await expect(page.getByRole('link', { name: /^BSCS-ST / })).toBeVisible();
 });
 
