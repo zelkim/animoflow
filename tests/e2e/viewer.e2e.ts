@@ -1,10 +1,10 @@
 import { expect, test } from '@playwright/test';
-import { api, contract, course, openChart, violations } from './api';
+import { api, choose, contract, course, openChart, violations } from './api';
 
 test('[B1] from the home page, a student finds their program and opens its flowchart', async ({ page }) => {
   await api(page);
   await page.goto('/');
-  await page.getByLabel('Your ID number').selectOption('123');
+  await choose(page, 'Your ID number', 'ID 123');
   await page.getByRole('searchbox', { name: 'Find a program' }).fill('bscs-st');
   await page.getByRole('link', { name: /BSCS-ST/ }).click();
   await expect(page).toHaveURL(/\/flowchart\?program=BSCS-ST&id=123$/);
@@ -103,7 +103,7 @@ test('[R1] the chart appears in its place and does not jump', async ({ page }) =
 test('[B8] changing the ID number opens that flowchart', async ({ page }) => {
   await api(page, { '/v1/checklists/BSCS-ST/124': () => ({ body: contract('checklist-BSCS-ST-123').replace('"batchId": "123"', '"batchId": "124"') }) });
   await openChart(page);
-  await page.getByLabel('ID number').selectOption('124');
+  await choose(page, 'ID number', 'ID 124');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('BSCS-ST, ID 124');
   await expect(course(page, 'CCPROG1')).toBeVisible();
 });
@@ -162,7 +162,7 @@ test('[R2] a course that is partly off screen can be picked with the mouse', asy
 test('[B13] a program can be found by its name, and its flowchart carries that name', async ({ page }) => {
   await api(page);
   await page.goto('/');
-  await page.getByLabel('Your ID number').selectOption('123');
+  await choose(page, 'Your ID number', 'ID 123');
   await page.getByLabel('Find a program').fill('software technology');
   await page.getByRole('link', { name: /^BSCS-ST Computer Science Major in Software Technology/ }).click();
   await expect(page.getByText('Bachelor of Science in Computer Science Major in Software Technology')).toBeVisible();

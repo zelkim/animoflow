@@ -27,3 +27,9 @@ export const openChart = async (page: Page, program = 'BSCS-ST') => {
   await page.getByRole('button', { name: /^CCPROG1,|^FDNACCT,/ }).waitFor();
 };
 export const course = (page: Page, code: string) => page.getByRole('button', { name: new RegExp(`^${code},`) });
+/** Opens one of our dropdowns and picks an option by its full text. */
+export async function choose(page: Page, label: string, option: string) {
+  await page.getByRole('combobox', { name: label, exact: true }).click();
+  await page.getByRole('option', { name: option, exact: true }).click();
+  await page.getByRole('listbox').waitFor({ state: 'hidden' });
+}

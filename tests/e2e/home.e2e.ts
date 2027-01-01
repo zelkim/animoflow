@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { api, course, openChart, violations } from './api';
+import { api, choose, course, openChart, violations } from './api';
 
 const search = (page: Page) => page.getByRole('searchbox', { name: 'Find a program' });
 const results = (page: Page) => page.getByRole('list', { name: 'Matching programs' }).getByRole('link');
@@ -26,6 +26,16 @@ test('[B2] the search is centered and the largest control on the page', async ({
   expect(box.width).toBeGreaterThan(select.width);
 });
 
+test('[B11] results, college lists and double degrees each show the icon of their subject', async ({ page }) => {
+  await home(page);
+  await search(page).fill('psychology');
+  await expect(results(page).first().locator('svg.lucide-brain')).toBeVisible();
+  await search(page).fill('');
+  await page.getByRole('button', { name: /^Liberal Arts/ }).click();
+  await expect(page.getByRole('link', { name: 'AB-CAM' }).locator('svg.lucide-speech')).toBeVisible();
+  await expect(page.getByRole('listitem').filter({ hasText: /^Psychology/ }).locator('svg.lucide-brain')).toBeVisible();
+});
+
 test('[B3] typing shows the first 8 matches, and the rest on request', async ({ page }) => {
   await home(page);
   await search(page).fill('business');
@@ -43,7 +53,7 @@ test('[B4] Enter opens the first match, and does nothing when there is none', as
   await search(page).fill('zzz');
   await search(page).press('Enter');
   await expect(page.getByRole('heading', { name: 'No programs match “zzz”' })).toBeVisible();
-  await page.getByLabel('Your ID number').selectOption('123');
+  await choose(page, 'Your ID number', 'ID 123');
   await search(page).fill('bscs-st');
   await search(page).press('Enter');
   await expect(page).toHaveURL(/\/flowchart\?program=BSCS-ST&id=123$/);
@@ -70,13 +80,13 @@ test('[B6] a double degree can be opened from the row of its first degree, by ke
 
 test('[B7] the ID number is remembered for the next visit, until any ID is chosen', async ({ page }) => {
   await home(page);
-  await page.getByLabel('Your ID number').selectOption('123');
+  await choose(page, 'Your ID number', 'ID 123');
   await page.reload();
-  await expect(page.getByLabel('Your ID number')).toHaveValue('123');
-  await page.getByLabel('Your ID number').selectOption('');
+  await expect(page.getByLabel('Your ID number')).toHaveText('ID 123');
+  await choose(page, 'Your ID number', 'Any, show the newest');
   await page.reload();
   await page.getByRole('button', { name: /^Computer Studies/ }).waitFor();
-  await expect(page.getByLabel('Your ID number')).toHaveValue('');
+  await expect(page.getByLabel('Your ID number')).toHaveText('Any, show the newest');
 });
 
 test('[B8] the last opened flowcharts are one click away, and can be forgotten', async ({ page }) => {
@@ -100,7 +110,7 @@ test('[B8] the last opened flowcharts are one click away, and can be forgotten',
 
 test('[B9] a program that exists, but not for the chosen ID number, says so and offers the others', async ({ page }) => {
   await home(page);
-  await page.getByLabel('Your ID number').selectOption('126');
+  await choose(page, 'Your ID number', 'ID 126');
   await search(page).fill('bscs-st');
   await expect(page.getByRole('heading', { name: 'Not for ID 126' })).toBeVisible();
   await page.getByRole('button', { name: 'Search every ID number' }).click();

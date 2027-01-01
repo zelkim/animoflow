@@ -5,7 +5,6 @@ import { afterEach, expect, it } from 'vitest';
 import { act, fireEvent, renderUi, screen } from '@tests/render';
 import { Field } from './molecules/Field';
 import { SearchField } from './molecules/SearchField';
-import { Select } from './molecules/Select';
 
 // The page arrives as HTML and works before its JavaScript does. What someone does in that gap must count.
 type Draw = (value: string, onChange: (value: string) => void) => ReactElement;
@@ -13,16 +12,15 @@ function Form({ of, start = '' }: { of: Draw; start?: string }) {
   const [value, setValue] = useState(start);
   return <>{of(value, setValue)}<output>{value}</output></>;
 }
-const forms: Record<'Field' | 'Field with several lines' | 'SearchField' | 'Select', Draw> = {
+const forms: Record<'Field' | 'Field with several lines' | 'SearchField', Draw> = {
   Field: (v, set) => <Field label="Program code" value={v} onChange={set} />,
   'Field with several lines': (v, set) => <Field label="Note" value={v} onChange={set} multiline />,
   SearchField: (v, set) => <SearchField label="Find" value={v} onChange={set} />,
-  Select: (v, set) => <Select label="ID number" value={v} onChange={set} options={[{ value: '', label: 'Any' }, { value: 'BSA', label: 'BSA' }]} />,
 };
 function load(of: Draw, before: (control: HTMLInputElement) => void) {
   const page = document.body.appendChild(document.createElement('div'));
   page.innerHTML = renderToString(<Form of={of} />);
-  const control = page.querySelector<HTMLInputElement>('input, textarea, select');
+  const control = page.querySelector<HTMLInputElement>('input, textarea');
   if (!control) throw new Error('no control');
   before(control);
   act(() => void hydrateRoot(page, <Form of={of} />));
@@ -41,6 +39,6 @@ it('[I1] a field nobody touched stays as it is, and follows typing afterwards', 
   expect(known()).toBe('X');
 });
 it('[I2] a form that only appears later never changes its value by itself', () => {
-  renderUi(<Form of={forms.Select} start="not in the list" />);
-  expect(screen.getByRole('status')).toHaveTextContent('not in the list');
+  renderUi(<Form of={forms.Field} start={'two\nlines'} />);
+  expect(screen.getByRole('status').textContent).toBe('two\nlines');
 });

@@ -102,3 +102,8 @@ it('[B15] a registry entry without a real summary is reported', () => {
   registry({ ...ENTRY, summary: 'TODO' });
   expect(checkDesignSystem(root)).toEqual(['registry.json: Chip needs a summary']);
 });
+it('[B16] a new component asks what HeroUI does, and stays red until that is answered', () => {
+  createComponent(root, 'molecules', 'DatePicker');
+  const spec = readFileSync(at('molecules/DatePicker/DatePicker.spec.md'), 'utf8');
+  expect(spec).toContain('\n## Inspiration\nTODO: run `pnpm hero date-picker`');
+});

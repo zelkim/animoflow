@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { api, contract, course, violations } from './api';
+import { api, choose, contract, course, violations } from './api';
 
 const edit = async (page: Page) => {
   await page.goto('/mine/edit?program=BSCS-ST&id=123');
@@ -55,7 +55,7 @@ test('[B4] a course can be moved without dragging, and put back', async ({ page 
   await api(page);
   await edit(page);
   await course(page, 'LCC..02').click();
-  await page.getByLabel('Term', { exact: true }).selectOption({ label: 'Year 1, Term 3' });
+  await choose(page, 'Term', 'Year 1, Term 3');
   await expect(column(page, '1-3')).toContainText('20(3) units');
   await page.getByRole('button', { name: 'Put it back' }).click();
   await expect(column(page, '1-1')).toContainText('14 units');
@@ -66,7 +66,7 @@ test('[B5] a course moved before its prerequisite is flagged, not refused', asyn
   await api(page);
   await edit(page);
   await course(page, 'CCPROG2').click();
-  await page.getByLabel('Term', { exact: true }).selectOption({ label: 'Year 1, Term 1' });
+  await choose(page, 'Term', 'Year 1, Term 1');
   await expect(page.getByText('You placed CCPROG1 in the same term.')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.getByText('1 prerequisite is out of order')).toBeVisible();

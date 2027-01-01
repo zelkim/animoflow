@@ -1,5 +1,5 @@
 import { expect, test, type Browser, type Page } from '@playwright/test';
-import { api, contract, course, violations } from './api';
+import { api, choose, contract, course, violations } from './api';
 
 // The server is real and its database is new for every run. Each test uses its own program and people.
 const REVIEWER = 'reviewer@test.local';
@@ -24,7 +24,7 @@ async function startNew(page: Page, program: string) {
   await page.getByLabel('ID number').fill('125');
   await page.getByRole('button', { name: 'Start' }).click();
   await page.getByLabel('Program name').fill('Bachelor of New Things');
-  await page.getByLabel('College').selectOption({ label: 'Computer Studies (CCS)' });
+  await choose(page, 'College', 'Computer Studies (CCS)');
   await add(page, 'FIRST1', 'First course');
 }
 async function add(page: Page, code: string, title: string) {
@@ -65,8 +65,8 @@ test('[B2] courses can be added, edited, moved and removed, together with their 
   await add(page, 'NEWPROG', 'A new course');
   await page.getByLabel('Units', { exact: true }).fill('1.5');
   await page.getByLabel('Units', { exact: true }).press('Enter');
-  await page.getByLabel('Kind of units').selectOption({ label: 'Non-academic' });
-  await page.getByLabel('Term', { exact: true }).selectOption({ label: 'Year 1, Term 3' });
+  await choose(page, 'Kind of units', 'Non-academic');
+  await choose(page, 'Term', 'Year 1, Term 3');
   await expect(page.getByRole('button', { name: 'NEWPROG, A new course, 1.5 non-academic units' })).toBeVisible();
   await expect(page.locator('[data-id="term-1-3"]')).toContainText('17(4.5) units');
   await course(page, 'CCPROG1').click();
@@ -92,7 +92,7 @@ test('[B3] a prerequisite can be drawn as an arrow, or chosen from a list with t
   await course(page, 'LCC..03').focus();
   await page.keyboard.press('Enter');
   await expect(page.getByRole('button', { name: 'Remove LCC..02' })).toBeVisible();
-  await page.getByLabel('Course to add').selectOption('LCC..01');
+  await choose(page, 'Course to add', 'LCC..01, Lasallian Core Curriculum');
   await expect(arrows(page)).toHaveCount(before + 2);
   await page.getByRole('button', { name: 'Remove LCC..02' }).click();
   await expect(arrows(page)).toHaveCount(before + 1);

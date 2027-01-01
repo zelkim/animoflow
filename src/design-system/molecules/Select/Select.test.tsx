@@ -1,21 +1,51 @@
+import { renderToString } from 'react-dom/server';
+import { hydrateRoot } from 'react-dom/client';
+import { useState } from 'react';
 import { expect, it, vi } from 'vitest';
-import { renderUi, screen } from '@tests/render';
+import { act, renderUi, screen } from '@tests/render';
 import { Select } from './Select';
 
-const options = [{ value: '123', label: 'ID 123' }, { value: '124', label: 'ID 124' }];
+const options = [{ value: '123', label: 'ID 123' }, { value: '124', label: 'ID 124' }, { value: '', label: 'Any' }];
+const box = () => screen.getByRole('combobox', { name: 'ID number' });
+function Live({ start = '123', onChange = () => {} }: { start?: string | null; onChange?: (value: string) => void }) {
+  const [value, setValue] = useState(start);
+  return <Select label="ID number" value={value} placeholder="Choose an ID" options={options} onChange={(v) => { setValue(v); onChange(v); }} />;
+}
 
 it('[B1] reports the value of the chosen option', async () => {
   const change = vi.fn();
-  const { user } = renderUi(<Select label="ID number" value="123" options={options} onChange={change} />);
-  await user.selectOptions(screen.getByRole('combobox', { name: 'ID number' }), 'ID 124');
+  const { user } = renderUi(<Live onChange={change} />);
+  await user.click(box());
+  await user.click(await screen.findByRole('option', { name: 'ID 124' }));
   expect(change).toHaveBeenCalledExactlyOnceWith('124');
+  expect(box()).toHaveTextContent('ID 124');
 });
-it('[B2] with nothing chosen, it asks for a choice that cannot itself be chosen', () => {
-  renderUi(<Select label="ID number" value={null} placeholder="Choose an ID" options={options} onChange={() => {}} />);
-  expect(screen.getByRole('combobox')).toHaveDisplayValue('Choose an ID');
-  expect(screen.getByRole('option', { name: 'Choose an ID' })).toBeDisabled();
+it('[B2] with nothing chosen, it asks for a choice that is not itself an option', async () => {
+  const { user } = renderUi(<Live start={null} />);
+  expect(box()).toHaveTextContent('Choose an ID');
+  await user.click(box());
+  await screen.findByRole('listbox');
+  expect(screen.getAllByRole('option').map((o) => o.textContent)).toEqual(['ID 123', 'ID 124', 'Any']);
 });
-it('[B3] once something is chosen, the request to choose is gone', () => {
-  renderUi(<Select label="ID number" value="123" placeholder="Choose an ID" options={options} onChange={() => {}} />);
-  expect(screen.getAllByRole('option').map((o) => o.textContent)).toEqual(['ID 123', 'ID 124']);
+it('[B3] marks the chosen option with a check, and no other', async () => {
+  const { user } = renderUi(<Live start="124" />);
+  await user.click(box());
+  const chosen = await screen.findByRole('option', { selected: true });
+  expect([chosen.textContent, screen.getAllByRole('option').map((o) => o.querySelectorAll('svg').length)]).toEqual(['ID 124', [0, 1, 0]]);
+});
+it('[B4] an option with an empty value can be chosen, and shows its name', async () => {
+  const change = vi.fn();
+  const { user } = renderUi(<Live onChange={change} />);
+  await user.click(box());
+  await user.click(await screen.findByRole('option', { name: 'Any' }));
+  expect(change).toHaveBeenCalledExactlyOnceWith('');
+  expect(box()).toHaveTextContent('Any');
+});
+it('[B5] cannot be used before the page is ready, and can afterwards', () => {
+  const page = document.body.appendChild(document.createElement('div'));
+  page.innerHTML = renderToString(<Live />);
+  expect(page.querySelector('button')).toBeDisabled();
+  act(() => void hydrateRoot(page, <Live />));
+  expect(page.querySelector('button')).toBeEnabled();
+  page.remove();
 });
