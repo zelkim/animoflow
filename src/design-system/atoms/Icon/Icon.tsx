@@ -14,11 +14,11 @@ const ICONS = {
 export type IconName = keyof typeof ICONS;
 
 // Named after the text beside it, so an icon and its words always match.
-const styles = { size: { xs: 'size-icon-xs', sm: 'size-icon-sm', md: 'size-icon-md', lg: 'size-icon-lg' } };
+const styles = { size: { xs: 'size-icon-xs', sm: 'size-icon-sm', md: 'size-icon-md', lg: 'size-icon-lg', xl: 'size-icon-xl' } };
 
 export interface IconProps {
   name: IconName;
-  /** The size of the text beside it. */
+  /** The size of the text beside it. `xl` stands on its own, above a title. */
   size?: keyof typeof styles.size;
   /** Only when the icon is the message. Next to text, leave it out. */
   label?: string;
@@ -28,5 +28,5 @@ export interface IconProps {
 
 export function Icon({ name, size = 'md', label, tone }: IconProps) {
   const Glyph = ICONS[name];
-  return <Glyph className={cx('shrink-0', styles.size[size], tone === 'muted' && 'text-muted')} {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': true })} />;
+  return <Glyph {...(size === 'xl' && { strokeWidth: 1.25 })} className={cx('shrink-0', styles.size[size], tone === 'muted' && 'text-muted')} {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': true })} />;
 }

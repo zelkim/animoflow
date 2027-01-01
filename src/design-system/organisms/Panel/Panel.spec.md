@@ -6,7 +6,7 @@ A box for one object that can be picked, moved or repeated.
 Marks something as an object of its own, such as a saved version or a submission. Use it rarely.
 
 ## States
-A faint fill and a hairline. With or without icon, actions and padding.
+A faint fill and no border. With or without icon, actions and padding.
 
 ## Content
 The title is short. Long titles wrap.

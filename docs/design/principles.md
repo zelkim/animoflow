@@ -11,10 +11,10 @@ Design guides call this style **borders-only, or flat**: the look of Linear, Ver
    1. Space: close together means related.
    2. Type: a white title over muted text.
    3. A hairline between regions or sections (`line-faint`).
-   4. A box (`Panel`, `line` and a faint fill), for an object someone can pick, move or repeat.
+   4. A box (`Panel`, a faint fill without a border), for an object someone can pick, move or repeat.
 3. **Two tones of text.** White is what matters, muted is the rest. If everything is white, nothing is.
 4. **Emerald means something.** The current page, links, the one main action and a chosen course. Decoration never uses it.
-5. **Lines are hairlines.** 1 px and nearly invisible. No thick borders, shadows, glows or gradients. Lint refuses them. **Fields, dropdowns and secondary buttons have none:** they stand out by their fill (`field`), which lightens under the pointer (`field-hover`). Only an error draws a line.
+5. **Lines are hairlines.** 1 px and nearly invisible. No thick borders, shadows, glows or gradients. Lint refuses them. **Fields, dropdowns, secondary buttons, notices and panels have none:** they stand out by their fill (`field`), which lightens under the pointer (`field-hover`). Only an error draws a line.
 6. **One typeface.** Geist for everything, codes included, 14 px by default. Codes stand out by weight, not by a mono font.
 7. **The flowchart is the page.** Controls stay small and out of its way.
 8. **Like the printed one.** Years and terms across the top, code and units in each box, right-angle arrows, unit totals, a legend.
@@ -38,7 +38,7 @@ More than one box of different kinds on a screen is a sign that space or a `Sect
 
 | Group | Tokens |
 |---|---|
-| Surfaces | `base` everywhere, `panel` objects, `raised` badges and placeholders, `field` inputs and secondary buttons, `hover` |
+| Surfaces | `base` everywhere, `panel` menus and tips, `raised` badges, popovers and placeholders, `field` inputs, secondary buttons, panels and notices, `hover` |
 | Lines | `line-faint` regions, `line` objects, `line-input` the empty color swatch |
 | Text | `ink`, `muted` |
 | Emerald | `accent`, `accent-hover`, `accent-soft`, `on-accent` |
@@ -69,10 +69,11 @@ Lucide only, through `Icon`. The size is named after the text beside it, about 1
 | Beside text | Icon | Used in |
 |---|---|---|
 | `xs` 12 px | `xs` 14 px | Badge, CourseBox, external links |
-| `sm` 14 px | `sm` 16 px | Button, inputs, Notice |
+| `sm` 14 px | `sm` 16 px | Button, inputs |
+| `sm` 14 px, two lines | `md` 20 px | Notice |
 | `md` 16 px | `md` 20 px | Panel title |
 | `lg` 18 px | `lg` 24 px | ErrorState |
 
-An icon on its own is 16 px, in a 32 or 36 px button.
+An icon on its own is 16 px, in a 32 or 36 px button. Above the title of an empty or error state it is `xl`, 48 px with a thinner line, and every empty state has one.
 
 Add a token only when two components need it, and only if animo.li has no value for it.

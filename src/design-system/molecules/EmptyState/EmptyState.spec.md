@@ -9,7 +9,7 @@ Replaces a list or chart that has no items.
 First use (with an action), no results (with the search and Clear), all done.
 
 ## Content
-Title of three or four words, then one sentence. `reason` is required so the words fit the cause.
+A large icon of what is missing (a search that finds nothing always shows a magnifier), a title of three or four words, then one sentence. `reason` is required so the words fit the cause.
 
 ## Accessibility
 The title is a heading.
