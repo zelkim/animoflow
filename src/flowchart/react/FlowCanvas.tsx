@@ -1,9 +1,10 @@
 import '@xyflow/react/dist/base.css';
 import { Background, ConnectionLineType, Handle, Position, ReactFlow, type Node, type NodeProps, type ReactFlowInstance, type Viewport } from '@xyflow/react';
-import { createContext, use, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type FocusEvent, type Ref } from 'react';
+import { createContext, use, useEffect, useImperativeHandle, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type FocusEvent, type Ref } from 'react';
 import { CourseBox, TermColumn } from '@/design-system';
 import { BOX, cellAt, freeRow, type Cell, type PlacedBox, type Point, type Scene } from '../engine';
 import { Arrow, ArrowHeads } from './Arrow';
+import { turnWheel } from './wheel';
 import { firstView, PADDING } from './first-view';
 import { toReactFlow, type CourseNodeData, type FlowEdge, type FlowNode, type Marks, type TermNodeData } from './to-react-flow';
 
@@ -66,7 +67,7 @@ function SlotNode() {
 const nodeTypes = { course: CourseNode, term: TermNode, slot: SlotNode };
 const edgeTypes = { arrow: Arrow };
 
-/** A flowchart: drag to move around, scroll or pinch to zoom, pick a course to follow its chain. */
+/** A flowchart: drag or scroll to move around, pinch or hold Ctrl or Alt to zoom, pick a course to follow its chain. */
 export function FlowCanvas({ scene, selected, onSelect, controls, marks, onMove, onConnect }: FlowCanvasProps) {
   const flow = useRef<ReactFlowInstance<FlowNode, FlowEdge>>(null);
   // With a finger, a drag scrolls the chart: boxes would move by accident all the time. The Term field moves them instead.
@@ -137,6 +138,25 @@ export function FlowCanvas({ scene, selected, onSelect, controls, marks, onMove,
     const size = room.current?.getBoundingClientRect();
     if (size) setView(firstView(scene, size));
   }, [scene]);
+  const ready = view !== null;
+  useEffect(() => {
+    const canvas = frame.current;
+    if (!ready || !canvas) return;
+    const turn = (event: Event) => {
+      const now = flow.current?.getViewport();
+      if (!(event instanceof WheelEvent) || !now) return;
+      const { left, top } = canvas.getBoundingClientRect();
+      const next = turnWheel(now, event, { x: event.clientX - left, y: event.clientY - top }, ZOOM);
+      if (!next) return;
+      // Neither the page nor the browser's history moves along.
+      event.preventDefault();
+      event.stopPropagation();
+      void flow.current?.setViewport(next, { duration: 0 });
+    };
+    // Not React's onWheel: that one cannot keep the page from scrolling.
+    canvas.addEventListener('wheel', turn, { capture: true, passive: false });
+    return () => canvas.removeEventListener('wheel', turn, { capture: true });
+  }, [ready]);
   if (!view) return <svg ref={room} width="100%" height="100%" aria-hidden="true" />;
 
   return (
@@ -180,6 +200,9 @@ export function FlowCanvas({ scene, selected, onSelect, controls, marks, onMove,
         edgesFocusable={false}
         elementsSelectable={false}
         zoomOnDoubleClick={false}
+        panOnScroll
+        // As far as a page would scroll. React Flow goes half as far by itself.
+        panOnScrollSpeed={1}
         deleteKeyCode={null}
         style={LOOK}
       >

@@ -2,6 +2,7 @@ import { Box, Button, Icon, Notice, Section, Stack, Text } from '@/design-system
 import { plural } from '@/shared/format';
 import type { Course, Scene } from '../engine';
 import { ArrowSample } from './Arrow';
+import { CanvasKeys } from './CanvasKeys';
 
 /** What the side of a flowchart says while no course is picked: how to read it, and the options. */
 export function Overview({ scene, onOption }: { scene: Scene; /** Given, options can be picked too. */ onOption?: (code: string) => void }) {
@@ -16,6 +17,7 @@ export function Overview({ scene, onOption }: { scene: Scene; /** Given, options
           {has.odd && <Key sample={<ArrowSample odd />}>The prerequisite is in the same or a later term</Key>}
           {has.notes && <Key sample={<Text as="span" tone="warning"><Icon name="note" size="sm" /></Text>}>Has another requirement. Pick it to read it.</Key>}
           <Text tone="muted">Pick a course to see everything before and after it. Press Escape to let go.</Text>
+          <CanvasKeys />
           <Text tone="muted">This is unofficial. Confirm with your college before you enlist.</Text>
         </Stack>
       </Section>

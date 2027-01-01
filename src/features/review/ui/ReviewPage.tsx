@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AppHeader, AppShell, Badge, Box, Button, CanvasPage, DataRegion, Dialog, EmptyState, Field, FileView, Link, Notice, saveFile, Section, Skeleton, Stack, Text, type BadgeProps } from '@/design-system';
 import { compare, fingerprint, layout, type Comparison, type Course } from '@/flowchart/engine';
-import { FlowCanvas, ZoomTools, type CanvasControls, type Marks } from '@/flowchart/react';
+import { CanvasKeys, FlowCanvas, ZoomTools, type CanvasControls, type Marks } from '@/flowchart/react';
 import { getFlowchart } from '@/shared/flowcharts';
 import { plural } from '@/shared/format';
 import { LINKS } from '@/shared/navigation';
@@ -157,6 +157,7 @@ function Side({ submission: s, current, difference: { added, removed, changed },
           {!added.length && !changed.length && !removed.length && <EmptyState reason="all-done" title="Nothing is different" body="This is the same as the flowchart shown now." />}
         </Box>
       )}
+      <Stack gap="none"><CanvasKeys /></Stack>
       <Text><Link href="/review">Back to the queue</Link></Text>
 
       <Dialog

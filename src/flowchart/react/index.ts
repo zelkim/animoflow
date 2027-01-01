@@ -1,3 +1,4 @@
+export { CanvasKeys } from './CanvasKeys';
 export { CourseDetails } from './CourseDetails';
 export type { Details } from './details';
 export { FlowCanvas, type CanvasControls } from './FlowCanvas';

@@ -57,6 +57,10 @@ Title of three or four words, then one sentence. `EmptyState` asks for the reaso
 - No blame, no "oops", no "something went wrong".
 - The data is unofficial. Say so wherever a student might enlist from it.
 
+## Moving around a flowchart
+
+The wheel goes up and down, Shift + wheel left and right, Ctrl, Cmd or Alt + wheel zooms at the pointer. Dragging and pinching work too. Every canvas does the same, through `FlowCanvas`. `CanvasKeys` names the keys, and only where there is a mouse.
+
 ## Keyboard and screen readers
 
 Everything works without a mouse. Focus is always visible. Text contrast is at least 4.5:1. Control lines are faint, so each control also has a visible label or icon. Color swatches are 24 px. Other controls are 32 or 36 px tall with a mouse and at least 44 px on a touch screen. The components do this. Layouts must survive 320 px and text at 200%.
