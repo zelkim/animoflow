@@ -19,6 +19,8 @@ export interface NoticeProps {
   tone?: keyof typeof styles.tone;
   /** One Button that deals with it. */
   action?: ReactNode;
+  /** Only for something that is fine to ignore. */
+  onDismiss?: () => void;
 }
 
 export function Notice({ title, children, tone = 'info', action }: NoticeProps) {

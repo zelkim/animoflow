@@ -25,3 +25,6 @@ export function rememberOpened(opened: Opened) {
   attempt(() => localStorage.setItem(OPENED, JSON.stringify([opened, ...others].slice(0, KEEP))), undefined);
 }
 export const forgetOpened = () => attempt(() => localStorage.removeItem(OPENED), undefined);
+
+export const dismissBorrowed = (_program: string, _id: string): void => {};
+export const isBorrowedDismissed = (_program: string, _id: string): boolean => false;

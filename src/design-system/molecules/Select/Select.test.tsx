@@ -60,3 +60,11 @@ it('[B7] a label can be for screen readers only, where a table already says it',
   expect(screen.getByRole('combobox', { name: 'Grade for CCPROG1' })).toBeVisible();
   expect(screen.getByText('Grade for CCPROG1')).toHaveAttribute('data-hidden-label');
 });
+it('[B8] an option with a caveat has a warning sign and says it in words, in the list and once chosen', async () => {
+  const caveat = [{ value: '123', label: 'ID 123' }, { value: '124', label: 'ID 124', caveat: 'borrowed from ID 123' }];
+  const { user, container } = renderUi(<Select label="ID number" value="124" options={caveat} onChange={() => {}} />);
+  expect(screen.getByRole('combobox')).toHaveTextContent('ID 124, borrowed from ID 123');
+  expect(container.querySelectorAll('[data-caveat] svg')).toHaveLength(1);
+  await user.click(screen.getByRole('combobox'));
+  expect((await screen.findAllByRole('option')).map((o) => [o.textContent, o.querySelectorAll('[data-caveat] svg').length])).toEqual([['ID 123', 0], ['ID 124, borrowed from ID 123', 1]]);
+});

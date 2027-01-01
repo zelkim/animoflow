@@ -11,6 +11,8 @@ export interface SelectOption {
   color?: CourseColor;
   /** Stands for no choice, such as "Any": the box has no fill while it is chosen. */
   quiet?: boolean;
+  /** What to know before choosing it, in a few words. Shown as a warning sign. */
+  caveat?: string;
 }
 export interface SelectProps {
   label: string;

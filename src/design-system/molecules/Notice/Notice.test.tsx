@@ -1,4 +1,4 @@
-import { expect, it } from 'vitest';
+import { expect, it, vi } from 'vitest';
 import { renderUi, screen } from '@tests/render';
 import { Notice } from './Notice';
 
@@ -17,4 +17,12 @@ it.each(['info', 'success', 'warning', 'danger'] as const)('[B3] a %s notice has
 it('[B4] its action can be used', () => {
   renderUi(<Notice title="Refresh failed" action={<button type="button">Try again</button>} />);
   expect(screen.getByRole('button', { name: 'Try again' })).toBeVisible();
+});
+it('[B5] can be dismissed only when someone listens', async () => {
+  const dismiss = vi.fn();
+  const { user, rerender } = renderUi(<Notice title="Borrowed" onDismiss={dismiss} />);
+  await user.click(screen.getByRole('button', { name: 'Dismiss' }));
+  expect(dismiss).toHaveBeenCalledTimes(1);
+  rerender(<Notice title="Borrowed" />);
+  expect(screen.queryByRole('button')).toBe(null);
 });

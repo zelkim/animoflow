@@ -44,3 +44,12 @@ export async function getAllPrograms(signal?: AbortSignal): Promise<Program[]> {
   }
   return [...all.values()];
 }
+
+export type ClosestFlowchart = Flowchart & {
+  /** The ID number that was asked for, when this is the flowchart of another one. */
+  standsInFor: string | null;
+};
+export async function getClosestFlowchart(program: string, id: string, signal?: AbortSignal): Promise<Found<ClosestFlowchart>> {
+  const own = await getFlowchart(program, id, signal);
+  return own.found ? { found: true, value: { ...own.value, standsInFor: null } } : own;
+}
