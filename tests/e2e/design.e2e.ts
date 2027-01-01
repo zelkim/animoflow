@@ -91,13 +91,13 @@ test('[B8] a dialog with hostile data fits a phone, and closes with the keyboard
   await expect(opener).toBeFocused();
 });
 
-test('[B9] every text on the page is set in Hanken Grotesk', async ({ page }) => {
+test('[B9] every text on the page is set in Libre Franklin', async ({ page }) => {
   await open(page);
   const fonts = await page.evaluate(() => [...new Set([...document.querySelectorAll('body *')].map((el) => getComputedStyle(el).fontFamily.split(',')[0]))]);
-  expect(fonts).toEqual(['"Hanken Grotesk Variable"']);
+  expect(fonts).toEqual(['"Libre Franklin Variable"']);
   await page.evaluate(() => document.fonts.ready.then(() => undefined));
   const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family.replaceAll('"', '')));
-  expect([...new Set(loaded)]).toEqual(['Hanken Grotesk Variable']);
+  expect([...new Set(loaded)]).toEqual(['Libre Franklin Variable']);
 });
 
 const PAIRS = [
@@ -209,4 +209,31 @@ test('[B17] copying an error ID does not move the page', async ({ page, context 
   await box.getByRole('button', { name: 'Copy error ID af-7Q2' }).click();
   await expect(box.getByText('Copied')).toBeVisible();
   expect((await box.boundingBox())?.height).toBe(before);
+});
+
+const WEIGHTS = [
+  ['page title', 'main h1', '800'],
+  ['section title', '#preview-panel-default h2', '700'],
+  ['course code', '#preview-coursebox-plain [title] span span', '600'],
+  ['button', '#preview-button-small button', '600'],
+  ['field label', '#preview-field-hint label', '500'],
+  ['body text', '#preview-panel-default p', '400'],
+] as const;
+for (const [role, selector, weight] of WEIGHTS)
+  test(`[B18] a ${role} has weight ${weight}`, async ({ page }) => {
+    await open(page);
+    expect(await page.locator(selector).first().evaluate((el) => getComputedStyle(el).fontWeight)).toBe(weight);
+  });
+
+test('[B19] each weight is really drawn differently, not faked by the browser', async ({ page }) => {
+  await open(page);
+  const widths = await page.evaluate(async () => {
+    await document.fonts.ready;
+    const ctx = document.createElement('canvas').getContext('2d')!;
+    return [300, 400, 500, 600, 700, 800].map((w) => {
+      ctx.font = `${w} 100px "Libre Franklin Variable"`;
+      return Math.round(ctx.measureText('Flowchart').width);
+    });
+  });
+  expect(widths).toEqual([...new Set(widths)].sort((a, b) => a - b));
 });
