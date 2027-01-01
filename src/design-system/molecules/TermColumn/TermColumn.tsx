@@ -8,7 +8,9 @@ export interface TermColumnProps {
   year?: number;
   term: number;
   academicYear: string | null;
+  /** Academic units. */
   units: number;
+  nonAcademicUnits?: number;
   count: number;
 }
 

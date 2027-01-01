@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { checklist, course } from '../../../tests/course';
 import { normalize } from './normalize';
@@ -79,5 +80,27 @@ describe('incomplete sources', () => {
   });
   it('[B15] an empty checklist gives an empty chart', () => {
     expect(chart()).toEqual({ columns: [], boxes: [], links: [], options: [], incomplete: false });
+  });
+});
+
+describe('term totals', () => {
+  const totals = (s: { columns: { units: number; nonAcademicUnits: number }[] }) => s.columns.map((c) => [c.units, c.nonAcademicUnits]);
+  const pe = course('PE', '1-1', { units: 2, unitType: 'non-academic' });
+  it('[B20] keep academic and non-academic units apart', () => {
+    expect(totals(chart(course('A', '1-1'), pe))).toEqual([[3, 2]]);
+  });
+  it('[B21] leave out optional courses', () => {
+    expect(totals(chart(course('A', '1-1'), course('MINOR01', '1-1', { unitType: 'optional' })))).toEqual([[3, 0]]);
+  });
+  it('[B22] count courses that share their units once', () => {
+    expect(totals(chart(course('A', '1-1', { sharesUnitsWith: ['B'] }), course('B', '1-1', { sharesUnitsWith: ['A'] })))).toEqual([[3, 0]]);
+  });
+  it('[B23] are the printed ones when animoAPI gives them', () => {
+    const printed = { ...checklist(course('A', '1-1')), termTotals: [{ year: 1, term: 1, academicUnits: 17, nonAcademicUnits: 3 }] };
+    expect(totals(normalize(printed))).toEqual([[17, 3]]);
+  });
+  it.each(['BSCS-ST', 'BSA'])('[B24] added up here for %s 123 give what animoAPI prints', (program) => {
+    const { termTotals, ...rest } = JSON.parse(readFileSync(new URL(`../../../tests/contracts/checklist-${program}-123.json`, import.meta.url), 'utf8'));
+    expect(totals(normalize(rest)).filter(([a, n]) => a || n)).toEqual(termTotals.map((t: { academicUnits: number; nonAcademicUnits: number }) => [t.academicUnits, t.nonAcademicUnits]));
   });
 });

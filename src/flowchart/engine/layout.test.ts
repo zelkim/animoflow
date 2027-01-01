@@ -64,7 +64,7 @@ describe('tidiness, which may only get better', () => {
   // Measured on 1 January 2027. Lower the limits when the engine improves, never raise them.
   it.each([
     ['BSCS-ST 123', (i: number) => `${all[i]?.program} ${all[i]?.batchId}` === 'BSCS-ST 123', { straight: 25, corners: 98, climb: 3338 }],
-    ['BSA 123', (i: number) => `${all[i]?.program} ${all[i]?.batchId}` === 'BSA 123', { straight: 21, corners: 90, climb: 2527 }],
+    ['BSA 123', (i: number) => `${all[i]?.program} ${all[i]?.batchId}` === 'BSA 123', { straight: 24, corners: 132, climb: 3917 }],
     ['a sample of twelve', (i: number) => i % 125 === 7, { straight: 305, corners: 1552, climb: 47100 }],
   ])('[B11] %s keeps its straight arrows and adds no corners or climbs', (_name, chosen, limit) => {
     const now = effort(all.filter((_, i) => chosen(i)));

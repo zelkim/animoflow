@@ -6,6 +6,6 @@ export function course(code: string, when: string | string[] | null, rest: Parti
     const [year = 0, term = 0] = t.split('-').map(Number);
     return { year, term, academicYear: `${2022 + year}-${2023 + year}` };
   });
-  return { code, title: `${code} title`, units: 3, terms, pre: [], softPre: [], coreq: [], preNotes: '', ...rest };
+  return { code, title: `${code} title`, units: 3, terms, pre: [], softPre: [], coreq: [], preNotes: '', unitType: 'academic', sharesUnitsWith: [], ...rest };
 }
 export const checklist = (...courses: Course[]) => ({ program: 'TEST', batchId: '123', courses });

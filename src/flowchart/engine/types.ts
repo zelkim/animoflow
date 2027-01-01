@@ -8,11 +8,24 @@ export interface Course {
   softPre: string[];
   coreq: string[];
   preNotes: string;
+  /** `optional` is left out of printed totals. null: the checklist prints no units. */
+  unitType: 'academic' | 'non-academic' | 'optional' | null;
+  /** Courses in the same units cell: a choice, so their units count once. */
+  sharesUnitsWith: string[];
+}
+/** The units printed under a term: 17(3) is 17 academic and 3 non-academic. */
+export interface TermTotal {
+  year: number;
+  term: number;
+  academicUnits: number;
+  nonAcademicUnits: number;
 }
 export interface Checklist {
   program: string;
   batchId: string;
   courses: Course[];
+  /** Left out, the totals are added up from the courses. */
+  termTotals?: TermTotal[] | undefined;
 }
 
 /** One term of the chart. Every term from the first to the last has a column, even with no courses. */
@@ -20,7 +33,9 @@ export interface Column {
   year: number;
   term: number;
   academicYear: string | null;
+  /** Academic units only. */
   units: number;
+  nonAcademicUnits: number;
   count: number;
 }
 /** A prerequisite with no box to draw an arrow from. */

@@ -47,3 +47,11 @@ it('[B8] says it was you when a move caused the clash', () => {
   const s = layout(checklist(course('A', '1-1'), course('B', '1-2', { pre: ['A'] })), { moves: { B: { year: 1, term: 1, row: 3 } } });
   expect(details(s, 'B@1-2')?.warning).toBe('You placed A in the same term.');
 });
+it('[B9] says when units are non-academic or left out of the term total', () => {
+  const s = layout(checklist(course('PE', '1-1', { units: 2, unitType: 'non-academic' }), course('MINOR01', '1-1', { unitType: 'optional' })));
+  expect([details(s, 'PE@1-1')?.units, details(s, 'MINOR01@1-1')?.units]).toEqual(['2 non-academic units', '3 units, optional, not in the term total']);
+});
+it('[B10] names the course to choose between when two share their units', () => {
+  const s = layout(checklist(course('CAMFILM', '1-1', { sharesUnitsWith: ['CAMJOUR'] }), course('CAMJOUR', '1-1', { sharesUnitsWith: ['CAMFILM'] })));
+  expect(details(s, 'CAMFILM@1-1')?.either).toBe('Take this or CAMJOUR. Their units count once.');
+});

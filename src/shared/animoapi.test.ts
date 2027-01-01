@@ -18,14 +18,14 @@ describe('animoAPI', () => {
     answer(contract('programs'));
     const programs = await getPrograms();
     expect(programs).toHaveLength(203);
-    expect(programs.find((p) => p.program === 'BSCS-ST')).toEqual({ program: 'BSCS-ST', college: 'CCS', batchIds: ['119', '120', '121', '122', '123', '124', '125'] });
+    expect(programs.find((p) => p.program === 'BSCS-ST')).toEqual({ program: 'BSCS-ST', name: 'Bachelor of Science in Computer Science Major in Software Technology', shortName: 'Computer Science Major in Software Technology', college: 'CCS', batchIds: ['119', '120', '121', '122', '123', '124', '125'] });
   });
   it('[B2] reads a real checklist with its terms', async () => {
     answer(contract('checklist-BSCS-ST-123'));
     const result = await getChecklist('BSCS-ST', '123');
     expect(result.found && result.value.courses[0]).toEqual({
       code: 'CCPROG1', title: 'Logic Formulation and Introductory Programming', units: 3,
-      terms: [{ year: 1, term: 1, academicYear: '2023-2024' }], pre: [], softPre: [], coreq: [], preNotes: '',
+      terms: [{ year: 1, term: 1, academicYear: '2023-2024' }], pre: [], softPre: [], coreq: [], preNotes: '', unitType: 'academic', sharesUnitsWith: [],
     });
   });
   it('[B3] asks for a program whose name has spaces and brackets', async () => {
@@ -57,4 +57,13 @@ describe('animoAPI', () => {
     vi.stubGlobal('fetch', async () => { throw new DOMException('stopped', 'AbortError'); });
     expect(await getPrograms().catch((e: Error) => e.name)).toBe('AbortError');
   });
+});
+
+it('[B9] reads the program name and the printed term totals of a checklist', async () => {
+  answer(contract('checklist-BSCS-ST-123'));
+  const result = await getChecklist('BSCS-ST', '123');
+  expect(result.found && [result.value.programName, result.value.termTotals[1]]).toEqual([
+    'Bachelor of Science in Computer Science Major in Software Technology',
+    { year: 1, term: 2, academicYear: '2023-2024', academicUnits: 17, nonAcademicUnits: 3 },
+  ]);
 });

@@ -44,11 +44,11 @@ test('[B3] a course dragged to another term snaps there, takes its units along, 
   await expect(column(page, '1-1')).toContainText('14 units');
   await drag(page, 'LCC..02', 'LCC..03', { x: 0, y: -60 });
   await expect(column(page, '1-1')).toContainText('11 units');
-  await expect(column(page, '1-2')).toContainText('23 units');
+  await expect(column(page, '1-2')).toContainText('20(3) units');
   const [moved, neighbor] = [await course(page, 'LCC..02').boundingBox(), await course(page, 'LCC..03').boundingBox()];
   expect(Math.round(moved?.x ?? 0)).toBe(Math.round(neighbor?.x ?? 1));
   await page.reload();
-  await expect(column(page, '1-2')).toContainText('23 units');
+  await expect(column(page, '1-2')).toContainText('20(3) units');
 });
 
 test('[B4] a course can be moved without dragging, and put back', async ({ page }) => {
@@ -56,10 +56,10 @@ test('[B4] a course can be moved without dragging, and put back', async ({ page 
   await edit(page);
   await course(page, 'LCC..02').click();
   await page.getByLabel('Term', { exact: true }).selectOption({ label: 'Year 1, Term 3' });
-  await expect(column(page, '1-3')).toContainText('23 units');
+  await expect(column(page, '1-3')).toContainText('20(3) units');
   await page.getByRole('button', { name: 'Put it back' }).click();
   await expect(column(page, '1-1')).toContainText('14 units');
-  await expect(column(page, '1-3')).toContainText('20 units');
+  await expect(column(page, '1-3')).toContainText('17(3) units');
 });
 
 test('[B5] a course moved before its prerequisite is flagged, not refused', async ({ page }) => {

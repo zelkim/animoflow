@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { describeUnits, formatUnits, plural } from './format';
+import { describeTotal, describeUnits, formatTotal, formatUnits, plural } from './format';
 
 describe('plural', () => {
   it.each([
@@ -37,4 +37,15 @@ describe('units', () => {
   ])('[B3] %s units (non-academic: %s) is read aloud as "%s"', (units, nonAcademic, text) => {
     expect(describeUnits(units, nonAcademic)).toBe(text);
   });
+});
+
+it.each([
+  [17, 3, '17(3) units', '17 units, plus 3 non-academic units'],
+  [17, 0, '17 units', '17 units'],
+  [1, 0, '1 unit', '1 unit'],
+  [0, 3, '(3) units', '3 non-academic units'],
+  [0, 1, '(1) unit', '1 non-academic unit'],
+  [0, 0, 'No units', 'No units'],
+])('[B9] a term with %d academic and %d non-academic units reads "%s"', (academic, nonAcademic, shown, spoken) => {
+  expect([formatTotal(academic, nonAcademic), describeTotal(academic, nonAcademic)]).toEqual([shown, spoken]);
 });

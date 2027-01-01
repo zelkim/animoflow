@@ -156,3 +156,24 @@ test('[R2] a course that is partly off screen can be picked with the mouse', asy
   await course(page, 'LCC..02').click();
   await expect(course(page, 'LCC..02')).toHaveAttribute('aria-pressed', 'true');
 });
+
+test('[B13] a program can be found by its name, and its flowchart carries that name', async ({ page }) => {
+  await api(page);
+  await page.goto('/');
+  await page.getByLabel('Find a program').fill('software technology');
+  await page.getByRole('link', { name: /^BSCS-ST Computer Science Major in Software Technology/ }).click();
+  await expect(page.getByText('Bachelor of Science in Computer Science Major in Software Technology')).toBeVisible();
+});
+
+test('[B14] totals and boxes show non-academic units in parentheses, as on the printed flowchart', async ({ page }) => {
+  await api(page);
+  await openChart(page);
+  await expect(page.locator('[data-id="term-1-2"]')).toContainText('17(3) units');
+  await expect(course(page, 'NSTP-01')).toContainText('(3)');
+});
+
+test('[B15] the integrating courses of BSA have arrows from real courses', async ({ page }) => {
+  await api(page);
+  await page.goto('/flowchart?program=BSA&id=123');
+  await expect(page.locator('[data-arrow]')).toHaveCount(64);
+});

@@ -27,6 +27,7 @@ export function normalize({ courses }: Checklist): Flowchart {
       term,
       academicYear: dated?.academicYear ? shiftYear(dated.academicYear, year - dated.year) : null,
       units: here.reduce((sum, c) => sum + (c.units ?? 0), 0),
+      nonAcademicUnits: 0,
       count: here.length,
     };
   });

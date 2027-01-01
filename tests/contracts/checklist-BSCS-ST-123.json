@@ -1,14 +1,103 @@
 {
   "college": "CCS",
   "program": "BSCS-ST",
+  "programName": "Bachelor of Science in Computer Science Major in Software Technology",
   "batchId": "123",
   "readMethod": "text layer",
   "courseCount": 73,
+  "termTotals": [
+    {
+      "year": 1,
+      "term": 1,
+      "academicYear": "2023-2024",
+      "academicUnits": 14,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "academicYear": "2023-2024",
+      "academicUnits": 17,
+      "nonAcademicUnits": 3
+    },
+    {
+      "year": 1,
+      "term": 3,
+      "academicYear": "2023-2024",
+      "academicUnits": 17,
+      "nonAcademicUnits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "academicYear": "2024-2025",
+      "academicUnits": 17,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "academicYear": "2024-2025",
+      "academicUnits": 17,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 2,
+      "term": 3,
+      "academicYear": "2024-2025",
+      "academicUnits": 15,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "academicYear": "2025-2026",
+      "academicUnits": 16,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "academicYear": "2025-2026",
+      "academicUnits": 15,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 3,
+      "term": 3,
+      "academicYear": "2025-2026",
+      "academicUnits": 14,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "academicYear": "2026-2027",
+      "academicUnits": 14,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "academicYear": "2026-2027",
+      "academicUnits": 15,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 4,
+      "term": 3,
+      "academicYear": "2026-2027",
+      "academicUnits": 2,
+      "nonAcademicUnits": 0
+    }
+  ],
   "courses": [
     {
       "code": "CCPROG1",
       "title": "Logic Formulation and Introductory Programming",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -25,6 +114,8 @@
       "code": "MTH101A",
       "title": "Foundation Course in Mathematics",
       "units": 5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -41,6 +132,8 @@
       "code": "LCC..01",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -57,6 +150,8 @@
       "code": "LCC..02",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -73,6 +168,8 @@
       "code": "NSTP101",
       "title": "NSTP Orientation",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -89,6 +186,8 @@
       "code": "CCPROG2",
       "title": "Programming with Structured Data Types",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -107,6 +206,8 @@
       "code": "CCICOMP",
       "title": "Introduction to Computing",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -123,6 +224,8 @@
       "code": "CCDSTRU",
       "title": "Discrete Structures",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -139,6 +242,8 @@
       "code": "CSMATH1",
       "title": "Differential Calculus for Computer Science Students",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -157,6 +262,8 @@
       "code": "PE1CRDO",
       "title": "Physical Fitness and Wellness",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -173,6 +280,8 @@
       "code": "LCC..03",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -189,6 +298,8 @@
       "code": "NSTP-01",
       "title": "National Service Training Program Phase 1",
       "units": 3,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -207,6 +318,8 @@
       "code": "LASARE1",
       "title": "Lasallian Recollection 1",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -223,6 +336,8 @@
       "code": "CCPROG3",
       "title": "Object Oriented Programming",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -241,6 +356,8 @@
       "code": "CCDSALG",
       "title": "Data Structures and Algorithms",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -260,6 +377,8 @@
       "code": "CSMATH2",
       "title": "Linear Algebra for Computer Science Students",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -278,6 +397,8 @@
       "code": "STT101A",
       "title": "Foundation Course in Statistics",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -294,6 +415,8 @@
       "code": "PE2FTEX",
       "title": "Physical Fitness and WeLLness in Dance",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -312,6 +435,8 @@
       "code": "LCC..04",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -328,6 +453,8 @@
       "code": "SAS1000",
       "title": "Student Affairs Services 1000",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -344,6 +471,8 @@
       "code": "NSTP-02",
       "title": "National Service Training Program Phase 2",
       "units": 3,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -362,6 +491,8 @@
       "code": "CSADPRG",
       "title": "Advanced Programing and Theory of Programming Languages",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -380,6 +511,8 @@
       "code": "CCINFOM",
       "title": "Information Management",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -398,6 +531,8 @@
       "code": "CSALGCM",
       "title": "Algorithms and Complexity",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -416,6 +551,8 @@
       "code": "CSINTSY",
       "title": "Introduction to Intelligent Systems",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -435,6 +572,8 @@
       "code": "PETHREE",
       "title": "Physical Fitness and Wellness in Individual Sports",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -454,6 +593,8 @@
       "code": "LCC..05",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -470,6 +611,8 @@
       "code": "CCAPDEV",
       "title": "Web Application Development",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -489,6 +632,8 @@
       "code": "CSARCH1",
       "title": "Introduction to Computer Organization and Architecture 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -507,6 +652,8 @@
       "code": "ST-MATH",
       "title": "Integral Calculus for Computer Science Students",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -525,6 +672,8 @@
       "code": "STALGCM",
       "title": "Advanced Algorithms and Complexities",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -543,6 +692,8 @@
       "code": "PEDFOUR",
       "title": "Physical Fitness and Wellness in Team Sports",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -562,6 +713,8 @@
       "code": "LCC..06",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -578,6 +731,8 @@
       "code": "LCLSONE",
       "title": "Lasallian Studies 1",
       "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -594,6 +749,8 @@
       "code": "LASARE2",
       "title": "Lasallian Recollection 2",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -612,6 +769,8 @@
       "code": "CSSWENG",
       "title": "Software Engineering",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -630,6 +789,8 @@
       "code": "STHCIUX",
       "title": "Human Computer Interactions",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -646,6 +807,8 @@
       "code": "CSNETWK",
       "title": "Introduction to Computer Networks",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -664,6 +827,8 @@
       "code": "CSMODEL",
       "title": "Statistical Modelling and Simulation",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -684,6 +849,8 @@
       "code": "LCC..07",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -700,6 +867,8 @@
       "code": "SAS2000",
       "title": "Student Affairs Services 2000",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -718,6 +887,8 @@
       "code": "STSWENG",
       "title": "Advanced Software Engineering",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -736,6 +907,8 @@
       "code": "STADVDB",
       "title": "Advanced Database Systems",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -754,6 +927,8 @@
       "code": "CSARCH2",
       "title": "Introduction to Computer Organization and Architecture 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -774,6 +949,8 @@
       "code": "LBYARCH",
       "title": "Laboratory for Computer Organization and Architecture Laboratory",
       "units": 1,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -790,6 +967,8 @@
       "code": "STELEC1",
       "title": "ST Elective 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -806,6 +985,8 @@
       "code": "LCC..08",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -822,6 +1003,8 @@
       "code": "SAS3000",
       "title": "Student Affairs Services 3000",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -840,6 +1023,8 @@
       "code": "LCLSTWO",
       "title": "Lasallian Studies 2",
       "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -858,6 +1043,8 @@
       "code": "LASARE3",
       "title": "Lasallian Recollection 3",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -876,6 +1063,8 @@
       "code": "STMETHD",
       "title": "ST Research Methods",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -896,6 +1085,8 @@
       "code": "STINTSY",
       "title": "Advanced Intelligent Systems",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -914,6 +1105,8 @@
       "code": "STELEC2",
       "title": "ST Elective 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -930,6 +1123,8 @@
       "code": "LCC..09",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -946,6 +1141,8 @@
       "code": "LCC..10",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -962,6 +1159,8 @@
       "code": "STCLOUD",
       "title": "Introduction to Cloud Computing",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -980,6 +1179,8 @@
       "code": "THS-ST1",
       "title": "Thesis in Software Technology 1",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -998,6 +1199,8 @@
       "code": "CSOPESY",
       "title": "Introduction to Operating Systems",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1016,6 +1219,8 @@
       "code": "STELEC3",
       "title": "ST Elective 3",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1032,6 +1237,8 @@
       "code": "LCC..11",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1048,6 +1255,8 @@
       "code": "THS-ST2",
       "title": "Thesis in Software Technology 2",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1066,6 +1275,8 @@
       "code": "CCINOV8",
       "title": "Innovation and Technology Management",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1082,6 +1293,8 @@
       "code": "STDISCM",
       "title": "Distributed Computing",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1100,6 +1313,8 @@
       "code": "STELEC4",
       "title": "ST Elective 4",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1116,6 +1331,8 @@
       "code": "LCC..12",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1132,6 +1349,8 @@
       "code": "CSSECDV",
       "title": "Secure Web Development",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1150,6 +1369,8 @@
       "code": "PRCCC01",
       "title": "Orientation course for CS-ST, CS, and BSMSCS students",
       "units": 1,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1168,6 +1389,8 @@
       "code": "THS-ST3",
       "title": "Thesis in Software Technology 3",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1186,6 +1409,8 @@
       "code": "LCC..13",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1202,6 +1427,8 @@
       "code": "LCC..14",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1218,6 +1445,8 @@
       "code": "LCC..15",
       "title": "Lasallian Core Curriculum",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1234,6 +1463,8 @@
       "code": "LCLSTRI",
       "title": "Lasallian Studies 3",
       "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1252,6 +1483,8 @@
       "code": "PRCCSCI",
       "title": "Practicum for ST Students",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,

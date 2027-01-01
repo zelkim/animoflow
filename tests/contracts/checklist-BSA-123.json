@@ -1,14 +1,103 @@
 {
   "college": "RVRCOB",
   "program": "BSA",
+  "programName": "Bachelor of Science in Accountancy",
   "batchId": "123",
   "readMethod": "text layer",
   "courseCount": 118,
+  "termTotals": [
+    {
+      "year": 1,
+      "term": 1,
+      "academicYear": "2023-2024",
+      "academicUnits": 18,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "academicYear": "2023-2024",
+      "academicUnits": 21,
+      "nonAcademicUnits": 3
+    },
+    {
+      "year": 1,
+      "term": 3,
+      "academicYear": "2023-2024",
+      "academicUnits": 18,
+      "nonAcademicUnits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "academicYear": "2024-2025",
+      "academicUnits": 20,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "academicYear": "2024-2025",
+      "academicUnits": 20,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 2,
+      "term": 3,
+      "academicYear": "2024-2025",
+      "academicUnits": 20,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "academicYear": "2025-2026",
+      "academicUnits": 21,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "academicYear": "2025-2026",
+      "academicUnits": 18,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 3,
+      "term": 3,
+      "academicYear": "2025-2026",
+      "academicUnits": 20,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "academicYear": "2026-2027",
+      "academicUnits": 21,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "academicYear": "2026-2027",
+      "academicUnits": 12,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 4,
+      "term": 3,
+      "academicYear": "2026-2027",
+      "academicUnits": 18,
+      "nonAcademicUnits": 0
+    }
+  ],
   "courses": [
     {
       "code": "FDNECON",
       "title": "Applied Economics",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -25,6 +114,8 @@
       "code": "FDNBUSF",
       "title": "Business Mathematics and Finance",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -41,6 +132,8 @@
       "code": "FDNMANP",
       "title": "Organization and Management",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -57,6 +150,8 @@
       "code": "FDNMARK",
       "title": "Principles of Marketing",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -73,6 +168,8 @@
       "code": "FDNACCT",
       "title": "Fundamentals of Accountancy, Business & Management",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -89,6 +186,8 @@
       "code": "ACTCOMM",
       "title": "Business Communication for BSA",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -105,6 +204,8 @@
       "code": "LCLSONE",
       "title": "Lasallian Studies 1",
       "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -121,6 +222,8 @@
       "code": "LASARE1",
       "title": "Lasallian Recollection 1",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -137,6 +240,8 @@
       "code": "NSTP101",
       "title": "National Service Training Program - General Orientation",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -153,6 +258,8 @@
       "code": "ACYFAR3",
       "title": "Financial Accounting and Reporting 3",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -171,6 +278,8 @@
       "code": "ACYFAR4",
       "title": "Financial Accounting and Reporting 4",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -189,6 +298,8 @@
       "code": "COBOBLI",
       "title": "Obligations and Contracts",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -205,6 +316,8 @@
       "code": "DSIMGTS",
       "title": "Prescriptive Analytics (Optimization)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -223,6 +336,8 @@
       "code": "LCC..07",
       "title": "Lasallian Core Curriculum 7 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -239,6 +354,8 @@
       "code": "LCC..08",
       "title": "Lasallian Core Curriculum 8 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -255,6 +372,8 @@
       "code": "PE1CRDO",
       "title": "Cardio Fitness",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -271,6 +390,8 @@
       "code": "LCLSTWO",
       "title": "Lasallian Studies 2",
       "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -289,6 +410,8 @@
       "code": "ACTTAX1",
       "title": "Taxation 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -307,6 +430,8 @@
       "code": "COBGOVE",
       "title": "Governance, Business Ethics, Risk Management and Internal Control",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -325,6 +450,8 @@
       "code": "ACYMAG1",
       "title": "Management Accounting 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -343,6 +470,8 @@
       "code": "ACYMAG2",
       "title": "Management Accounting 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -361,6 +490,8 @@
       "code": "ACTFMKT",
       "title": "Financial Markets",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -379,6 +510,8 @@
       "code": "ACTREG1",
       "title": "Regulatory Framework for Bus. Transactions 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -397,6 +530,8 @@
       "code": "ACTBFAR",
       "title": "Basic Financial Accounting and Reporting",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -415,6 +550,8 @@
       "code": "COBMECO",
       "title": "Managerial Economics",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -431,6 +568,8 @@
       "code": "DSILYTC",
       "title": "Introduction to Analytics (Descriptive & Predictive)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -447,6 +586,8 @@
       "code": "LCC..01",
       "title": "Lasallian Core Curriculum 1 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -463,6 +604,8 @@
       "code": "LCC..02",
       "title": "Lasallian Core Curriculum 2 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -479,6 +622,8 @@
       "code": "LCC..03",
       "title": "Lasallian Core Curriculum 3 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -495,6 +640,8 @@
       "code": "LCC..04",
       "title": "Lasallian Core Curriculum 4 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -511,6 +658,8 @@
       "code": "NSTP-01",
       "title": "Civic Welfare Training/Literacy Training/Reserve Officer's Training",
       "units": 3,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -527,6 +676,8 @@
       "code": "SAS1000",
       "title": "Student Affairs Services 1000",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -543,6 +694,8 @@
       "code": "ACYFAR5",
       "title": "Financial Accounting and Reporting 5",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -561,6 +714,8 @@
       "code": "ACYAVA1",
       "title": "Advanced Financial Accounting and Reporting 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -579,6 +734,8 @@
       "code": "ACYCST1",
       "title": "Cost Accounting 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -597,6 +754,8 @@
       "code": "ACYCST2",
       "title": "Cost Accounting 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -615,6 +774,8 @@
       "code": "LCC..09",
       "title": "Lasallian Core Curriculum 9 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -631,6 +792,8 @@
       "code": "LCC..10",
       "title": "Lasallian Core Curriculum 10 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -647,6 +810,8 @@
       "code": "PE2FTEX",
       "title": "Functional Exercises",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -665,6 +830,8 @@
       "code": "LASARE2",
       "title": "Lasallian Recollection 2",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -683,6 +850,8 @@
       "code": "SAS2000",
       "title": "Student Affairs Services 2000",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -701,6 +870,8 @@
       "code": "ACYASR1",
       "title": "Auditing and Assurance Services 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -719,6 +890,8 @@
       "code": "ACYASR2",
       "title": "Auditing and Assurance Services 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -737,6 +910,8 @@
       "code": "ACYASR3",
       "title": "Auditing and Assurance Services 3",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -755,6 +930,8 @@
       "code": "ACYASR4",
       "title": "Auditing and Assurance Services 4",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -773,6 +950,8 @@
       "code": "COBEDEV",
       "title": "Contemporary National Economic Development",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -789,6 +968,8 @@
       "code": "LCC..13",
       "title": "Lasallian Core Curriculum 13 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -805,6 +986,8 @@
       "code": "ACYFAR1",
       "title": "Financial Accounting and Reporting 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -823,6 +1006,8 @@
       "code": "ACYFAR2",
       "title": "Financial Accounting and Reporting 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -841,6 +1026,8 @@
       "code": "MADFUND",
       "title": "Marketing Fundamentals",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -859,6 +1046,8 @@
       "code": "COBSHUR",
       "title": "Human Resource Management with Organizational Behavior",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -875,6 +1064,8 @@
       "code": "LCC..05",
       "title": "Lasallian Core Curriculum 5 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -891,6 +1082,8 @@
       "code": "LCC..06",
       "title": "Lasallian Core Curriculum 6 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -907,6 +1100,8 @@
       "code": "NSTP-02",
       "title": "Civic Welfare Training/Literacy Training/Reserve Officer's Training",
       "units": 3,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 1,
@@ -923,6 +1118,8 @@
       "code": "ACYAVA2",
       "title": "Advanced Financial Accounting and Reporting 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -941,6 +1138,8 @@
       "code": "ACYAVA3",
       "title": "Advanced Financial Accounting and Reporting 3",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -959,6 +1158,8 @@
       "code": "ACYFMG1",
       "title": "Financial Management 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -977,6 +1178,8 @@
       "code": "ACYFMG2",
       "title": "Financial Management 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -995,6 +1198,8 @@
       "code": "LCC..11",
       "title": "Lasallian Core Curriculum 11 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -1011,6 +1216,8 @@
       "code": "LCC..12",
       "title": "Lasallian Core Curriculum 12 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -1027,6 +1234,8 @@
       "code": "PETHREE",
       "title": "Physical Fitness and Wellness in Individual Sports (Please see Table 2)",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 2,
@@ -1045,6 +1254,8 @@
       "code": "ACTTAX2",
       "title": "Taxation 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1063,6 +1274,8 @@
       "code": "ACYITM1",
       "title": "Information Technology Management 1",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1081,6 +1294,8 @@
       "code": "ACYITM2",
       "title": "Information Technology Management 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1099,6 +1314,8 @@
       "code": "ACTELEC",
       "title": "Free elective",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1115,6 +1332,8 @@
       "code": "ACTREG2",
       "title": "Regulatory Framework for Bus. Transactions 2",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1133,6 +1352,8 @@
       "code": "COBSTRM",
       "title": "Strategic Management",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1149,6 +1370,8 @@
       "code": "DSIOPMA",
       "title": "Operations and Technology Management",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1167,6 +1390,8 @@
       "code": "LASARE3",
       "title": "Lasallian Recollection 3",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1185,6 +1410,8 @@
       "code": "SAS3000",
       "title": "Student Affairs Services 3000",
       "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1203,6 +1430,8 @@
       "code": "PEDFOUR",
       "title": "Physical Fitness and Wellness in Team Sports (Please see Table 2)",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1221,6 +1450,8 @@
       "code": "LCLSTRI",
       "title": "Lasallian Studies 3",
       "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 3,
@@ -1239,6 +1470,8 @@
       "code": "ACTREG3",
       "title": "Regulatory Framework for Bus. Transactions 3",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1257,6 +1490,8 @@
       "code": "ACTREMA",
       "title": "Research Methods Proposal",
       "units": 1.5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1275,6 +1510,8 @@
       "code": "THSBSAA",
       "title": "Thesis Proposal",
       "units": 1.5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1293,6 +1530,8 @@
       "code": "ACTTAX3",
       "title": "Taxation 3",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1311,6 +1550,8 @@
       "code": "LBYCISA",
       "title": "Auditing in CIS Environment",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1329,6 +1570,8 @@
       "code": "LBYSACS",
       "title": "Statistics for Accountants Using Computer Software",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1347,6 +1590,8 @@
       "code": "LCC..14",
       "title": "Lasallian Core Curriculum 14 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1363,6 +1608,8 @@
       "code": "LCC..15",
       "title": "Lasallian Core Curriculum 15 (Please see Table 1)",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1379,6 +1626,8 @@
       "code": "PRCACTY",
       "title": "Accounting Internship",
       "units": 6,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1398,6 +1647,8 @@
       "code": "ACTREMB",
       "title": "Research Methods Final",
       "units": 1.5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1416,6 +1667,8 @@
       "code": "COBIBAC",
       "title": "International Business and Trade",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1434,6 +1687,8 @@
       "code": "THSBSAB",
       "title": "Thesis Final",
       "units": 1.5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1452,6 +1707,8 @@
       "code": "LCFILIA",
       "title": "Introduksyon Sa Filipinolohiya At Araling Pilipinas",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1462,6 +1719,8 @@
       "code": "LCENWRD",
       "title": "Encountering the Word in the World",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1472,6 +1731,8 @@
       "code": "LCFILIB",
       "title": "Komunikasyon ng Pananaliksik",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1482,6 +1743,8 @@
       "code": "GEPCOMM",
       "title": "Purposive Communication",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1492,6 +1755,8 @@
       "code": "GEUSELF",
       "title": "Understanding the Self",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1502,6 +1767,8 @@
       "code": "GERPHIS",
       "title": "Readings in the Philippine History",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1512,6 +1779,8 @@
       "code": "LCASEAN",
       "title": "The Filipino and ASEAN",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1522,6 +1791,8 @@
       "code": "GEETHIC",
       "title": "Ethics",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1532,6 +1803,8 @@
       "code": "GESTSOC",
       "title": "Science, Technology and Society",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1542,6 +1815,8 @@
       "code": "GERIZAL",
       "title": "Life and Works of Rizal",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1552,6 +1827,8 @@
       "code": "GELECAH",
       "title": "G.E. Arts and Humanities",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1562,6 +1839,8 @@
       "code": "GEWORLD",
       "title": "Contemporary World",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1572,6 +1851,8 @@
       "code": "ACYFARP",
       "title": "Integrating: Financial Accounting and Reporting",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1579,15 +1860,22 @@
           "academicYear": "2026-2027"
         }
       ],
-      "pre": [],
+      "pre": [
+        "ACYFAR2",
+        "ACYFAR3",
+        "ACYFAR4",
+        "ACYFAR5"
+      ],
       "softPre": [],
       "coreq": [],
-      "preNotes": "Refer to list of integrating module course prerequisites"
+      "preNotes": ""
     },
     {
       "code": "ACYAFAR",
       "title": "Integrating: Advanced Financial Accounting and Reporting",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1595,15 +1883,20 @@
           "academicYear": "2026-2027"
         }
       ],
-      "pre": [],
+      "pre": [
+        "ACYAVA2",
+        "ACYAVA3"
+      ],
       "softPre": [],
       "coreq": [],
-      "preNotes": "Refer to list of integrating module course prerequisites"
+      "preNotes": ""
     },
     {
       "code": "ACYAUDI",
       "title": "Integrating: Auditing",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1611,15 +1904,24 @@
           "academicYear": "2026-2027"
         }
       ],
-      "pre": [],
+      "pre": [
+        "ACYASR2",
+        "ACYASR3",
+        "ACYASR4",
+        "ACYITM1",
+        "ACYITM2",
+        "LBYCISA"
+      ],
       "softPre": [],
       "coreq": [],
-      "preNotes": "Refer to list of integrating module course prerequisites"
+      "preNotes": ""
     },
     {
       "code": "ACYRFBT",
       "title": "Integrating: Regulatory Framework for Business Transactions.",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1627,15 +1929,19 @@
           "academicYear": "2026-2027"
         }
       ],
-      "pre": [],
+      "pre": [
+        "ACTREG3"
+      ],
       "softPre": [],
       "coreq": [],
-      "preNotes": "Refer to list of integrating module course prerequisites"
+      "preNotes": ""
     },
     {
       "code": "ACYTAXN",
       "title": "Integrating: Taxation",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1643,15 +1949,19 @@
           "academicYear": "2026-2027"
         }
       ],
-      "pre": [],
+      "pre": [
+        "ACTTAX3"
+      ],
       "softPre": [],
       "coreq": [],
-      "preNotes": "Refer to list of integrating module course prerequisites"
+      "preNotes": ""
     },
     {
       "code": "ACYMANS",
       "title": "Integrating: Management Advisory Services",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [
         {
           "year": 4,
@@ -1662,12 +1972,14 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": "Refer to list of integrating module course prerequisites"
+      "preNotes": "Left out of the checklist's own list of integrating module course prerequisites"
     },
     {
       "code": "PE3ADTT",
       "title": "Advanced Table Tennis",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PE2FTEX"
@@ -1680,6 +1992,8 @@
       "code": "PE3ARCY",
       "title": "Archery",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PE2FTEX"
@@ -1692,6 +2006,8 @@
       "code": "PE3TAEK",
       "title": "Taekwando",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PE2FTEX"
@@ -1704,6 +2020,8 @@
       "code": "PE3DNCE",
       "title": "Dance",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PE2FTEX"
@@ -1716,6 +2034,8 @@
       "code": "PE3DART",
       "title": "Dart",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PE2FTEX"
@@ -1728,6 +2048,8 @@
       "code": "PE3PICB",
       "title": "Pickleball",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PE2FTEX"
@@ -1740,6 +2062,8 @@
       "code": "PE3SPKB",
       "title": "Spikeball",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PE2FTEX"
@@ -1752,6 +2076,8 @@
       "code": "PE3SWIM",
       "title": "Swimming",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PETHREE"
@@ -1764,6 +2090,8 @@
       "code": "PE4BIG3",
       "title": "3 On 3 Basketball",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PETHREE"
@@ -1776,6 +2104,8 @@
       "code": "PE4HNDB",
       "title": "Handball",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PETHREE"
@@ -1788,6 +2118,8 @@
       "code": "GEARTAP",
       "title": "Art Appreciation",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1798,6 +2130,8 @@
       "code": "GEMATMW",
       "title": "Mathematics in the Modern World",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1808,6 +2142,8 @@
       "code": "LCFAITH",
       "title": "A Faith Worth Living",
       "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [],
       "softPre": [],
@@ -1818,6 +2154,8 @@
       "code": "PE4ESPT",
       "title": "Esports",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PETHREE"
@@ -1830,6 +2168,8 @@
       "code": "PE4ULTD",
       "title": "Ultimate Disc",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PETHREE"
@@ -1842,6 +2182,8 @@
       "code": "PE4WBOB",
       "title": "Waboba",
       "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
       "terms": [],
       "pre": [
         "PETHREE"

@@ -38,6 +38,7 @@ export function rearrange(chart: Flowchart, rows: Map<string, number>, moves: Mo
       term: (ordinal % TERMS_PER_YEAR) + 1,
       academicYear: first.academicYear && shiftYear(first.academicYear, year - first.year),
       units: here.reduce((sum, b) => sum + (b.course.units ?? 0), 0),
+      nonAcademicUnits: 0,
       count: here.length,
     };
   });

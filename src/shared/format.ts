@@ -19,3 +19,6 @@ export function describeUnits(units: number | null, nonAcademic = false) {
   if (!known(units)) return 'units not set';
   return `${units} ${nonAcademic ? 'non-academic ' : ''}${units === 1 ? 'unit' : 'units'}`;
 }
+
+export const formatTotal = (_academic: number, _nonAcademic: number) => '';
+export const describeTotal = (_academic: number, _nonAcademic: number) => '';

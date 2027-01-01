@@ -78,3 +78,10 @@ describe('editing', () => {
     expect(Math.abs(freeRow(s, cell, 'C@1-3') - cell.row)).toBe(1);
   });
 });
+
+it('[B13] moving a course changes the totals of its two terms and keeps the printed ones of the others', () => {
+  const printed = (term: number) => ({ year: 1, term, academicUnits: 17, nonAcademicUnits: 3 });
+  const source = { ...checklist(course('A', '1-1'), course('PE', '1-1', { units: 2, unitType: 'non-academic' }), course('B', '1-2'), course('C', '1-3')), termTotals: [1, 2, 3].map(printed) };
+  const after = layout(source, { moves: { PE: { year: 1, term: 2, row: 4 } } });
+  expect(after.columns.map((c) => [c.units, c.nonAcademicUnits])).toEqual([[3, 0], [3, 2], [17, 3]]);
+});

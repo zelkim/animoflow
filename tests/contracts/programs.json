@@ -3,6 +3,8 @@
   "items": [
     {
       "program": "AB-CAM",
+      "name": "Bachelor of Arts in Communication Arts",
+      "shortName": "Communication Arts",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -20,6 +22,8 @@
     },
     {
       "program": "AB-DSM",
+      "name": "Bachelor of Arts in Development Studies",
+      "shortName": "Development Studies",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -38,6 +42,8 @@
     },
     {
       "program": "AB-DSM (Fast Track)",
+      "name": "Bachelor of Arts in Development Studies (Fast Track)",
+      "shortName": "Development Studies (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -45,6 +51,8 @@
     },
     {
       "program": "AB-HIM",
+      "name": "Bachelor of Arts in History",
+      "shortName": "History",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -63,6 +71,8 @@
     },
     {
       "program": "AB-HIM (Fast Track)",
+      "name": "Bachelor of Arts in History (Fast Track)",
+      "shortName": "History (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -70,6 +80,8 @@
     },
     {
       "program": "AB-ISA",
+      "name": "Bachelor of Arts in International Studies Major in American Studies",
+      "shortName": "International Studies Major in American Studies",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -86,6 +98,8 @@
     },
     {
       "program": "AB-ISA (Fast Track)",
+      "name": "Bachelor of Arts in International Studies Major in American Studies (Fast Track)",
+      "shortName": "International Studies Major in American Studies (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -93,6 +107,8 @@
     },
     {
       "program": "AB-ISC",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies",
+      "shortName": "International Studies Major in Chinese Studies",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -109,6 +125,8 @@
     },
     {
       "program": "AB-ISC (Fast Track)",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies (Fast Track)",
+      "shortName": "International Studies Major in Chinese Studies (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -116,6 +134,8 @@
     },
     {
       "program": "AB-ISE",
+      "name": "Bachelor of Arts in International Studies Major in European Studies",
+      "shortName": "International Studies Major in European Studies",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -134,6 +154,8 @@
     },
     {
       "program": "AB-ISE (Fast Track)",
+      "name": "Bachelor of Arts in International Studies Major in European Studies (Fast Track)",
+      "shortName": "International Studies Major in European Studies (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -141,6 +163,8 @@
     },
     {
       "program": "AB-ISJ",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies",
+      "shortName": "International Studies Major in Japanese Studies",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -157,6 +181,8 @@
     },
     {
       "program": "AB-ISJ (Fast Track)",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies (Fast Track)",
+      "shortName": "International Studies Major in Japanese Studies (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -164,6 +190,8 @@
     },
     {
       "program": "AB-LIM",
+      "name": "Bachelor of Arts in Literature",
+      "shortName": "Literature",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -173,6 +201,8 @@
     },
     {
       "program": "AB-OCM",
+      "name": "Bachelor of Arts in Organizational Communication",
+      "shortName": "Organizational Communication",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -190,6 +220,8 @@
     },
     {
       "program": "AB-OCM (Fast Track)",
+      "name": "Bachelor of Arts in Organizational Communication (Fast Track)",
+      "shortName": "Organizational Communication (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -197,6 +229,8 @@
     },
     {
       "program": "AB-OSDM",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -215,6 +249,8 @@
     },
     {
       "program": "AB-OSDM (Fast Track)",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development (Fast Track)",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -222,6 +258,8 @@
     },
     {
       "program": "AB-PAI",
+      "name": "Bachelor of Arts in Philosophy and Artificial Intelligence",
+      "shortName": "Philosophy and Artificial Intelligence",
       "college": "CLA",
       "batchIds": [
         "125",
@@ -230,6 +268,8 @@
     },
     {
       "program": "AB-PHM",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -245,6 +285,8 @@
     },
     {
       "program": "AB-PHM (Fast Track)",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media (Fast Track)",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -252,6 +294,8 @@
     },
     {
       "program": "AB-PLM",
+      "name": "Bachelor of Arts in Philosophy",
+      "shortName": "Philosophy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -270,6 +314,8 @@
     },
     {
       "program": "AB-PLM (Fast Track)",
+      "name": "Bachelor of Arts in Philosophy (Fast Track)",
+      "shortName": "Philosophy (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -277,6 +323,8 @@
     },
     {
       "program": "AB-POM",
+      "name": "Bachelor of Arts in Political Science",
+      "shortName": "Political Science",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -295,6 +343,8 @@
     },
     {
       "program": "AB-POM (Fast Track)",
+      "name": "Bachelor of Arts in Political Science (Fast Track)",
+      "shortName": "Political Science (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -302,6 +352,8 @@
     },
     {
       "program": "AB-PSM",
+      "name": "Bachelor of Arts in Psychology",
+      "shortName": "Psychology",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -319,6 +371,8 @@
     },
     {
       "program": "AB-PSM (Fast Track)",
+      "name": "Bachelor of Arts in Psychology (Fast Track)",
+      "shortName": "Psychology (Fast Track)",
       "college": "CLA",
       "batchIds": [
         "118"
@@ -326,6 +380,8 @@
     },
     {
       "program": "AB-SEA",
+      "name": "Bachelor of Arts in Southeast Asian Studies",
+      "shortName": "Southeast Asian Studies",
       "college": "CLA",
       "batchIds": [
         "118",
@@ -341,6 +397,8 @@
     },
     {
       "program": "AB-SOC",
+      "name": "Bachelor of Arts in Sociology",
+      "shortName": "Sociology",
       "college": "CLA",
       "batchIds": [
         "119",
@@ -355,6 +413,8 @@
     },
     {
       "program": "AB-SPM",
+      "name": "Bachelor of Arts in Sports Studies",
+      "shortName": "Sports Studies",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -373,6 +433,8 @@
     },
     {
       "program": "ABELS",
+      "name": "Bachelor of Arts in English Language Studies",
+      "shortName": "English Language Studies",
       "college": "BAGCED",
       "batchIds": [
         "118",
@@ -387,6 +449,8 @@
     },
     {
       "program": "ABLIM-AP",
+      "name": "Bachelor of Arts in Literature Major in Literature Across the Professions",
+      "shortName": "Literature Major in Literature Across the Professions",
       "college": "CLA",
       "batchIds": [
         "119",
@@ -395,6 +459,8 @@
     },
     {
       "program": "ABLIM-CW",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing",
+      "shortName": "Literature Major in Creative Writing",
       "college": "CLA",
       "batchIds": [
         "118",
@@ -410,6 +476,8 @@
     },
     {
       "program": "ABLIM-LC",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies",
+      "shortName": "Literature Major in Literary and Cultural Studies",
       "college": "CLA",
       "batchIds": [
         "118",
@@ -425,6 +493,8 @@
     },
     {
       "program": "ADV",
+      "name": "Bachelor of Science in Advertising Management",
+      "shortName": "Advertising Management",
       "college": "RVRCOB",
       "batchIds": [
         "119",
@@ -437,6 +507,8 @@
     },
     {
       "program": "APC",
+      "name": "Bachelor of Science in Applied Corporate Management",
+      "shortName": "Applied Corporate Management",
       "college": "RVRCOB",
       "batchIds": [
         "119",
@@ -449,6 +521,8 @@
     },
     {
       "program": "BECED",
+      "name": "Bachelor of Early Childhood Education",
+      "shortName": "Early Childhood Education",
       "college": "BAGCED",
       "batchIds": [
         "118",
@@ -463,6 +537,8 @@
     },
     {
       "program": "BECEDS (Laguna)",
+      "name": "Bachelor of Early Childhood Education (Laguna Campus)",
+      "shortName": "Early Childhood Education (Laguna Campus)",
       "college": "BAGCED",
       "batchIds": [
         "120",
@@ -473,6 +549,8 @@
     },
     {
       "program": "BHUMSRV",
+      "name": "Bachelor of Human Services",
+      "shortName": "Human Services",
       "college": "BAGCED",
       "batchIds": [
         "121",
@@ -484,6 +562,8 @@
     },
     {
       "program": "BS-PSYC",
+      "name": "Bachelor of Science in Psychology",
+      "shortName": "Psychology",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -502,6 +582,8 @@
     },
     {
       "program": "BS-PSYC (BSPSYCS)",
+      "name": "Bachelor of Science in Psychology (BSPSYCS)",
+      "shortName": "Psychology (BSPSYCS)",
       "college": "CLA",
       "batchIds": [
         "124"
@@ -509,6 +591,8 @@
     },
     {
       "program": "BSA",
+      "name": "Bachelor of Science in Accountancy",
+      "shortName": "Accountancy",
       "college": "RVRCOB",
       "batchIds": [
         "119",
@@ -521,6 +605,8 @@
     },
     {
       "program": "BSCS",
+      "name": "Bachelor of Science in Computer Science",
+      "shortName": "Computer Science",
       "college": "CCS",
       "batchIds": [
         "123",
@@ -530,6 +616,8 @@
     },
     {
       "program": "BSCS-CSE",
+      "name": "Bachelor of Science in Computer Science Major in Computer Systems Engineering",
+      "shortName": "Computer Science Major in Computer Systems Engineering",
       "college": "CCS",
       "batchIds": [
         "119",
@@ -543,6 +631,8 @@
     },
     {
       "program": "BSCS-NIS",
+      "name": "Bachelor of Science in Computer Science Major in Network and Information Security",
+      "shortName": "Computer Science Major in Network and Information Security",
       "college": "CCS",
       "batchIds": [
         "119",
@@ -556,6 +646,8 @@
     },
     {
       "program": "BSCS-ST",
+      "name": "Bachelor of Science in Computer Science Major in Software Technology",
+      "shortName": "Computer Science Major in Software Technology",
       "college": "CCS",
       "batchIds": [
         "119",
@@ -569,6 +661,8 @@
     },
     {
       "program": "BSE-ENG",
+      "name": "Bachelor of Secondary Education Major in English",
+      "shortName": "Secondary Education Major in English",
       "college": "BAGCED",
       "batchIds": [
         "118",
@@ -583,6 +677,8 @@
     },
     {
       "program": "BSE-MAT",
+      "name": "Bachelor of Secondary Education Major in Mathematics",
+      "shortName": "Secondary Education Major in Mathematics",
       "college": "BAGCED",
       "batchIds": [
         "118",
@@ -597,6 +693,8 @@
     },
     {
       "program": "BSE-SCIB",
+      "name": "Bachelor of Secondary Education Major in Science with Specialization in Biology",
+      "shortName": "Secondary Education Major in Science with Specialization in Biology",
       "college": "BAGCED",
       "batchIds": [
         "118",
@@ -611,6 +709,8 @@
     },
     {
       "program": "BSE-SCIC",
+      "name": "Bachelor of Secondary Education Major in Science with Specialization in Chemistry",
+      "shortName": "Secondary Education Major in Science with Specialization in Chemistry",
       "college": "BAGCED",
       "batchIds": [
         "118",
@@ -625,6 +725,8 @@
     },
     {
       "program": "BSE-SCIP",
+      "name": "Bachelor of Secondary Education Major in Science with Specialization in Physics",
+      "shortName": "Secondary Education Major in Science with Specialization in Physics",
       "college": "BAGCED",
       "batchIds": [
         "118",
@@ -639,6 +741,8 @@
     },
     {
       "program": "BSIET-AD",
+      "name": "Bachelor of Science in Interactive Entertainment Major in Game Art and Design",
+      "shortName": "Interactive Entertainment Major in Game Art and Design",
       "college": "CCS",
       "batchIds": [
         "119",
@@ -652,6 +756,8 @@
     },
     {
       "program": "BSIET-GD",
+      "name": "Bachelor of Science in Interactive Entertainment Major in Game Development",
+      "shortName": "Interactive Entertainment Major in Game Development",
       "college": "CCS",
       "batchIds": [
         "119",
@@ -665,6 +771,8 @@
     },
     {
       "program": "BSINFSEC",
+      "name": "Bachelor of Science in Information Security",
+      "shortName": "Information Security",
       "college": "CCS",
       "batchIds": [
         "125"
@@ -672,6 +780,8 @@
     },
     {
       "program": "BSIS",
+      "name": "Bachelor of Science in Information Systems",
+      "shortName": "Information Systems",
       "college": "CCS",
       "batchIds": [
         "119",
@@ -685,6 +795,8 @@
     },
     {
       "program": "BSIT",
+      "name": "Bachelor of Science in Information Technology",
+      "shortName": "Information Technology",
       "college": "CCS",
       "batchIds": [
         "119",
@@ -698,6 +810,8 @@
     },
     {
       "program": "BSIT-CBL",
+      "name": "Bachelor of Science in Information Technology (Challenge Based Learning)",
+      "shortName": "Information Technology (Challenge Based Learning)",
       "college": "CCS",
       "batchIds": [
         "125"
@@ -705,6 +819,8 @@
     },
     {
       "program": "BSMA-BA",
+      "name": "Bachelor of Science in Management Accounting with Specialization in Business Analytics",
+      "shortName": "Management Accounting with Specialization in Business Analytics",
       "college": "RVRCOB",
       "batchIds": [
         "125"
@@ -712,6 +828,8 @@
     },
     {
       "program": "BSMSCS",
+      "name": "Bachelor of Science in Computer Science and Master of Science in Computer Science (Straight)",
+      "shortName": "Computer Science and Master of Science in Computer Science (Straight)",
       "college": "CCS",
       "batchIds": [
         "119",
@@ -725,6 +843,8 @@
     },
     {
       "program": "CAM-ADV",
+      "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Advertising Management",
+      "shortName": "Communication Arts and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -741,6 +861,8 @@
     },
     {
       "program": "CAM-APC",
+      "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Communication Arts and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -756,6 +878,8 @@
     },
     {
       "program": "CAM-BSA",
+      "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Accountancy",
+      "shortName": "Communication Arts and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -768,6 +892,8 @@
     },
     {
       "program": "CAM-ENT",
+      "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Entrepreneurship",
+      "shortName": "Communication Arts and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -784,6 +910,8 @@
     },
     {
       "program": "CAM-FIN",
+      "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Communication Arts and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -801,6 +929,8 @@
     },
     {
       "program": "CAM-LGL",
+      "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Legal Management",
+      "shortName": "Communication Arts and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -817,6 +947,8 @@
     },
     {
       "program": "CAM-MGT",
+      "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Business Management",
+      "shortName": "Communication Arts and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -833,6 +965,8 @@
     },
     {
       "program": "CAM-MKT",
+      "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Marketing Management",
+      "shortName": "Communication Arts and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -848,6 +982,8 @@
     },
     {
       "program": "CRW-ADV",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Advertising Management",
+      "shortName": "Literature Major in Creative Writing and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -860,6 +996,8 @@
     },
     {
       "program": "CRW-APC",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Literature Major in Creative Writing and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -871,6 +1009,8 @@
     },
     {
       "program": "CRW-BSA",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Accountancy",
+      "shortName": "Literature Major in Creative Writing and Accountancy",
       "college": "CLA",
       "batchIds": [
         "118",
@@ -883,6 +1023,8 @@
     },
     {
       "program": "CRW-ENT",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Entrepreneurship",
+      "shortName": "Literature Major in Creative Writing and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -894,6 +1036,8 @@
     },
     {
       "program": "CRW-FIN",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Literature Major in Creative Writing and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -906,6 +1050,8 @@
     },
     {
       "program": "CRW-LGL",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Legal Management",
+      "shortName": "Literature Major in Creative Writing and Legal Management",
       "college": "CLA",
       "batchIds": [
         "119",
@@ -919,6 +1065,8 @@
     },
     {
       "program": "CRW-MGT",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Business Management",
+      "shortName": "Literature Major in Creative Writing and Business Management",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -930,6 +1078,8 @@
     },
     {
       "program": "CRW-MKT",
+      "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Marketing Management",
+      "shortName": "Literature Major in Creative Writing and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "118",
@@ -944,6 +1094,8 @@
     },
     {
       "program": "DSM-ADV",
+      "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Advertising Management",
+      "shortName": "Development Studies and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -961,6 +1113,8 @@
     },
     {
       "program": "DSM-APC",
+      "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Development Studies and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -974,6 +1128,8 @@
     },
     {
       "program": "DSM-BSA",
+      "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Accountancy",
+      "shortName": "Development Studies and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -987,6 +1143,8 @@
     },
     {
       "program": "DSM-ENT",
+      "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Entrepreneurship",
+      "shortName": "Development Studies and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1003,6 +1161,8 @@
     },
     {
       "program": "DSM-FIN",
+      "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Development Studies and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1019,6 +1179,8 @@
     },
     {
       "program": "DSM-LGL",
+      "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Legal Management",
+      "shortName": "Development Studies and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1035,6 +1197,8 @@
     },
     {
       "program": "DSM-MGT",
+      "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Business Management",
+      "shortName": "Development Studies and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1050,6 +1214,8 @@
     },
     {
       "program": "DSM-MKT",
+      "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Marketing Management",
+      "shortName": "Development Studies and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1067,6 +1233,8 @@
     },
     {
       "program": "ENT",
+      "name": "Bachelor of Science in Entrepreneurship",
+      "shortName": "Entrepreneurship",
       "college": "RVRCOB",
       "batchIds": [
         "119",
@@ -1079,6 +1247,8 @@
     },
     {
       "program": "FIN",
+      "name": "Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Management of Financial Institutions",
       "college": "RVRCOB",
       "batchIds": [
         "118",
@@ -1091,6 +1261,8 @@
     },
     {
       "program": "HIM-ADV",
+      "name": "Bachelor of Arts in History and Bachelor of Science in Advertising Management",
+      "shortName": "History and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1108,6 +1280,8 @@
     },
     {
       "program": "HIM-APC",
+      "name": "Bachelor of Arts in History and Bachelor of Science in Applied Corporate Management",
+      "shortName": "History and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1121,6 +1295,8 @@
     },
     {
       "program": "HIM-BSA",
+      "name": "Bachelor of Arts in History and Bachelor of Science in Accountancy",
+      "shortName": "History and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1135,6 +1311,8 @@
     },
     {
       "program": "HIM-ENT",
+      "name": "Bachelor of Arts in History and Bachelor of Science in Entrepreneurship",
+      "shortName": "History and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1149,6 +1327,8 @@
     },
     {
       "program": "HIM-FIN",
+      "name": "Bachelor of Arts in History and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "History and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1164,6 +1344,8 @@
     },
     {
       "program": "HIM-LGL",
+      "name": "Bachelor of Arts in History and Bachelor of Science in Legal Management",
+      "shortName": "History and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1181,6 +1363,8 @@
     },
     {
       "program": "HIM-MGT",
+      "name": "Bachelor of Arts in History and Bachelor of Science in Business Management",
+      "shortName": "History and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1195,6 +1379,8 @@
     },
     {
       "program": "HIM-MKT",
+      "name": "Bachelor of Arts in History and Bachelor of Science in Marketing Management",
+      "shortName": "History and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1212,6 +1398,8 @@
     },
     {
       "program": "IBS",
+      "name": "Bachelor of Science in Interdisciplinary Business Studies",
+      "shortName": "Interdisciplinary Business Studies",
       "college": "RVRCOB",
       "batchIds": [
         "119",
@@ -1224,6 +1412,8 @@
     },
     {
       "program": "ISA-ADV",
+      "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Advertising Management",
+      "shortName": "International Studies Major in American Studies and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1239,6 +1429,8 @@
     },
     {
       "program": "ISA-APC",
+      "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Applied Corporate Management",
+      "shortName": "International Studies Major in American Studies and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1251,6 +1443,8 @@
     },
     {
       "program": "ISA-BSA",
+      "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Accountancy",
+      "shortName": "International Studies Major in American Studies and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1264,6 +1458,8 @@
     },
     {
       "program": "ISA-ENT",
+      "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Entrepreneurship",
+      "shortName": "International Studies Major in American Studies and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1278,6 +1474,8 @@
     },
     {
       "program": "ISA-FIN",
+      "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "International Studies Major in American Studies and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1291,6 +1489,8 @@
     },
     {
       "program": "ISA-LGL",
+      "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Legal Management",
+      "shortName": "International Studies Major in American Studies and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1306,6 +1506,8 @@
     },
     {
       "program": "ISA-MGT",
+      "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Business Management",
+      "shortName": "International Studies Major in American Studies and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1320,6 +1522,8 @@
     },
     {
       "program": "ISA-MKT",
+      "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Marketing Management",
+      "shortName": "International Studies Major in American Studies and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1335,6 +1539,8 @@
     },
     {
       "program": "ISC-ADV",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Advertising Management",
+      "shortName": "International Studies Major in Chinese Studies and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1348,6 +1554,8 @@
     },
     {
       "program": "ISC-APC",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Applied Corporate Management",
+      "shortName": "International Studies Major in Chinese Studies and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1360,6 +1568,8 @@
     },
     {
       "program": "ISC-BSA",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Accountancy",
+      "shortName": "International Studies Major in Chinese Studies and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1373,6 +1583,8 @@
     },
     {
       "program": "ISC-ENT",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Entrepreneurship",
+      "shortName": "International Studies Major in Chinese Studies and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1387,6 +1599,8 @@
     },
     {
       "program": "ISC-FIN",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "International Studies Major in Chinese Studies and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1402,6 +1616,8 @@
     },
     {
       "program": "ISC-LGL",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Legal Management",
+      "shortName": "International Studies Major in Chinese Studies and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1416,6 +1632,8 @@
     },
     {
       "program": "ISC-MGT",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Business Management",
+      "shortName": "International Studies Major in Chinese Studies and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1430,6 +1648,8 @@
     },
     {
       "program": "ISC-MKT",
+      "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Marketing Management",
+      "shortName": "International Studies Major in Chinese Studies and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1443,6 +1663,8 @@
     },
     {
       "program": "ISE-ADV",
+      "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Advertising Management",
+      "shortName": "International Studies Major in European Studies and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1460,6 +1682,8 @@
     },
     {
       "program": "ISE-APC",
+      "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Applied Corporate Management",
+      "shortName": "International Studies Major in European Studies and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1476,6 +1700,8 @@
     },
     {
       "program": "ISE-BSA",
+      "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Accountancy",
+      "shortName": "International Studies Major in European Studies and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1490,6 +1716,8 @@
     },
     {
       "program": "ISE-ENT",
+      "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Entrepreneurship",
+      "shortName": "International Studies Major in European Studies and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1506,6 +1734,8 @@
     },
     {
       "program": "ISE-FIN",
+      "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "International Studies Major in European Studies and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1521,6 +1751,8 @@
     },
     {
       "program": "ISE-LGL",
+      "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Legal Management",
+      "shortName": "International Studies Major in European Studies and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1538,6 +1770,8 @@
     },
     {
       "program": "ISE-MGT",
+      "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Business Management",
+      "shortName": "International Studies Major in European Studies and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1554,6 +1788,8 @@
     },
     {
       "program": "ISE-MKT",
+      "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Marketing Management",
+      "shortName": "International Studies Major in European Studies and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1571,6 +1807,8 @@
     },
     {
       "program": "ISJ-ADV",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Advertising Management",
+      "shortName": "International Studies Major in Japanese Studies and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1586,6 +1824,8 @@
     },
     {
       "program": "ISJ-APC",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Applied Corporate Management",
+      "shortName": "International Studies Major in Japanese Studies and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1600,6 +1840,8 @@
     },
     {
       "program": "ISJ-BSA",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Accountancy",
+      "shortName": "International Studies Major in Japanese Studies and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1613,6 +1855,8 @@
     },
     {
       "program": "ISJ-ENT",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Entrepreneurship",
+      "shortName": "International Studies Major in Japanese Studies and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1626,6 +1870,8 @@
     },
     {
       "program": "ISJ-FIN",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "International Studies Major in Japanese Studies and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1641,6 +1887,8 @@
     },
     {
       "program": "ISJ-LGL",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Legal Management",
+      "shortName": "International Studies Major in Japanese Studies and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1656,6 +1904,8 @@
     },
     {
       "program": "ISJ-MGT",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Business Management",
+      "shortName": "International Studies Major in Japanese Studies and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1670,6 +1920,8 @@
     },
     {
       "program": "ISJ-MKT",
+      "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Marketing Management",
+      "shortName": "International Studies Major in Japanese Studies and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1685,6 +1937,8 @@
     },
     {
       "program": "LCS-ADV",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Advertising Management",
+      "shortName": "Literature Major in Literary and Cultural Studies and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -1697,6 +1951,8 @@
     },
     {
       "program": "LCS-APC",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Literature Major in Literary and Cultural Studies and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -1708,6 +1964,8 @@
     },
     {
       "program": "LCS-BSA",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Accountancy",
+      "shortName": "Literature Major in Literary and Cultural Studies and Accountancy",
       "college": "CLA",
       "batchIds": [
         "118",
@@ -1720,6 +1978,8 @@
     },
     {
       "program": "LCS-ENT",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Entrepreneurship",
+      "shortName": "Literature Major in Literary and Cultural Studies and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -1731,6 +1991,8 @@
     },
     {
       "program": "LCS-FIN",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Literature Major in Literary and Cultural Studies and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -1743,6 +2005,8 @@
     },
     {
       "program": "LCS-LGL",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Legal Management",
+      "shortName": "Literature Major in Literary and Cultural Studies and Legal Management",
       "college": "CLA",
       "batchIds": [
         "119",
@@ -1756,6 +2020,8 @@
     },
     {
       "program": "LCS-MGT",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Business Management",
+      "shortName": "Literature Major in Literary and Cultural Studies and Business Management",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -1766,6 +2032,8 @@
     },
     {
       "program": "LCS-MKT",
+      "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Marketing Management",
+      "shortName": "Literature Major in Literary and Cultural Studies and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "118",
@@ -1780,6 +2048,8 @@
     },
     {
       "program": "LGL",
+      "name": "Bachelor of Science in Legal Management",
+      "shortName": "Legal Management",
       "college": "RVRCOB",
       "batchIds": [
         "119",
@@ -1792,6 +2062,8 @@
     },
     {
       "program": "LIM-ADV",
+      "name": "Bachelor of Arts in Literature and Bachelor of Science in Advertising Management",
+      "shortName": "Literature and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1801,6 +2073,8 @@
     },
     {
       "program": "LIM-APC",
+      "name": "Bachelor of Arts in Literature and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Literature and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1810,6 +2084,8 @@
     },
     {
       "program": "LIM-BSA",
+      "name": "Bachelor of Arts in Literature and Bachelor of Science in Accountancy",
+      "shortName": "Literature and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1819,6 +2095,8 @@
     },
     {
       "program": "LIM-ENT",
+      "name": "Bachelor of Arts in Literature and Bachelor of Science in Entrepreneurship",
+      "shortName": "Literature and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1828,6 +2106,8 @@
     },
     {
       "program": "LIM-FIN",
+      "name": "Bachelor of Arts in Literature and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Literature and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1837,6 +2117,8 @@
     },
     {
       "program": "LIM-LGL",
+      "name": "Bachelor of Arts in Literature and Bachelor of Science in Legal Management",
+      "shortName": "Literature and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1846,6 +2128,8 @@
     },
     {
       "program": "LIM-MGT",
+      "name": "Bachelor of Arts in Literature and Bachelor of Science in Business Management",
+      "shortName": "Literature and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1855,6 +2139,8 @@
     },
     {
       "program": "LIM-MKT",
+      "name": "Bachelor of Arts in Literature and Bachelor of Science in Marketing Management",
+      "shortName": "Literature and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1864,6 +2150,8 @@
     },
     {
       "program": "MGT",
+      "name": "Bachelor of Science in Business Management",
+      "shortName": "Business Management",
       "college": "RVRCOB",
       "batchIds": [
         "119",
@@ -1876,6 +2164,8 @@
     },
     {
       "program": "MGT-BAS",
+      "name": "Bachelor of Science in Business Management with Specialization in Business Analytics",
+      "shortName": "Business Management with Specialization in Business Analytics",
       "college": "RVRCOB",
       "batchIds": [
         "122",
@@ -1885,6 +2175,8 @@
     },
     {
       "program": "MKT",
+      "name": "Bachelor of Science in Marketing Management",
+      "shortName": "Marketing Management",
       "college": "RVRCOB",
       "batchIds": [
         "119",
@@ -1897,6 +2189,8 @@
     },
     {
       "program": "OCM-ADV",
+      "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Advertising Management",
+      "shortName": "Organizational Communication and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1913,6 +2207,8 @@
     },
     {
       "program": "OCM-APC",
+      "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Organizational Communication and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1927,6 +2223,8 @@
     },
     {
       "program": "OCM-BSA",
+      "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Accountancy",
+      "shortName": "Organizational Communication and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1939,6 +2237,8 @@
     },
     {
       "program": "OCM-ENT",
+      "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Entrepreneurship",
+      "shortName": "Organizational Communication and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1955,6 +2255,8 @@
     },
     {
       "program": "OCM-FIN",
+      "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Organizational Communication and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1972,6 +2274,8 @@
     },
     {
       "program": "OCM-LGL",
+      "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Legal Management",
+      "shortName": "Organizational Communication and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -1987,6 +2291,8 @@
     },
     {
       "program": "OCM-MGT",
+      "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Business Management",
+      "shortName": "Organizational Communication and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2003,6 +2309,8 @@
     },
     {
       "program": "OCM-MKT",
+      "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Marketing Management",
+      "shortName": "Organizational Communication and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2018,6 +2326,8 @@
     },
     {
       "program": "OSD-ADV",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Advertising Management",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2035,6 +2345,8 @@
     },
     {
       "program": "OSD-APC",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2051,6 +2363,8 @@
     },
     {
       "program": "OSD-BSA",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Accountancy",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2066,6 +2380,8 @@
     },
     {
       "program": "OSD-ENT",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Entrepreneurship",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2080,6 +2396,8 @@
     },
     {
       "program": "OSD-FIN",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2097,6 +2415,8 @@
     },
     {
       "program": "OSD-LGL",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Legal Management",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2113,6 +2433,8 @@
     },
     {
       "program": "OSD-MGT",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Business Management",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2129,6 +2451,8 @@
     },
     {
       "program": "OSD-MKT",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Marketing Management",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2146,6 +2470,8 @@
     },
     {
       "program": "PHM-ADV",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Advertising Management",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2159,6 +2485,8 @@
     },
     {
       "program": "PHM-APC",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2170,6 +2498,8 @@
     },
     {
       "program": "PHM-BSA",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Accountancy",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2183,6 +2513,8 @@
     },
     {
       "program": "PHM-ENT",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Entrepreneurship",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2194,6 +2526,8 @@
     },
     {
       "program": "PHM-FIN",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2205,6 +2539,8 @@
     },
     {
       "program": "PHM-LGL",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Legal Management",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2218,6 +2554,8 @@
     },
     {
       "program": "PHM-MGT",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Business Management",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2229,6 +2567,8 @@
     },
     {
       "program": "PHM-MKT",
+      "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Marketing Management",
+      "shortName": "Philippine Studies Major in Filipino in Mass Media and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2242,6 +2582,8 @@
     },
     {
       "program": "PLM-ADV",
+      "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Advertising Management",
+      "shortName": "Philosophy and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2259,6 +2601,8 @@
     },
     {
       "program": "PLM-APC",
+      "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Philosophy and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2274,6 +2618,8 @@
     },
     {
       "program": "PLM-BSA",
+      "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Accountancy",
+      "shortName": "Philosophy and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2287,6 +2633,8 @@
     },
     {
       "program": "PLM-ENT",
+      "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Entrepreneurship",
+      "shortName": "Philosophy and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2302,6 +2650,8 @@
     },
     {
       "program": "PLM-FIN",
+      "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Philosophy and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2317,6 +2667,8 @@
     },
     {
       "program": "PLM-LGL",
+      "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Legal Management",
+      "shortName": "Philosophy and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2334,6 +2686,8 @@
     },
     {
       "program": "PLM-MGT",
+      "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Business Management",
+      "shortName": "Philosophy and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2350,6 +2704,8 @@
     },
     {
       "program": "PLM-MKT",
+      "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Marketing Management",
+      "shortName": "Philosophy and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2367,6 +2723,8 @@
     },
     {
       "program": "POM-ADV",
+      "name": "Bachelor of Arts in Political Science and Bachelor of Science in Advertising Management",
+      "shortName": "Political Science and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2384,6 +2742,8 @@
     },
     {
       "program": "POM-APC",
+      "name": "Bachelor of Arts in Political Science and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Political Science and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2399,6 +2759,8 @@
     },
     {
       "program": "POM-BSA",
+      "name": "Bachelor of Arts in Political Science and Bachelor of Science in Accountancy",
+      "shortName": "Political Science and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2413,6 +2775,8 @@
     },
     {
       "program": "POM-ENT",
+      "name": "Bachelor of Arts in Political Science and Bachelor of Science in Entrepreneurship",
+      "shortName": "Political Science and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2429,6 +2793,8 @@
     },
     {
       "program": "POM-FIN",
+      "name": "Bachelor of Arts in Political Science and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Political Science and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2444,6 +2810,8 @@
     },
     {
       "program": "POM-LGL",
+      "name": "Bachelor of Arts in Political Science and Bachelor of Science in Legal Management",
+      "shortName": "Political Science and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2461,6 +2829,8 @@
     },
     {
       "program": "POM-MGT",
+      "name": "Bachelor of Arts in Political Science and Bachelor of Science in Business Management",
+      "shortName": "Political Science and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2477,6 +2847,8 @@
     },
     {
       "program": "POM-MKT",
+      "name": "Bachelor of Arts in Political Science and Bachelor of Science in Marketing Management",
+      "shortName": "Political Science and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2494,6 +2866,8 @@
     },
     {
       "program": "PSM-ADV",
+      "name": "Bachelor of Arts in Psychology and Bachelor of Science in Advertising Management",
+      "shortName": "Psychology and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2511,6 +2885,8 @@
     },
     {
       "program": "PSM-APC",
+      "name": "Bachelor of Arts in Psychology and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Psychology and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2525,6 +2901,8 @@
     },
     {
       "program": "PSM-BSA",
+      "name": "Bachelor of Arts in Psychology and Bachelor of Science in Accountancy",
+      "shortName": "Psychology and Accountancy",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2540,6 +2918,8 @@
     },
     {
       "program": "PSM-ENT",
+      "name": "Bachelor of Arts in Psychology and Bachelor of Science in Entrepreneurship",
+      "shortName": "Psychology and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2556,6 +2936,8 @@
     },
     {
       "program": "PSM-FIN",
+      "name": "Bachelor of Arts in Psychology and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Psychology and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2573,6 +2955,8 @@
     },
     {
       "program": "PSM-LGL",
+      "name": "Bachelor of Arts in Psychology and Bachelor of Science in Legal Management",
+      "shortName": "Psychology and Legal Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2590,6 +2974,8 @@
     },
     {
       "program": "PSM-MGT",
+      "name": "Bachelor of Arts in Psychology and Bachelor of Science in Business Management",
+      "shortName": "Psychology and Business Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2606,6 +2992,8 @@
     },
     {
       "program": "PSM-MKT",
+      "name": "Bachelor of Arts in Psychology and Bachelor of Science in Marketing Management",
+      "shortName": "Psychology and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "115",
@@ -2623,6 +3011,8 @@
     },
     {
       "program": "SBMOSD",
+      "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Master of Arts in Behavioral Sciences (Straight)",
+      "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Master of Arts in Behavioral Sciences (Straight)",
       "college": "CLA",
       "batchIds": [
         "124",
@@ -2632,6 +3022,8 @@
     },
     {
       "program": "SEA-ADV",
+      "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Advertising Management",
+      "shortName": "Southeast Asian Studies and Advertising Management",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -2644,6 +3036,8 @@
     },
     {
       "program": "SEA-APC",
+      "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Southeast Asian Studies and Applied Corporate Management",
       "college": "CLA",
       "batchIds": [
         "121",
@@ -2654,6 +3048,8 @@
     },
     {
       "program": "SEA-BSA",
+      "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Accountancy",
+      "shortName": "Southeast Asian Studies and Accountancy",
       "college": "CLA",
       "batchIds": [
         "121",
@@ -2663,6 +3059,8 @@
     },
     {
       "program": "SEA-ENT",
+      "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Entrepreneurship",
+      "shortName": "Southeast Asian Studies and Entrepreneurship",
       "college": "CLA",
       "batchIds": [
         "121",
@@ -2673,6 +3071,8 @@
     },
     {
       "program": "SEA-FIN",
+      "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Southeast Asian Studies and Management of Financial Institutions",
       "college": "CLA",
       "batchIds": [
         "120",
@@ -2685,6 +3085,8 @@
     },
     {
       "program": "SEA-LGL",
+      "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Legal Management",
+      "shortName": "Southeast Asian Studies and Legal Management",
       "college": "CLA",
       "batchIds": [
         "121",
@@ -2696,6 +3098,8 @@
     },
     {
       "program": "SEA-MGT",
+      "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Business Management",
+      "shortName": "Southeast Asian Studies and Business Management",
       "college": "CLA",
       "batchIds": [
         "121",
@@ -2706,6 +3110,8 @@
     },
     {
       "program": "SEA-MKT",
+      "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Marketing Management",
+      "shortName": "Southeast Asian Studies and Marketing Management",
       "college": "CLA",
       "batchIds": [
         "121",

@@ -18,3 +18,8 @@ it('[B3] a term the checklist leaves blank says so, instead of showing zero unit
   expect(screen.getByText('No courses')).toBeVisible();
   expect(screen.queryByText(/unit/)).toBe(null);
 });
+it('[B4] shows non-academic units in parentheses, as printed, and reads them out in words', () => {
+  renderUi(<TermColumn term={2} academicYear={null} units={17} nonAcademicUnits={3} count={8} />);
+  expect(screen.getByText('17(3) units')).toBeVisible();
+  expect(screen.getByText('17 units, plus 3 non-academic units')).toBeInTheDocument();
+});

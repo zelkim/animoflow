@@ -9,6 +9,9 @@ export interface Related {
 export interface Details {
   box: PlacedBox;
   course: Course;
+  units: string;
+  /** Set when the units belong to a choice between courses. */
+  either: string;
   when: string;
   hard: Related[];
   soft: Related[];
@@ -41,6 +44,8 @@ export function details(scene: Scene, id: string): Details | null {
   return {
     box,
     course,
+    units: '',
+    either: '',
     when: `Year ${column.year}, Term ${column.term}${column.academicYear ? ` (${column.academicYear})` : ''}`,
     hard: course.pre.map(one),
     soft: course.softPre.filter((c) => !course.pre.includes(c)).map(one),

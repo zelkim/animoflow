@@ -2,9 +2,9 @@ import { expect, it } from 'vitest';
 import { allIds, filterPrograms } from './filter';
 
 const programs = [
-  { program: 'BSA', college: 'RVRCOB', batchIds: ['119', '120', '121', '123', '125'] },
-  { program: 'BSCS-ST', college: 'CCS', batchIds: ['123', '124'] },
-  { program: 'AB-PSM (Fast Track)', college: 'CLA', batchIds: ['118'] },
+  { program: 'BSA', name: 'Bachelor of Science in Accountancy', shortName: 'Accountancy', college: 'RVRCOB', batchIds: ['119', '120', '121', '123', '125'] },
+  { program: 'BSCS-ST', name: 'Bachelor of Science in Computer Science Major in Software Technology', shortName: 'Computer Science Major in Software Technology', college: 'CCS', batchIds: ['123', '124'] },
+  { program: 'AB-PSM (Fast Track)', name: 'Bachelor of Arts in Psychology (Fast Track)', shortName: 'Psychology (Fast Track)', college: 'CLA', batchIds: ['118'] },
 ];
 const names = (query: string, id = '') => filterPrograms(programs, query, id).flatMap((g) => g.programs.map((p) => p.program));
 
@@ -29,4 +29,12 @@ it('[B5] writes ID numbers as ranges, showing the gaps', () => {
 });
 it('[B6] offers every ID number any program has, newest first', () => {
   expect(allIds(programs)).toEqual(['125', '124', '123', '121', '120', '119', '118']);
+});
+it('[B7] finds a program from words of its name, in any order', () => {
+  expect(names('software technology')).toEqual(['BSCS-ST']);
+  expect(names('technology computer')).toEqual(['BSCS-ST']);
+  expect(names('software accountancy')).toEqual([]);
+});
+it('[B8] lists each program with its short name', () => {
+  expect(filterPrograms(programs, 'bsa', '')[0]?.programs[0]).toEqual(expect.objectContaining({ program: 'BSA', name: 'Accountancy' }));
 });

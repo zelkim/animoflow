@@ -3,7 +3,7 @@ import { gunzipSync } from 'node:zlib';
 import { BOX, layout } from '../src/flowchart/engine';
 import type { Checklist, Course, Scene } from '../src/flowchart/engine';
 
-type Row = [string, string, string[], number | null, string[], string[], string];
+type Row = [string, string, string[], number | null, string[], string[], string, Course['unitType'], string[]];
 interface Packed {
   rows: Row[];
   checklists: { program: string; batchId: string; rows: number[]; terms: number[] }[];
@@ -16,9 +16,9 @@ export function allChecklists(): Checklist[] {
     program: c.program,
     batchId: c.batchId,
     courses: c.rows.map((n, i): Course => {
-      const [code, title, pre, units, softPre, coreq, preNotes] = data.rows[n] as Row;
+      const [code, title, pre, units, softPre, coreq, preNotes, unitType, sharesUnitsWith] = data.rows[n] as Row;
       const terms = (String(c.terms[i]).match(/[1-9]{2}/g) ?? []).map((t) => ({ year: Number(t[0]), term: Number(t[1]) }));
-      return { code, title, pre, units, softPre, coreq, preNotes, terms };
+      return { code, title, pre, units, softPre, coreq, preNotes, unitType, sharesUnitsWith, terms };
     }),
   }));
 }
