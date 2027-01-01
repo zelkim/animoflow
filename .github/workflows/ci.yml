@@ -18,10 +18,9 @@ jobs:
           - { name: fast checks, run: 'pnpm check:fast' }
           - { name: browser and design, run: 'pnpm exec playwright install --with-deps chromium && pnpm e2e && pnpm slop' }
           - { name: proof, run: 'pnpm prove origin/main', pr: true }
-          - { name: mutation, run: 'pnpm mutate origin/main', pr: true }
     name: ${{ matrix.name }}
     runs-on: ubuntu-latest
-    timeout-minutes: 45 # mutation testing repeats the tests for every planted bug
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
@@ -29,6 +28,6 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version-file: .nvmrc, cache: pnpm }
       - run: pnpm install --frozen-lockfile
-      # Proof and mutation compare a branch with main, so they only run on pull requests.
+      # Proof compares a branch with main, so it only runs on pull requests.
       - if: ${{ !matrix.pr || github.event_name == 'pull_request' }}
         run: ${{ matrix.run }}

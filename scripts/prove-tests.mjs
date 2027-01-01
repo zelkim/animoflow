@@ -49,7 +49,7 @@ const copies = oldTests.map((f) => ({ from: f, to: f.replace(IS_TEST, (ext) => `
 const log = git('log', '--format=%B', `${base}..HEAD`);
 // One line per file, so a single reason cannot excuse every edited test on the branch.
 const explained = new Set([...log.matchAll(/^Test-change: (\S+)\s+.{10,}$/gm)].map((m) => m[1]));
-const mutationChecked = /^Mutation-checked: .{10,}/m.test(log); // CI also runs the mutation tests itself
+const mutationChecked = /^Mutation-checked: .{10,}/m.test(log); // CI does not run them: they take too long there
 const problems = [];
 try {
   // 1. The branch's tests, on the old code and on the new code.

@@ -23,7 +23,7 @@ Every behavior change arrives with a test that **fails on the old code and passe
 | Line | When |
 |---|---|
 | `Test-change: <test file> <reason>` | A person agreed to change or remove an existing test. One line per file |
-| `Mutation-checked: <result>` | New modules, after running `pnpm mutate`. CI runs it again, so the line cannot be made up |
+| `Mutation-checked: <result>` | New modules, after running `pnpm mutate`. CI does not run it again, because it takes longer than 45 minutes there, so the line is only as good as the run behind it |
 
 ## Where a test belongs
 

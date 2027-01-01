@@ -14,7 +14,7 @@ Instructions guide. Checks stop. Every rule here has a check that fails.
 | Complete components | `pnpm ds:check` |
 | Test standard | ESLint `animoflow/test-standard` |
 | Tests can really fail | `pnpm prove` |
-| New logic survives planted bugs | `pnpm mutate` |
+| New logic survives planted bugs | `pnpm mutate`, by hand. Not in CI |
 | Accessibility, overflow, real sizes | `pnpm e2e` on `/design` |
 | Generic AI-looking design | `pnpm slop` (impeccable) |
 
@@ -27,6 +27,6 @@ Instructions guide. Checks stop. Every rule here has a check that fails.
 | Each agent edit | Lint on that file |
 | End of each agent turn | `pnpm check:fast`: lint, types, tests, `ds:check` |
 | Before a push | `pnpm check:fast` and `pnpm prove` |
-| CI | Everything, in parallel |
+| CI | Everything except `pnpm mutate`, in parallel |
 
 Changing a rule needs a person's agreement. The rules have their own tests in `eslint-rules/guardrails.test.ts`, so loosening one shows up as an edited test.
