@@ -1,9 +1,9 @@
 # Design principles
 
-The colors come from the [animoAPI docs](https://docs.animo.li).
+The colors come from [animo.li](https://animo.li): near-black surfaces, neutral grays and one emerald.
 
-1. **Flat. Fills separate, outlines do not.** Each surface stands out from the one behind it by color alone. No borders, dividers, rings, shadows, glows or gradients. ESLint refuses them. The only outline is keyboard focus.
-2. **Green means something.** The current page, links, the one main action and a chosen course. Decoration never uses it.
+1. **Flat. Fills separate, outlines do not.** Each surface stands out from the one behind it by color alone. No borders, dividers, rings, shadows, glows or gradients. ESLint refuses them. The exceptions are keyboard focus, and Windows high-contrast mode, which removes fills and so gets plain edges.
+2. **Black first, one color.** Dark is the default for everyone; light is a choice. Grays are neutral, never tinted green. Emerald marks the current page, links, the one main action and a chosen course. Decoration never uses it.
 3. **One typeface.** Roboto for everything, codes included. Codes stand out by weight, never by a mono font.
 4. **The flowchart is the page.** Controls stay small and out of its way.
 5. **Like the printed one.** Years and terms across the top, code and units in each box, right-angle arrows, unit totals, a legend. A student should recognize it.
@@ -18,7 +18,7 @@ The colors come from the [animoAPI docs](https://docs.animo.li).
 | Fill ladder, back to front | `base` page and canvas, `panel` content, `raised` groups and inputs, `control` things to press, `control-strong` their hover and second tone |
 | Hover on a plain item | `hover` |
 | Text | `ink`, `body`, `muted` |
-| Green | `accent`, `accent-fill`, `accent-soft` |
+| Emerald | `accent`, `accent-fill`, `accent-soft` |
 | Status | `danger`, `warning`, each with `-soft` |
 | Space | 0, 0.5, 1, 2, 3, 4, 5, 6, 8, 10, 12, 16 (× 4 px) |
 | Text size | `xs` 12, `sm` 14, `md` 16, `lg` 18, `xl` 22, `2xl` 30 px |
@@ -26,7 +26,7 @@ The colors come from the [animoAPI docs](https://docs.animo.li).
 
 ## Choosing a fill
 
-Move one step or more up the ladder from whatever is behind. `base` → `panel` → `raised` → `control`. If two things look merged, change the fill or add space. Never add a line.
+Move one step or more up the ladder from whatever is behind. `base` → `panel` → `raised` → `control`. Neighbors on the ladder differ by at least 1.12:1, which a browser test checks. The header and side navigation sit on `base`, so content is what stands out. If two things look merged, change the fill or add space. Never add a line.
 
 ## Icons
 

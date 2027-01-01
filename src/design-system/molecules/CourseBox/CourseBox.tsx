@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import { describeUnits, formatUnits } from '@/shared/format';
 import { Icon } from '../../atoms/Icon';
 import { cx } from '../../lib/cx';
@@ -8,6 +9,11 @@ const styles = {
   selected: 'bg-accent-fill text-on-accent',
   rest: 'bg-control text-ink',
 };
+
+// A few codes are long, such as NSTPCW2/LT2/RO2. They take two small lines instead of being cut.
+const LONG_CODE = 10;
+
+const breakAfterSlash = (code: string) => code.split(/(?<=\/)/).map((part, i) => <Fragment key={i}>{i > 0 && <wbr />}{part}</Fragment>);
 
 export interface CourseBoxProps {
   code: string;
@@ -28,7 +34,7 @@ export function CourseBox({ code, title, units, nonAcademic = false, note, selec
     <>
       <span className="sr-only">{spoken}</span>
       <span aria-hidden="true" className="flex min-w-0 flex-1 items-center gap-1 px-2">
-        <span className="min-w-0 truncate font-medium">{code}</span>
+        <span className={cx('min-w-0 font-medium', code.length > LONG_CODE ? 'line-clamp-2 text-xs wrap-anywhere' : 'truncate')}>{breakAfterSlash(code)}</span>
         {note && <span className={cx('shrink-0', !selected && 'text-warning')}><Icon name="note" size="xs" /></span>}
       </span>
       <span aria-hidden="true" className={cx('flex shrink-0 items-center px-2 text-xs', selected ? 'bg-accent-fill-hover' : 'bg-control-strong')}>{formatUnits(units, nonAcademic)}</span>

@@ -11,7 +11,7 @@ const styles = {
     ghost: 'text-body hover:bg-hover hover:text-ink',
     danger: 'bg-danger-soft text-danger hover:bg-danger hover:text-panel',
   },
-  size: { sm: 'min-h-8 px-3 py-1 text-sm', md: 'min-h-10 px-4 py-2 text-md' },
+  size: { sm: 'min-h-8 px-3 py-1 text-sm pointer-coarse:min-h-touch', md: 'min-h-10 px-4 py-2 text-md pointer-coarse:min-h-touch' },
 };
 
 export interface ButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'className' | 'style' | 'onClick'> {

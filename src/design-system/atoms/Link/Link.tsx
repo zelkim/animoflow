@@ -5,7 +5,7 @@ import { Icon } from '../Icon';
 const styles = {
   kind: {
     text: 'text-accent underline decoration-control-strong underline-offset-4 hover:decoration-accent',
-    nav: 'rounded-sm px-2 py-1 text-sm font-medium',
+    nav: 'flex items-center rounded-sm px-2 py-1 text-sm font-medium pointer-coarse:min-h-touch',
   },
   current: 'bg-accent-soft text-accent',
   rest: 'text-muted hover:bg-hover hover:text-ink',

@@ -30,7 +30,7 @@ export function SearchField({ label, value, onChange, placeholder }: SearchField
         autoComplete="off"
         inset
       />
-      {value && <span className="absolute inset-y-0 right-1 flex items-center"><IconButton icon="x" label="Clear search" size="sm" onClick={clear} /></span>}
+      {value && <span className="absolute inset-y-0 right-1 flex pointer-coarse:right-0 items-center"><IconButton icon="x" label="Clear search" size="sm" onClick={clear} /></span>}
     </div>
   );
 }

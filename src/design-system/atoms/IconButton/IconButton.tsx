@@ -5,7 +5,7 @@ import { Icon, type IconName } from '../Icon';
 import { Spinner } from '../Spinner';
 
 // The icon is half of the button: 16 in 32, 20 in 40.
-const styles = { size: { sm: 'size-8', md: 'size-10' } };
+const styles = { size: { sm: 'size-8 pointer-coarse:size-touch', md: 'size-10 pointer-coarse:size-touch' } };
 
 export interface IconButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'className' | 'style' | 'onClick' | 'children' | 'aria-label'> {
   icon: IconName;

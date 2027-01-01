@@ -6,5 +6,6 @@ export function ThemeButton() {
   // The server cannot know the theme, so the real one is read once the page runs.
   const [theme, setTheme] = useState<Theme>('dark');
   useEffect(() => setTheme(currentTheme()), []);
-  return <IconButton icon={theme === 'dark' ? 'moon' : 'sun'} label="Dark theme" pressed={theme === 'dark'} onClick={() => setTheme(switchTheme())} />;
+  const dark = theme === 'dark';
+  return <IconButton icon={dark ? 'sun' : 'moon'} label={dark ? 'Use light theme' : 'Use dark theme'} onClick={() => setTheme(switchTheme())} />;
 }

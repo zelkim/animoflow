@@ -22,9 +22,9 @@ export function Input({ label, value, onChange, invalid = false, inset = false, 
       aria-label={label}
       aria-invalid={invalid}
       className={cx(
-        'block min-h-10 w-full min-w-0 rounded-md py-2 text-md text-ink placeholder:text-muted',
+        'block min-h-10 pointer-coarse:min-h-touch w-full min-w-0 rounded-md py-2 text-md text-ink placeholder:text-muted',
         'disabled:cursor-not-allowed disabled:opacity-50',
-        inset ? 'pr-10 pl-10' : 'px-3',
+        inset ? 'pr-10 pl-10 pointer-coarse:pr-12' : 'px-3',
         invalid ? 'bg-danger-soft' : 'bg-raised',
       )}
     />

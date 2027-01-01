@@ -24,7 +24,7 @@ export function Text({ children, as: Tag = 'p', size = 'md', tone = 'body', weig
     <Tag
       id={id}
       title={lines && typeof children === 'string' ? children : undefined}
-      className={cx('min-w-0 wrap-anywhere', styles.size[size], styles.tone[tone], styles.weight[weight], lines && styles.lines[lines])}
+      className={cx('min-w-0 wrap-anywhere', Tag === 'p' && 'max-w-measure', styles.size[size], styles.tone[tone], styles.weight[weight], lines && styles.lines[lines])}
     >
       {children}
     </Tag>

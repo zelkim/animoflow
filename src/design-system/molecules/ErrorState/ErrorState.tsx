@@ -42,7 +42,8 @@ export function ErrorState({ what, fault, errorId, onRetry }: ErrorStateProps) {
           </Button>
         )}
       </div>
-      {copied && <Text size="sm" tone="muted">Copied</Text>}
+      {/* Always there, so the page does not move when the word appears. */}
+      {errorId && <span role="status" className="h-5 text-sm text-muted">{copied && 'Copied'}</span>}
     </div>
   );
 }
