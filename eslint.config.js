@@ -34,6 +34,7 @@ export default tseslint.config(
         layer('ds', 'src/design-system'),
         layer('feature', 'src/features/*', ['name']),
         layer('engine', 'src/flowchart/engine'),
+        layer('document', 'src/flowchart/document'),
         layer('flowchart-react', 'src/flowchart/react'),
         layer('shared', 'src/shared'),
         layer('server', 'src/server'),
@@ -58,7 +59,8 @@ export default tseslint.config(
               from: { element: { type: 'feature' } },
               allow: [only('engine', 'index.ts'), only('flowchart-react', 'index.ts'), only('ds', 'index.ts', 'previews.ts'), { to: { element: { type: 'shared' } } }],
             },
-            { from: { element: { type: 'flowchart-react' } }, allow: [only('engine', 'index.ts'), only('ds', 'index.ts'), { to: { element: { type: 'shared' } } }] },
+            { from: { element: { type: 'document' } }, allow: [only('engine', 'index.ts'), { to: { element: { type: 'shared' } } }] },
+            { from: { element: { type: 'flowchart-react' } }, allow: [only('engine', 'index.ts'), only('document', 'index.ts'), only('ds', 'index.ts'), { to: { element: { type: 'shared' } } }] },
             { from: { element: { type: 'ds' } }, ...to('ds-atom', 'ds-molecule', 'ds-organism', 'ds-template', ...DS_LIB) },
             { from: { element: { type: 'ds-atom' } }, ...to('ds-atom', ...DS_LIB) },
             { from: { element: { type: 'ds-molecule' } }, ...to('ds-atom', ...DS_LIB) },
@@ -77,6 +79,7 @@ export default tseslint.config(
               group: ['@base-ui/*', 'lucide-react', 'lucide-react/*', 'motion', 'motion/*', '@paper-design/*', '@bklit/*', '@react-bits/*', 'recharts', 'd3*'],
               message: 'Wrap this in a design-system component first. See .claude/skills/design-system.',
             },
+            { group: ['jspdf', 'jspdf/*'], message: 'PDFs are made in src/flowchart/document.' },
             { group: ['pg', 'better-auth', 'better-auth/*'], message: 'The server belongs in src/server. Pages and features reach it through src/shared/submission.ts.' },
             { group: ['*.css'], message: 'tokens.css is the only stylesheet.' },
           ],
@@ -95,8 +98,14 @@ export default tseslint.config(
     rules: {
       'no-restricted-imports': [
         'error',
-        { patterns: [{ group: ['@base-ui/*', 'lucide-react', 'motion', 'motion/*', '@paper-design/*', '@bklit/*', '@react-bits/*'], message: 'Use a design-system component.' }] },
+        { patterns: [{ group: ['@base-ui/*', 'lucide-react', 'motion', 'motion/*', '@paper-design/*', '@bklit/*', '@react-bits/*'], message: 'Use a design-system component.' }, { group: ['jspdf', 'jspdf/*'], message: 'PDFs are made in src/flowchart/document.' }] },
       ],
+    },
+  },
+  {
+    files: ['src/flowchart/document/**/*.ts'],
+    rules: {
+      'no-restricted-imports': ['error', { patterns: [{ group: ['react', 'react-dom', '@xyflow/*', '@/design-system*'], message: 'A document is plain shapes and text, drawn without React.' }] }],
     },
   },
   {

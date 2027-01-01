@@ -100,6 +100,8 @@ export interface LayoutOptions {
   moves?: Moves;
   /** Adds a year of empty terms and an empty row, to have somewhere to move courses to. */
   editing?: boolean;
+  /** Smaller gaps, and no room for headers, to fit a printed page. */
+  paper?: boolean;
 }
 
 /** Everything needed to draw the chart. Plain numbers, no library types. */

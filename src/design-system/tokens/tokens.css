@@ -217,3 +217,21 @@
     [aria-pressed='true'], [aria-current='page'] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
   }
 }
+
+/* Printed pages: black on white, whatever the screen looks like. Read by src/flowchart/document. */
+:root {
+  --paper-ink: #111418;
+  --paper-muted: #555b63;
+  --paper-wire: #3f454d;
+  --paper-rule: #c9cdd2;
+  --paper-band: #e9ebee;
+  --paper-stripe: #f6f7f8;
+  --paper-tint-red: #ffd6d3;
+  --paper-tint-orange: #ffdcc0;
+  --paper-tint-yellow: #fdeeb0;
+  --paper-tint-lime: #dff3bd;
+  --paper-tint-teal: #c3eeed;
+  --paper-tint-blue: #cfe3ff;
+  --paper-tint-violet: #e3dbff;
+  --paper-tint-pink: #ffd7e9;
+}

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
-import { BOX, layout } from '../src/flowchart/engine';
+import { BOX as SCREEN_BOX, layout } from '../src/flowchart/engine';
 import type { Checklist, Course, Scene } from '../src/flowchart/engine';
 
 type Row = [string, string, string[], number | null, string[], string[], string, Course['unitType'], string[]];
@@ -39,7 +39,7 @@ export function effort(charts: Checklist[]) {
 }
 
 /** What is wrong with a finished chart, one line per problem. */
-export function problems(c: Checklist, s: Scene): string[] {
+export function problems(c: Checklist, s: Scene, BOX = SCREEN_BOX, closest = CLOSEST): string[] {
   const out: string[] = [];
   const at = (id: string) => s.boxes.find((b) => b.id === id);
 
@@ -80,7 +80,7 @@ export function problems(c: Checklist, s: Scene): string[] {
         if (u.p[across] !== u.q[across] || w.p[across] !== w.q[across]) continue;
         const shared = Math.min(Math.max(u.p[along], u.q[along]), Math.max(w.p[along], w.q[along])) - Math.max(Math.min(u.p[along], u.q[along]), Math.min(w.p[along], w.q[along]));
         const gap = Math.abs(u.p[across] - w.p[across]);
-        if (shared > 0.5 && gap > 0 && gap < CLOSEST) out.push(`${u.id} and ${w.id} are ${gap.toFixed(1)} px apart`);
+        if (shared > 0.5 && gap > 0 && gap < closest) out.push(`${u.id} and ${w.id} are ${gap.toFixed(1)} px apart`);
       }
     }
   for (const l of s.lines) {

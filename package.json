@@ -34,6 +34,7 @@
     "@xyflow/react": "13.1.0",
     "astro": "7.5.8",
     "better-auth": "1.7.32",
+    "jspdf": "4.2.1",
     "lucide-react": "1.98.0",
     "pg": "8.23.1",
     "react": "19.3.1",
