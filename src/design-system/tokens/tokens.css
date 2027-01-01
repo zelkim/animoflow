@@ -21,11 +21,11 @@
     Dark is the default. The first value of each pair is the light theme.
   */
   --color-base: light-dark(#f0f0f3, #000000);
-  --color-panel: light-dark(#ffffff, #121316);
-  --color-raised: light-dark(#ececf0, #1c1d21);
+  --color-panel: light-dark(#ffffff, #111215);
+  --color-raised: light-dark(#ececf0, #1d1e22);
   --color-hover: light-dark(#e4e4e9, #222429);
-  --color-control: light-dark(#d9dae0, #26282d);
-  --color-control-strong: light-dark(#c0c2ca, #33363d);
+  --color-control: light-dark(#d9dae0, #282a2f);
+  --color-control-strong: light-dark(#c0c2ca, #34373e);
   --color-scrim: rgb(0 0 0 / 0.7);
 
   /* Text */
