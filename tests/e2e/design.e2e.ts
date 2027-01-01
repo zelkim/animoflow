@@ -89,3 +89,39 @@ test('[B8] a dialog with hostile data fits a phone, and closes with the keyboard
   await expect(page.getByRole('dialog')).toHaveCount(0);
   await expect(opener).toBeFocused();
 });
+
+test('[B9] every text on the page is set in Roboto', async ({ page }) => {
+  await open(page);
+  const fonts = await page.evaluate(() => [...new Set([...document.querySelectorAll('body *')].map((el) => getComputedStyle(el).fontFamily.split(',')[0]))]);
+  expect(fonts).toEqual(['"Roboto Variable"']);
+  expect(await page.evaluate(() => document.fonts.check('16px "Roboto Variable"'))).toBe(true);
+});
+
+const PAIRS = [
+  ['button', '#preview-button-small button', 14, 16],
+  ['badge', '#preview-badge-tones span:has(> svg)', 12, 14],
+  ['notice', '#preview-notice-warning [role="status"]', 14, 16],
+  ['panel title', '#preview-panel-default h2', 16, 20],
+] as const;
+for (const [name, selector, text, icon] of PAIRS)
+  test(`[B10] in a ${name}, a ${icon}px icon sits beside ${text}px text, centered on its first line`, async ({ page }) => {
+    await open(page);
+    const found = await page.locator(selector).first().evaluate((el) => {
+      const scope = el.tagName === 'H2' ? el.closest('section')! : el;
+      const svg = scope.querySelector('svg')!.getBoundingClientRect();
+      const walker = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT);
+      const node = walker.nextNode()!;
+      const range = document.createRange();
+      range.selectNodeContents(node);
+      const line = range.getClientRects()[0]!;
+      return { text: parseFloat(getComputedStyle(node.parentElement!).fontSize), icon: svg.height, off: Math.abs(svg.y + svg.height / 2 - (line.y + line.height / 2)) };
+    });
+    expect([found.text, found.icon]).toEqual([text, icon]);
+    expect(found.off).toBeLessThanOrEqual(1);
+  });
+
+test('[B11] an icon button gives its icon half of its size', async ({ page }) => {
+  await open(page);
+  const button = page.locator('#preview-iconbutton-default button');
+  expect([(await button.boundingBox())?.height, (await button.locator('svg').boundingBox())?.height]).toEqual([40, 20]);
+});

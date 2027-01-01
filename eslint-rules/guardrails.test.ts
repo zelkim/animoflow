@@ -190,3 +190,15 @@ describe('known ways around', () => {
     expect(await lint(TEST, spec('it(`adds ${1}`, () => { expect(1).toBe(1); });'))).toEqual(['animoflow/test-standard']);
   });
 });
+
+describe('flat and one typeface', () => {
+  it.each(['border', 'border-2 border-danger', 'lg:border-t', 'divide-y', 'shadow-md'])('[B38] the class "%s" fails: fills separate things, not outlines', async (cls) => {
+    expect(await lint(ATOM, tsx(`<div className="${cls}" />`))).toContain('animoflow/no-off-system-values');
+  });
+  it('[B39] a sentence that mentions a border passes', async () => {
+    expect(await lint(ATOM, "export const note = 'The border between two terms';\n")).toEqual([]);
+  });
+  it('[B40] a mono font fails as unknown', async () => {
+    expect(await lint(ATOM, tsx('<div className="font-mono" />'))).toEqual(['tailwind/no-unknown-classes']);
+  });
+});
