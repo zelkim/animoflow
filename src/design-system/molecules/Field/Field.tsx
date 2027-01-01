@@ -1,4 +1,4 @@
-import { useId, useState } from 'react';
+import { useId, useRef, useState, type KeyboardEvent } from 'react';
 import { Icon } from '../../atoms/Icon';
 import { Input } from '../../atoms/Input';
 import { TextArea } from '../../atoms/TextArea';
@@ -25,7 +25,7 @@ export interface FieldProps {
   maxLength?: number;
 }
 
-export function Field({ label, value, onChange, validate, serverError, hint, placeholder, disabled, readOnly, multiline = false, maxLength }: FieldProps) {
+export function Field({ label, value, onChange, onCommit, validate, serverError, hint, placeholder, disabled, readOnly, multiline = false, maxLength }: FieldProps) {
   const id = useId();
   const [typed, setTyped] = useState(false);
   const [left, setLeft] = useState(false);
@@ -33,6 +33,12 @@ export function Field({ label, value, onChange, validate, serverError, hint, pla
   const error = (left ? validate?.(value) : null) ?? serverError ?? null;
   const message = error ?? hint ?? (maxLength ? `${value.length} of ${maxLength} characters` : undefined);
   const Box = multiline ? TextArea : Input;
+  const committed = useRef(value);
+  const commit = () => {
+    if (!onCommit || validate?.(value) || value === committed.current) return;
+    committed.current = value;
+    onCommit(value);
+  };
 
   return (
     <div className="flex min-w-0 flex-col gap-1">
@@ -44,7 +50,15 @@ export function Field({ label, value, onChange, validate, serverError, hint, pla
           setTyped(true);
           onChange(next);
         }}
-        onBlur={() => typed && setLeft(true)}
+        onBlur={() => {
+          if (typed) setLeft(true);
+          commit();
+        }}
+        onKeyDown={(event: KeyboardEvent) => {
+          if (event.key !== 'Enter' || multiline) return;
+          setLeft(true);
+          commit();
+        }}
         invalid={error !== null}
         aria-describedby={message ? `${id}-message` : undefined}
         placeholder={placeholder}

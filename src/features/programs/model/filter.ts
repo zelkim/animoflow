@@ -1,7 +1,6 @@
 import type { Program } from '@/shared/animoapi';
+import { collegeName } from '@/shared/colleges';
 import { flowchartPath } from '@/shared/navigation';
-
-const COLLEGES: Record<string, string> = { BAGCED: 'Education', CCS: 'Computer Studies', CLA: 'Liberal Arts', RVRCOB: 'Business' };
 
 export interface Group {
   college: string;
@@ -21,7 +20,7 @@ export function filterPrograms(programs: Program[], query: string, id: string): 
   const colleges = [...new Set(matches.map((p) => p.college))].sort();
   return colleges.map((college) => ({
     college,
-    title: COLLEGES[college] ? `${COLLEGES[college]} (${college})` : college,
+    title: collegeName(college),
     programs: matches
       .filter((p) => p.college === college)
       .map((p) => ({ program: p.program, name: p.shortName, ids: `ID ${ranges(p.batchIds)}`, href: flowchartPath(p.program, id || (allIds([p])[0] ?? '')) })),

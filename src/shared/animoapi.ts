@@ -4,7 +4,7 @@ import { z } from 'zod';
 const API_URL: string = import.meta.env.PUBLIC_API_URL ?? 'https://api.animo.li';
 
 const Programs = z.object({ items: z.array(z.object({ program: z.string(), name: z.string(), shortName: z.string(), college: z.string(), batchIds: z.array(z.string()) })) });
-const Checklist = z.object({
+export const Checklist = z.object({
   program: z.string(),
   programName: z.string(),
   batchId: z.string(),
