@@ -50,6 +50,8 @@ export interface Combination {
   seconds: { code: string; item: Item }[];
 }
 export interface College {
+  /** Its code, such as CCS. */
+  college: string;
   title: string;
   count: number;
   single: Item[];
@@ -80,7 +82,7 @@ const degrees = (name: string) => name.split(/ and (?=Bachelor )/).map((part) =>
  */
 export function browse(programs: Program[], id: string): College[] {
   const names = new Map(programs.map((p) => [p.program, degrees(p.name)]));
-  return filterPrograms(programs, '', id).map(({ title, programs: items }) => {
+  return filterPrograms(programs, '', id).map(({ college, title, programs: items }) => {
     const rows = new Map<string, Combination>();
     const legend = new Map<string, string>();
     const single: Item[] = [];
@@ -97,6 +99,6 @@ export function browse(programs: Program[], id: string): College[] {
       rows.set(item.program.slice(0, split), row);
       legend.set(code, second);
     }
-    return { title, count: items.length, single, combined: [...rows.values()], legend: [...legend].map(([code, name]) => ({ code, name })) };
+    return { college, title, count: items.length, single, combined: [...rows.values()], legend: [...legend].map(([code, name]) => ({ code, name })) };
   });
 }

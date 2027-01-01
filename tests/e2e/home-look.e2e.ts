@@ -66,7 +66,7 @@ for (const width of [700, 1300])
     await page.goto('/design');
     await page.locator('#Select [role=combobox]').first().click();
     await page.getByRole('option').first().waitFor();
-    await page.evaluate(() => Promise.all(document.getAnimations().map((a) => a.finished.catch(() => null))).then(() => null));
+    await page.evaluate(() => Promise.all(document.getAnimations().filter((a) => a.effect?.getTiming().iterations !== Infinity).map((a) => a.finished.catch(() => null))).then(() => null));
     const look = (selector: string) => page.locator(selector).first().evaluate((el) => {
       const { fontFamily, fontSize, fontWeight } = getComputedStyle(el);
       return [fontFamily, fontSize, fontWeight, Math.round(el.getBoundingClientRect().height)];

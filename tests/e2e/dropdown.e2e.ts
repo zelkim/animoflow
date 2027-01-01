@@ -17,11 +17,14 @@ test('[B1] the keyboard alone can open a dropdown, move by arrows or typing, cho
   await page.keyboard.press('ArrowDown');
   await page.keyboard.press('Enter');
   await expect(id(page)).toHaveText('ID 126');
+  await expect(id(page)).toBeFocused();
   await page.keyboard.press('Enter');
   await list(page).waitFor();
   await page.keyboard.type('ID 11');
+  await expect(page.getByRole('option', { name: 'ID 119' })).toBeFocused();
   await page.keyboard.press('Enter');
   await expect(id(page)).toHaveText('ID 119');
+  await expect(id(page)).toBeFocused();
   await page.keyboard.press('Enter');
   await list(page).waitFor();
   await page.keyboard.press('ArrowDown');

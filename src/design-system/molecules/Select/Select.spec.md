@@ -6,7 +6,7 @@ Picks one option from a list.
 The only dropdown in the app. It opens our own list, so it looks and works the same in every browser.
 
 ## States
-Nothing chosen (shows what to choose), chosen, open, hover, focus, disabled, and waiting: it cannot be pressed until the page is ready. With the label above, or beside it (`inline`).
+Nothing chosen (shows what to choose), chosen, open, hover, focus, disabled, and waiting: it cannot be pressed until the page is ready. With the label above, or beside it (`inline`), where it is always as wide as its longest option, so choosing moves nothing. An option can have a `color`: a dot in the list, and the tint of the box once chosen. A `quiet` option, such as "Any", leaves the box without a fill.
 
 ## Content
 The chosen option is cut when it is too long for the box. In the list it wraps. The list is as wide as the box or wider, scrolls inside, and never leaves the screen.
@@ -18,4 +18,4 @@ Announced as a combobox with its label. Enter, Space or an arrow opens it, arrow
 Two or three options that fit on the page, or finding something in a long list of things. Use SearchField for that.
 
 ## Inspiration
-HeroUI `select`. Taken: no line but a fill that lightens under the pointer, 36 px rows with rounded highlights, a check at the end, the arrow that turns, the list scrolling inside its rounded frame, opening from 95% size. Left: its shadow, because our surfaces stand out by fill, and choosing several or clearing, because nothing needs it.
+HeroUI `select`. Taken: no line but a fill that lightens under the pointer, rounded highlights, a check at the end, the arrow that turns, the list scrolling inside its rounded frame, opening from 95% size. It closes at once, without a fade: keys pressed during one would be lost. Left: its shadow, because our surfaces stand out by fill, and choosing several or clearing, because nothing needs it. Its 36 px rows became 32 px with medium text, the same as our small buttons.

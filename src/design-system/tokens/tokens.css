@@ -174,6 +174,10 @@
   max-height: min(var(--spacing-canvas), var(--available-height));
   transform-origin: var(--transform-origin);
 }
+@utility fits-longest {
+  /* As wide as its longest option (data-longest), so choosing another moves nothing around it. */
+  &::after { content: attr(data-longest); display: block; height: 0; overflow: hidden; visibility: hidden; white-space: pre; }
+}
 @utility appear {
   /* For things that enter and leave. Pair with a duration and ease-out. */
   transition-property: opacity, transform;
@@ -189,6 +193,9 @@
 
 @layer base {
   :root { color-scheme: dark; }
+  /* The scrollbar always has its room, so nothing jumps when a page grows long enough to scroll. Its track is invisible.
+     A page that fills the window never scrolls by itself and would only show an empty strip. */
+  html:not(:has([data-fill])) { overflow-y: scroll; }
   body { background: var(--color-base); color: var(--color-ink); font-size: var(--text-md); line-height: 1.5rem; font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; caret-color: var(--color-accent); scrollbar-color: var(--color-raised) transparent; }
   ::selection { background: var(--color-accent); color: var(--color-on-accent); }
   h1, h2, h3, h4 { text-wrap: balance; }

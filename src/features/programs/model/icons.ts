@@ -76,4 +76,9 @@ export function iconOf(program: string): IconName {
   const code = program.replace(/ \(.*\)$/, '');
   return single.get(code) ?? first.get(code.split('-')[0] ?? '') ?? 'graduation-cap';
 }
-export const collegeIcon = (_college: string): IconName => 'info';
+
+/** All eight colleges, also those animoAPI has no programs of yet. */
+const COLLEGE: Record<string, IconName> = {
+  BAGCED: 'school', CCS: 'monitor', CLA: 'library', COL: 'gavel', COS: 'microscope', GCOE: 'wrench', RVRCOB: 'building-2', SOE: 'trending-up',
+};
+export const collegeIcon = (college: string): IconName => COLLEGE[college] ?? 'graduation-cap';

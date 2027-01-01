@@ -1,5 +1,5 @@
 import {
-  Atom, Baby, BookA, BookMarked, BookOpen, Brain, BrainCircuit, Briefcase, Brush, Calculator, CaseSensitive, ChartColumn, Code, Cpu, Database, Dna, FileChartColumn, FlaskConical, Gamepad2, Globe, Goal, GraduationCap, HeartHandshake, Landmark, Laptop, LibraryBig, Lightbulb, LockKeyhole, MapPinned, Megaphone, MessagesSquare, Network, Newspaper, PenLine, Puzzle, Rocket, Scale, ScrollText, ServerCog, Sigma, Speech, Sprout, Target, Trophy, UsersRound, Vote, Workflow,
+  Atom, Baby, BookA, BookMarked, BookOpen, Brain, BrainCircuit, Briefcase, Brush, Calculator, CaseSensitive, ChartColumn, Code, Cpu, Database, Dna, FileChartColumn, FlaskConical, Gamepad2, Globe, Goal, GraduationCap, HeartHandshake, Landmark, Laptop, LibraryBig, Lightbulb, LockKeyhole, MapPinned, Megaphone, MessagesSquare, Network, Newspaper, PenLine, Puzzle, Rocket, Scale, ScrollText, ServerCog, Sigma, Speech, Sprout, Target, Trophy, UsersRound, Vote, Workflow, School, Monitor, Library, Gavel, Microscope, Wrench, Building2, TrendingUp,
 } from 'lucide-react';
 
 /** What a program is about. Which program gets which is in src/features/programs/model/icons.ts. */
@@ -51,4 +51,12 @@ export const SUBJECT_ICONS = {
   'users-round': UsersRound,
   vote: Vote,
   workflow: Workflow,
+  school: School,
+  monitor: Monitor,
+  library: Library,
+  gavel: Gavel,
+  microscope: Microscope,
+  wrench: Wrench,
+  'building-2': Building2,
+  'trending-up': TrendingUp,
 };

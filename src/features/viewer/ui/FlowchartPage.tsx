@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { AppHeader, AppShell, Button, Link, Notice, Select, Stack, Text } from '@/design-system';
 import { CourseDetails, NoFlowchart, Overview, Workspace } from '@/flowchart/react';
 import { getAllPrograms } from '@/shared/flowcharts';
+import { colorOfId } from '@/shared/id-color';
 import { correctionPath, flowchartPath, LINKS, newVersionPath } from '@/shared/navigation';
 import { rememberOpened } from '@/shared/recall';
 import { useResource } from '@/shared/useResource';
@@ -48,7 +49,7 @@ function Viewer({ program, id, onId }: Wanted & { onId: (id: string) => void }) 
         ) : (
           <Stack gap="lg">
             {programName && <Text weight="medium">{programName}</Text>}
-            <Select label="ID number" value={id} options={ids.map((n) => ({ value: n, label: `ID ${n}` }))} onChange={onId} />
+            <Select label="ID number" value={id} options={ids.map((n) => ({ value: n, label: `ID ${n}`, color: colorOfId(n) }))} onChange={onId} />
             {submitted && <Notice title="Submitted by a student, reviewed">It replaces the flowchart read from the checklist, or fills in a missing one.</Notice>}
             {scene && <Overview scene={scene} />}
             <Text tone="muted">Something wrong or out of date? <Link href={correctionPath(program, id)}>Suggest a correction</Link></Text>

@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react';
-import { AppHeader, AppShell, Box, Button, DataRegion, Disclosure, EmptyState, Grid, Heading, Icon, Link, SearchField, Select, Skeleton, Stack, Text } from '@/design-system';
+import { AppHeader, AppShell, Box, Button, DataRegion, Disclosure, EmptyState, Grid, Heading, Icon, Link, Logo, SearchField, Select, Skeleton, Stack, Text } from '@/design-system';
 import { ApiError, type Program } from '@/shared/animoapi';
 import { getAllPrograms } from '@/shared/flowcharts';
 import { plural } from '@/shared/format';
+import { colorOfId } from '@/shared/id-color';
 import { flowchartPath, LINKS } from '@/shared/navigation';
 import { forgetOpened, recallId, recallOpened, rememberId, type Opened } from '@/shared/recall';
 import { useResource } from '@/shared/useResource';
-import { iconOf } from '../model/icons';
+import { collegeIcon, iconOf } from '../model/icons';
 import { allIds, browse, searchPrograms, type College, type Item } from '../model/filter';
 
 const ANY = '';
@@ -33,6 +34,7 @@ export function ProgramsPage() {
         <Stack gap="lg">
           <Box centered>
             <Stack gap="sm" align="center">
+              <Logo size="lg" />
               <Heading level={1}>Find your flowchart</Heading>
               <Text tone="muted">Every term, course and prerequisite of your program on one page.</Text>
             </Stack>
@@ -49,11 +51,11 @@ export function ProgramsPage() {
             />
             <Stack direction="row" justify="center">
               <Select
-                label="Your ID number"
+                label="ID number"
                 inline
                 value={id}
                 // A remembered number is shown before the list of numbers arrives.
-                options={[{ value: ANY, label: 'Any, show the newest' }, ...(id && !ids.includes(id) ? [id] : []).concat(ids).map((n) => ({ value: n, label: `ID ${n}` }))]}
+                options={[{ value: ANY, label: 'Any, show the newest', quiet: true }, ...(id && !ids.includes(id) ? [id] : []).concat(ids).map((n) => ({ value: n, label: `ID ${n}`, color: colorOfId(n) }))]}
                 onChange={chooseId}
               />
             </Stack>
@@ -127,9 +129,9 @@ function ProgramLink({ item, withIds = false }: { item: Item; withIds?: boolean 
   );
 }
 
-function CollegePrograms({ college: { title, count, single, combined, legend } }: { college: College }) {
+function CollegePrograms({ college: { college, title, count, single, combined, legend } }: { college: College }) {
   return (
-    <Disclosure title={title} detail={plural(count, 'program', 'programs')}>
+    <Disclosure icon={collegeIcon(college)} title={title} detail={plural(count, 'program', 'programs')}>
       <Stack gap="lg">
         {single.length > 0 && <Grid as="ul" gap="sm">{single.map((p) => <ProgramLink key={p.program} item={p} />)}</Grid>}
         {combined.length > 0 && (

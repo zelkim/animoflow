@@ -23,6 +23,16 @@ export interface SelectProps {
   inline?: boolean;
 }
 
+const styles = {
+  dot: {
+    red: 'bg-tag-red', orange: 'bg-tag-orange', yellow: 'bg-tag-yellow', lime: 'bg-tag-lime',
+    teal: 'bg-tag-teal', blue: 'bg-tag-blue', violet: 'bg-tag-violet', pink: 'bg-tag-pink',
+  },
+  tint: {
+    red: 'bg-tag-red-soft', orange: 'bg-tag-orange-soft', yellow: 'bg-tag-yellow-soft', lime: 'bg-tag-lime-soft',
+    teal: 'bg-tag-teal-soft', blue: 'bg-tag-blue-soft', violet: 'bg-tag-violet-soft', pink: 'bg-tag-pink-soft',
+  },
+};
 const never = () => () => {};
 
 export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled = false, inline = false }: SelectProps) {
@@ -30,6 +40,8 @@ export function Select({ label, value, options, onChange, placeholder = 'Choose 
   // The page arrives as HTML first. Until its JavaScript runs, nothing would open, so it cannot be pressed.
   const ready = useSyncExternalStore(never, () => true, () => false);
   const chosen = options.find((o) => o.value === value);
+  const longest = [placeholder, ...options.map((o) => o.label)].reduce((a, b) => (b.length > a.length ? b : a));
+  const fill = chosen?.color ? styles.tint[chosen.color] : chosen?.quiet ? 'bg-transparent hover:bg-field-hover' : 'bg-field hover:bg-field-hover';
   return (
     <div className={cx('flex min-w-0', inline ? 'flex-wrap items-center gap-2' : 'flex-col gap-1')}>
       <span id={id} className="text-sm font-medium text-ink">{label}</span>
@@ -37,20 +49,22 @@ export function Select({ label, value, options, onChange, placeholder = 'Choose 
         <Base.Trigger
           aria-labelledby={id}
           className={cx(
-            'flex min-h-9 min-w-0 items-center justify-between gap-2 rounded-md border border-transparent bg-field py-1 pr-2 pl-3 text-left text-md text-ink transition-colors hover:bg-field-hover md:text-sm pointer-coarse:min-h-touch',
+            'flex min-h-8 min-w-0 items-center justify-between gap-2 rounded-md border border-transparent py-0.5 pr-2 pl-3 text-left text-sm font-medium text-ink transition-colors pointer-coarse:min-h-touch',
+            fill,
             !inline && 'w-full',
             disabled && 'cursor-not-allowed opacity-50',
           )}
         >
-          <span className={cx('min-w-0 truncate', !chosen && 'text-muted')}>{chosen?.label ?? placeholder}</span>
+          <span data-longest={inline ? longest : undefined} className={cx('min-w-0 truncate', inline && 'fits-longest', !chosen && 'text-muted')}>{chosen?.label ?? placeholder}</span>
           <Base.Icon className="flex shrink-0 text-muted motion-safe:transition-transform motion-safe:duration-quick motion-safe:ease-out data-popup-open:rotate-180"><Icon name="chevron-down" size="sm" /></Base.Icon>
         </Base.Trigger>
         <Base.Portal>
           <Base.Positioner sideOffset={4} collisionPadding={8} alignItemWithTrigger={false} className="z-50 outline-none">
-            <Base.Popup className="popup-fit flex min-w-0 flex-col overflow-hidden rounded-lg bg-raised appear duration-quick ease-out outline-none data-ending-style:opacity-0 data-starting-style:opacity-0 motion-safe:data-starting-style:scale-95">
+            <Base.Popup className="popup-fit flex min-w-0 flex-col overflow-hidden rounded-lg bg-raised appear duration-quick ease-out outline-none data-ending-style:transition-none data-starting-style:opacity-0 motion-safe:data-starting-style:scale-95">
               <Base.List aria-labelledby={id} className="min-h-0 overflow-y-auto overscroll-contain p-1">
                 {options.map((o) => (
-                  <Base.Item key={o.value} value={o.value} label={o.label} className="flex min-h-9 cursor-pointer items-center gap-3 rounded-md px-2 py-1 text-md text-ink outline-none data-highlighted:bg-field-hover md:text-sm pointer-coarse:min-h-touch">
+                  <Base.Item key={o.value} value={o.value} label={o.label} className="flex min-h-8 cursor-pointer items-center gap-2 rounded-md px-2 py-0.5 text-sm font-medium text-ink outline-none data-highlighted:bg-field-hover pointer-coarse:min-h-touch">
+                    {o.color && <span data-dot={o.color} aria-hidden="true" className={cx('size-2 shrink-0 rounded-full', styles.dot[o.color])} />}
                     <Base.ItemText className="min-w-0 flex-1 wrap-anywhere">{o.label}</Base.ItemText>
                     <Base.ItemIndicator className="flex shrink-0 text-accent"><Icon name="check" size="sm" /></Base.ItemIndicator>
                   </Base.Item>
