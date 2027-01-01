@@ -22,6 +22,7 @@ export function GradePicker({ label, hideLabel = false, grade, onChange }: Grade
 export function gradeColumn(scene: Scene, version: Version, onGrade?: (key: string, grade: Grade | undefined) => void): ChecklistExtra | undefined {
   if (!onGrade && !hasGrades(version)) return undefined;
   const sums = audit(scene, version);
+  const paper = hasGrades(version) ? toPaper(sums, version) : undefined;
   return {
     title: 'Grade',
     cell: ({ key, course }) => {
@@ -34,15 +35,27 @@ export function gradeColumn(scene: Scene, version: Version, onGrade?: (key: stri
       return gpa === undefined ? '' : formatGpa(gpa);
     },
     summary: <Summary sums={sums} />,
+    paper,
   };
 }
 
-function Summary({ sums: { passed, total, gpa } }: { sums: Audit }) {
+const passedOf = ({ passed, total }: Audit) => `${passed.units} of ${total.units} units passed`;
+
+function toPaper(sums: Audit, { changes }: Version) {
+  return {
+    courses: Object.fromEntries(Object.entries(changes).flatMap(([key, { grade }]) => (grade ? [[key, gradeName(grade)]] : []))),
+    terms: Object.fromEntries(Object.entries(sums.terms).map(([term, gpa]) => [term, formatGpa(gpa)])),
+    summary: passedOf(sums) + (sums.gpa === null ? '' : `, GPA ${formatGpa(sums.gpa)}`),
+  };
+}
+
+function Summary({ sums }: { sums: Audit }) {
+  const { passed, total, gpa } = sums;
   return (
     <Section title="Progress" description="An estimate from the grades entered here, not an official record.">
       <Stack gap="xs">
         <Stack direction="row" gap="md" wrap>
-          <Text size="md" weight="semibold">{`${passed.units} of ${total.units} units passed`}</Text>
+          <Text size="md" weight="semibold">{passedOf(sums)}</Text>
           {gpa !== null && <Text size="md" weight="semibold">{`GPA ${formatGpa(gpa)}`}</Text>}
         </Stack>
         {total.nonAcademicUnits > 0 && <Text tone="muted">{`Non-academic: ${passed.nonAcademicUnits} of ${total.nonAcademicUnits}`}</Text>}

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { AppShell, Box, CanvasPage, DataRegion, EmptyState, Skeleton, Tabs } from '@/design-system';
+import { AppShell, Box, Button, CanvasPage, DataRegion, EmptyState, Skeleton, Tabs } from '@/design-system';
 import { ApiError } from '@/shared/animoapi';
 import { getFlowchart } from '@/shared/flowcharts';
 import { useView } from '@/shared/useView';
@@ -8,6 +8,8 @@ import { layout, type Cell, type Moves, type PlacedBox, type Scene } from '../en
 import { ZoomTools } from './ZoomTools';
 import { Checklist, type ChecklistExtra } from './Checklist';
 import { details, type Details } from './details';
+import { ExportDialog } from './ExportDialog';
+import { colorsOf } from './export-model';
 import { FlowCanvas, type CanvasControls } from './FlowCanvas';
 import type { Marks } from './to-react-flow';
 
@@ -41,9 +43,16 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
   const [selected, setSelected] = useState<string | null>(null);
   const canvas = useRef<CanvasControls>(null);
   const [view, setView] = useView();
+  const [exporting, setExporting] = useState(false);
   const editing = onMove !== undefined;
   const scene = useMemo(() => (chart.data?.found ? layout(chart.data.value, { moves, editing }) : null), [chart.data, moves, editing]);
 
+  const checklist = chart.data?.found ? chart.data.value : null;
+  const paper = useMemo(() => {
+    if (!checklist || !scene) return null;
+    const grades = extra?.(scene)?.paper;
+    return { checklist, programName: checklist.programName, moves, colors: colorsOf(marks ?? {}), ...(grades && { grades }) };
+  }, [checklist, scene, moves, marks]);
   const found = chart.data?.found === true;
   useEffect(() => {
     if (found) onFound?.();
@@ -68,7 +77,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
             switcher={list}
             reads={reads}
             canvasLabel={reads ? 'Checklist' : 'Flowchart'}
-            tools={<>{tools}{!reads && <ZoomTools canvas={canvas} />}</>}
+            tools={<>{tools}<Button size="sm" icon="download" disabled={!checklist} onClick={() => setExporting(true)}>Export</Button>{!reads && <ZoomTools canvas={canvas} />}</>}
             canvas={panel(
               reads ? (
                 <Box padding="lg">
@@ -93,6 +102,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
           />
         )}
       </Tabs>
+      {paper && <ExportDialog open={exporting} onClose={() => setExporting(false)} input={paper} own={editing} />}
     </AppShell>
   );
 }

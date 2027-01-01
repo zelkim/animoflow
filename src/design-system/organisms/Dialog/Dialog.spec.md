@@ -6,7 +6,7 @@ Asks for a decision or a few details on top of the page.
 Short tasks that must be finished or dropped before going on.
 
 ## States
-Closed, opening, open, closing. Fades only when motion is reduced.
+Narrow, or wide with something beside the content. Closed, opening, open, closing. Fades only when motion is reduced.
 
 ## Content
 Title, one sentence, then the content. Long content scrolls inside.

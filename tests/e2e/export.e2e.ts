@@ -5,7 +5,7 @@ import { api, choose, openChart, violations } from './api';
 const open = (page: Page) => page.getByRole('button', { name: 'Export', exact: true }).click();
 const toggle = (page: Page, name: string) => page.getByRole('switch', { name, exact: true });
 const pages = (page: Page) => page.getByRole('dialog').getByRole('img', { name: /^Page \d of \d$/ });
-const picture = (page: Page, n = 0) => pages(page).nth(n).evaluate((c: HTMLCanvasElement) => c.toDataURL());
+const picture = (page: Page, n = 0) => pages(page).nth(n).locator('canvas').evaluate((c: HTMLCanvasElement) => c.toDataURL());
 const bytes = async (download: Download) => readFileSync(await download.path());
 const saved = async (page: Page, button: string) => {
   const download = page.waitForEvent('download');
@@ -41,7 +41,7 @@ test('[B2] either half can be left out, but not both, and the paper can be chang
   await expect(pages(page)).toHaveCount(1);
   await expect(toggle(page, 'Flowchart')).toBeDisabled();
   await choose(page, 'Paper', 'A4');
-  await expect.poll(() => pages(page).first().evaluate((c: HTMLCanvasElement) => (c.width / c.height).toFixed(2))).toBe('1.42');
+  await expect.poll(() => pages(page).first().locator('canvas').evaluate((c: HTMLCanvasElement) => (c.width / c.height).toFixed(2))).toBe('1.42');
 });
 
 test('[B3] in a personal version colors start on and grades start off, and both change the preview', async ({ page }) => {

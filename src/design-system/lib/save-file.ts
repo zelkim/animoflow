@@ -1,6 +1,6 @@
-/** Hands a text file to the browser's own download. */
-export function saveFile(name: string, text: string, type = 'application/json') {
-  const url = URL.createObjectURL(new Blob([text], { type }));
+/** Hands a file to the browser's own download. */
+export function saveFile(name: string, data: BlobPart, type = 'application/json') {
+  const url = URL.createObjectURL(new Blob([data], { type }));
   const link = document.createElement('a');
   link.href = url;
   link.download = name;

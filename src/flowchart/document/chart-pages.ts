@@ -161,5 +161,5 @@ function legend(sheet: Sheet, scene: Scene, split: boolean) {
     say(words);
   }
   if (scene.boxes.some((b) => b.course.unitType === 'non-academic')) say('(3) Non-academic units');
-  if (split) say('Arrows that end at the edge go on on another page');
+  if (split) say('Arrows that end at the edge continue on another page');
 }
