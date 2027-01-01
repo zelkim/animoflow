@@ -40,3 +40,7 @@ it('[B6] a browser that blocks storage remembers nothing and does not crash', ()
   open('A');
   expect([recallId(), recallOpened()]).toEqual(['', []]);
 });
+it('[B7] opening the same flowchart again does not list it twice', () => {
+  open('A', 'B', 'A', 'A');
+  expect(recallOpened().map((o) => o.program)).toEqual(['A', 'B']);
+});

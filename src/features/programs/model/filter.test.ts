@@ -71,3 +71,8 @@ it('[B12] a double degree row names the first degree, and the legend names the s
 it('[B13] browsing with an ID number leaves out colleges that have nothing for it', () => {
   expect(browse(programs, '118').map((c) => c.title)).toEqual(['Liberal Arts (CLA)']);
 });
+it('[B14] the best match comes first even when the alphabet says otherwise', () => {
+  const named = (program: string, name = 'Something') => ({ program, name, shortName: name, college: 'CCS', batchIds: ['123'] });
+  const list = [named('AAA', 'Mathematics of MT'), named('BMT'), named('MT-Z'), named('MT'), named('MT-A')];
+  expect(searchPrograms(list, 'mt', '').map((p) => p.program)).toEqual(['MT', 'MT-A', 'MT-Z', 'BMT', 'AAA']);
+});
