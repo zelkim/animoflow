@@ -1,16 +1,20 @@
 import { useEffect, useMemo, useState } from 'react';
-import { AppHeader, AppShell, Button, Dialog, EmptyState, Field, IconButton, Notice, Section, Stack, Text, Tooltip } from '@/design-system';
+import { AppHeader, AppShell, Button, EmptyState, Field, IconButton, Notice, Stack, Text, Tooltip } from '@/design-system';
 import type { Scene } from '@/flowchart/engine';
 import { CourseDetails, Overview, Workspace } from '@/flowchart/react';
 import { plural } from '@/shared/format';
 import { LINKS, versionPath } from '@/shared/navigation';
 import { keepView } from '@/shared/useView';
 import { useUndoKey } from '@/shared/useSaved';
+import { isBlank, newBlank } from '../model/blank';
 import { marksOf } from '../model/marks';
-import { readVersion, removeVersion } from '../model/storage';
-import { useVersion, type Saved } from '../model/useVersion';
+import { readVersion } from '../model/storage';
+import { useVersion } from '../model/useVersion';
 import { movesOf, newVersion, unusedChanges, withChange, withName, type Version } from '../model/version';
+import { BlankEditor } from './BlankEditor';
+import { DangerZone } from './DangerZone';
 import { EditPanel } from './EditPanel';
+import { status } from './status';
 import { gradeColumn } from './Grades';
 import { ShareDialog } from './ShareDialog';
 
@@ -19,7 +23,8 @@ const header = <AppHeader links={LINKS} current="/mine" />;
 /** A saved version by its id, or a new one for a program and ID number. */
 function wanted(search: string): Version | null {
   const params = new URLSearchParams(search);
-  const [program, id] = [params.get('program'), params.get('id')];
+  const [program, id, blank] = [params.get('program'), params.get('id'), params.get('blank')?.trim()];
+  if (blank && /^\d{3}$/.test(id ?? '')) return newBlank(blank.slice(0, 60), id ?? '');
   if (program && /^\d{1,4}$/.test(id ?? '')) return newVersion(program, id ?? '');
   return readVersion(params.get('version') ?? '');
 }
@@ -36,7 +41,7 @@ export function EditorPage() {
         <EmptyState reason="first-use" icon="layers" title="No such version" body="Versions are kept on the device they were made on. It may have been deleted, or made on another one." action={{ label: 'See my flowcharts', onClick: () => window.location.assign('/mine') }} />
       </AppShell>
     );
-  return <Editor start={version} />;
+  return isBlank(version) ? <BlankEditor start={version} /> : <Editor start={version} />;
 }
 
 function Editor({ start }: { start: Version }) {
@@ -90,8 +95,6 @@ function Editor({ start }: { start: Version }) {
   );
 }
 
-const status = (saved: Saved) => ({ unchanged: 'Saved on this device once you change something', saved: 'Saved on this device', failed: 'Not saved' })[saved];
-
 /** What a student should know about their own plan. */
 function Checks({ scene, version }: { scene: Scene; version: Version }) {
   const moved = new Set(scene.boxes.filter((b) => b.moved).map((b) => b.id));
@@ -102,28 +105,5 @@ function Checks({ scene, version }: { scene: Scene; version: Version }) {
       {clashes > 0 && <Notice tone="warning" title={`${plural(clashes, 'prerequisite is', 'prerequisites are')} out of order`}>The orange arrows show where a course comes before something it needs.</Notice>}
       {unused.length > 0 && <Notice title={`${plural(unused.length, 'change has', 'changes have')} no course to go with`}>{`The checklist no longer schedules ${unused.join(', ')}. Your changes are kept in case it does again.`}</Notice>}
     </>
-  );
-}
-
-function DangerZone({ version }: { version: Version }) {
-  const [asking, setAsking] = useState(false);
-  const remove = () => {
-    removeVersion(version.id);
-    window.location.assign('/mine');
-  };
-  return (
-    <Section title="Danger zone">
-      <Stack gap="sm" align="start">
-        <Text tone="muted">It is only on this device, so deleting it cannot be undone.</Text>
-        <Button variant="danger" size="sm" icon="trash" onClick={() => setAsking(true)}>Delete this flowchart</Button>
-      </Stack>
-      <Dialog
-        open={asking}
-        onClose={() => setAsking(false)}
-        title={`Delete ${version.name || 'this flowchart'}?`}
-        description="Its colors, notes, grades and moves are gone for good. Links you already shared keep working."
-        actions={<><Button onClick={() => setAsking(false)}>Keep it</Button><Button variant="danger" onClick={remove}>Delete flowchart</Button></>}
-      />
-    </Section>
   );
 }

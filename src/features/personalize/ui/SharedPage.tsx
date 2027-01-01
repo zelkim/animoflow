@@ -3,6 +3,7 @@ import { AppHeader, AppShell, Button, EmptyState, Notice, Stack, Text } from '@/
 import { CourseDetails, Overview, Workspace } from '@/flowchart/react';
 import { gradeName } from '@/shared/grades';
 import { LINKS, versionPath } from '@/shared/navigation';
+import { isBlank } from '../model/blank';
 import { marksOf } from '../model/marks';
 import { decodeVersion } from '../model/share';
 import { saveVersion } from '../model/storage';
@@ -44,6 +45,7 @@ function Shared({ version }: { version: Version }) {
       title={version.name || 'Untitled version'}
       program={version.program}
       id={version.batchId}
+      own={isBlank(version) ? version : undefined}
       moves={moves}
       marks={marks}
       extra={(scene) => gradeColumn(scene, version)}
@@ -56,7 +58,7 @@ function Shared({ version }: { version: Version }) {
             <CourseDetails details={picked} onSelect={select}><Remark version={version} course={picked.box.key} /></CourseDetails>
           ) : (
             <>
-              <Notice title="Someone shared this version">{`It is their own plan for ${version.program}, ID ${version.batchId}, not an official flowchart.`}</Notice>
+              <Notice title="Someone shared this version">{isBlank(version) ? 'It is their own flowchart, not of any program.' : `It is their own plan for ${version.program}, ID ${version.batchId}, not an official flowchart.`}</Notice>
               {scene && <Overview scene={scene} />}
             </>
           )}

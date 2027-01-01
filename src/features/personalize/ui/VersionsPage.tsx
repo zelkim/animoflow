@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
-import { AppHeader, AppShell, Box, Button, DataRegion, EmptyState, FileButton, Grid, Heading, LinkCard, Notice, Popover, Skeleton, Stack, Text } from '@/design-system';
+import { AppHeader, AppShell, Box, Button, DataRegion, EmptyState, Field, FileButton, Grid, Heading, LinkCard, Notice, Popover, Skeleton, Stack, Text } from '@/design-system';
 import { ProgramFinder } from '@/flowchart/react';
 import { plural } from '@/shared/format';
-import { LINKS, newVersionPath, versionPath } from '@/shared/navigation';
+import { LINKS, newBlankPath, newVersionPath, versionPath } from '@/shared/navigation';
+import { recallId } from '@/shared/recall';
 import { fromFile } from '../model/share';
 import { listVersions, saveVersion } from '../model/storage';
 import type { Version } from '../model/version';
@@ -10,7 +11,7 @@ import type { Version } from '../model/version';
 const MAX_FILE = 500_000;
 const day = new Intl.DateTimeFormat('en-PH', { dateStyle: 'medium' });
 const named = (v: Version) => v.name || 'Untitled flowchart';
-const about = (v: Version) => `${v.program}, ID ${v.batchId}. ${plural(Object.keys(v.changes).length, 'course', 'courses')} changed, last on ${day.format(new Date(v.updatedAt))}.`;
+const about = (v: Version) => (v.courses ? `ID ${v.batchId}. ${plural(v.courses.length, 'course', 'courses')}, last changed on ${day.format(new Date(v.updatedAt))}.` : `${v.program}, ID ${v.batchId}. ${plural(Object.keys(v.changes).length, 'course', 'courses')} changed, last on ${day.format(new Date(v.updatedAt))}.`);
 
 export function VersionsPage() {
   const [found, setFound] = useState<ReturnType<typeof listVersions> | null>(null);
@@ -50,16 +51,40 @@ export function VersionsPage() {
   );
 }
 
-/** A small version of the Programs page. */
+/** A small version of the Programs page, or a blank start. */
 function Create({ onFile }: { onFile: (file: File) => unknown }) {
+  const [blank, setBlank] = useState(false);
   return (
     <Popover title="New flowchart" size="lg" trigger={<Button variant="primary" icon="plus">Create</Button>}>
-      {() => (
-        <Stack gap="md">
-          <ProgramFinder compact path={newVersionPath} />
-          <FileButton accept=".json,application/json" onFile={onFile}>Open a saved file</FileButton>
-        </Stack>
-      )}
+      {() =>
+        blank ? (
+          <BlankForm onBack={() => setBlank(false)} />
+        ) : (
+          <Stack gap="md">
+            <ProgramFinder compact path={newVersionPath} />
+            <Grid size="xs" gap="sm">
+              <Button icon="plus" onClick={() => setBlank(true)}>Start blank</Button>
+              <FileButton accept=".json,application/json" onFile={onFile}>Open a saved file</FileButton>
+            </Grid>
+          </Stack>
+        )
+      }
     </Popover>
+  );
+}
+
+const isId = (text: string) => /^\d{3}$/.test(text.trim());
+function BlankForm({ onBack }: { onBack: () => void }) {
+  const [program, setProgram] = useState('');
+  const [id, setId] = useState(recallId);
+  return (
+    <Stack gap="md">
+      <Field label="Program name" value={program} maxLength={60} hint="Any name, such as My shift to BSCS" validate={(text) => (text.trim() ? null : 'Give it a name.')} onChange={setProgram} />
+      <Field label="ID number" value={id} maxLength={3} hint="School years are counted from it." validate={(text) => (isId(text) ? null : 'Use the three digits of an ID number, such as 125.')} onChange={setId} />
+      <Stack direction="row" gap="sm" wrap>
+        <Button variant="primary" disabled={!program.trim() || !isId(id)} onClick={() => window.location.assign(newBlankPath(program.trim(), id.trim()))}>Create flowchart</Button>
+        <Button variant="ghost" onClick={onBack}>Back to search</Button>
+      </Stack>
+    </Stack>
   );
 }

@@ -18,10 +18,12 @@ function place(checklist: Checklist, moves: Moves): Scene {
 }
 
 const NO_MOVES: Moves = {};
+const CHANGED = "Includes a student's own changes";
+const OWN = "A student's own flowchart, not of any program";
 const isEmpty = (record: object) => Object.keys(record).length === 0;
 
 /** Draws a program as pages of shapes and text. What prints them, a PDF or a picture, only follows along. */
-export function compose({ checklist, programName, moves = NO_MOVES, colors = {}, gradeColors = {}, grades, date }: PaperInput, choices: PaperChoices): Page[] {
+export function compose({ checklist, programName, moves = NO_MOVES, colors = {}, gradeColors = {}, grades, own = false, date }: PaperInput, choices: PaperChoices): Page[] {
   const scene = place(checklist, moves);
   const table = toChecklist(scene);
   const marks = choices.grades ? grades : undefined;
@@ -32,20 +34,20 @@ export function compose({ checklist, programName, moves = NO_MOVES, colors = {},
   ];
   const changed = !isEmpty(moves) || !isEmpty(tints) || marks !== undefined;
   sheets.forEach((sheet, i) => {
-    header(sheet, checklist, programName, table, changed);
+    header(sheet, checklist, programName, table, own ? OWN : changed ? CHANGED : '');
     footer(sheet, `${date}, page ${i + 1} of ${sheets.length}`);
   });
   return sheets;
 }
 
-function header(sheet: Sheet, { program, batchId }: Checklist, programName: string | null, table: ChecklistTable, changed: boolean) {
+function header(sheet: Sheet, { program, batchId }: Checklist, programName: string | null, table: ChecklistTable, label: string) {
   const right = sheet.width - MARGIN;
   const total = `Total ${formatTotal(table.units, table.nonAcademicUnits)}`;
   sheet.text(total, right, MARGIN + 9, { size: 10, bold: true, align: 'right' });
-  if (changed) sheet.text("Includes a student's own changes", right, MARGIN + 21, { color: 'muted', align: 'right' });
+  sheet.text(label, right, MARGIN + 21, { color: 'muted', align: 'right' });
 
   const name = programName || program;
-  const room = right - MARGIN - widthOf("Includes a student's own changes", 7, false) - 24;
+  const room = right - MARGIN - widthOf(OWN, 7, false) - 24;
   const fits = widthOf(name, 13, true) <= room;
   const size = fits ? 13 : 9.5;
   const lines = clamp(wrap(name, room, size, true), 2, room, size, true);

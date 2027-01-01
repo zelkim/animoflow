@@ -1,11 +1,11 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useEffect, useImperativeHandle, useMemo, useRef, useState, type ReactNode, type Ref } from 'react';
 import { AppShell, Box, Button, CanvasPage, DataRegion, EmptyState, Notice, Skeleton, Tabs } from '@/design-system';
 import { ApiError } from '@/shared/animoapi';
 import { getClosestFlowchart } from '@/shared/flowcharts';
 import { dismissBorrowed, isBorrowedDismissed } from '@/shared/recall';
 import { useView } from '@/shared/useView';
 import { useResource } from '@/shared/useResource';
-import { layout, type Cell, type Moves, type PlacedBox, type Scene } from '../engine';
+import { layout, type Cell, type Course, type Moves, type PlacedBox, type Scene } from '../engine';
 import { ZoomTools } from './ZoomTools';
 import { Checklist, type ChecklistExtra } from './Checklist';
 import { details, type Details } from './details';
@@ -18,6 +18,12 @@ const VIEWS = [{ value: 'flowchart', label: 'Flowchart' }, { value: 'checklist',
 const NO_MOVES: Moves = {};
 const goHome = () => window.location.assign('/');
 
+export interface WorkspaceHandle {
+  /** Picks a course by its box key and brings it into view. */
+  pick: (key: string) => void;
+  /** The picked course has a new key. */
+  follow: (key: string) => void;
+}
 export interface WorkspaceProps {
   header: ReactNode;
   title: string;
@@ -27,6 +33,13 @@ export interface WorkspaceProps {
   marks?: Marks;
   /** Given, the chart can be edited: courses can be dragged, and there are empty terms to drag them to. */
   onMove?: (box: PlacedBox, to: Cell) => void;
+  /** A flowchart with its own courses. Nothing is loaded from animoAPI then. */
+  own?: { program: string; batchId: string; courses: Course[] } | undefined;
+  /** Given, an arrow can be drawn from one course to another. */
+  onConnect?: ((from: PlacedBox, to: PlacedBox) => void) | undefined;
+  /** What to show while there is nothing to draw. */
+  empty?: ReactNode;
+  handle?: Ref<WorkspaceHandle>;
   /** One more column in the checklist. */
   extra?: (scene: Scene) => ChecklistExtra | undefined;
   /** Buttons before the zoom buttons. */
@@ -35,31 +48,47 @@ export interface WorkspaceProps {
   onFound?: () => void;
   sideLabel: string;
   /** The side content. `submitted`: a student sent it in and a reviewer approved it. `scene` and `programName` are null until the checklist is here. */
-  side: (now: { scene: Scene | null; programName: string | null; submitted: boolean; picked: Details | null; select: (id: string | null) => void }) => ReactNode;
+  side: (now: { scene: Scene | null; programName: string | null; submitted: boolean; picked: Details | null; /** The key of what is picked, also when it has no box. `turn` goes up with each pick. */ selected: { key: string; turn: number } | null; select: (id: string | null) => void }) => ReactNode;
 }
 
 /** A page with one flowchart: loads the checklist, draws it, and handles every way that can go wrong. */
-export function Workspace({ header, title, program, id, moves = NO_MOVES, marks, onMove, extra, tools, onFound, sideLabel, side }: WorkspaceProps) {
-  const chart = useResource((signal) => getClosestFlowchart(program, id, signal), `${program} ${id}`);
-  const [selected, setSelected] = useState<string | null>(null);
+export function Workspace({ header, title, program, id, moves = NO_MOVES, marks, onMove, own, onConnect, empty, handle, extra, tools, onFound, sideLabel, side }: WorkspaceProps) {
+  const chart = useResource((signal) => (own ? Promise.resolve(null) : getClosestFlowchart(program, id, signal)), own ? 'own' : `${program} ${id}`);
+  // By key, which survives a move to another term.
+  const [picked, setPicked] = useState<{ key: string; turn: number } | null>(null);
+  const pick = (key: string | null) => setPicked((now) => (key === null ? null : { key, turn: (now?.turn ?? 0) + 1 }));
+  const [shown, setShown] = useState(0);
   const canvas = useRef<CanvasControls>(null);
   const [view, setView] = useView();
   const [exporting, setExporting] = useState(false);
   const editing = onMove !== undefined;
-  const scene = useMemo(() => (chart.data?.found ? layout(chart.data.value, { moves, editing }) : null), [chart.data, moves, editing]);
-
-  const checklist = chart.data?.found ? chart.data.value : null;
+  const loaded = chart.data?.found ? chart.data.value : null;
+  const checklist = useMemo(() => (own ? { ...own, programName: own.program, submitted: false, standsInFor: null } : loaded), [own?.courses, loaded]);
+  const scene = useMemo(() => checklist && layout(checklist, { moves, editing }), [checklist, moves, editing]);
+  const selected = scene?.boxes.find((b) => b.key === picked?.key)?.id ?? null;
+  const setSelected = (boxId: string | null) => pick(scene?.boxes.find((b) => b.id === boxId)?.key ?? boxId);
+  useImperativeHandle(handle, () => ({
+    pick: (key) => {
+      pick(key);
+      setShown((n) => n + 1);
+    },
+    follow: (key) => setPicked((now) => now && { ...now, key }),
+  }));
+  // A course picked in a list, or just added, can be anywhere on the chart.
+  useEffect(() => {
+    if (shown && selected) canvas.current?.show(selected);
+  }, [shown]);
   const paper = useMemo(() => {
     if (!checklist || !scene) return null;
     const grades = extra?.(scene)?.paper;
-    return { checklist, programName: checklist.programName, moves, colors: colorsOf(marks ?? {}), gradeColors: gradeColorsOf(marks ?? {}), ...(grades && { grades }) };
+    return { checklist, programName: checklist.programName, moves, colors: colorsOf(marks ?? {}), gradeColors: gradeColorsOf(marks ?? {}), own: own !== undefined, ...(grades && { grades }) };
   }, [checklist, scene, moves, marks]);
   const found = chart.data?.found === true;
   useEffect(() => {
     if (found) onFound?.();
   }, [found]);
   useEffect(() => {
-    const letGo = (event: KeyboardEvent) => event.key === 'Escape' && setSelected(null);
+    const letGo = (event: KeyboardEvent) => event.key === 'Escape' && setPicked(null);
     window.addEventListener('keydown', letGo);
     return () => window.removeEventListener('keydown', letGo);
   }, []);
@@ -79,11 +108,11 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
             reads={reads}
             notice={checklist?.standsInFor && <Borrowed key={`${program} ${id}`} program={program} id={id} from={checklist.batchId} />}
             canvasLabel={reads ? 'Checklist' : 'Flowchart'}
-            tools={<>{tools}<Button size="sm" icon="download" disabled={!checklist} onClick={() => setExporting(true)}>Export</Button>{!reads && <ZoomTools canvas={canvas} />}</>}
+            tools={<>{tools}<Button size="sm" icon="download" disabled={!scene?.boxes.length && !scene?.options.length} onClick={() => setExporting(true)}>Export</Button>{!reads && <ZoomTools canvas={canvas} />}</>}
             canvas={panel(
               reads ? (
                 <Box padding="lg">
-                  <DataRegion {...region} skeleton={<Skeleton shape="row" count={12} />} isEmpty={(s) => !s.boxes.length && !s.options.length} empty={<NoFlowchart why="This checklist has no courses." />}>
+                  <DataRegion {...region} skeleton={<Skeleton shape="row" count={12} />} isEmpty={(s) => !s.boxes.length && !s.options.length} empty={empty ?? <NoFlowchart why="This checklist has no courses." />}>
                     {(s) => <Checklist scene={s} selected={selected} onSelect={setSelected} extra={extra?.(s)} {...(marks && { marks })} />}
                   </DataRegion>
                 </Box>
@@ -93,14 +122,14 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
                   fill
                   skeleton={<Box padding="lg"><Skeleton shape="course" count={24} /></Box>}
                   isEmpty={(s) => s.boxes.length === 0}
-                  empty={<NoFlowchart why="This checklist has no courses with a term, so there is nothing to draw." />}
+                  empty={empty ?? <NoFlowchart why="This checklist has no courses with a term, so there is nothing to draw." />}
                 >
-                  {(s) => <FlowCanvas scene={s} selected={selected} onSelect={setSelected} controls={canvas} onMove={onMove} {...(marks && { marks })} />}
+                  {(s) => <FlowCanvas scene={s} selected={selected} onSelect={setSelected} controls={canvas} onMove={onMove} onConnect={onConnect} {...(marks && { marks })} />}
                 </DataRegion>
               ),
             )}
             sideLabel={sideLabel}
-            side={side({ scene, programName: chart.data?.found ? chart.data.value.programName : null, submitted: chart.data?.found ? chart.data.value.submitted : false, picked: scene && selected ? details(scene, selected) : null, select: setSelected })}
+            side={side({ scene, programName: checklist?.programName ?? null, submitted: checklist?.submitted ?? false, selected: picked, picked: scene && selected ? details(scene, selected) : null, select: setSelected })}
           />
         )}
       </Tabs>

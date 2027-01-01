@@ -6,6 +6,6 @@ export { ZoomTools } from './ZoomTools';
 export type { ChecklistExtra } from './Checklist';
 export { Overview } from './Overview';
 export type { Marks } from './to-react-flow';
-export { NoFlowchart, Workspace } from './Workspace';
+export { NoFlowchart, Workspace, type WorkspaceHandle } from './Workspace';
 export { ProgramFinder } from './ProgramFinder';
 export { CourseEditor } from './CourseEditor';

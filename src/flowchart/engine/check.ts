@@ -24,9 +24,12 @@ export function findProblems(courses: Course[]): Problem[] {
     if (pre.includes(code) || softPre.includes(code)) problems.push({ code, text: `${code} is listed as its own prerequisite.` });
   }
   for (const [code, n] of times) if (n > 1 && code.trim()) problems.push({ code, text: `${code} is listed ${n} times. Give each course its own code, or remove the extra ones.` });
-  for (const circle of circles(courses)) problems.push({ code: circle[0] ?? null, text: `${inWords(circle)} need each other in a circle. Remove one of the arrows.` });
-  return problems;
+  return [...problems, ...findCircles(courses)];
 }
+
+/** Courses that can never be taken, because each needs the other first. */
+export const findCircles = (courses: Course[]): Problem[] =>
+  circles(courses).map((circle) => ({ code: circle[0] ?? null, text: `${inWords(circle)} need each other in a circle. Remove one of the arrows.` }));
 
 /** Groups of courses that can all be reached from each other through prerequisites. */
 function circles(courses: Course[]): string[][] {

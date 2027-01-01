@@ -7,7 +7,7 @@ import type { Checklist, Course, LayoutOptions, Scene, TermTotal } from './types
 
 export { related } from './related';
 export { BOX, HEADER, PAPER_BOX } from './size';
-export { findProblems, type Problem } from './check';
+export { findCircles, findProblems, type Problem } from './check';
 export { compare, fingerprint, type Changed, type Comparison } from './compare';
 export { toChecklist, type ChecklistRow, type ChecklistTable, type ChecklistTerm, type ChecklistYear, type Requisite } from './checklist';
 export { cellAt, freeRow } from './cells';

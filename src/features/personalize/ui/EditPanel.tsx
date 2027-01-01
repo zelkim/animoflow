@@ -9,10 +9,12 @@ export interface EditPanelProps {
   details: Details;
   version: Version;
   change: (edit: (version: Version) => Version, label?: string) => void;
+  /** Off where the term is edited as part of the course. */
+  withTerm?: boolean;
 }
 
 /** What a student can change about the picked course. */
-export function EditPanel({ scene, details: { box }, version, change }: EditPanelProps) {
+export function EditPanel({ scene, details: { box }, version, change, withTerm = true }: EditPanelProps) {
   const mine: Change = version.changes[box.key] ?? {};
   const here = scene.columns[box.column];
   const moveTo = (value: string) => {
@@ -24,12 +26,14 @@ export function EditPanel({ scene, details: { box }, version, change }: EditPane
     <Stack gap="md">
       <ColorPicker label="Color" value={mine.color ?? null} onChange={(color) => change((v) => withChange(v, box.key, { color: color ?? undefined }))} />
       <Field label="Your note" multiline maxLength={NOTE_LIMIT} value={mine.note ?? ''} onChange={(note) => change((v) => withChange(v, box.key, { note }), `note ${box.key}`)} />
-      <Select
-        label="Term"
-        value={`${here?.year}-${here?.term}`}
-        options={scene.columns.map((c) => ({ value: `${c.year}-${c.term}`, label: `Year ${c.year}, Term ${c.term}` }))}
-        onChange={moveTo}
-      />
+      {withTerm && (
+        <Select
+          label="Term"
+          value={`${here?.year}-${here?.term}`}
+          options={scene.columns.map((c) => ({ value: `${c.year}-${c.term}`, label: `Year ${c.year}, Term ${c.term}` }))}
+          onChange={moveTo}
+        />
+      )}
       <GradePicker label="Grade" grade={mine.grade} onChange={(grade) => change((v) => withChange(v, box.key, { grade }))} />
       {(mine.at || mine.color || mine.note || mine.grade) && (
         <Stack direction="row" gap="sm" wrap>
