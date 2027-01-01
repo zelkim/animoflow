@@ -1,12 +1,11 @@
-import { Section, Select, Stack, Text } from '@/design-system';
+import { BadgePicker, Section, Stack, Text, type BadgeOption } from '@/design-system';
 import type { ChecklistExtra } from '@/flowchart/react';
 import type { Scene } from '@/flowchart/engine';
-import { GRADES, gradeName, type Grade } from '@/shared/grades';
+import { GRADES, gradeName, statusColor, type Grade } from '@/shared/grades';
 import { audit, formatGpa, type Audit } from '../model/audit';
 import { hasGrades, type Version } from '../model/version';
 
-const NONE = '';
-const options = [{ value: NONE, label: 'None', quiet: true }, ...GRADES.map((g) => ({ value: g, label: gradeName(g) }))];
+const options = GRADES.map((g): BadgeOption => ({ value: g, name: gradeName(g), color: statusColor(g), ...(g !== 'IP' && { short: g }) }));
 
 export interface GradePickerProps {
   label: string;
@@ -15,7 +14,7 @@ export interface GradePickerProps {
   onChange: (grade: Grade | undefined) => void;
 }
 export function GradePicker({ label, hideLabel = false, grade, onChange }: GradePickerProps) {
-  return <Select label={label} hideLabel={hideLabel} value={grade ?? NONE} options={options} onChange={(next) => onChange(GRADES.find((g) => g === next))} />;
+  return <BadgePicker label={label} hideLabel={hideLabel} value={grade ?? null} options={options} onChange={(next) => onChange(GRADES.find((g) => g === next))} />;
 }
 
 /** The grade column of a checklist. Without `onGrade` the grades can only be read, and without any there is no column. */

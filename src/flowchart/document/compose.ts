@@ -21,11 +21,11 @@ const NO_MOVES: Moves = {};
 const isEmpty = (record: object) => Object.keys(record).length === 0;
 
 /** Draws a program as pages of shapes and text. What prints them, a PDF or a picture, only follows along. */
-export function compose({ checklist, programName, moves = NO_MOVES, colors = {}, grades, date }: PaperInput, choices: PaperChoices): Page[] {
+export function compose({ checklist, programName, moves = NO_MOVES, colors = {}, gradeColors = {}, grades, date }: PaperInput, choices: PaperChoices): Page[] {
   const scene = place(checklist, moves);
   const table = toChecklist(scene);
-  const tints = choices.colors ? colors : {};
   const marks = choices.grades ? grades : undefined;
+  const tints = choices.colors ? { ...(marks && gradeColors), ...colors } : {};
   const sheets = [
     ...(choices.flowchart ? chartPages(scene, choices.paper, tints) : []),
     ...(choices.checklist ? tablePages(table, choices.paper, tints, marks) : []),

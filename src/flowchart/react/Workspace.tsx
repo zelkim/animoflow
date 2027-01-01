@@ -9,7 +9,7 @@ import { ZoomTools } from './ZoomTools';
 import { Checklist, type ChecklistExtra } from './Checklist';
 import { details, type Details } from './details';
 import { ExportDialog } from './ExportDialog';
-import { colorsOf } from './export-model';
+import { colorsOf, gradeColorsOf } from './export-model';
 import { FlowCanvas, type CanvasControls } from './FlowCanvas';
 import type { Marks } from './to-react-flow';
 
@@ -51,7 +51,7 @@ export function Workspace({ header, title, program, id, moves = NO_MOVES, marks,
   const paper = useMemo(() => {
     if (!checklist || !scene) return null;
     const grades = extra?.(scene)?.paper;
-    return { checklist, programName: checklist.programName, moves, colors: colorsOf(marks ?? {}), ...(grades && { grades }) };
+    return { checklist, programName: checklist.programName, moves, colors: colorsOf(marks ?? {}), gradeColors: gradeColorsOf(marks ?? {}), ...(grades && { grades }) };
   }, [checklist, scene, moves, marks]);
   const found = chart.data?.found === true;
   useEffect(() => {

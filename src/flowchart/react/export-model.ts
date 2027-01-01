@@ -4,7 +4,7 @@ import type { Marks } from './to-react-flow';
 export type FileType = 'pdf' | 'png';
 
 export const colorsOf = (marks: Marks): Record<string, PaperColor> =>
-  Object.fromEntries(Object.entries(marks).flatMap(([key, { color }]) => (color ? [[key, color]] : [])));
+  Object.fromEntries(Object.entries(marks).flatMap(([key, { color, fromGrade }]) => (color && !fromGrade ? [[key, color]] : [])));
 
 export function fileNames(program: string, id: string, type: FileType, pages: number): string[] {
   const safe = program.replace(/[^\p{L}\p{N}.]+/gu, '-').replace(/^-|-$/g, '');
@@ -18,4 +18,6 @@ export function withHalf(choices: PaperChoices, half: 'flowchart' | 'checklist',
   const next = { ...choices, [half]: on };
   return next.flowchart || next.checklist ? next : choices;
 }
-export const gradeColorsOf = (_marks: Marks): Record<string, PaperColor> => ({});
+/** Apart from the others, because these colors tell who passed what. */
+export const gradeColorsOf = (marks: Marks): Record<string, PaperColor> =>
+  Object.fromEntries(Object.entries(marks).flatMap(([key, { color, fromGrade }]) => (color && fromGrade ? [[key, color]] : [])));

@@ -53,7 +53,8 @@ export function ExportDialog({ open, onClose, input, own }: ExportDialogProps) {
   };
   const set = (change: Partial<PaperChoices>) => setChoices((c) => ({ ...c, ...change }));
   const count = pages?.length ?? 0;
-  const hasColors = Object.keys(input.colors ?? {}).length > 0;
+  const has = (colors: object = {}) => Object.keys(colors).length > 0;
+  const hasColors = has(input.colors) || (choices.grades && has(input.gradeColors));
 
   return (
     <Dialog
@@ -81,7 +82,7 @@ export function ExportDialog({ open, onClose, input, own }: ExportDialogProps) {
           <Switch label="Flowchart" checked={choices.flowchart} disabled={!choices.checklist} onChange={(on) => setChoices((c) => withHalf(c, 'flowchart', on))} />
           <Switch label="Checklist" checked={choices.checklist} disabled={!choices.flowchart} onChange={(on) => setChoices((c) => withHalf(c, 'checklist', on))} />
           {hasColors && <Switch label={own ? 'My colors' : 'Colors'} checked={choices.colors} onChange={(colors) => set({ colors })} />}
-          {input.grades && <Switch label={own ? 'My grades' : 'Grades'} hint="On the checklist only." checked={choices.grades} disabled={!choices.checklist} onChange={(grades) => set({ grades })} />}
+          {input.grades && <Switch label={own ? 'My grades' : 'Grades'} hint="On the checklist, and as colors on both." checked={choices.grades} onChange={(grades) => set({ grades })} />}
         </Stack>
         <Select label="Paper" value={choices.paper} options={PAPERS} onChange={(paper) => set({ paper: paper === 'a4' ? 'a4' : 'long' })} />
         <Select label="File type" value={type} options={TYPES} onChange={(next) => setType(next === 'png' ? 'png' : 'pdf')} />

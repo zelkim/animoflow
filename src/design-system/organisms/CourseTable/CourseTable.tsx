@@ -71,7 +71,7 @@ export function CourseTable({ title, rows, total, selected = null, onSelect, ext
                   {r.comment && <span className="flex items-start gap-1 text-xs"><span className="flex h-lh items-center"><Icon name="comment" size="xs" /></span>{r.comment}</span>}
                 </td>
                 <td className={cx(cell, 'text-right', r.units === null ? cx('text-xs', quiet) : 'text-ink')}>{formatUnits(r.units, r.nonAcademic)}</td>
-                {extra && <td className={cx(line, 'wrap-anywhere text-ink')}>{extra.cell(r.id)}</td>}
+                {extra && <td className={cx(line, 'pl-2 wrap-anywhere text-ink')}>{extra.cell(r.id)}</td>}
               </tr>
             );
           })}
@@ -81,7 +81,7 @@ export function CourseTable({ title, rows, total, selected = null, onSelect, ext
             <tr>
               <th scope="row" colSpan={2} className="px-2 py-2 text-left">Total</th>
               <td className="px-2 py-2 text-right wrap-anywhere">{total}</td>
-              {extra && <td className="py-2 pl-3">{extra.total}</td>}
+              {extra && <td className="py-2 pl-2">{extra.total}</td>}
             </tr>
           </tfoot>
         )}

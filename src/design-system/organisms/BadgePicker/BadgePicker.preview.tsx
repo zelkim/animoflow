@@ -15,5 +15,5 @@ function Example({ start = null, label = 'Grade', options = grades }: { start?: 
 }
 export const preview: Preview = {
   variants: { Empty: () => <Example />, Passed: () => <Example start="3.5" />, Failed: () => <Example start="F" />, Withdrawn: () => <Example start="W" />, 'Going on': () => <Example start="IP" /> },
-  hostile: () => <Example label={hostile.longTitle} start="x" options={[{ value: 'x', name: hostile.unbroken, short: 'XXXX', color: 'pink' }]} />,
+  hostile: () => <Example label={hostile.longTitle} start="x" options={[{ value: 'x', name: `XXXX ${hostile.unbroken}`, short: 'XXXX', color: 'pink' }]} />,
 };

@@ -6,6 +6,7 @@ import { plural } from '@/shared/format';
 import { LINKS, versionPath } from '@/shared/navigation';
 import { keepView } from '@/shared/useView';
 import { useUndoKey } from '@/shared/useSaved';
+import { marksOf } from '../model/marks';
 import { readVersion } from '../model/storage';
 import { useVersion, type Saved } from '../model/useVersion';
 import { movesOf, newVersion, unusedChanges, withChange, withName, type Version } from '../model/version';
@@ -45,6 +46,7 @@ function Editor({ start }: { start: Version }) {
   });
   const [sharing, setSharing] = useState(false);
   const moves = useMemo(() => movesOf(version), [version]);
+  const marks = useMemo(() => marksOf(version), [version]);
 
   useUndoKey(undo);
 
@@ -56,7 +58,7 @@ function Editor({ start }: { start: Version }) {
         program={version.program}
         id={version.batchId}
         moves={moves}
-        marks={version.changes}
+        marks={marks}
         onMove={(box, at) => change((v) => withChange(v, box.key, { at }))}
         extra={(scene) => gradeColumn(scene, version, (key, grade) => change((v) => withChange(v, key, { grade })))}
         tools={

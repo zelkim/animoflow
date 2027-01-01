@@ -3,6 +3,7 @@ import { AppHeader, AppShell, Button, EmptyState, Notice, Stack, Text } from '@/
 import { CourseDetails, Overview, Workspace } from '@/flowchart/react';
 import { gradeName } from '@/shared/grades';
 import { LINKS, versionPath } from '@/shared/navigation';
+import { marksOf } from '../model/marks';
 import { decodeVersion } from '../model/share';
 import { saveVersion } from '../model/storage';
 import { movesOf, type Version } from '../model/version';
@@ -32,6 +33,7 @@ export function SharedPage() {
 function Shared({ version }: { version: Version }) {
   const [refused, setRefused] = useState(false);
   const moves = useMemo(() => movesOf(version), [version]);
+  const marks = useMemo(() => marksOf(version), [version]);
   const copy = () => {
     if (saveVersion({ ...version, updatedAt: new Date().toISOString() })) window.location.assign(versionPath(version.id));
     else setRefused(true);
@@ -43,7 +45,7 @@ function Shared({ version }: { version: Version }) {
       program={version.program}
       id={version.batchId}
       moves={moves}
-      marks={version.changes}
+      marks={marks}
       extra={(scene) => gradeColumn(scene, version)}
       tools={<Button size="sm" icon="copy" onClick={copy}>Save a copy</Button>}
       sideLabel="About this version"

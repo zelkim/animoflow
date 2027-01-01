@@ -98,12 +98,13 @@
   --spacing-course-code-tight: 5.5rem;
   --spacing-course-units: 3.5rem;
   --spacing-course-units-tight: 2.75rem;
-  --spacing-course-extra: 7.5rem;
-  --spacing-course-extra-tight: 5.5rem;
+  --spacing-course-extra: 4rem;
+  --spacing-course-extra-tight: 3.5rem;
   --spacing-reading: 48rem;
   --spacing-touch: 2.75rem;
   --spacing-measure: 42rem;
   --spacing-tip: 16rem;
+  --spacing-popover: 26rem;
   --spacing-canvas: 24rem;
 
   --text-xs: 0.75rem;

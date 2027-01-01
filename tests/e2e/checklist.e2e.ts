@@ -41,7 +41,7 @@ test('[B3] picking a row opens the details that picking its box opens', async ({
 test('[B4] in a personal version, a moved and a colored course show in the checklist, and the view survives the first save', async ({ page }) => {
   await api(page);
   await page.goto('/mine/edit?program=BSCS-ST&id=123&view=checklist');
-  await row(page, 'CCPROG2').getByRole('button').click();
+  await row(page, 'CCPROG2').getByRole('button', { name: 'CCPROG2', exact: true }).click();
   await page.getByRole('radio', { name: 'Blue' }).check({ force: true });
   await choose(page, 'Term', 'Year 1, Term 3');
   await expect(term(page, 'Year 1, Term 3')).toContainText('CCPROG2');
