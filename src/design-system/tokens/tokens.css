@@ -156,6 +156,9 @@
   background-image: radial-gradient(var(--color-line) 1px, transparent 1px);
   background-size: 18px 18px;
 }
+@utility grid-fill-xs {
+  grid-template-columns: repeat(auto-fill, minmax(4.5rem, 1fr));
+}
 @utility grid-fill-sm {
   grid-template-columns: repeat(auto-fill, minmax(min(11rem, 100%), 1fr));
 }

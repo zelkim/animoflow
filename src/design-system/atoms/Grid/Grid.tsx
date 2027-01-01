@@ -2,8 +2,8 @@ import type { ReactNode } from 'react';
 import { cx } from '../../lib/cx';
 
 const styles = {
-  size: { sm: 'grid-fill-sm', md: 'grid-fill-md' },
-  gap: { sm: 'gap-2', md: 'gap-4', lg: 'gap-6' },
+  size: { xs: 'grid-fill-xs', sm: 'grid-fill-sm', md: 'grid-fill-md' },
+  gap: { none: 'gap-0', sm: 'gap-2', md: 'gap-4', lg: 'gap-6' },
 };
 
 export interface GridProps {

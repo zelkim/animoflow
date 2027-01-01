@@ -130,18 +130,20 @@ function CollegePrograms({ college: { title, count, single, combined, legend } }
         {single.length > 0 && <Grid as="ul" gap="sm">{single.map((p) => <ProgramLink key={p.program} item={p} />)}</Grid>}
         {combined.length > 0 && (
           <Box padding="item">
-            <Stack gap="md">
+            <Stack gap="lg">
               <Stack gap="sm">
                 <Heading level={3} size="sm">With a second degree</Heading>
-                <Text size="xs" tone="muted">{`${legend.map(({ code, name }) => `${code} is ${name}`).join(', ')}.`}</Text>
+                <Grid as="ul" gap="sm">
+                  {legend.map(({ code, name }) => <Box key={code} as="li"><Text size="xs" tone="muted">{`${code}: ${name}`}</Text></Box>)}
+                </Grid>
               </Stack>
               <Stack as="ul" gap="md">
                 {combined.map(({ first, seconds }) => (
-                  <Stack key={seconds[0]?.item.program ?? first} as="li" gap="none">
-                    <Text>{`${first} and`}</Text>
-                    <Stack direction="row" gap="xs" wrap>
-                      {seconds.map(({ code, item }) => <Link key={item.program} kind="nav" href={item.href} label={`${item.program}, ${item.name}`}>{code}</Link>)}
-                    </Stack>
+                  <Stack key={seconds[0]?.item.program ?? first} as="li" gap="xs">
+                    <Text weight="medium">{first}</Text>
+                    <Grid size="xs" gap="none">
+                      {seconds.map(({ item }) => <Link key={item.program} kind="code" href={item.href} label={`${item.program}, ${item.name}`}>{item.program}</Link>)}
+                    </Grid>
                   </Stack>
                 ))}
               </Stack>

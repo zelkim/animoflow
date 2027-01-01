@@ -6,7 +6,7 @@ Goes to another page or place.
 Navigation, in sentences (`text`), menus (`nav`) or a list of things to open (`item`).
 
 ## States
-Default, hover, focus, current page, external.
+Default, hover, focus, current page, external, and a short code in a set of them.
 
 ## Content
 Say where it goes. Never "click here". Long text wraps.
