@@ -1,5 +1,5 @@
 import { PGlite } from '@electric-sql/pglite';
-import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
+import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { course } from '../../tests/course';
 import { createApi, type User } from './api';
 import { SCHEMA } from './db';
@@ -170,5 +170,45 @@ describe('every request', () => {
   });
   it.each(['submissions/not-a-uuid', 'submissions/6f0c1f5e-0000-4000-8000-000000000000', 'nothing/here'])('[B19] for something that does not exist (%s) gets a 404', async (path) => {
     expect((await call(rev, 'GET', path)).status).toBe(404);
+  });
+});
+
+describe('mistakes and failures', () => {
+  it('[B20] a reviewer cannot withdraw what someone else sent', async () => {
+    const { id } = await send(ana);
+    expect((await call(rev, 'POST', `submissions/${id}/withdraw`)).status).toBe(404);
+    expect(await statuses(ana)).toEqual([['waiting', '']]);
+  });
+  it('[B21] a decision that says neither yes nor no changes nothing', async () => {
+    const { id } = await send(ana);
+    expect([(await decide(rev, id, {})).status, (await decide(rev, id, { approve: 'yes' })).status]).toEqual([422, 422]);
+    expect(await statuses(ana)).toEqual([['waiting', '']]);
+  });
+  it('[B22] only something published can be taken down', async () => {
+    const { id } = await send(ana);
+    expect((await call(rev, 'POST', `submissions/${id}/takedown`)).status).toBe(409);
+  });
+  it('[B23] a published flowchart has every detail of its courses, with the right school years', async () => {
+    const { id } = await send(ana);
+    await decide(rev, id, { approve: true, reason: '' });
+    expect((await published()).body.courses[2]).toEqual({ ...course('B', '1-2', { pre: ['A'] }), terms: [{ year: 1, term: 2, academicYear: '2025-2026' }] });
+  });
+  it('[B24] a body that is no form is refused, and an endless note is cut', async () => {
+    expect((await call(ana, 'POST', 'submissions', { hello: 1 })).status).toBe(422);
+    const form2 = form();
+    form2.set('note', 'x'.repeat(5000));
+    await call(ana, 'POST', 'submissions', form2);
+    expect((await json(call(rev, 'GET', `submissions/${form2.get('id')}`))).body.note).toHaveLength(500);
+  });
+  it('[B25] when the database fails, the answer says nothing about why', async () => {
+    const quiet = vi.spyOn(console, 'error').mockImplementation(() => {});
+    const broken = createApi({ db: { query: async () => { throw new Error('password for postgres'); } }, origin: ORIGIN, getUser: async () => ana, signIn: { google: true, test: false } });
+    const { status, body } = await json(broken(new Request(`${ORIGIN}/api/submissions`)));
+    expect([status, body]).toEqual([500, { error: { message: 'Our server could not do this. Try again in a minute.' } }]);
+    expect(quiet).toHaveBeenCalledTimes(1);
+    quiet.mockRestore();
+  });
+  it('[B26] private answers are never kept by the browser', async () => {
+    expect((await call(ana, 'GET', 'submissions')).headers.get('cache-control')).toBe('no-store');
   });
 });

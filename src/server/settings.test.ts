@@ -32,3 +32,10 @@ it('[B5] the test sign-in stays off unless asked for', () => {
 it('[B6] a reviewer is someone on the list whose email Google has confirmed', () => {
   expect([['REV@dlsu.edu.ph', true], ['rev@dlsu.edu.ph', false], ['other@dlsu.edu.ph', true]].map(([email, emailVerified]) => isReviewer(read(), { email: String(email), emailVerified: Boolean(emailVerified) }))).toEqual([true, false, false]);
 });
+it('[B7] half a Google client is none, and a broken address is refused', () => {
+  expect([read({ GOOGLE_CLIENT_SECRET: undefined }).google, read({ GOOGLE_CLIENT_ID: '' }).google]).toEqual([null, null]);
+  expect(readSettings({ ...env, APP_URL: 'flow.animo.li' })).toBe('APP_URL is not an address');
+});
+it('[B8] the database gets ten connections unless told otherwise, and an empty reviewer list has nobody', () => {
+  expect([read().databasePool, read({ DATABASE_POOL: '1' }).databasePool, read({ REVIEWERS: ' , ' }).reviewers]).toEqual([10, 1, []]);
+});

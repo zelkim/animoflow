@@ -27,3 +27,7 @@ describe('problems of a flowchart', () => {
     expect([texts(), texts(course('A', null))]).toEqual([['No course has a term yet.'], ['No course has a term yet.']]);
   });
 });
+it('[B8] only the courses inside a circle are named, not those that lead into or out of it', () => {
+  const found = findProblems([course('IN', '1-3', { pre: ['A'] }), course('A', '1-1', { pre: ['B', 'OUT'] }), course('B', '1-2', { pre: ['A'] }), course('OUT', '1-1')]);
+  expect(found).toEqual([{ code: 'A', text: 'A and B need each other in a circle. Remove one of the arrows.' }]);
+});

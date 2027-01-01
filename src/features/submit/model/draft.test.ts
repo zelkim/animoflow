@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { course } from '@tests/course';
-import { addCourse, codeProblem, moveCourse, newDraft, parseUnits, relate, removeCourse, renameCourse, setTerm, unrelate, updateCourse } from './draft';
+import { fingerprint } from '@/flowchart/engine';
+import { addCourse, baseOf, codeProblem, moveCourse, newDraft, parseUnits, relate, removeCourse, renameCourse, setTerm, unrelate, updateCourse } from './draft';
 
 const chart = { programName: 'Test Program', college: 'CCS', courses: [course('A', '1-1'), course('B', '1-2', { pre: ['A'], coreq: ['LAB'] }), course('LAB', '1-2', { coreq: ['B'] }), course('C', '1-3', { softPre: ['B'] })] };
 const draft = newDraft('TEST', '123', chart);
@@ -66,5 +67,25 @@ describe('a draft', () => {
   it('[B13] changes to one course leave the draft it came from alone', () => {
     expect(get(updateCourse(draft, 'A', { title: 'New' }), 'A')?.title).toBe('New');
     expect(get(draft, 'A')?.title).toBe('A title');
+  });
+});
+
+describe('other courses', () => {
+  const chart3 = newDraft('TEST', '123', { ...chart, courses: [course('A', '1-1'), course('B', '1-1'), course('L', '1-1', { coreq: ['C'] }), course('C', '1-2', { pre: ['A', 'B'], coreq: ['L'] })] });
+  const pre = (d: typeof draft) => get(d, 'C')?.pre;
+  it('[B14] removing one prerequisite, or its course, keeps the rest', () => {
+    expect([pre(unrelate(chart3, 'C', 'pre', 'A')), pre(removeCourse(chart3, 'A')), pre(relate(chart3, 'C', 'softPre', 'A'))]).toEqual([['B'], ['B'], ['B']]);
+  });
+  it('[B15] changing how two courses relate touches only those two', () => {
+    const d = relate(unrelate(chart3, 'C', 'coreq', 'L'), 'A', 'coreq', 'B');
+    expect(d.courses.map((c) => c.coreq)).toEqual([['B'], ['A'], [], []]);
+    expect(setTerm(d, 'A', 0, { year: 3, term: 1 }).courses.map((c) => c.terms[0]?.year)).toEqual([3, 1, 1, 1]);
+  });
+  it('[B16] one unreadable letter anywhere in a code is refused, and 30 units are allowed', () => {
+    expect([codeProblem(draft, 'A', 'A<'), codeProblem(draft, 'A', '<A')].every(Boolean)).toBe(true);
+    expect([parseUnits('30'), parseUnits('  ')]).toEqual([30, null]);
+  });
+  it('[B17] a draft knows the flowchart it came from, and a new one has none', () => {
+    expect([baseOf(draft), baseOf(updateCourse(draft, 'A', { units: 9 })), baseOf(newDraft('X', '125', null))]).toEqual([fingerprint(chart.courses), fingerprint(chart.courses), '']);
   });
 });

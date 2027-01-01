@@ -23,7 +23,7 @@
       "StringLiteral"
     ]
   },
-  "concurrency": 6,
+  "concurrency": 3,
   "thresholds": {
     "high": 90,
     "low": 80,
