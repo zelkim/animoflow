@@ -63,13 +63,13 @@ describe('a printed program', () => {
     expect(says({ ...st, moves: { CCPROG2: { year: 1, term: 3, row: 0 } } })).toEqual([true, true]);
     expect([says(personal), says(personal, { colors: false, grades: false })]).toEqual([[true, true], [false, false]]);
   });
-  it('[B7] a long program is split between years, and says that arrows go on', () => {
+  it('[B7] a long program is split between years, and says that arrows continue', () => {
     const years = [1, 2, 3, 4, 5, 6, 7];
     const long = checklist(...years.flatMap((y) => [1, 2, 3].flatMap((t) => [1, 2, 3, 4].map((n) => course(`C${y}${t}${n}ABC`, `${y}-${t}`, { pre: y > 1 ? [`C${y - 1}${t}${n}ABC`] : [] })))));
     const pages = compose({ ...st, checklist: long }, { ...choices, checklist: false, paper: 'a4' });
     expect(pages.length).toBeGreaterThan(1);
     expect(years.map((y) => pages.filter((p) => texts(p).some((w) => w.startsWith(`Year ${y}`))).length)).toEqual(years.map(() => 1));
-    expect(pages.every((p) => texts(p).includes('Arrows that end at the edge go on on another page'))).toBe(true);
+    expect(pages.every((p) => texts(p).includes('Arrows that end at the edge continue on another page'))).toBe(true);
     expect(all(compose(st, choices)).some((w) => w.startsWith('Arrows that end'))).toBe(false);
   });
   it('[B8] options follow the terms, with what they need', () => {

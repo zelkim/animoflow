@@ -9,6 +9,8 @@ export interface DialogProps {
   /** One sentence on what this is for or what will happen. */
   description: string;
   children?: ReactNode;
+  /** Makes the dialog wide, with this beside its content, or below it on a small screen. */
+  beside?: ReactNode;
   /** Buttons, main action last. */
   actions?: ReactNode;
 }

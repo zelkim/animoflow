@@ -2,6 +2,7 @@ import { Box, CourseTable, Grid, Section, Stack, Text, type CourseTableRow } fro
 import { formatTotal } from '@/shared/format';
 import { toChecklist, type ChecklistRow, type ChecklistTerm, type Scene } from '../engine';
 import type { ReactNode } from 'react';
+import type { PaperGrades } from '../document';
 import type { Marks } from './to-react-flow';
 
 /** One more column for every term, such as grades. */
@@ -9,6 +10,8 @@ export interface ChecklistExtra {
   title: string;
   cell: (row: ChecklistRow) => ReactNode;
   total: (year: number, term: number) => string;
+  /** The same for a printed page, once there is any. */
+  paper?: PaperGrades | undefined;
   /** Above the tables. */
   summary?: ReactNode;
 }

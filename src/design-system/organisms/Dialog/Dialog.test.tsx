@@ -36,3 +36,8 @@ it('[B3] the Close button closes it', async () => {
   await user.click(await screen.findByRole('button', { name: 'Close' }));
   expect(screen.queryByRole('dialog')).toBe(null);
 });
+it('[B4] can show something beside its content, such as a preview', () => {
+  renderUi(<Dialog open onClose={() => {}} title="Export" description="Save it as a file." beside={<p>Two pages</p>}><Button>Paper</Button></Dialog>);
+  expect(screen.getByRole('button', { name: 'Paper' })).toBeVisible();
+  expect(screen.getByText('Two pages')).toBeVisible();
+});

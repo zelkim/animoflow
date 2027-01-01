@@ -271,5 +271,12 @@
     "summary": "Turns one thing on or off, at once.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "PagePreview",
+    "level": "molecules",
+    "summary": "Shows pages the way they will be printed.",
+    "public": true,
+    "content": true
   }
 ]
