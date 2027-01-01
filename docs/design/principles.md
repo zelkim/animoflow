@@ -1,6 +1,6 @@
 # Design principles
 
-The colors come from [animo.li](https://animo.li): near-black surfaces, neutral grays and one emerald.
+The colors come from [animo.li](https://animo.li): a black page, near-black surfaces, neutral grays and one emerald.
 
 1. **Flat. Fills separate, outlines do not.** Each surface stands out from the one behind it by color alone. No borders, dividers, rings, shadows, glows or gradients. ESLint refuses them. The exceptions are keyboard focus, and Windows high-contrast mode, which removes fills and so gets plain edges.
 2. **Black first, one color.** Dark is the default for everyone; light is a choice. Grays are neutral, never tinted green. Emerald marks the current page, links, the one main action and a chosen course. Decoration never uses it.
