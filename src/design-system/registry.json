@@ -222,5 +222,19 @@
     "summary": "Opens a file from the device.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "FileView",
+    "level": "molecules",
+    "summary": "TODO",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "SignIn",
+    "level": "organisms",
+    "summary": "TODO",
+    "public": true,
+    "content": true
   }
 ]
