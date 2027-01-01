@@ -141,8 +141,4 @@
   body { background: var(--color-base); color: var(--color-body); font-size: var(--text-md); line-height: 1.5rem; letter-spacing: -0.006em; }
   astro-island { display: contents; }
   :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
-  @media (prefers-reduced-motion: reduce) {
-    /* A spinner fades instead of turning. Everything else that moves uses `motion-safe:`. */
-    .animate-spin { animation: var(--animate-breathe); }
-  }
 }

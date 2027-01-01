@@ -38,7 +38,7 @@ export function DataRegion<T>({ label, data, error, refreshing = false, onRetry,
             Showing what loaded earlier.
           </Notice>
         )}
-        <div className={cx('min-w-0 transition-opacity duration-standard', refreshing && 'opacity-60')}>{isEmpty(data) ? empty : children(data)}</div>
+        <div className={cx('min-w-0 transition-opacity duration-standard', refreshing && 'opacity-85')}>{isEmpty(data) ? empty : children(data)}</div>
       </>
     );
   };

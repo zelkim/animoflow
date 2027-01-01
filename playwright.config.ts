@@ -15,7 +15,7 @@ export default defineConfig({
     ...(process.env['CI'] ? {} : { channel: 'chrome' }),
   },
   webServer: {
-    command: `pnpm build && pnpm preview --port ${port}`,
+    command: `pnpm build && pnpm exec astro preview --ignore-lock --port ${port}`,
     url: `http://localhost:${port}/design`,
     reuseExistingServer: false,
     timeout: 90_000,

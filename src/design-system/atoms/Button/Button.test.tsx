@@ -34,7 +34,7 @@ it('[B4] when the action fails, the button can be used again', async () => {
   expect(screen.getByRole('button')).not.toHaveAttribute('aria-busy');
 });
 it('[B5] a pending submit button does not submit its form again', async () => {
-  const submit = vi.fn((e: React.FormEvent) => e.preventDefault());
+  const submit = vi.fn((e: React.SyntheticEvent) => e.preventDefault());
   const { user } = renderUi(<form onSubmit={submit}><Button type="submit" pending>Save</Button></form>);
   await user.click(screen.getByRole('button'));
   expect(submit).toHaveBeenCalledTimes(0);
@@ -46,7 +46,7 @@ it('[B6] a disabled button does nothing when clicked', async () => {
   expect(save).toHaveBeenCalledTimes(0);
 });
 it('[B7] inside a form, it does not submit unless asked to', async () => {
-  const submit = vi.fn((e: React.FormEvent) => e.preventDefault());
+  const submit = vi.fn((e: React.SyntheticEvent) => e.preventDefault());
   const { user } = renderUi(<form onSubmit={submit}><Button>Cancel</Button></form>);
   await user.click(screen.getByRole('button'));
   expect(submit).toHaveBeenCalledTimes(0);
