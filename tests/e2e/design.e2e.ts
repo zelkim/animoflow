@@ -91,13 +91,13 @@ test('[B8] a dialog with hostile data fits a phone, and closes with the keyboard
   await expect(opener).toBeFocused();
 });
 
-test('[B9] every text on the page is set in Libre Franklin', async ({ page }) => {
+test('[B9] every text on the page is set in Geist', async ({ page }) => {
   await open(page);
   const fonts = await page.evaluate(() => [...new Set([...document.querySelectorAll('body *')].map((el) => getComputedStyle(el).fontFamily.split(',')[0]))]);
-  expect(fonts).toEqual(['"Libre Franklin Variable"']);
+  expect(fonts).toEqual(['"Geist Variable"']);
   await page.evaluate(() => document.fonts.ready.then(() => undefined));
   const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family.replaceAll('"', '')));
-  expect([...new Set(loaded)]).toEqual(['Libre Franklin Variable']);
+  expect([...new Set(loaded)]).toEqual(['Geist Variable']);
 });
 
 const PAIRS = [
@@ -123,10 +123,10 @@ for (const [name, selector, text, icon] of PAIRS)
     expect(found.off).toBeLessThanOrEqual(1);
   });
 
-test('[B11] an icon button gives its icon half of its size', async ({ page }) => {
+test('[B11] an icon button has animo.li\'s size: a 16px icon in 36px', async ({ page }) => {
   await open(page);
   const button = page.locator('#preview-iconbutton-default button');
-  expect([(await button.boundingBox())?.height, (await button.locator('svg').boundingBox())?.height]).toEqual([40, 20]);
+  expect([(await button.boundingBox())?.height, (await button.locator('svg').boundingBox())?.height]).toEqual([36, 16]);
 });
 
 test('[B12] the page is near-black by default, even on a device set to light', async ({ page }) => {
@@ -212,10 +212,10 @@ test('[B17] copying an error ID does not move the page', async ({ page, context 
 });
 
 const WEIGHTS = [
-  ['page title', 'main h1', '800'],
-  ['section title', '#preview-panel-default h2', '700'],
+  ['page title', 'main h1', '700'],
+  ['section title', '#preview-panel-default h2', '600'],
   ['course code', '#preview-coursebox-plain [title] span span', '600'],
-  ['button', '#preview-button-small button', '600'],
+  ['button', '#preview-button-small button', '500'],
   ['field label', '#preview-field-hint label', '500'],
   ['body text', '#preview-panel-default p', '400'],
 ] as const;
@@ -231,9 +231,27 @@ test('[B19] each weight is really drawn differently, not faked by the browser', 
     await document.fonts.ready;
     const ctx = document.createElement('canvas').getContext('2d')!;
     return [300, 400, 500, 600, 700, 800].map((w) => {
-      ctx.font = `${w} 100px "Libre Franklin Variable"`;
+      ctx.font = `${w} 100px "Geist Variable"`;
       return Math.round(ctx.measureText('Flowchart').width);
     });
   });
   expect(widths).toEqual([...new Set(widths)].sort((a, b) => a - b));
+});
+
+test('[B20] the accent, text and error colors are exactly animo.li\'s', async ({ page }) => {
+  await open(page);
+  // From src/app/globals.css in zelkim/animo.li: --primary, --primary-foreground, --foreground, --muted-foreground, --destructive
+  const same = await page.evaluate(() => {
+    const ctx = document.createElement('canvas').getContext('2d', { willReadFrequently: true })!;
+    const probe = document.body.appendChild(document.createElement('i'));
+    const pixel = (color: string) => {
+      probe.style.color = color;
+      ctx.fillStyle = getComputedStyle(probe).color;
+      ctx.fillRect(0, 0, 1, 1);
+      return ctx.getImageData(0, 0, 1, 1).data.join();
+    };
+    const pairs = { 'accent-fill': 'oklch(0.696 0.17 162.48)', 'on-accent': 'oklch(0.13 0.02 160)', ink: 'oklch(0.985 0 0)', muted: 'oklch(0.65 0.01 260)', danger: 'oklch(0.704 0.191 22.216)' };
+    return Object.entries(pairs).filter(([ours, theirs]) => pixel(`var(--color-${ours})`) !== pixel(theirs)).map(([name]) => name);
+  });
+  expect(same).toEqual([]);
 });
