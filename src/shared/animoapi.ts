@@ -60,13 +60,16 @@ export async function getPrograms(signal?: AbortSignal): Promise<Program[]> {
   return (await read(await request('/v1/programs', signal), Programs)).items;
 }
 
+/** Something that is not there, in animoAPI's own words if it has any. */
+async function missing(response: Response, otherwise: string): Promise<{ found: false; message: string }> {
+  const body = z.object({ error: z.object({ message: z.string() }) }).safeParse(await response.json().catch(() => null));
+  return { found: false, message: body.data?.error.message ?? otherwise };
+}
+
 /** A missing checklist is a normal answer, not an error. animoAPI's message says which IDs exist. */
 export async function getChecklist(program: string, id: string, signal?: AbortSignal): Promise<Found<ApiChecklist>> {
   const response = await request(`/v1/checklists/${encodeURIComponent(program)}/${encodeURIComponent(id)}`, signal);
-  if (response.status === 404) {
-    const body = z.object({ error: z.object({ message: z.string() }) }).safeParse(await response.json().catch(() => null));
-    return { found: false, message: body.data?.error.message ?? `There is no ${program} checklist for ID ${id}.` };
-  }
+  if (response.status === 404) return missing(response, `There is no ${program} checklist for ID ${id}.`);
   return { found: true, value: await read(response, Checklist) };
 }
 
@@ -86,5 +89,12 @@ export type ApiCourse = z.infer<typeof OneCourse>;
 /** What animoAPI gives at once at most. */
 export const MOST_COURSES = 200;
 
-export const getCourses = async (_query: string, _limit: number, _signal?: AbortSignal): Promise<z.infer<typeof Courses>> => ({ total: -1, items: [] });
-export const getCourse = async (_code: string, _signal?: AbortSignal): Promise<Found<ApiCourse>> => ({ found: false, message: '' });
+/** Courses whose code or name matches. An empty search gives them all, in alphabetical order. */
+export async function getCourses(query: string, limit: number, signal?: AbortSignal): Promise<z.infer<typeof Courses>> {
+  const search = query.trim() && `&q=${encodeURIComponent(query.trim().slice(0, 100))}`;
+  return read(await request(`/v1/courses?limit=${limit}${search}`, signal), Courses);
+}
+export async function getCourse(code: string, signal?: AbortSignal): Promise<Found<ApiCourse>> {
+  const response = await request(`/v1/courses/${encodeURIComponent(code)}`, signal);
+  return response.status === 404 ? missing(response, `There is no course ${code}.`) : { found: true, value: await read(response, OneCourse) };
+}

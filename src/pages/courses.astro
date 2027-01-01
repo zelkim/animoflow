@@ -1,0 +1,8 @@
+---
+import Document from '@/design-system/Document.astro';
+import { CoursesPage } from '@/features/courses';
+---
+
+<Document title="Courses" description="Every DLSU course on the checklists we have, with its prerequisites and programs.">
+  <CoursesPage client:load />
+</Document>

@@ -27,6 +27,7 @@ Imports only go down this list. ESLint fails on anything else.
 | `/` | Search first. Before typing: the last opened flowcharts and the colleges, each closed. Double degrees share one row per first degree |
 | `/flowchart?program=BSCS-ST&id=123` | One flowchart. Read only |
 | `&view=checklist` | On a flowchart, a version or a shared one: the same courses as a table per term |
+| `/courses`, `/course` | Every course, and one of them: what it needs and leads to in a chosen program |
 | `/mine` | A student's own versions, kept on this device |
 | `/mine/edit?version=…` | One version, open for editing. `?program=&id=` starts a new one |
 | `/mine/shared#…` | A version someone shared. Read only |
