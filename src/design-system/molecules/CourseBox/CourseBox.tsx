@@ -4,9 +4,9 @@ import { cx } from '../../lib/cx';
 
 const styles = {
   // One fixed size. The flowchart engine places boxes without measuring them.
-  box: 'flex h-course-h w-course-w items-stretch overflow-hidden rounded-sm border text-left font-mono text-xs',
-  selected: 'border-accent bg-accent-soft text-ink',
-  rest: 'border-line-strong bg-raised text-ink',
+  box: 'flex h-course-h w-course-w items-stretch overflow-hidden rounded-sm text-left text-sm',
+  selected: 'bg-accent-fill text-on-accent',
+  rest: 'bg-control text-ink',
 };
 
 export interface CourseBoxProps {
@@ -29,14 +29,14 @@ export function CourseBox({ code, title, units, nonAcademic = false, note, selec
       <span className="sr-only">{spoken}</span>
       <span aria-hidden="true" className="flex min-w-0 flex-1 items-center gap-1 px-2">
         <span className="min-w-0 truncate font-medium">{code}</span>
-        {note && <span className="shrink-0 text-warning"><Icon name="note" size="sm" /></span>}
+        {note && <span className={cx('shrink-0', !selected && 'text-warning')}><Icon name="note" size="xs" /></span>}
       </span>
-      <span aria-hidden="true" className="flex shrink-0 items-center border-l border-inherit px-2 text-muted">{formatUnits(units, nonAcademic)}</span>
+      <span aria-hidden="true" className={cx('flex shrink-0 items-center px-2 text-xs', selected ? 'bg-accent-fill-hover' : 'bg-control-strong')}>{formatUnits(units, nonAcademic)}</span>
     </>
   );
   if (!onSelect) return <div className={className} title={spoken}>{content}</div>;
   return (
-    <button type="button" className={cx(className, 'press hover:border-accent')} title={spoken} aria-pressed={selected} onClick={onSelect}>
+    <button type="button" className={cx(className, 'press hover:brightness-95')} title={spoken} aria-pressed={selected} onClick={onSelect}>
       {content}
     </button>
   );

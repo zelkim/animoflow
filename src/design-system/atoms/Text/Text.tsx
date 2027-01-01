@@ -14,19 +14,17 @@ export interface TextProps {
   size?: keyof typeof styles.size;
   tone?: keyof typeof styles.tone;
   weight?: keyof typeof styles.weight;
-  /** For course codes and IDs. */
-  mono?: boolean;
   /** Cuts the text after this many lines. The full text stays in the title. */
   lines?: keyof typeof styles.lines;
   id?: string;
 }
 
-export function Text({ children, as: Tag = 'p', size = 'md', tone = 'body', weight = 'normal', mono = false, lines, id }: TextProps) {
+export function Text({ children, as: Tag = 'p', size = 'md', tone = 'body', weight = 'normal', lines, id }: TextProps) {
   return (
     <Tag
       id={id}
       title={lines && typeof children === 'string' ? children : undefined}
-      className={cx('min-w-0 wrap-anywhere', styles.size[size], styles.tone[tone], styles.weight[weight], mono && 'font-mono', lines && styles.lines[lines])}
+      className={cx('min-w-0 wrap-anywhere', styles.size[size], styles.tone[tone], styles.weight[weight], lines && styles.lines[lines])}
     >
       {children}
     </Tag>

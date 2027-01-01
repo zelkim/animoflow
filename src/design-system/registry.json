@@ -2,7 +2,7 @@
   {
     "name": "Box",
     "level": "atoms",
-    "summary": "A plain container: surface, padding, border, sideways scroll.",
+    "summary": "A plain container: surface, padding, sideways scroll.",
     "public": true,
     "content": true
   },
@@ -37,7 +37,7 @@
   {
     "name": "Icon",
     "level": "atoms",
-    "summary": "The project's icon set.",
+    "summary": "The project's Lucide icons, sized to match their text.",
     "public": true,
     "content": false
   },
@@ -156,7 +156,7 @@
   {
     "name": "Panel",
     "level": "organisms",
-    "summary": "A titled section with a border.",
+    "summary": "A titled section on its own surface.",
     "public": true,
     "content": true
   },

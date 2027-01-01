@@ -38,7 +38,7 @@ export function ErrorState({ what, fault, errorId, onRetry }: ErrorStateProps) {
         <Button variant="primary" icon="retry" onClick={onRetry}>Try again</Button>
         {errorId && (
           <Button variant="ghost" icon={copied ? 'check' : 'copy'} onClick={() => copy(errorId)} aria-label={`Copy error ID ${errorId}`}>
-            <span className="font-mono text-sm">{errorId}</span>
+            {errorId}
           </Button>
         )}
       </div>

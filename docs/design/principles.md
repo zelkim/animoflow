@@ -1,10 +1,10 @@
 # Design principles
 
-The look comes from the [animoAPI docs](https://docs.animo.li).
+The colors come from the [animoAPI docs](https://docs.animo.li).
 
-1. **Quiet surfaces, thin lines.** Depth comes from four neutral surfaces and 1 px lines. No shadows, glows or gradients in the app.
-2. **Green means something.** The current page, links and the one main action. Decoration never uses it.
-3. **Codes are mono.** Course codes, IDs and units use JetBrains Mono. Everything else is Inter.
+1. **Flat. Fills separate, outlines do not.** Each surface stands out from the one behind it by color alone. No borders, dividers, rings, shadows, glows or gradients. ESLint refuses them. The only outline is keyboard focus.
+2. **Green means something.** The current page, links, the one main action and a chosen course. Decoration never uses it.
+3. **One typeface.** Roboto for everything, codes included. Codes stand out by weight, never by a mono font.
 4. **The flowchart is the page.** Controls stay small and out of its way.
 5. **Like the printed one.** Years and terms across the top, code and units in each box, right-angle arrows, unit totals, a legend. A student should recognize it.
 6. **Both themes are equal.** Every token has a light and a dark value.
@@ -15,13 +15,30 @@ The look comes from the [animoAPI docs](https://docs.animo.li).
 
 | Group | Tokens |
 |---|---|
-| Surfaces, back to front | `base`, `panel`, `raised`, `hover` |
-| Lines | `line`, `line-strong`, and `control` for things you can operate (3:1) |
+| Fill ladder, back to front | `base` page and canvas, `panel` content, `raised` groups and inputs, `control` things to press, `control-strong` their hover and second tone |
+| Hover on a plain item | `hover` |
 | Text | `ink`, `body`, `muted` |
 | Green | `accent`, `accent-fill`, `accent-soft` |
 | Status | `danger`, `warning`, each with `-soft` |
 | Space | 0, 0.5, 1, 2, 3, 4, 5, 6, 8, 10, 12, 16 (× 4 px) |
-| Text size | `xs` 12, `sm` 13, `md` 15, `lg` 18, `xl` 22, `2xl` 30 px |
+| Text size | `xs` 12, `sm` 14, `md` 16, `lg` 18, `xl` 22, `2xl` 30 px |
 | Corners | `sm`, `md`, `lg`, `full` |
+
+## Choosing a fill
+
+Move one step or more up the ladder from whatever is behind. `base` → `panel` → `raised` → `control`. If two things look merged, change the fill or add space. Never add a line.
+
+## Icons
+
+Lucide only, through `Icon`. The size is named after the text beside it, about 1.2 times as large, and centered on the first line.
+
+| Beside text | Icon | Used in |
+|---|---|---|
+| `xs` 12 px | `xs` 14 px | Badge, CourseBox, external links |
+| `sm` 14 px | `sm` 16 px | Small Button, Notice |
+| `md` 16 px | `md` 20 px | Button, Panel title, search |
+| `lg` 18 px | `lg` 24 px | ErrorState |
+
+An icon on its own fills half of its button: 16 in 32 px, 20 in 40 px.
 
 Add a token only when two components need it, and give it a light and a dark value.

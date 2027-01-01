@@ -19,7 +19,7 @@ export function Dialog({ open, onClose, title, description, children, actions }:
       <Base.Portal>
         <Base.Backdrop className="fixed inset-0 z-40 bg-scrim transition-opacity duration-standard data-ending-style:opacity-0 data-starting-style:opacity-0" />
         <Base.Viewport className="fixed inset-0 z-40 flex items-center justify-center overflow-y-auto p-4">
-          <Base.Popup className="flex max-h-full w-full max-w-dialog min-w-0 flex-col gap-4 overflow-y-auto rounded-lg border border-line-strong bg-panel p-5 appear duration-standard ease-out data-ending-style:opacity-0 data-starting-style:opacity-0 motion-safe:data-ending-style:scale-95 motion-safe:data-starting-style:scale-95">
+          <Base.Popup className="flex max-h-full w-full max-w-dialog min-w-0 flex-col gap-4 overflow-y-auto rounded-lg bg-panel p-5 appear duration-standard ease-out data-ending-style:opacity-0 data-starting-style:opacity-0 motion-safe:data-ending-style:scale-95 motion-safe:data-starting-style:scale-95">
             <div className="flex min-w-0 items-start gap-3">
               <div className="min-w-0 flex-1">
                 <Base.Title className="text-lg font-semibold tracking-tight wrap-anywhere text-ink">{title}</Base.Title>

@@ -95,7 +95,7 @@ describe('no-off-system-values', () => {
     expect(await lint(ATOM, tsx(`<div className="${cls}" />`))).toContain('animoflow/no-off-system-values');
   });
   it('[B19] token classes pass', async () => {
-    expect(await lint(ATOM, tsx('<div className="bg-panel p-4 duration-quick ease-out hover:border-line" />'))).toEqual([]);
+    expect(await lint(ATOM, tsx('<div className="bg-panel p-4 duration-quick ease-out hover:bg-hover" />'))).toEqual([]);
   });
   it('[B20] a Tailwind default that is not one of our tokens fails as unknown', async () => {
     expect(await lint(ATOM, tsx('<div className="bg-red-500" />'))).toEqual(['tailwind/no-unknown-classes']);
@@ -192,7 +192,7 @@ describe('known ways around', () => {
 });
 
 describe('flat and one typeface', () => {
-  it.each(['border', 'border-2 border-danger', 'lg:border-t', 'divide-y', 'shadow-md'])('[B38] the class "%s" fails: fills separate things, not outlines', async (cls) => {
+  it.each(['border', 'border-2 border-danger', 'lg:border-t', 'divide-y', 'shadow-md', 'ring-2'])('[B38] the class "%s" fails: fills separate things, not outlines', async (cls) => {
     expect(await lint(ATOM, tsx(`<div className="${cls}" />`))).toContain('animoflow/no-off-system-values');
   });
   it('[B39] a sentence that mentions a border passes', async () => {

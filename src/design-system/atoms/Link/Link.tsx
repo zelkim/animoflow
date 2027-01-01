@@ -4,7 +4,7 @@ import { Icon } from '../Icon';
 
 const styles = {
   kind: {
-    text: 'text-accent underline decoration-line-strong underline-offset-4 hover:decoration-accent',
+    text: 'text-accent underline decoration-control-strong underline-offset-4 hover:decoration-accent',
     nav: 'rounded-sm px-2 py-1 text-sm font-medium',
   },
   current: 'bg-accent-soft text-accent',
@@ -31,7 +31,7 @@ export function Link({ children, href, kind = 'text', current = false, external 
       {children}
       {external && (
         <>
-          <span className="ml-0.5 inline-block align-middle"><Icon name="external" size="sm" /></span>
+          <span className="ml-0.5 inline-block align-middle"><Icon name="external" size="xs" /></span>
           <span className="sr-only"> (opens in a new tab)</span>
         </>
       )}

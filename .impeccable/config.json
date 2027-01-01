@@ -14,9 +14,9 @@
       },
       {
         "rule": "overused-font",
-        "value": "inter",
-        "createdAt": "2027-01-01T13:40:25.622Z",
-        "reason": "Same font as the animoAPI docs"
+        "value": "roboto",
+        "createdAt": "2027-01-01T13:53:55.489Z",
+        "reason": "Chosen by the project owner"
       }
     ]
   }

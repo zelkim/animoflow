@@ -58,4 +58,4 @@ Title of three or four words, then one sentence. `EmptyState` asks for the reaso
 
 ## Keyboard and screen readers
 
-Everything works without a mouse. Focus is always visible. Text contrast is at least 4.5:1, and controls 3:1. Touch targets are at least 32 px, 40 px for main actions.
+Everything works without a mouse. Focus is always visible. Text contrast is at least 4.5:1. Controls are flat fills, so each one also has a visible label or icon. Touch targets are at least 32 px, 40 px for main actions.

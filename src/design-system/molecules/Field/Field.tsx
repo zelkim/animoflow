@@ -41,8 +41,8 @@ export function Field({ label, value, onChange, validate, serverError, hint, pla
         disabled={disabled}
       />
       {message && (
-        <span id={`${id}-message`} className="flex min-w-0 items-start gap-1">
-          {error && <span className="mt-1 text-danger"><Icon name="alert" size="sm" /></span>}
+        <span id={`${id}-message`} className="flex min-w-0 items-start gap-1 text-sm">
+          {error && <span className="flex h-lh items-center text-danger"><Icon name="alert" size="sm" /></span>}
           <Text as="span" size="sm" tone={error ? 'danger' : 'muted'}>{message}</Text>
         </span>
       )}

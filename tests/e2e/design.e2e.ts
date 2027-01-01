@@ -94,7 +94,9 @@ test('[B9] every text on the page is set in Roboto', async ({ page }) => {
   await open(page);
   const fonts = await page.evaluate(() => [...new Set([...document.querySelectorAll('body *')].map((el) => getComputedStyle(el).fontFamily.split(',')[0]))]);
   expect(fonts).toEqual(['"Roboto Variable"']);
-  expect(await page.evaluate(() => document.fonts.check('16px "Roboto Variable"'))).toBe(true);
+  await page.evaluate(() => document.fonts.ready.then(() => undefined));
+  const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family.replaceAll('"', '')));
+  expect([...new Set(loaded)]).toEqual(['Roboto Variable']);
 });
 
 const PAIRS = [

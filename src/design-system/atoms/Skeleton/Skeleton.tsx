@@ -14,7 +14,7 @@ export function Skeleton({ shape, count = 1 }: SkeletonProps) {
   return (
     <div aria-hidden="true" className="flex min-w-0 flex-wrap gap-2">
       {Array.from({ length: count }, (_, i) => (
-        <span key={i} data-skeleton={shape} className={cx('block max-w-full animate-breathe rounded-sm bg-line', styles.shape[shape])} />
+        <span key={i} data-skeleton={shape} className={cx('block max-w-full animate-breathe rounded-sm bg-control', styles.shape[shape])} />
       ))}
     </div>
   );

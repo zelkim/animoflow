@@ -7,7 +7,7 @@ Instructions guide. Checks stop. Every rule here has a check that fails.
 | Layers and feature boundaries | ESLint `boundaries/*` |
 | React Flow only in `flowchart/react`, UI libraries only in the design system | ESLint `no-restricted-imports` |
 | No raw HTML, `className` or `style` outside the design system | ESLint `animoflow/no-raw-ui` |
-| Only tokens: no arbitrary values, raw colors or off-system motion | ESLint `animoflow/no-off-system-values`, `tailwind/no-unknown-classes` |
+| Only tokens: no arbitrary values, raw colors, outlines, shadows or off-system motion | ESLint `animoflow/no-off-system-values`, `tailwind/no-unknown-classes` |
 | No vague messages | ESLint `animoflow/no-vague-copy` |
 | Complete components | `pnpm ds:check` |
 | Test standard | ESLint `animoflow/test-standard` |

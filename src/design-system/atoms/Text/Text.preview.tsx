@@ -7,7 +7,7 @@ export const preview: Preview = {
   variants: {
     Tones: () => <Stack gap="xs">{(['ink', 'body', 'muted', 'accent', 'warning', 'danger'] as const).map((t) => <Text key={t} tone={t}>Tone: {t}</Text>)}</Stack>,
     Sizes: () => <Stack gap="xs">{(['xs', 'sm', 'md', 'lg'] as const).map((s) => <Text key={s} size={s}>Size: {s}</Text>)}</Stack>,
-    Code: () => <Text mono>CCPROG1</Text>,
+    Code: () => <Text weight="medium" tone="ink">CCPROG1</Text>,
   },
   hostile: () => <Stack gap="sm"><Text>{hostile.unbroken}</Text><Text lines={2}>{hostile.longTitle}</Text></Stack>,
 };

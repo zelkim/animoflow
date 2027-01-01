@@ -44,6 +44,8 @@ const noRawUi = {
 const ARBITRARY = /(?:^|[\s:!])(?:-?[a-z][a-z0-9-]*-\[[^\]]+\]|-?[a-z][a-z0-9-]*-\(--[^)]+\)|\[[a-z-]+:[^\]]+\])/;
 const COLOR = /(?:^|[\s:(,'"])(?:#(?=[\da-f]*[a-f\d]{3})(?:[\da-f]{3,4}|[\da-f]{6}|[\da-f]{8})(?![\w-])|(?:rgba?|hsla?|hwb|lab|lch|oklab|oklch)\()/i;
 const MOTION = /(?:^|[\s:])(?:transition-all|scale-0|(?:duration|delay)-\d+|ease-in|ease-linear|ease-initial)(?=$|\s)/;
+// A lone `border` counts only when the whole text is class names, so a sentence may still say "border".
+const OUTLINE = /(?:^|[\s:])(?:border|divide|shadow|ring)-(?:\d|[trblxyse](?=$|[\s-])|xs|sm|md|lg|xl|[a-z]+)|(?:^|:)border(?=$|\s+[a-z]+-)/;
 
 const noOffSystemValues = {
   meta: { type: 'problem', schema: [] },
@@ -52,6 +54,7 @@ const noOffSystemValues = {
       const report = (message) => context.report({ node, message });
       if (ARBITRARY.test(text)) report('Arbitrary Tailwind values are not allowed. Use a token from tokens.css.');
       else if (COLOR.test(text)) report('Raw colors live only in tokens.css. Use a color token.');
+      else if (OUTLINE.test(text)) report('The design is flat. Separate things with the next fill in tokens.css, not an outline or shadow.');
       else if (MOTION.test(text)) report('Use duration-quick, -standard or -slow with ease-out or ease-in-out. See docs/design/motion.md.');
     });
   },
