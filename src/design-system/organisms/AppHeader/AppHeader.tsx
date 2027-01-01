@@ -12,7 +12,7 @@ export interface AppHeaderProps {
 export function AppHeader({ links, current, actions }: AppHeaderProps) {
   return (
     <div className="flex min-w-0 flex-wrap items-center gap-x-6 gap-y-1 px-4 py-2">
-      <a href="/" className="text-lg font-extrabold tracking-tight text-ink">animoflow</a>
+      <a href="/" className="text-lg font-bold tracking-tight text-ink">animoflow</a>
       <nav aria-label="Main" className="flex min-w-0 flex-1 flex-wrap gap-1">
         {links.map((l) => <Link key={l.href} href={l.href} kind="nav" current={l.href === current}>{l.label}</Link>)}
       </nav>

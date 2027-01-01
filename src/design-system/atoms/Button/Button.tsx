@@ -11,7 +11,7 @@ const styles = {
     ghost: 'text-body hover:bg-hover hover:text-ink',
     danger: 'bg-danger-soft text-danger hover:bg-danger hover:text-panel',
   },
-  size: { sm: 'min-h-8 px-3 py-1 text-sm pointer-coarse:min-h-touch', md: 'min-h-10 px-4 py-2 text-md pointer-coarse:min-h-touch' },
+  size: { sm: 'min-h-8 px-3 py-1 pointer-coarse:min-h-touch', md: 'min-h-9 px-4 py-2 pointer-coarse:min-h-touch' },
 };
 
 export interface ButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'className' | 'style' | 'onClick'> {
@@ -35,7 +35,7 @@ export function Button({ children, onClick, variant = 'secondary', size = 'md', 
       aria-busy={pending || undefined}
       aria-disabled={pending || undefined}
       className={cx(
-        'press relative inline-flex min-w-0 max-w-full items-center justify-center rounded-md font-semibold',
+        'press relative inline-flex min-w-0 max-w-full items-center justify-center rounded-md text-sm font-medium',
         'disabled:cursor-not-allowed disabled:opacity-50 aria-disabled:cursor-progress',
         styles.variant[variant],
         styles.size[size],
@@ -43,10 +43,10 @@ export function Button({ children, onClick, variant = 'secondary', size = 'md', 
     >
       {/* The label keeps its place while busy, so the width never changes. */}
       <span className={cx('inline-flex min-w-0 items-center gap-2', pending && 'opacity-0')}>
-        {icon && <Icon name={icon} size={size} />}
+        {icon && <Icon name={icon} size="sm" />}
         <span className="min-w-0 wrap-anywhere">{children}</span>
       </span>
-      {pending && <span className="absolute inset-0 flex items-center justify-center"><Spinner size={size} /></span>}
+      {pending && <span className="absolute inset-0 flex items-center justify-center"><Spinner /></span>}
     </button>
   );
 }

@@ -5,7 +5,7 @@ const styles = {
   size: { sm: 'text-md', md: 'text-lg', lg: 'text-xl', xl: 'text-2xl' },
   weight: { light: 'font-light', normal: 'font-normal', semibold: 'font-semibold', bold: 'font-bold', extrabold: 'font-extrabold' },
 };
-const WEIGHT_OF_LEVEL = { 1: 'extrabold', 2: 'bold', 3: 'bold', 4: 'semibold' } as const;
+const WEIGHT_OF_LEVEL = { 1: 'bold', 2: 'semibold', 3: 'semibold', 4: 'semibold' } as const;
 const SIZE_OF_LEVEL = { 1: 'xl', 2: 'lg', 3: 'md', 4: 'sm' } as const;
 
 export interface HeadingProps {

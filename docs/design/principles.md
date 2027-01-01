@@ -1,10 +1,10 @@
 # Design principles
 
-The colors come from [animo.li](https://animo.li): a black page, near-black surfaces, neutral grays and one emerald.
+animoflow shares its look with [animo.li](https://animo.li): Geist, the same emerald, text and error colors, radii and control sizes. The source is `src/app/globals.css` in `zelkim/animo.li`. When it changes there, change it here. Two differences are deliberate: no outlines, and no mono font.
 
 1. **Flat. Fills separate, outlines do not.** Each surface stands out from the one behind it by color alone. No borders, dividers, rings, shadows, glows or gradients. ESLint refuses them. The exceptions are keyboard focus, and Windows high-contrast mode, which removes fills and so gets plain edges.
 2. **Black first, one color.** Dark is the default for everyone; light is a choice. Grays are neutral, never tinted green. Emerald marks the current page, links, the one main action and a chosen course. Decoration never uses it.
-3. **One typeface.** Libre Franklin for everything, codes included: a neutral, professional sans where no letter draws attention to itself. Avoid fonts with slab or quirky letterforms. Codes stand out by weight, never by a mono font. Text is antialiased, which keeps light text on black from looking heavy on macOS.
+3. **One typeface.** Geist for everything, codes included, as on animo.li. Codes stand out by weight, never by a mono font. Interface text is 14 px by default. Text is antialiased, which keeps light text on black from looking heavy on macOS.
 4. **The flowchart is the page.** Controls stay small and out of its way.
 5. **Like the printed one.** Years and terms across the top, code and units in each box, right-angle arrows, unit totals, a legend. A student should recognize it.
 6. **Both themes are equal.** Every token has a light and a dark value.
@@ -30,12 +30,12 @@ Each kind of text has its own weight, so its role shows before its size does.
 
 | Weight | For |
 |---|---|
-| 800 extrabold | The page title and the app name. One per view |
-| 700 bold | Section, dialog and error titles |
-| 600 semibold | Course codes, buttons, badges, titles inside a notice |
-| 500 medium | Labels, menu links, captions |
+| 700 bold | The page title and the app name |
+| 600 semibold | Section, dialog and error titles, course codes |
+| 500 medium | Buttons, badges, labels, menu links |
 | 400 normal | Everything people read, and units |
-| 300 light | Very large titles only, 30 px and up |
+
+These are animo.li's weights. `Heading` also offers 300 and 800 for a landing page or another very large title.
 
 Make one step in weight or one step in color, rarely both. Two texts side by side should differ by at least 200 when they play different roles, such as a code (600) and its units (400).
 
@@ -50,10 +50,10 @@ Lucide only, through `Icon`. The size is named after the text beside it, about 1
 | Beside text | Icon | Used in |
 |---|---|---|
 | `xs` 12 px | `xs` 14 px | Badge, CourseBox, external links |
-| `sm` 14 px | `sm` 16 px | Small Button, Notice |
-| `md` 16 px | `md` 20 px | Button, Panel title, search |
+| `sm` 14 px | `sm` 16 px | Button, inputs, Notice |
+| `md` 16 px | `md` 20 px | Panel title |
 | `lg` 18 px | `lg` 24 px | ErrorState |
 
-An icon on its own fills half of its button: 16 in 32 px, 20 in 40 px.
+An icon on its own is 16 px, in a 32 or 36 px button.
 
 Add a token only when two components need it, and give it a light and a dark value.

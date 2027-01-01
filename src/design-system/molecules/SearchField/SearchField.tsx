@@ -18,7 +18,7 @@ export function SearchField({ label, value, onChange, placeholder }: SearchField
   };
   return (
     <div className="relative min-w-0">
-      <span className="pointer-events-none absolute inset-y-0 left-3 flex items-center text-muted"><Icon name="search" /></span>
+      <span className="pointer-events-none absolute inset-y-0 left-3 flex items-center text-muted"><Icon name="search" size="sm" /></span>
       <Input
         ref={input}
         role="searchbox"

@@ -4,8 +4,8 @@ import { usePendingAction, type Action } from '../../lib/usePendingAction';
 import { Icon, type IconName } from '../Icon';
 import { Spinner } from '../Spinner';
 
-// The icon is half of the button: 16 in 32, 20 in 40.
-const styles = { size: { sm: 'size-8 pointer-coarse:size-touch', md: 'size-10 pointer-coarse:size-touch' } };
+// A 16 px icon in both sizes, as on animo.li.
+const styles = { size: { sm: 'size-8 pointer-coarse:size-touch', md: 'size-9 pointer-coarse:size-touch' } };
 
 export interface IconButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'className' | 'style' | 'onClick' | 'children' | 'aria-label'> {
   icon: IconName;
@@ -36,7 +36,7 @@ export function IconButton({ icon, label, onClick, size = 'md', pressed, pending
         styles.size[size],
       )}
     >
-      {pending ? <Spinner size={size} /> : <Icon name={icon} size={size} />}
+      {pending ? <Spinner /> : <Icon name={icon} size="sm" />}
     </button>
   );
 }

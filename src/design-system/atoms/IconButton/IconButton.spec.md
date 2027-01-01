@@ -6,7 +6,7 @@ A square button that shows only an icon.
 Compact, repeated actions where the icon is well known.
 
 ## States
-Default, hover, pressed, focus, disabled, busy, and on/off with `pressed`. The icon is half of the button: 16 in 32, 20 in 40 px.
+Default, hover, pressed, focus, disabled, busy, and on/off with `pressed`. A 16 px icon in 32 or 36 px.
 
 ## Content
 No visible text. `label` is required.

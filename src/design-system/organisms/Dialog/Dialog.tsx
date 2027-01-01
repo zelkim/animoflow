@@ -22,7 +22,7 @@ export function Dialog({ open, onClose, title, description, children, actions }:
           <Base.Popup className="flex max-h-full w-full max-w-dialog min-w-0 flex-col gap-4 overflow-y-auto rounded-lg bg-panel p-5 appear duration-standard ease-out data-ending-style:opacity-0 data-ending-style:duration-quick data-starting-style:opacity-0 motion-safe:data-ending-style:scale-95 motion-safe:data-starting-style:scale-95">
             <div className="flex min-w-0 items-start gap-3">
               <div className="min-w-0 flex-1">
-                <Base.Title className="text-lg font-bold tracking-tight wrap-anywhere text-ink">{title}</Base.Title>
+                <Base.Title className="text-lg font-semibold tracking-tight wrap-anywhere text-ink">{title}</Base.Title>
                 <Base.Description className="text-md wrap-anywhere text-muted">{description}</Base.Description>
               </div>
               <Base.Close render={<IconButton icon="x" label="Close" size="sm" />} />

@@ -32,7 +32,7 @@ export function ErrorState({ what, fault, errorId, onRetry }: ErrorStateProps) {
   return (
     <div role="alert" className="mx-auto flex max-w-dialog min-w-0 flex-col items-center gap-3 px-4 py-10 text-center">
       <span className="text-danger"><Icon name="alert" size="lg" /></span>
-      <Text size="lg" weight="bold" tone="ink">{what}</Text>
+      <Text size="lg" weight="semibold" tone="ink">{what}</Text>
       <Text tone="muted">{FAULT[fault]}</Text>
       <div className="flex flex-wrap items-center justify-center gap-2">
         <Button variant="primary" icon="retry" onClick={onRetry}>Try again</Button>

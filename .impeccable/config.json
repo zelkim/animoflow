@@ -11,6 +11,12 @@
         ],
         "createdAt": "2027-01-01T13:40:25.324Z",
         "reason": "A course box is split into code and units edge to edge, like the printed flowchart"
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2027-01-01T14:28:33.331Z",
+        "reason": "Shared with animo.li, so all Animo projects match"
       }
     ]
   }

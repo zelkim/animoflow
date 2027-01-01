@@ -19,7 +19,7 @@ export interface TextProps {
   id?: string;
 }
 
-export function Text({ children, as: Tag = 'p', size = 'md', tone = 'body', weight = 'normal', lines, id }: TextProps) {
+export function Text({ children, as: Tag = 'p', size = 'sm', tone = 'body', weight = 'normal', lines, id }: TextProps) {
   return (
     <Tag
       id={id}
