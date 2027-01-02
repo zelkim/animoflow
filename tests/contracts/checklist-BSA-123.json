@@ -109,7 +109,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "FDNBUSF",
@@ -127,7 +128,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "FDNMANP",
@@ -145,7 +147,11 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "COBGOVE",
+        "COBIBAC"
+      ]
     },
     {
       "code": "FDNMARK",
@@ -163,7 +169,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "MADFUND"
+      ]
     },
     {
       "code": "FDNACCT",
@@ -181,7 +190,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTBFAR"
+      ]
     },
     {
       "code": "ACTCOMM",
@@ -199,7 +211,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCLSONE",
@@ -217,7 +230,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "LCLSTWO"
+      ]
     },
     {
       "code": "LASARE1",
@@ -235,7 +251,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "LASARE2"
+      ]
     },
     {
       "code": "NSTP101",
@@ -253,7 +272,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYFAR3",
@@ -273,7 +293,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYFARP"
+      ]
     },
     {
       "code": "ACYFAR4",
@@ -293,7 +316,12 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYFMG1",
+        "ACYFMG2",
+        "ACYFARP"
+      ]
     },
     {
       "code": "COBOBLI",
@@ -311,7 +339,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTREG1"
+      ]
     },
     {
       "code": "DSIMGTS",
@@ -331,7 +362,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "DSIOPMA"
+      ]
     },
     {
       "code": "LCC..07",
@@ -349,7 +383,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..08",
@@ -367,7 +402,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE1CRDO",
@@ -385,7 +421,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "PE2FTEX"
+      ]
     },
     {
       "code": "LCLSTWO",
@@ -405,7 +444,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "LCLSTRI"
+      ]
     },
     {
       "code": "ACTTAX1",
@@ -425,7 +467,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTTAX2"
+      ]
     },
     {
       "code": "COBGOVE",
@@ -445,7 +490,13 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYASR1",
+        "ACYASR2",
+        "ACYASR3",
+        "ACYASR4"
+      ]
     },
     {
       "code": "ACYMAG1",
@@ -465,7 +516,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYMAG2",
@@ -485,7 +537,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACTFMKT",
@@ -505,7 +558,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACTREG1",
@@ -525,7 +579,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTREG2"
+      ]
     },
     {
       "code": "ACTBFAR",
@@ -545,7 +602,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYFAR1",
+        "ACYFAR2"
+      ]
     },
     {
       "code": "COBMECO",
@@ -563,7 +624,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "DSILYTC",
@@ -581,7 +643,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "DSIMGTS"
+      ]
     },
     {
       "code": "LCC..01",
@@ -599,7 +664,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..02",
@@ -617,7 +683,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..03",
@@ -635,7 +702,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..04",
@@ -653,7 +721,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "NSTP-01",
@@ -671,7 +740,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "SAS1000",
@@ -689,7 +759,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "SAS2000"
+      ]
     },
     {
       "code": "ACYFAR5",
@@ -709,7 +782,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYFARP"
+      ]
     },
     {
       "code": "ACYAVA1",
@@ -729,7 +805,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYAVA2",
+        "ACYAVA3"
+      ]
     },
     {
       "code": "ACYCST1",
@@ -749,7 +829,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYMAG1",
+        "ACYMAG2"
+      ]
     },
     {
       "code": "ACYCST2",
@@ -769,7 +853,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..09",
@@ -787,7 +872,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..10",
@@ -805,7 +891,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE2FTEX",
@@ -825,7 +912,17 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "PETHREE",
+        "PE3ADTT",
+        "PE3ARCY",
+        "PE3TAEK",
+        "PE3DNCE",
+        "PE3DART",
+        "PE3PICB",
+        "PE3SPKB"
+      ]
     },
     {
       "code": "LASARE2",
@@ -845,7 +942,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "LASARE3"
+      ]
     },
     {
       "code": "SAS2000",
@@ -865,7 +965,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "SAS3000"
+      ]
     },
     {
       "code": "ACYASR1",
@@ -885,7 +988,12 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYITM1",
+        "ACYITM2",
+        "LBYCISA"
+      ]
     },
     {
       "code": "ACYASR2",
@@ -905,7 +1013,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYAUDI"
+      ]
     },
     {
       "code": "ACYASR3",
@@ -925,7 +1036,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYAUDI"
+      ]
     },
     {
       "code": "ACYASR4",
@@ -945,7 +1059,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYAUDI"
+      ]
     },
     {
       "code": "COBEDEV",
@@ -963,7 +1080,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..13",
@@ -981,7 +1099,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYFAR1",
@@ -1001,7 +1120,15 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYFAR3",
+        "ACYFAR4",
+        "ACYFAR5",
+        "ACYAVA1",
+        "ACYCST1",
+        "ACYCST2"
+      ]
     },
     {
       "code": "ACYFAR2",
@@ -1021,7 +1148,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYFARP"
+      ]
     },
     {
       "code": "MADFUND",
@@ -1041,7 +1171,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "COBSHUR",
@@ -1059,7 +1190,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..05",
@@ -1077,7 +1209,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..06",
@@ -1095,7 +1228,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "NSTP-02",
@@ -1113,7 +1247,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYAVA2",
@@ -1133,7 +1268,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYAFAR"
+      ]
     },
     {
       "code": "ACYAVA3",
@@ -1153,7 +1291,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTTAX1",
+        "ACYAFAR"
+      ]
     },
     {
       "code": "ACYFMG1",
@@ -1173,7 +1315,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYFMG2",
@@ -1193,7 +1336,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTFMKT"
+      ]
     },
     {
       "code": "LCC..11",
@@ -1211,7 +1357,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..12",
@@ -1229,7 +1376,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PETHREE",
@@ -1249,7 +1397,16 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "PEDFOUR",
+        "PE3SWIM",
+        "PE4BIG3",
+        "PE4HNDB",
+        "PE4ESPT",
+        "PE4ULTD",
+        "PE4WBOB"
+      ]
     },
     {
       "code": "ACTTAX2",
@@ -1269,7 +1426,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTTAX3",
+        "PRCACTY"
+      ]
     },
     {
       "code": "ACYITM1",
@@ -1289,7 +1450,13 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTREMA",
+        "THSBSAA",
+        "LBYSACS",
+        "ACYAUDI"
+      ]
     },
     {
       "code": "ACYITM2",
@@ -1309,7 +1476,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYAUDI"
+      ]
     },
     {
       "code": "ACTELEC",
@@ -1327,7 +1497,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACTREG2",
@@ -1347,7 +1518,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTREG3"
+      ]
     },
     {
       "code": "COBSTRM",
@@ -1365,7 +1539,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "DSIOPMA",
@@ -1385,7 +1560,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LASARE3",
@@ -1405,7 +1581,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "SAS3000",
@@ -1425,7 +1602,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PEDFOUR",
@@ -1445,7 +1623,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCLSTRI",
@@ -1465,7 +1644,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACTREG3",
@@ -1485,7 +1665,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYRFBT"
+      ]
     },
     {
       "code": "ACTREMA",
@@ -1505,7 +1688,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "THSBSAA",
@@ -1525,7 +1709,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACTREMB",
+        "THSBSAB"
+      ]
     },
     {
       "code": "ACTTAX3",
@@ -1545,7 +1733,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ACYTAXN"
+      ]
     },
     {
       "code": "LBYCISA",
@@ -1565,7 +1756,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "PRCACTY",
+        "ACYAUDI"
+      ]
     },
     {
       "code": "LBYSACS",
@@ -1585,7 +1780,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..14",
@@ -1603,7 +1799,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..15",
@@ -1621,7 +1818,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PRCACTY",
@@ -1642,7 +1840,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACTREMB",
@@ -1662,7 +1861,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "COBIBAC",
@@ -1682,7 +1882,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "THSBSAB",
@@ -1702,7 +1903,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCFILIA",
@@ -1714,7 +1916,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCENWRD",
@@ -1726,7 +1929,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCFILIB",
@@ -1738,7 +1942,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GEPCOMM",
@@ -1750,7 +1955,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GEUSELF",
@@ -1762,7 +1968,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GERPHIS",
@@ -1774,7 +1981,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCASEAN",
@@ -1786,7 +1994,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GEETHIC",
@@ -1798,7 +2007,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GESTSOC",
@@ -1810,7 +2020,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GERIZAL",
@@ -1822,7 +2033,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GELECAH",
@@ -1834,7 +2046,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GEWORLD",
@@ -1846,7 +2059,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYFARP",
@@ -1869,7 +2083,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYAFAR",
@@ -1890,7 +2105,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYAUDI",
@@ -1915,7 +2131,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYRFBT",
@@ -1935,7 +2152,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYTAXN",
@@ -1955,7 +2173,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "ACYMANS",
@@ -1973,7 +2192,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": "Left out of the checklist's own list of integrating module course prerequisites"
+      "preNotes": "Left out of the checklist's own list of integrating module course prerequisites",
+      "requiredBy": []
     },
     {
       "code": "PE3ADTT",
@@ -1987,7 +2207,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE3ARCY",
@@ -2001,7 +2222,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE3TAEK",
@@ -2015,7 +2237,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE3DNCE",
@@ -2029,7 +2252,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE3DART",
@@ -2043,7 +2267,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE3PICB",
@@ -2057,7 +2282,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE3SPKB",
@@ -2071,7 +2297,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE3SWIM",
@@ -2085,7 +2312,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE4BIG3",
@@ -2099,7 +2327,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE4HNDB",
@@ -2113,7 +2342,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GEARTAP",
@@ -2125,7 +2355,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "GEMATMW",
@@ -2137,7 +2368,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCFAITH",
@@ -2149,7 +2381,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE4ESPT",
@@ -2163,7 +2396,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE4ULTD",
@@ -2177,7 +2411,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PE4WBOB",
@@ -2191,7 +2426,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     }
   ]
 }

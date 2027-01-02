@@ -15,8 +15,8 @@ it('[B2] a program with spaces and signs in its name arrives whole', () => {
   expect([flowchartPath(NAME, '123'), newVersionPath(NAME, '123'), correctionPath(NAME, '123')].map(read)).toEqual([['/flowchart', place], ['/mine/edit', place], ['/submit/edit', place]]);
   expect(read(newBlankPath(NAME, '123'))).toEqual(['/mine/edit', { blank: NAME, id: '123' }]);
 });
-it('[B3] a course keeps the program someone is looking at, if there is one', () => {
-  expect([coursePath('A/B&C', { program: NAME, id: '123' }), coursePath('A/B&C'), coursePath('A', null)].map(read)).toEqual([['/course', { code: 'A/B&C', program: NAME, id: '123' }], ['/course', { code: 'A/B&C' }], ['/course', { code: 'A' }]]);
+it('[B3] a course is opened by its code, whatever is in it', () => {
+  expect(read(coursePath('A/B&C'))).toEqual(['/course', { code: 'A/B&C' }]);
 });
 it('[B4] a course search is in the address only when there is one', () => {
   expect([coursesPath('a & b'), coursesPath('')].map(read)).toEqual([['/courses', { q: 'a & b' }], ['/courses', {}]]);

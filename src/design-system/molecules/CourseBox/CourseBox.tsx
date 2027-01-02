@@ -28,7 +28,8 @@ export interface CourseBoxProps {
   code: string;
   title?: string;
   /** null when the checklist prints none. */
-  units: number | null;
+  units?: number | null;
+  href?: string;
   nonAcademic?: boolean;
   /** A printed requirement that is not a course, such as "CGPA of 2.0". */
   note?: string;
@@ -42,7 +43,7 @@ export interface CourseBoxProps {
   onFocus?: (event: FocusEvent<HTMLButtonElement>) => void;
 }
 
-export function CourseBox({ code, title, units, nonAcademic = false, note, color = null, comment, selected = false, dimmed = false, onSelect, onFocus }: CourseBoxProps) {
+export function CourseBox({ code, title, units = null, nonAcademic = false, note, color = null, comment, selected = false, dimmed = false, onSelect, onFocus }: CourseBoxProps) {
   const spoken = [code, title, describeUnits(units, nonAcademic), note, color, comment && `note: ${comment}`].filter(Boolean).join(', ');
   const className = cx(styles.box, color && !(dimmed && !selected) ? cx(styles.color[color], selected && 'outline-2 outline-offset-2 outline-accent') : selected ? styles.selected : dimmed ? styles.dimmed : styles.rest);
   const content = (

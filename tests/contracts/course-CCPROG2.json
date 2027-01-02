@@ -128,6 +128,59 @@
   "formerCodes": [],
   "laterCodes": [],
   "relatedCodes": [],
+  "requiredBy": [
+    {
+      "code": "CCDSALG",
+      "title": "Data Structures and Algorithms",
+      "as": [
+        "softPre"
+      ],
+      "programCount": 6,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "CCINFOM",
+      "title": "Information Management",
+      "as": [
+        "pre"
+      ],
+      "programCount": 6,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "CCPROG3",
+      "title": "Object-Oriented Programming",
+      "as": [
+        "pre"
+      ],
+      "programCount": 6,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    }
+  ],
   "variantCount": 1,
   "variants": [
     {

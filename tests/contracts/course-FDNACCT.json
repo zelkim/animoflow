@@ -2382,6 +2382,70 @@
   "formerCodes": [],
   "laterCodes": [],
   "relatedCodes": [],
+  "requiredBy": [
+    {
+      "code": "ACCBUS1",
+      "title": "Management Accounting",
+      "as": [
+        "pre"
+      ],
+      "programCount": 91,
+      "batchIds": [
+        "125"
+      ]
+    },
+    {
+      "code": "ACTBFAR",
+      "title": "Basic Financial Accounting and Reporting",
+      "as": [
+        "pre"
+      ],
+      "programCount": 20,
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "code": "ACCBUS2",
+      "title": "Corporate Accounting and Control",
+      "as": [
+        "pre"
+      ],
+      "programCount": 17,
+      "batchIds": [
+        "125"
+      ]
+    },
+    {
+      "code": "ACYFDR1",
+      "title": "Financial Accounting and Reporting 1",
+      "as": [
+        "pre"
+      ],
+      "programCount": 5,
+      "batchIds": [
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "ACYFDR2",
+      "title": "Financial Accounting and Reporting 2",
+      "as": [
+        "pre"
+      ],
+      "programCount": 5,
+      "batchIds": [
+        "124",
+        "125"
+      ]
+    }
+  ],
   "variantCount": 7,
   "variants": [
     {

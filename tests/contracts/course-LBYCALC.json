@@ -358,6 +358,38 @@
       "is": "newer"
     }
   ],
+  "requiredBy": [
+    {
+      "code": "ECOMATH",
+      "title": "Mathematical Economics",
+      "as": [
+        "pre"
+      ],
+      "programCount": 28,
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "LBYMATH",
+      "title": "Mathematical Economics Laboratory",
+      "as": [
+        "pre"
+      ],
+      "programCount": 28,
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    }
+  ],
   "variantCount": 3,
   "variants": [
     {

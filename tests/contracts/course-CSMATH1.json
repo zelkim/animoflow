@@ -136,6 +136,59 @@
   "formerCodes": [],
   "laterCodes": [],
   "relatedCodes": [],
+  "requiredBy": [
+    {
+      "code": "CSMODEL",
+      "title": "Statistical Modeling and Simulation",
+      "as": [
+        "pre"
+      ],
+      "programCount": 4,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "ST-MATH",
+      "title": "Integral Calculus for Computer Science Students",
+      "as": [
+        "pre"
+      ],
+      "programCount": 4,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "CE-MATH",
+      "title": "Mathematical Models for Computer Systems Engineering",
+      "as": [
+        "pre"
+      ],
+      "programCount": 1,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    }
+  ],
   "variantCount": 3,
   "variants": [
     {

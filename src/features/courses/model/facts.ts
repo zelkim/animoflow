@@ -8,6 +8,15 @@ export interface Used {
   /** Newest first. */
   ids: string[];
 }
+/** A course in a list. Units are undefined while animoAPI does not send them, and null when none are printed. */
+export interface Linked extends Link {
+  units?: number | null | undefined;
+  nonAcademic: boolean;
+}
+export interface Opened extends Linked {
+  programCount: number;
+  ids: string[];
+}
 export interface Facts {
   code: string;
   title: string;
@@ -21,6 +30,11 @@ export interface Facts {
   former: Link[];
   later: Link[];
   related: Link[];
+  /** Courses that need it in some program: passed, or only taken. */
+  opens: Opened[];
+  opensSoft: Opened[];
+  /** Name and units of the courses it requires, by code. */
+  about: Map<string, Linked>;
   programs: Used[];
 }
 /** animoAPI starts here. What its first checklists have may be older. */
@@ -50,6 +64,7 @@ export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes,
     former: links(formerCodes),
     later: links(laterCodes),
     related: links(relatedCodes),
+    opens: [], opensSoft: [], about: new Map(),
     programs: byNewest(programs.map((p): Used => ({ program: p.program, name: p.programName.replaceAll(/\bBachelor of (?:Arts|Science) in /g, ''), ids: p.batchIds.toSorted(newestFirst) }))),
   };
 }

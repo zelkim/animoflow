@@ -19,7 +19,7 @@ export function apiCourse(variants: Variant[], more: object = {}): ApiCourse {
     code: 'X', title: names[0]?.title ?? '', titles: names,
     firstSeen: { batchId: ids(used)[0] ?? '' }, lastSeen: { batchId: ids(used).at(-1) ?? '' },
     programs: [...new Set(used.map((u) => u.program))].map((program) => ({ program, programName: `Bachelor of Science in ${program}`, batchIds: ids(used.filter((u) => u.program === program)) })),
-    formerCodes: [], laterCodes: [], relatedCodes: [],
+    formerCodes: [], laterCodes: [], relatedCodes: [], requiredBy: [],
     variants: variants.map((v) => ({ title: 'Name', units: 3, unitType: 'academic', pre: [], softPre: [], coreq: [], preNotes: '', checklistCount: ids(v.usedBy).length, ...v })),
     ...more,
   } as unknown as ApiCourse;

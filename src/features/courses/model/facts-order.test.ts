@@ -15,7 +15,7 @@ it('[B3] an academic course is not called non-academic', () => {
   expect(factsOf(printed(used('A', '125'))).nonAcademic).toBe(false);
 });
 it('[B4] a course no checklist prints has no facts to show, and does not crash', () => {
-  expect(factsOf(apiCourse([]))).toEqual({ code: 'X', title: '', otherTitles: [], units: null, nonAcademic: false, span: '', former: [], later: [], related: [], programs: [] });
+  expect(factsOf(apiCourse([]))).toEqual({ code: 'X', title: '', otherTitles: [], units: null, nonAcademic: false, span: '', former: [], later: [], related: [], opens: [], opensSoft: [], about: new Map(), programs: [] });
 });
 it('[B5] what must be passed is not listed again as only taken', () => {
   const [version] = versionsOf(apiCourse([{ pre: ['A'], softPre: ['A', 'B'], coreq: ['Z'], usedBy: [used('P', '123')] }]));

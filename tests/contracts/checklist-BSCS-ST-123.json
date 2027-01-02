@@ -109,7 +109,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CCPROG2"
+      ]
     },
     {
       "code": "MTH101A",
@@ -127,7 +130,11 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSMATH1",
+        "CSMATH2"
+      ]
     },
     {
       "code": "LCC..01",
@@ -145,7 +152,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..02",
@@ -163,7 +171,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "NSTP101",
@@ -181,7 +190,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "NSTP-01"
+      ]
     },
     {
       "code": "CCPROG2",
@@ -201,7 +213,12 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CCPROG3",
+        "CCDSALG",
+        "CCINFOM"
+      ]
     },
     {
       "code": "CCICOMP",
@@ -219,7 +236,11 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSARCH1",
+        "CSNETWK"
+      ]
     },
     {
       "code": "CCDSTRU",
@@ -237,7 +258,11 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CCDSALG",
+        "CSINTSY"
+      ]
     },
     {
       "code": "CSMATH1",
@@ -257,7 +282,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "ST-MATH",
+        "CSMODEL"
+      ]
     },
     {
       "code": "PE1CRDO",
@@ -275,7 +304,12 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "PE2FTEX",
+        "PETHREE",
+        "PEDFOUR"
+      ]
     },
     {
       "code": "LCC..03",
@@ -293,7 +327,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "NSTP-01",
@@ -313,7 +348,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "NSTP-02"
+      ]
     },
     {
       "code": "LASARE1",
@@ -331,7 +369,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "LASARE2"
+      ]
     },
     {
       "code": "CCPROG3",
@@ -351,7 +392,12 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSADPRG",
+        "CCAPDEV",
+        "STCLOUD"
+      ]
     },
     {
       "code": "CCDSALG",
@@ -372,7 +418,11 @@
         "CCDSTRU"
       ],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSALGCM",
+        "CSINTSY"
+      ]
     },
     {
       "code": "CSMATH2",
@@ -392,7 +442,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSMODEL"
+      ]
     },
     {
       "code": "STT101A",
@@ -410,7 +463,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSMODEL"
+      ]
     },
     {
       "code": "PE2FTEX",
@@ -430,7 +486,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "PETHREE",
+        "PEDFOUR"
+      ]
     },
     {
       "code": "LCC..04",
@@ -448,7 +508,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "SAS1000",
@@ -466,7 +527,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "SAS2000"
+      ]
     },
     {
       "code": "NSTP-02",
@@ -486,7 +550,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "CSADPRG",
@@ -506,7 +571,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "CCINFOM",
@@ -526,7 +592,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CCAPDEV",
+        "STADVDB"
+      ]
     },
     {
       "code": "CSALGCM",
@@ -546,7 +616,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "STALGCM",
+        "STMETHD"
+      ]
     },
     {
       "code": "CSINTSY",
@@ -567,7 +641,11 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "STMETHD",
+        "STINTSY"
+      ]
     },
     {
       "code": "PETHREE",
@@ -588,7 +666,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..05",
@@ -606,7 +685,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "CCAPDEV",
@@ -627,7 +707,12 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSSWENG",
+        "CSSECDV",
+        "PRCCC01"
+      ]
     },
     {
       "code": "CSARCH1",
@@ -647,7 +732,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSARCH2"
+      ]
     },
     {
       "code": "ST-MATH",
@@ -667,7 +755,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "STALGCM",
@@ -687,7 +776,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PEDFOUR",
@@ -708,7 +798,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..06",
@@ -726,7 +817,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCLSONE",
@@ -744,7 +836,10 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "LCLSTWO"
+      ]
     },
     {
       "code": "LASARE2",
@@ -764,7 +859,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "LASARE3"
+      ]
     },
     {
       "code": "CSSWENG",
@@ -784,7 +882,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "STSWENG"
+      ]
     },
     {
       "code": "STHCIUX",
@@ -802,7 +903,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "CSNETWK",
@@ -822,7 +924,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "CSMODEL",
@@ -844,7 +947,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..07",
@@ -862,7 +966,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "SAS2000",
@@ -882,7 +987,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "SAS3000"
+      ]
     },
     {
       "code": "STSWENG",
@@ -902,7 +1010,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "STMETHD"
+      ]
     },
     {
       "code": "STADVDB",
@@ -922,7 +1033,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "CSARCH2",
@@ -944,7 +1056,10 @@
       "coreq": [
         "LBYARCH"
       ],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "CSOPESY"
+      ]
     },
     {
       "code": "LBYARCH",
@@ -962,7 +1077,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "STELEC1",
@@ -980,7 +1096,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..08",
@@ -998,7 +1115,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "SAS3000",
@@ -1018,7 +1136,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "PRCCSCI"
+      ]
     },
     {
       "code": "LCLSTWO",
@@ -1038,7 +1159,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "LCLSTRI"
+      ]
     },
     {
       "code": "LASARE3",
@@ -1058,7 +1182,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "STMETHD",
@@ -1080,7 +1205,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "THS-ST1"
+      ]
     },
     {
       "code": "STINTSY",
@@ -1100,7 +1228,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "STELEC2",
@@ -1118,7 +1247,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..09",
@@ -1136,7 +1266,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..10",
@@ -1154,7 +1285,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "STCLOUD",
@@ -1174,7 +1306,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "THS-ST1",
@@ -1194,7 +1327,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "THS-ST2"
+      ]
     },
     {
       "code": "CSOPESY",
@@ -1214,7 +1350,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "STDISCM"
+      ]
     },
     {
       "code": "STELEC3",
@@ -1232,7 +1371,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..11",
@@ -1250,7 +1390,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "THS-ST2",
@@ -1270,7 +1411,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "THS-ST3"
+      ]
     },
     {
       "code": "CCINOV8",
@@ -1288,7 +1432,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "STDISCM",
@@ -1308,7 +1453,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "STELEC4",
@@ -1326,7 +1472,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..12",
@@ -1344,7 +1491,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "CSSECDV",
@@ -1364,7 +1512,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PRCCC01",
@@ -1384,7 +1533,10 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": [
+        "PRCCSCI"
+      ]
     },
     {
       "code": "THS-ST3",
@@ -1404,7 +1556,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..13",
@@ -1422,7 +1575,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..14",
@@ -1440,7 +1594,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCC..15",
@@ -1458,7 +1613,8 @@
       "pre": [],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "LCLSTRI",
@@ -1478,7 +1634,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     },
     {
       "code": "PRCCSCI",
@@ -1499,7 +1656,8 @@
       ],
       "softPre": [],
       "coreq": [],
-      "preNotes": ""
+      "preNotes": "",
+      "requiredBy": []
     }
   ]
 }
