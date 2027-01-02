@@ -23,7 +23,7 @@ export interface Facts {
   otherTitles: string[];
   units: number | null;
   nonAcademic: boolean;
-  /** Such as "from ID 119 to ID 125". */
+  /** Such as "ID 119 to 125". */
   span: string;
   /** Codes it had before, codes that replaced it, and codes with the same name that are in use beside it. */
   former: Link[];
@@ -46,7 +46,7 @@ const byNewest = <T extends { program: string; ids: string[] }>(programs: T[]): 
 function spanOf(first: string, last: string): string {
   if (!first) return '';
   const from = first === OLDEST ? `ID ${first} or earlier` : `ID ${first}`;
-  return first === last ? `for ${from}` : `from ${from} to ID ${last}`;
+  return first === last ? from : `${from} to ${last}`;
 }
 const links = (codes: readonly Link[]) => codes.map(({ code, title }): Link => ({ code, title }));
 

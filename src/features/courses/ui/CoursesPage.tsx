@@ -77,7 +77,7 @@ function List({ start }: { start: string }) {
   );
 }
 
-function Row({ course: { code, title, units, unitType, formerCodes, batchIds, programCount } }: { course: CourseItem }) {
+function Row({ course: { code, title, units, unitType, formerCodes, colleges, batchIds, programCount } }: { course: CourseItem }) {
   const details = [...(formerCodes.length ? [`Was ${formerCodes.join(', ')} before`] : []), `${plural(programCount, 'program', 'programs')}, ID ${formatIds(batchIds)}`];
-  return <Box as="li"><CourseRow code={code} title={title} units={units} nonAcademic={unitType === 'non-academic'} details={details} /></Box>;
+  return <Box as="li"><CourseRow code={code} title={title} units={units} nonAcademic={unitType === 'non-academic'} colleges={colleges} details={details} /></Box>;
 }

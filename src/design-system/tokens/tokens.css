@@ -144,6 +144,7 @@
 
   --breakpoint-md: 48rem;
   --breakpoint-lg: 64rem;
+  --container-path: 36rem; /* three course boxes with arrows between them */
 
   /* Motion: three durations, two curves. docs/design/motion.md */
   --transition-duration-quick: 120ms;
@@ -179,6 +180,20 @@
 }
 @utility grid-fill-md {
   grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
+}
+@utility path-columns {
+  /* What comes before, the course, and what comes after. */
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+@utility path-rail {
+  /* The upright part of the arrows of a CoursePath, from the first box to the last, whatever is between them. */
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  li:first-child > * > & { top: calc(var(--spacing-course-h) / 2); }
+  li:last-child > * > & { bottom: auto; height: calc(var(--spacing-course-h) / 2); }
+  li:only-child > * > & { height: 0; }
 }
 @utility popup-fit {
   /* A list that opens from a control: at least as wide, and never taller than the room there is. */

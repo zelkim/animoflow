@@ -8,7 +8,7 @@ interface Named {
   shortName: string;
 }
 /** CCS → "Computer Studies (CCS)", or only the code while its name is not known. */
-function collegeTitle(code: string, known: readonly Named[]): string {
+export function collegeTitle(code: string, known: readonly Named[]): string {
   const name = known.find((c) => c.college === code)?.shortName ?? OWN[code];
   return name ? `${name} (${code})` : code;
 }

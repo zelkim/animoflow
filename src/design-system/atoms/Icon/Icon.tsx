@@ -1,5 +1,5 @@
 import {
-  ArrowUpRight, Check, ChevronDown, CircleAlert, CircleCheck, Copy, Download, GitFork, Info, Layers, LoaderCircle, Maximize, MessageSquare, Minus, Pencil, Plus, Moon, NotebookText, RotateCw, Search, Share2, Sun, Trash2, TriangleAlert, Undo2, Upload, X,
+  ArrowDown, ArrowUpRight, Check, ChevronDown, CircleAlert, CircleCheck, Copy, Download, GitFork, Info, Layers, LoaderCircle, Maximize, MessageSquare, Minus, Pencil, Plus, Moon, NotebookText, RotateCw, Search, Share2, Sun, Trash2, TriangleAlert, Undo2, Upload, X,
 } from 'lucide-react';
 import { cx } from '../../lib/cx';
 import { SUBJECT_ICONS } from '../../lib/subject-icons';
@@ -7,7 +7,7 @@ import { SUBJECT_ICONS } from '../../lib/subject-icons';
 // The whole icon set. Add one here when a component needs it, so names stay consistent.
 const ICONS = {
   ...SUBJECT_ICONS,
-  alert: CircleAlert, check: Check, 'chevron-down': ChevronDown, copy: Copy, external: ArrowUpRight, flow: GitFork, info: Info, layers: Layers,
+  'arrow-down': ArrowDown, alert: CircleAlert, check: Check, 'chevron-down': ChevronDown, copy: Copy, external: ArrowUpRight, flow: GitFork, info: Info, layers: Layers,
   comment: MessageSquare, download: Download, edit: Pencil, share: Share2, trash: Trash2, undo: Undo2, upload: Upload,
   fit: Maximize, loader: LoaderCircle, minus: Minus, plus: Plus, moon: Moon, note: NotebookText, retry: RotateCw, search: Search, success: CircleCheck, sun: Sun, warning: TriangleAlert, x: X,
 };

@@ -12,7 +12,7 @@ Courses on both sides, on one, or on none (says why). Solid arrows: has to be pa
 Code, units and name of each course, and one small line of detail. Names wrap under their box. The legend only explains arrows that are there.
 
 ## Accessibility
-Two named regions with lists. Each item says in words what its arrow means. Arrows are hidden from screen readers. On phones it runs from top to bottom, in the same order.
+Two named regions with lists. Each item says in words what its arrow means. Arrows are hidden from screen readers. In a narrow space it runs from top to bottom, in the same order, and says in words which courses only have to be taken.
 
 ## Not for
 A whole program. Use the flowchart. Courses without an order. Use a list of CourseBox.

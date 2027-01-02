@@ -9,3 +9,4 @@ export type { Marks } from './to-react-flow';
 export { NoFlowchart, Workspace, type WorkspaceHandle } from './Workspace';
 export { ProgramFinder } from './ProgramFinder';
 export { CourseEditor } from './CourseEditor';
+export { collegeIcon, courseIcon, iconOf } from './program-icons';

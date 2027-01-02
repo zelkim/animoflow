@@ -1,14 +1,18 @@
-import { Fragment, useEffect, useState, type ReactNode } from 'react';
-import { AppHeader, AppShell, Box, CourseBox, DataRegion, EmptyState, Heading, Link, Section, ShowMore, Skeleton, Stack, Text } from '@/design-system';
-import { ApiError, getCourse } from '@/shared/animoapi';
-import { formatIds, formatTotal, formatUnits, plural } from '@/shared/format';
+import { Fragment, useEffect, useState } from 'react';
+import { AppHeader, AppShell, Box, CoursePath, DataRegion, EmptyState, Facts as FactList, Heading, Icon, Link, Section, ShowMore, Skeleton, Stack, Text } from '@/design-system';
+import { collegeIcon, courseIcon, iconOf } from '@/flowchart/react';
+import { ApiError, getColleges, getCourse, type ApiCourse } from '@/shared/animoapi';
+import { collegeTitle } from '@/shared/colleges';
+import { formatIds, formatUnits, plural } from '@/shared/format';
 import { coursePath, flowchartPath, LINKS } from '@/shared/navigation';
 import { useResource } from '@/shared/useResource';
 import { factsOf, versionsOf, type Facts, type Link as To, type Opened, type Version } from '../model/facts';
-import { CourseRow } from './CourseRow';
+import { byCollege, eitherOf, otherUnits, takenOf, type Taking } from '../model/usage';
 
 /** How much of each long list is shown at first. */
-const FIRST = { versions: 3, courses: 6, programs: 12 };
+const FIRST = { versions: 3, courses: 6, programs: 4 };
+/** So many programs still fit in one sentence. */
+const FEW = 3;
 /** Most other names differ by a comma or a shortened word. */
 const NAMES = 2;
 const header = <AppHeader links={LINKS} current="/courses" />;
@@ -27,30 +31,53 @@ function Load({ code }: { code: string }) {
   return (
     <Box padding="page" width="reading">
       <DataRegion label="Course" data={data} error={error && { what: 'The course could not be loaded', fault: faultOf(error) }} refreshing={refreshing} onRetry={retry} skeleton={<Skeleton shape="row" count={6} />} empty={null}>
-        {(found) => (found.found ? <Course facts={factsOf(found.value)} versions={versionsOf(found.value)} /> : null)}
+        {(found) => (found.found ? <Course course={found.value} /> : null)}
       </DataRegion>
     </Box>
   );
 }
 
-function Course({ facts, versions }: { facts: Facts; versions: Version[] }) {
-  const { code, title, otherTitles, units, nonAcademic, span, former, later, related, opens, opensSoft, about, programs } = facts;
+function Course({ course }: { course: ApiCourse }) {
+  const facts = factsOf(course);
+  const [usual, ...exceptions] = versionsOf(course);
+  const { code, title, otherTitles, units, nonAcademic, span, former, later, related, programs } = facts;
+  const groups = byCollege(course, programs);
+  // Without the names, the codes still say enough.
+  const colleges = useResource(getColleges, 'colleges').data ?? [];
+  const named = (college: string) => collegeTitle(college, colleges);
+  const either = eitherOf(course);
   return (
     <Stack gap="lg">
-      <Stack gap="xs">
-        <Heading level={1}>{code}</Heading>
-        <Text size="md">{title || 'No title'}</Text>
-        {otherTitles.length > 0 && <Text tone="muted">{`Also printed as ${otherTitles.slice(0, NAMES).join('; ')}${otherTitles.length > NAMES ? `, and ${otherTitles.length - NAMES} more ways` : ''}`}</Text>}
-        <Text tone="muted">{units === null ? 'Units not set' : nonAcademic ? `${formatUnits(units, true)} non-academic units` : formatTotal(units, 0)}</Text>
-        {span && <Text tone="muted">{`On checklists ${span}`}</Text>}
-        <OtherCodes before="Was " codes={former} after=" before" />
-        <OtherCodes before="Now " codes={later} />
-        <OtherCodes before="Also offered as " codes={related} />
+      <Stack gap="md">
+        <Stack direction="row" gap="md" align="start">
+          <Icon name={courseIcon(groups.map((g) => g.college))} size="xl" tone="muted" />
+          <Stack gap="none">
+            <Heading level={1}>{code}</Heading>
+            <Text size="md">{title || 'No title'}</Text>
+            {otherTitles.length > 0 && <Text tone="muted">{`Also printed as ${otherTitles.slice(0, NAMES).join('; ')}${otherTitles.length > NAMES ? `, and ${otherTitles.length - NAMES} more ways` : ''}`}</Text>}
+          </Stack>
+        </Stack>
+        <FactList
+          items={[
+            { label: 'Units', value: formatUnits(units, nonAcademic), detail: otherUnits(course) || (nonAcademic ? 'non-academic' : undefined) },
+            { label: 'Taken', value: takenOf(course) || 'Not known' },
+            { label: 'Programs', value: `${programs.length}`, detail: groups.length > 1 ? `in ${groups.length} colleges` : groups.map((g) => `in ${named(g.college)}`).join('') },
+            { label: 'On checklists', value: span || 'None' },
+          ]}
+        />
+        <Stack gap="xs">
+          {either.length > 0 && <Text>Take this or <Codes codes={either} last="or" />. Their units count once.</Text>}
+          <OtherCodes before="Was " codes={former} after=" before" />
+          <OtherCodes before="Now " codes={later} />
+          <OtherCodes before="Also offered as " codes={related} />
+        </Stack>
       </Stack>
+      <Path facts={facts} usual={usual} />
       <Box>
-        <Required versions={versions} about={about} />
-        <LeadsTo opens={opens} opensSoft={opensSoft} />
-        <Programs programs={programs} />
+        {exceptions.length > 0 && <Exceptions versions={exceptions} />}
+        <Section title="Programs">
+          <Stack gap="lg">{groups.map((g) => <College key={g.college} title={named(g.college)} college={g.college} programs={g.programs} />)}</Stack>
+        </Section>
       </Box>
       <Text tone="muted">This is unofficial. Confirm with your college before you enlist.</Text>
     </Stack>
@@ -63,86 +90,74 @@ function OtherCodes({ before, codes, after = '' }: { before: string; codes: To[]
   return <Text>{before}{codes.map((c, i) => <Fragment key={c.code}>{i > 0 && ', '}<Link href={coursePath(c.code)}>{c.code}</Link></Fragment>)}{after}</Text>;
 }
 
-/** What it requires in every program at once. Programs that agree are together. */
-function Required({ versions, about }: { versions: Version[]; about: Facts['about'] }) {
-  return (
-    <Section title="Required to take">
-      <ShowMore
-        first={FIRST.versions}
-        apart
-        items={versions.map((version) => ({ key: JSON.stringify(version), content: <OneVersion version={version} only={versions.length === 1} about={about} /> }))}
-      />
-    </Section>
-  );
+/** Codes in a sentence: "A, B and C", each leading to its page. */
+function Codes({ codes, last = 'and' }: { codes: string[]; last?: 'and' | 'or' }) {
+  return codes.map((code, i) => <Fragment key={code}>{i > 0 && (i === codes.length - 1 ? ` ${last} ` : ', ')}<Link href={coursePath(code)}>{code}</Link></Fragment>);
 }
 
-function OneVersion({ version: { hard, soft, together, notes, programs }, only, about }: { version: Version; only: boolean; about: Facts['about'] }) {
-  const nothing = hard.length + soft.length + together.length === 0 && !notes;
-  const count = plural(programs.length, 'program', 'programs');
+/** What most programs require, and every course that needs this one. */
+function Path({ facts: { code, title, units, nonAcademic, about, opens, opensSoft }, usual }: { facts: Facts; usual: Version | undefined }) {
+  const required = (codes: string[] = [], soft = false) => codes.map((c) => ({ ...(about.get(c) ?? { code: c }), href: coursePath(c), soft }));
+  const needing = (courses: Opened[], soft: boolean) => courses.map(({ programCount, ids, ...c }) => ({ ...c, href: coursePath(c.code), soft, detail: `${plural(programCount, 'program', 'programs')}, ID ${formatIds(ids)}` }));
   return (
-    <Stack gap="sm">
-      {nothing && <Text>{only ? 'Nothing, in any program. It can be taken right away.' : 'Nothing. It can be taken right away.'}</Text>}
-      <Codes title="Pass first" codes={hard} about={about} />
-      <Codes title="Take first, passing is not needed" codes={soft} about={about} />
-      <Codes title="Take together with" codes={together} about={about} />
-      {notes && <Group title="Also printed on the checklist"><Text>{notes}</Text></Group>}
-      {only ? !nothing && <Text size="xs" tone="muted">{programs.length === 1 ? 'In its only program' : `In all ${count}`}</Text> : (
-        <Group title={`In ${count}`}>
-          <ShowMore layout="flow" first={FIRST.programs} items={programs.map(({ program, ids }) => ({ key: program, content: <Text size="xs" tone="muted">{`${program} (ID ${formatIds(ids)})`}</Text> }))} />
-        </Group>
-      )}
+    <Stack gap="md">
+      <CoursePath
+        first={FIRST.courses}
+        course={{ code, title, units, nonAcademic }}
+        before={[...required(usual?.hard), ...required(usual?.soft, true)]}
+        together={required(usual?.together)}
+        after={[...needing(opens, false), ...needing(opensSoft, true)]}
+        noneBefore={usual?.notes ? 'No other course.' : 'Nothing. It can be taken right away.'}
+        noneAfter="No other course needs it."
+      />
+      {usual?.notes && <Text tone="muted">{`The checklist also says: ${usual.notes}`}</Text>}
     </Stack>
   );
 }
 
-function Codes({ title, codes, about }: { title: string; codes: string[]; about: Facts['about'] }) {
-  if (!codes.length) return null;
-  return <Group title={title}><ShowMore layout="flow" first={FIRST.courses} items={codes.map((code) => ({ key: code, content: <CourseBox {...(about.get(code) ?? { code })} href={coursePath(code)} /> }))} /></Group>;
-}
-
-/** The courses that need it in some program. */
-function LeadsTo({ opens, opensSoft }: { opens: Opened[]; opensSoft: Opened[] }) {
+/** Programs and ID numbers that require something else than most. */
+function Exceptions({ versions }: { versions: Version[] }) {
   return (
-    <Section title="Pre-requisite to">
-      <Stack gap="md">
-        <Courses title="Has to be passed for" items={opens} />
-        <Courses title="Has to be taken for" items={opensSoft} />
-        {opens.length + opensSoft.length === 0 && <Text tone="muted">No other course needs it.</Text>}
-      </Stack>
+    <Section title="Different in some programs" description="The chart shows what is required most often. These require something else.">
+      <ShowMore first={FIRST.versions} apart items={versions.map((v) => ({ key: JSON.stringify(v), content: <Exception version={v} /> }))} />
     </Section>
   );
 }
 
-function Group({ title, children }: { title: string; children: ReactNode }) {
-  return <Stack gap="xs"><Text size="xs" tone="muted">{title}</Text>{children}</Stack>;
-}
-
-function Courses({ title, items }: { title: string; items: Opened[] }) {
-  if (!items.length) return null;
+function Exception({ version: { hard, soft, together, notes, programs } }: { version: Version }) {
+  const names = programs.map(({ program, ids }) => `${program} (ID ${formatIds(ids)})`);
+  const few = names.length <= FEW;
+  const parts = [
+    hard.length > 0 && <>pass <Codes codes={hard} /> first</>,
+    soft.length > 0 && <>take <Codes codes={soft} /> first, passing is not needed</>,
+    together.length > 0 && <>take it together with <Codes codes={together} /></>,
+    notes && `the checklist says "${notes}"`,
+  ].filter(Boolean);
   return (
-    <Group title={title}>
-      <ShowMore
-        first={FIRST.courses}
-        items={items.map(({ programCount, ids, ...course }) => ({ key: course.code, content: <CourseRow {...course} details={[`${plural(programCount, 'program', 'programs')}, ID ${formatIds(ids)}`]} /> }))}
-      />
-    </Group>
+    <Stack gap="xs">
+      <Text>{few ? names.join(', ') : `In ${names.length} programs`}: {parts.length ? parts.map((part, i) => <Fragment key={i}>{i > 0 && '; '}{part}</Fragment>) : 'nothing is required'}</Text>
+      {!few && <ShowMore layout="flow" first={FIRST.courses} items={names.map((name) => ({ key: name, content: <Text size="xs" tone="muted">{name}</Text> }))} />}
+    </Stack>
   );
 }
 
-function Programs({ programs }: { programs: Facts['programs'] }) {
+function College({ title, college, programs }: { title: string; college: string; programs: Taking[] }) {
   return (
-    <Section title="Programs" description="Where this course is on the checklist, and for which ID numbers.">
+    <Section nested title={title} icon={collegeIcon(college)} actions={<Text tone="muted">{plural(programs.length, 'program', 'programs')}</Text>}>
       <ShowMore
         layout="grid"
         first={FIRST.programs}
-        items={programs.map(({ program, name, ids }) => ({
+        items={programs.map(({ program, name, ids, when }) => ({
           key: program,
           content: (
             <Link kind="item" href={flowchartPath(program, ids[0] ?? '')}>
-              <Stack as="span" gap="none">
-                <Text as="span" weight="medium">{program}</Text>
-                <Text as="span" tone="muted">{name}</Text>
-                <Text as="span" size="xs" tone="muted">{`ID ${formatIds(ids)}`}</Text>
+              <Stack as="span" direction="row" gap="md">
+                <Icon name={iconOf(program)} size="lg" tone="muted" />
+                <Stack as="span" gap="none">
+                  <Text as="span" weight="semibold">{program}</Text>
+                  <Text as="span" tone="muted">{name}</Text>
+                  <Text as="span" size="xs" tone="muted">{`${when}, ID ${formatIds(ids)}`}</Text>
+                </Stack>
               </Stack>
             </Link>
           ),

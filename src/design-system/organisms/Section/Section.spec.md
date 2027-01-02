@@ -12,7 +12,7 @@ With or without description, icon and actions. The first section on a page has n
 The title is a few words, the description one sentence. Long titles wrap.
 
 ## Accessibility
-A region named by its title, which is a level 2 heading.
+A region named by its title, which is a level 2 heading, or level 3 when `nested` in another section.
 
 ## Not for
 One object that can be picked, moved or repeated, such as a saved version. Use Panel.

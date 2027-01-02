@@ -91,7 +91,7 @@ export async function getChecklist(program: string, id: string, signal?: AbortSi
 
 /** From the newest checklist that prints them. null when none does. */
 const Units = { units: z.number().nullable(), unitType: z.enum(['academic', 'non-academic', 'optional']).nullable() };
-const Courses = z.object({ total: z.number(), items: z.array(z.object({ ...Units, code: z.string(), title: z.string(), formerCodes: z.array(z.string()), batchIds: z.array(z.string()), programCount: z.number() })) });
+const Courses = z.object({ total: z.number(), items: z.array(z.object({ ...Units, code: z.string(), title: z.string(), formerCodes: z.array(z.string()), colleges: z.array(z.string()), batchIds: z.array(z.string()), programCount: z.number() })) });
 export type CourseItem = z.infer<typeof Courses>['items'][number];
 const OtherCodes = z.array(z.object({ code: z.string(), title: z.string() }));
 const Seen = z.object({ batchId: z.string() });
@@ -104,7 +104,9 @@ const OneCourse = z.object({
   titles: z.array(z.object({ title: z.string() })),
   firstSeen: Seen,
   lastSeen: Seen,
-  programs: z.array(z.object({ program: z.string(), programName: z.string(), batchIds: z.array(z.string()) })),
+  programs: z.array(z.object({ program: z.string(), programName: z.string(), college: z.string(), batchIds: z.array(z.string()) })),
+  /** More than one when its units changed, newest first. */
+  allUnits: z.array(z.object({ ...Units, batchIds: z.array(z.string()) })),
   formerCodes: OtherCodes,
   laterCodes: OtherCodes,
   /** The same name under another code, while both are in use. */
@@ -123,7 +125,9 @@ const OneCourse = z.object({
     coreq: z.array(z.string()),
     preNotes: z.string(),
     checklistCount: z.number(),
-    usedBy: z.array(z.object({ program: z.string(), batchIds: z.array(z.string()) })),
+    /** Take one of them: they are in the same units cell. */
+    sharesUnitsWith: z.array(z.string()),
+    usedBy: z.array(z.object({ program: z.string(), batchIds: z.array(z.string()), terms: z.array(z.object({ year: z.number(), term: z.number() })) })),
   })),
 });
 export type ApiCourse = z.infer<typeof OneCourse>;

@@ -99,3 +99,5 @@ const COLLEGE: Record<string, IconName> = {
   BAGCED: 'school', CCS: 'monitor', CLA: 'library', COL: 'gavel', COS: 'microscope', GCOE: 'wrench', RVRCOB: 'building-2', CLTSOE: 'trending-up',
 };
 export const collegeIcon = (college: string): IconName => COLLEGE[college] ?? 'graduation-cap';
+/** A course belongs to the college that has it. One that several share is for everyone. */
+export const courseIcon = (colleges: readonly string[]): IconName => (colleges.length === 1 ? collegeIcon(colleges[0] ?? '') : 'graduation-cap');
