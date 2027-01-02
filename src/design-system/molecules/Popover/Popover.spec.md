@@ -6,7 +6,7 @@ A few controls that open beside their button.
 Dialog covers the page and asks for a decision. This stays beside what it belongs to, and a click elsewhere closes it.
 
 ## States
-Closed, open, small, large. Long content scrolls inside, and it never leaves the screen.
+Closed, open, small, large, and waiting: its button cannot be pressed until the page is ready. Long content scrolls inside, and it never leaves the screen.
 
 ## Content
 A short title, then the controls. Hide the title only when the button already says the same.

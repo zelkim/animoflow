@@ -1,8 +1,9 @@
 import { Select as Base } from '@base-ui/react/select';
-import { useId, useSyncExternalStore } from 'react';
+import { useId } from 'react';
 import { Icon } from '../../atoms/Icon';
 import type { CourseColor } from '../../lib/course-colors';
 import { cx } from '../../lib/cx';
+import { useReady } from '../../lib/useReady';
 
 export interface SelectOption {
   value: string;
@@ -38,12 +39,10 @@ const styles = {
   },
 };
 const Caveat = () => <span data-caveat aria-hidden="true" className="flex shrink-0 text-warning"><Icon name="warning" size="xs" /></span>;
-const never = () => () => {};
 
 export function Select({ label, value, options, onChange, placeholder = 'Choose one', disabled = false, inline = false, hideLabel = false }: SelectProps) {
   const id = useId();
-  // The page arrives as HTML first. Until its JavaScript runs, nothing would open, so it cannot be pressed.
-  const ready = useSyncExternalStore(never, () => true, () => false);
+  const ready = useReady();
   const chosen = options.find((o) => o.value === value);
   const longest = [placeholder, ...options.map((o) => o.label)].reduce((a, b) => (b.length > a.length ? b : a));
   const fill = chosen?.color ? styles.tint[chosen.color] : chosen?.quiet ? 'bg-transparent hover:bg-field-hover' : 'bg-field hover:bg-field-hover';

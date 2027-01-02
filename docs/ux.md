@@ -20,7 +20,8 @@ Every screen that shows data has five states: **loading, empty, error, overflow,
 | Show small, reversible changes at once. Undo them with a message if saving fails | `useVersion` keeps the change and shows a lasting warning instead, because the work exists nowhere else |
 | Never do that for deleting, submitting or approving | Wait for the answer, `Button` busy |
 | One click, one request. The button keeps its width | Return the promise from `Button onClick` |
-| What someone enters before the page is ready counts | `useEarlyInput`, inside Input, TextArea and Select |
+| What someone enters before the page is ready counts | `useEarlyInput`, inside Input and TextArea |
+| A button that opens something cannot be pressed before it can open | `useReady`, inside Select and Popover |
 | A refused save keeps everything typed, and says why at the top | `Field serverError` and `Notice` |
 
 ## Empty

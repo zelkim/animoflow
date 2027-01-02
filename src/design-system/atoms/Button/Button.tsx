@@ -36,7 +36,8 @@ export function Button({ children, onClick, variant = 'secondary', size = 'md', 
       aria-disabled={pending || undefined}
       className={cx(
         'press relative inline-flex min-w-0 max-w-full items-center justify-center rounded-md border text-sm font-medium',
-        'disabled:cursor-not-allowed disabled:opacity-50 aria-disabled:cursor-progress',
+        // Waiting for the page lasts a moment, so it is not dimmed: that would flash on every visit.
+        'disabled:cursor-not-allowed disabled:not-data-waiting:opacity-50 aria-disabled:cursor-progress',
         styles.variant[variant],
         styles.size[size],
       )}
