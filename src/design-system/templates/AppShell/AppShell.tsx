@@ -13,7 +13,7 @@ export interface AppShellProps {
 
 export function AppShell({ header, children, sidebar, sidebarLabel = 'Sections', fill = false }: AppShellProps) {
   return (
-    <div data-fill={fill || undefined} className={cx('flex min-h-dvh min-w-0 flex-col', fill && 'lg:h-dvh')}>
+    <div data-fill={fill || undefined} className={cx('flex min-h-dvh min-w-0 flex-col max-md:pb-tabbar', fill && 'lg:h-dvh')}>
       <a href="#content" className="sr-only z-50 rounded-md bg-accent px-4 py-2 text-on-accent focus:not-sr-only focus:fixed focus:top-2 focus:left-2">Skip to content</a>
       <header className="sticky top-0 z-20 border-b border-line-faint bg-base lg:h-header">{header}</header>
       <div className="flex min-h-0 min-w-0 flex-1 flex-col lg:flex-row">

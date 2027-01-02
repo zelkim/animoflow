@@ -1,11 +1,13 @@
-/** The links in the header of every page. */
+/** The links in the header of every page. On phones they are a bar at the bottom, which has room for four. */
 export const LINKS = [
-  { label: 'Programs', href: '/' },
-  { label: 'Courses', href: '/courses' },
-  { label: 'My Flowcharts', href: '/mine' },
-  { label: 'Submit', href: '/submit' },
-  { label: 'Design', href: '/design' },
-];
+  { label: 'Programs', href: '/', icon: 'graduation-cap' },
+  { label: 'Courses', href: '/courses', icon: 'book-open' },
+  { label: 'My Flowcharts', href: '/mine', icon: 'flow' },
+  // Left out for now. The feature still works: "Suggest a correction" on a flowchart leads to it.
+  // { label: 'Submit', href: '/submit', icon: 'upload' },
+  // The component gallery is for us, so the real site does not link to it.
+  ...(import.meta.env.DEV ? [{ label: 'Design', href: '/design', icon: 'brush' } as const] : []),
+] as const;
 const query = (values: Record<string, string>) => Object.entries(values).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
 export const flowchartPath = (program: string, id: string) => `/flowchart?${query({ program, id })}`;
 export const newVersionPath = (program: string, id: string) => `/mine/edit?${query({ program, id })}`;

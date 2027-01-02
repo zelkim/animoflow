@@ -90,6 +90,7 @@
   --spacing-course-w: 9rem;
   --spacing-course-h: 2.25rem;
   --spacing-header: 3.5rem;
+  --spacing-tabbar: 3.5rem; /* the links at the bottom of a phone */
   --spacing-sidebar: 15rem;
   --spacing-side: 20rem;
   --spacing-dialog: 30rem;
@@ -224,6 +225,8 @@
   /* The scrollbar always has its room, so nothing jumps when a page grows long enough to scroll. Its track is invisible.
      A page that fills the window never scrolls by itself and would only show an empty strip. */
   html:not(:has([data-fill])) { overflow-y: scroll; }
+  /* What gets the focus stops above the bar at the bottom of a phone, and below the header. */
+  @media (width < 48rem) { html { scroll-padding: var(--spacing-header) 0 calc(var(--spacing-tabbar) + 0.5rem); } }
   body { background: var(--color-base); color: var(--color-ink); font-size: var(--text-md); line-height: 1.5rem; font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; caret-color: var(--color-accent); scrollbar-color: var(--color-raised) transparent; }
   ::selection { background: var(--color-accent); color: var(--color-on-accent); }
   h1, h2, h3, h4 { text-wrap: balance; }
