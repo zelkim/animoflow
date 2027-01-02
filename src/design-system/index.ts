@@ -44,3 +44,5 @@ export * from './molecules/Popover';
 export * from './organisms/BadgePicker';
 export * from './molecules/LinkCard';
 export * from './molecules/ShowMore';
+export * from './molecules/Facts';
+export * from './organisms/CoursePath';

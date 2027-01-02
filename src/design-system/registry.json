@@ -306,5 +306,19 @@
     "summary": "A list that shows its first few items, and the rest on request.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "Facts",
+    "level": "molecules",
+    "summary": "A few short facts about one thing, each under its label.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "CoursePath",
+    "level": "organisms",
+    "summary": "What comes before a course and after it, as a small flowchart.",
+    "public": true,
+    "content": true
   }
 ]

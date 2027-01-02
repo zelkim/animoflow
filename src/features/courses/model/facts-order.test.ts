@@ -9,7 +9,7 @@ it('[B1] programs that still have it come first, then by name', () => {
   expect(factsOf(printed(used('OLD', '119'), used('B', '125'), used('A', '125'), used('MID', '121'))).programs.map((p) => p.program)).toEqual(['A', 'B', 'MID', 'OLD']);
 });
 it('[B2] the first ID is the lowest of all its programs, not of the last one listed', () => {
-  expect(factsOf(printed(used('A', '125', '119'), used('B', '124', '122'))).span).toBe('from ID 119 to ID 125');
+  expect(factsOf(printed(used('A', '125', '119'), used('B', '124', '122'))).span).toBe('ID 119 to 125');
 });
 it('[B3] an academic course is not called non-academic', () => {
   expect(factsOf(printed(used('A', '125'))).nonAcademic).toBe(false);

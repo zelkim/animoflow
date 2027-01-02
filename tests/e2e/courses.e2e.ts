@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { api, violations } from './api';
+import { api, contract, violations } from './api';
 
 const results = (page: Page) => page.getByRole('list', { name: 'Courses' }).getByRole('link');
 
@@ -32,13 +32,13 @@ test('[B3] a course page tells what it needs, what it leads to, where it is used
   await api(page);
   await page.goto('/course?code=CCPROG2&program=BSCS-ST&id=123');
   await expect(page.getByText('Programming with Structured Data Types').first()).toBeVisible();
-  await expect(page.getByText('3 units', { exact: true })).toBeVisible();
-  await expect(page.getByText('On checklists from ID 119 to ID 125')).toBeVisible();
-  const needs = page.getByRole('region', { name: 'Required to take' });
+  await expect(page.getByRole('definition').filter({ hasText: /^3$/ })).toBeVisible();
+  await expect(page.getByText('ID 119 to 125', { exact: true })).toBeVisible();
+  const needs = page.getByRole('region', { name: 'Before this course' });
   await expect(needs.getByRole('link', { name: 'CCPROG1, Logic Formulation and Introductory Programming, 3 units', exact: true })).toBeVisible();
-  await expect(needs).toContainText('In all 6 programs');
+  await expect(page.getByText('Year 1, Term 2', { exact: true }).first()).toBeVisible();
   await expect(needs.getByRole('combobox')).toHaveCount(0);
-  const leads = page.getByRole('region', { name: 'Pre-requisite to' });
+  const leads = page.getByRole('region', { name: 'After this course' });
   await expect(leads.getByRole('listitem')).toHaveCount(3);
   await expect(page.getByRole('region', { name: 'Programs' }).getByRole('link', { name: /^BSCS-ST/ })).toHaveAttribute('href', '/flowchart?program=BSCS-ST&id=125');
   await leads.getByRole('link', { name: /^CCPROG3/ }).click();
@@ -57,10 +57,12 @@ test('[B7] a course in very many programs lists some of them, and the rest on re
   await api(page);
   await page.goto('/course?code=FDNACCT&program=BSA&id=123');
   const programs = page.getByRole('region', { name: 'Programs' });
-  await expect(programs.getByRole('link')).toHaveCount(12);
-  await programs.getByRole('button', { name: 'View 148 more' }).click();
-  await expect(programs.getByRole('link')).toHaveCount(160);
-  await expect(programs.getByRole('link').nth(12)).toBeFocused();
+  const arts = programs.getByRole('region', { name: /^Liberal Arts \(CLA\)/ });
+  const total = JSON.parse(contract('course-FDNACCT')).programs.filter((p: { college: string }) => p.college === 'CLA').length;
+  await expect(arts.getByRole('link')).toHaveCount(4);
+  await arts.getByRole('button', { name: `View ${total - 4} more` }).click();
+  await expect(arts.getByRole('link')).toHaveCount(total);
+  await expect(arts.getByRole('link').nth(4)).toBeFocused();
 });
 
 for (const [name, viewport] of [['phone', { width: 375, height: 812 }], ['desktop', { width: 1280, height: 800 }]] as const)

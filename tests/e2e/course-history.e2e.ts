@@ -5,10 +5,10 @@ test('[B1] a renamed course leads to its old code, and the old code back to it',
   await api(page);
   await page.goto('/course?code=ACCREME');
   await expect(page.getByText('Was ACCTREM before')).toBeVisible();
-  await expect(page.getByText('On checklists from ID 116 to ID 117')).toBeVisible();
+  await expect(page.getByText('ID 116 to 117', { exact: true })).toBeVisible();
   await page.getByRole('link', { name: 'ACCTREM', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('ACCTREM');
-  await expect(page.getByText('On checklists for ID 115 or earlier')).toBeVisible();
+  await expect(page.getByText('ID 115 or earlier', { exact: true })).toBeVisible();
   await expect(page.getByText('Now ACCREME')).toBeVisible();
   await page.getByRole('link', { name: 'ACCREME', exact: true }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('ACCREME');
@@ -19,7 +19,7 @@ test('[B2] a code that shares its name with another is offered beside it, and a 
   await expect(page.getByText('Also offered as LBYC121')).toBeVisible();
   await expect(page.getByText(/^(Was|Now) /)).toHaveCount(0);
   await page.goto('/course?code=CCPROG2&program=BSCS-ST&id=123');
-  await expect(page.getByText('3 units', { exact: true })).toBeVisible();
+  await expect(page.getByRole('definition').filter({ hasText: /^3$/ })).toBeVisible();
   await expect(page.getByText(/^(Was|Now|Also offered as) /)).toHaveCount(0);
 });
 test('[B3] the list shows the code a course had before', async ({ page }) => {

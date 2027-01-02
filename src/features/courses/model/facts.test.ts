@@ -17,11 +17,11 @@ it('[B2] takes the name and units of the newest checklist, and keeps the other n
   expect([facts.title, facts.units, facts.nonAcademic, facts.otherTitles]).toEqual(['New', 4, true, ['Old']]);
 });
 it('[B3] says from which ID to which it is on checklists, and that it may be older than the oldest we have', () => {
-  expect([factsOf(course(variant({ usedBy: [used('A', '126', '124')] }))).span, factsOf(course(variant({ usedBy: [used('A', '115', '120')] }))).span]).toEqual(['from ID 124 to ID 126', 'from ID 115 or earlier to ID 120']);
+  expect([factsOf(course(variant({ usedBy: [used('A', '126', '124')] }))).span, factsOf(course(variant({ usedBy: [used('A', '115', '120')] }))).span]).toEqual(['ID 124 to 126', 'ID 115 or earlier to 120']);
 });
 it('[B4] reads a real course', () => {
   const facts = factsOf(contract('course-CSMATH1'));
-  expect([facts.title, facts.units, facts.span, facts.programs.find((p) => p.program === 'BSCS-ST')?.ids]).toEqual(['Differential Calculus for Computer Science Students', 3, 'from ID 119 to ID 125', ['125', '124', '123', '122', '121', '120', '119']]);
+  expect([facts.title, facts.units, facts.span, facts.programs.find((p) => p.program === 'BSCS-ST')?.ids]).toEqual(['Differential Calculus for Computer Science Students', 3, 'ID 119 to 125', ['125', '124', '123', '122', '121', '120', '119']]);
 });
 it('[B5] reads what a real course requires in all its programs', () => {
   expect(versionsOf(contract('course-CCPROG2')).map((v) => [v.hard, v.soft, v.together, v.programs.length])).toEqual([[['CCPROG1'], [], [], 6]]);

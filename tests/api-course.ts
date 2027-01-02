@@ -9,7 +9,8 @@ interface Variant {
   coreq?: string[];
   preNotes?: string;
   checklistCount?: number;
-  usedBy: { program: string; batchIds: string[] }[];
+  sharesUnitsWith?: string[];
+  usedBy: { program: string; batchIds: string[]; terms?: { year: number; term: number }[] }[];
 }
 /** A course as animoAPI answers it. What animoAPI sums up over all checklists is summed up here the same way. */
 export function apiCourse(variants: Variant[], more: object = {}): ApiCourse {
@@ -21,9 +22,9 @@ export function apiCourse(variants: Variant[], more: object = {}): ApiCourse {
   return {
     code: 'X', units: newest ? (newest.units ?? 3) : null, unitType: newest ? (newest.unitType ?? 'academic') : null, title: names[0]?.title ?? '', titles: names,
     firstSeen: { batchId: ids(used)[0] ?? '' }, lastSeen: { batchId: ids(used).at(-1) ?? '' },
-    programs: [...new Set(used.map((u) => u.program))].map((program) => ({ program, programName: `Bachelor of Science in ${program}`, batchIds: ids(used.filter((u) => u.program === program)) })),
-    formerCodes: [], laterCodes: [], relatedCodes: [], requiredBy: [], requires: [],
-    variants: variants.map((v) => ({ title: 'Name', units: 3, unitType: 'academic', pre: [], softPre: [], coreq: [], preNotes: '', checklistCount: ids(v.usedBy).length, ...v })),
+    programs: [...new Set(used.map((u) => u.program))].map((program) => ({ program, programName: `Bachelor of Science in ${program}`, college: 'CCS', batchIds: ids(used.filter((u) => u.program === program)) })),
+    formerCodes: [], laterCodes: [], relatedCodes: [], requiredBy: [], requires: [], allUnits: [],
+    variants: variants.map((v) => ({ title: 'Name', units: 3, unitType: 'academic', pre: [], softPre: [], coreq: [], preNotes: '', checklistCount: ids(v.usedBy).length, sharesUnitsWith: [], ...v, usedBy: v.usedBy.map((u) => ({ terms: [], ...u })) })),
     ...more,
   } as unknown as ApiCourse;
 }

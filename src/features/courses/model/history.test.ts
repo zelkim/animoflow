@@ -21,7 +21,7 @@ it('[I1] a course that was never renamed has no other codes', () => {
   expect([former, later, related]).toEqual([[], [], []]);
 });
 it('[B3] one ID number is not written as a span, and our oldest may not be the first', () => {
-  expect([on('119').span, on('115').span, on('115', '117').span, real('ACCREME').span]).toEqual(['for ID 119', 'for ID 115 or earlier', 'from ID 115 or earlier to ID 117', 'from ID 116 to ID 117']);
+  expect([on('119').span, on('115').span, on('115', '117').span, real('ACCREME').span]).toEqual(['ID 119', 'ID 115 or earlier', 'ID 115 or earlier to 117', 'ID 116 to 117']);
 });
 it('[B4] programs are named without their degree, double degrees too', () => {
   expect(named('Bachelor of Science in Computer Science Major in Software Technology')).toBe('Computer Science Major in Software Technology');

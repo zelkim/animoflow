@@ -13,10 +13,10 @@ const keptOnce = (old: unknown, now: unknown) => {
 test('[B1] what a course leads to is shown for all programs, without choosing one', async ({ page }) => {
   await api(page);
   await page.goto('/course?code=CCPROG2');
-  const leads = region(page, 'Pre-requisite to');
+  const leads = region(page, 'After this course');
   await expect(leads.getByRole('link', { name: /^CCINFOM/ })).toContainText('6 programs, ID 119–125');
   await expect(leads.getByRole('link', { name: /^CCDSALG/ })).toContainText('Data Structures and Algorithms');
-  await expect(leads.getByText('Has to be taken for')).toBeVisible();
+  await expect(leads.getByRole('listitem').filter({ hasText: 'CCDSALG' })).toContainText('Needs this course taken');
   await expect(page.getByRole('combobox')).toHaveCount(0);
 });
 test('[B2] courses look like on a flowchart: the same box, in the same size', async ({ page }) => {
@@ -38,15 +38,15 @@ test('[B3] answers kept from before units are asked for again, so the boxes have
     '/v1/courses': keptOnce({ ...list, items: withoutUnits(list.items) }, list),
   });
   await page.goto('/course?code=CCPROG2');
-  await expect(region(page, 'Required to take').getByRole('link', { name: 'CCPROG1, Logic Formulation and Introductory Programming, 3 units', exact: true })).toBeVisible();
-  await expect(region(page, 'Pre-requisite to').getByRole('link', { name: /^CCINFOM, 3 units/ })).toBeVisible();
+  await expect(region(page, 'Before this course').getByRole('link', { name: 'CCPROG1, Logic Formulation and Introductory Programming, 3 units', exact: true })).toBeVisible();
+  await expect(region(page, 'After this course').getByRole('link', { name: /^CCINFOM, Information Management, 3 units/ })).toBeVisible();
   await page.goto('/courses');
   await expect(page.getByRole('list', { name: 'Courses' }).getByRole('link', { name: /^ABPSYCH, 3 units/ })).toBeVisible();
 });
 test('[B4] a course that leads nowhere says so', async ({ page }) => {
   await api(page, { '/v1/courses/LAST': () => ({ body: JSON.stringify({ ...JSON.parse(contract('course-CCPROG2')), code: 'LAST', requiredBy: [] }) }) });
   await page.goto('/course?code=LAST');
-  await expect(region(page, 'Pre-requisite to').getByText('No other course needs it.')).toBeVisible();
+  await expect(region(page, 'After this course').getByText('No other course needs it.')).toBeVisible();
 });
 for (const [name, viewport] of [['phone', { width: 320, height: 700 }], ['desktop', { width: 1280, height: 800 }]] as const)
   test(`[B5] the boxes fit a ${name} and have no accessibility violations, in the list and on a course page`, async ({ page }) => {
