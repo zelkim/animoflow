@@ -1,11 +1,12 @@
 {
-  "total": 203,
+  "total": 252,
   "items": [
     {
       "program": "AB-CAM",
       "name": "Bachelor of Arts in Communication Arts",
       "shortName": "Communication Arts",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -25,6 +26,7 @@
       "name": "Bachelor of Arts in Development Studies",
       "shortName": "Development Studies",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -45,8 +47,35 @@
       "name": "Bachelor of Arts in Development Studies (Fast Track)",
       "shortName": "Development Studies (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
+      ]
+    },
+    {
+      "program": "AB-ECM",
+      "name": "Bachelor of Arts in Economics",
+      "shortName": "Economics",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AB-ECM (Fast Track)",
+      "name": "Bachelor of Arts in Economics (Fast Track)",
+      "shortName": "Economics (Fast Track)",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
       ]
     },
     {
@@ -54,6 +83,7 @@
       "name": "Bachelor of Arts in History",
       "shortName": "History",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -74,6 +104,7 @@
       "name": "Bachelor of Arts in History (Fast Track)",
       "shortName": "History (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -83,6 +114,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies",
       "shortName": "International Studies Major in American Studies",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -101,6 +133,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies (Fast Track)",
       "shortName": "International Studies Major in American Studies (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -110,6 +143,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies",
       "shortName": "International Studies Major in Chinese Studies",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -128,6 +162,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies (Fast Track)",
       "shortName": "International Studies Major in Chinese Studies (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -137,6 +172,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies",
       "shortName": "International Studies Major in European Studies",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -157,6 +193,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies (Fast Track)",
       "shortName": "International Studies Major in European Studies (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -166,6 +203,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies",
       "shortName": "International Studies Major in Japanese Studies",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -184,6 +222,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies (Fast Track)",
       "shortName": "International Studies Major in Japanese Studies (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -193,6 +232,7 @@
       "name": "Bachelor of Arts in Literature",
       "shortName": "Literature",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -204,6 +244,7 @@
       "name": "Bachelor of Arts in Organizational Communication",
       "shortName": "Organizational Communication",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -223,6 +264,7 @@
       "name": "Bachelor of Arts in Organizational Communication (Fast Track)",
       "shortName": "Organizational Communication (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -232,6 +274,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -252,6 +295,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development (Fast Track)",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -261,6 +305,7 @@
       "name": "Bachelor of Arts in Philosophy and Artificial Intelligence",
       "shortName": "Philosophy and Artificial Intelligence",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "125",
         "126"
@@ -271,6 +316,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media",
       "shortName": "Philippine Studies Major in Filipino in Mass Media",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -288,6 +334,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media (Fast Track)",
       "shortName": "Philippine Studies Major in Filipino in Mass Media (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -297,6 +344,7 @@
       "name": "Bachelor of Arts in Philosophy",
       "shortName": "Philosophy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -317,6 +365,7 @@
       "name": "Bachelor of Arts in Philosophy (Fast Track)",
       "shortName": "Philosophy (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -326,6 +375,7 @@
       "name": "Bachelor of Arts in Political Science",
       "shortName": "Political Science",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -346,6 +396,7 @@
       "name": "Bachelor of Arts in Political Science (Fast Track)",
       "shortName": "Political Science (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -355,6 +406,7 @@
       "name": "Bachelor of Arts in Psychology",
       "shortName": "Psychology",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -374,6 +426,7 @@
       "name": "Bachelor of Arts in Psychology (Fast Track)",
       "shortName": "Psychology (Fast Track)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118"
       ]
@@ -383,6 +436,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies",
       "shortName": "Southeast Asian Studies",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118",
         "119",
@@ -400,6 +454,7 @@
       "name": "Bachelor of Arts in Sociology",
       "shortName": "Sociology",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "119",
         "120",
@@ -416,6 +471,7 @@
       "name": "Bachelor of Arts in Sports Studies",
       "shortName": "Sports Studies",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -436,6 +492,7 @@
       "name": "Bachelor of Arts in English Language Studies",
       "shortName": "English Language Studies",
       "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
       "batchIds": [
         "118",
         "119",
@@ -452,6 +509,7 @@
       "name": "Bachelor of Arts in Literature Major in Literature Across the Professions",
       "shortName": "Literature Major in Literature Across the Professions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "119",
         "126"
@@ -462,6 +520,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing",
       "shortName": "Literature Major in Creative Writing",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118",
         "119",
@@ -479,6 +538,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies",
       "shortName": "Literature Major in Literary and Cultural Studies",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118",
         "119",
@@ -496,12 +556,207 @@
       "name": "Bachelor of Science in Advertising Management",
       "shortName": "Advertising Management",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "119",
         "120",
         "121",
         "122",
         "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-ADV",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Advertising Management",
+      "shortName": "Applied Economics Major in Financial Economics and Advertising Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-APC",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Applied Economics Major in Financial Economics and Applied Corporate Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-BSA",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Accountancy",
+      "shortName": "Applied Economics Major in Financial Economics and Accountancy",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-FIN",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Applied Economics Major in Financial Economics and Management of Financial Institutions",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-LGL",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Legal Management",
+      "shortName": "Applied Economics Major in Financial Economics and Legal Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-MGT",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Business Management",
+      "shortName": "Applied Economics Major in Financial Economics and Business Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-MKT",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Marketing Management",
+      "shortName": "Applied Economics Major in Financial Economics and Marketing Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-ADV",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Advertising Management",
+      "shortName": "Applied Economics Major in Industrial Economics and Advertising Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-APC",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Applied Economics Major in Industrial Economics and Applied Corporate Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-BSA",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Accountancy",
+      "shortName": "Applied Economics Major in Industrial Economics and Accountancy",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-FIN",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Applied Economics Major in Industrial Economics and Management of Financial Institutions",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-LGL",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Legal Management",
+      "shortName": "Applied Economics Major in Industrial Economics and Legal Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-MGT",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Business Management",
+      "shortName": "Applied Economics Major in Industrial Economics and Business Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-MKT",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Marketing Management",
+      "shortName": "Applied Economics Major in Industrial Economics and Marketing Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
         "125"
       ]
     },
@@ -510,12 +765,14 @@
       "name": "Bachelor of Science in Applied Corporate Management",
       "shortName": "Applied Corporate Management",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "119",
         "120",
         "121",
         "122",
         "123",
+        "124",
         "125"
       ]
     },
@@ -524,6 +781,7 @@
       "name": "Bachelor of Early Childhood Education",
       "shortName": "Early Childhood Education",
       "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
       "batchIds": [
         "118",
         "119",
@@ -540,6 +798,7 @@
       "name": "Bachelor of Early Childhood Education (Laguna Campus)",
       "shortName": "Early Childhood Education (Laguna Campus)",
       "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
       "batchIds": [
         "120",
         "121",
@@ -548,10 +807,11 @@
       ]
     },
     {
-      "program": "BHUMSRV",
-      "name": "Bachelor of Human Services",
-      "shortName": "Human Services",
-      "college": "BAGCED",
+      "program": "BHBIO",
+      "name": "Bachelor of Science in Human Biology",
+      "shortName": "Human Biology",
+      "college": "COS",
+      "collegeName": "College of Science",
       "batchIds": [
         "121",
         "122",
@@ -561,10 +821,122 @@
       ]
     },
     {
+      "program": "BHBIOS",
+      "name": "Bachelor of Science in Human Biology",
+      "shortName": "Human Biology",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "124"
+      ]
+    },
+    {
+      "program": "BHUMSRV",
+      "name": "Bachelor of Human Services",
+      "shortName": "Human Services",
+      "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BPMPH",
+      "name": "Bachelor of Science in Premed Physics",
+      "shortName": "Premed Physics",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "BPMPHS",
+      "name": "Bachelor of Science in Premed Physics",
+      "shortName": "Premed Physics",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "BS-AEF",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics",
+      "shortName": "Applied Economics Major in Financial Economics",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BS-AEF (Fast Track)",
+      "name": "Bachelor of Science in Applied Economics Major in Financial Economics (Fast Track)",
+      "shortName": "Applied Economics Major in Financial Economics (Fast Track)",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "BS-AEI",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics",
+      "shortName": "Applied Economics Major in Industrial Economics",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BS-AEI (Fast Track)",
+      "name": "Bachelor of Science in Applied Economics Major in Industrial Economics (Fast Track)",
+      "shortName": "Applied Economics Major in Industrial Economics (Fast Track)",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "BS-AEL",
+      "name": "Bachelor of Science in Applied Economics and Master of Science in Economics",
+      "shortName": "Applied Economics and Master of Science in Economics",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121"
+      ]
+    },
+    {
       "program": "BS-PSYC",
       "name": "Bachelor of Science in Psychology",
       "shortName": "Psychology",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -585,6 +957,7 @@
       "name": "Bachelor of Science in Psychology (BSPSYCS)",
       "shortName": "Psychology (BSPSYCS)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "124"
       ]
@@ -594,12 +967,148 @@
       "name": "Bachelor of Science in Accountancy",
       "shortName": "Accountancy",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "119",
         "120",
         "121",
         "122",
         "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSABIO",
+      "name": "Bachelor of Science in Animal Biology",
+      "shortName": "Animal Biology",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSAPHS",
+      "name": "Bachelor of Science in Applied Physics",
+      "shortName": "Applied Physics",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "BSBCH",
+      "name": "Bachelor of Science in Biochemistry",
+      "shortName": "Biochemistry",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSBIO-MBB",
+      "name": "Bachelor of Science in Biology Major in Molecular Biology and Biotechnology",
+      "shortName": "Biology Major in Molecular Biology and Biotechnology",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSBIO-MED",
+      "name": "Bachelor of Science in Biology Major in Medical Biology",
+      "shortName": "Biology Major in Medical Biology",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSBIO-MEDS",
+      "name": "Bachelor of Science in Biology Major in Medical Biology",
+      "shortName": "Biology Major in Medical Biology",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "124"
+      ]
+    },
+    {
+      "program": "BSBIO-SEC",
+      "name": "Bachelor of Science in Biology Major in Systematics and Ecology",
+      "shortName": "Biology Major in Systematics and Ecology",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSCHY",
+      "name": "Bachelor of Science in Chemistry",
+      "shortName": "Chemistry",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSCHY-BUS",
+      "name": "Bachelor of Science in Chemistry Minor in Business Studies",
+      "shortName": "Chemistry Minor in Business Studies",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSCHYFSS",
+      "name": "Bachelor of Science in Chemistry Major in Food Science",
+      "shortName": "Chemistry Major in Food Science",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
         "125"
       ]
     },
@@ -608,6 +1117,7 @@
       "name": "Bachelor of Science in Computer Science",
       "shortName": "Computer Science",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "123",
         "124",
@@ -619,6 +1129,7 @@
       "name": "Bachelor of Science in Computer Science Major in Computer Systems Engineering",
       "shortName": "Computer Science Major in Computer Systems Engineering",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "119",
         "120",
@@ -634,6 +1145,7 @@
       "name": "Bachelor of Science in Computer Science Major in Network and Information Security",
       "shortName": "Computer Science Major in Network and Information Security",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "119",
         "120",
@@ -649,6 +1161,7 @@
       "name": "Bachelor of Science in Computer Science Major in Software Technology",
       "shortName": "Computer Science Major in Software Technology",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "119",
         "120",
@@ -664,6 +1177,7 @@
       "name": "Bachelor of Secondary Education Major in English",
       "shortName": "Secondary Education Major in English",
       "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
       "batchIds": [
         "118",
         "119",
@@ -680,6 +1194,7 @@
       "name": "Bachelor of Secondary Education Major in Mathematics",
       "shortName": "Secondary Education Major in Mathematics",
       "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
       "batchIds": [
         "118",
         "119",
@@ -696,6 +1211,7 @@
       "name": "Bachelor of Secondary Education Major in Science with Specialization in Biology",
       "shortName": "Secondary Education Major in Science with Specialization in Biology",
       "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
       "batchIds": [
         "118",
         "119",
@@ -712,6 +1228,7 @@
       "name": "Bachelor of Secondary Education Major in Science with Specialization in Chemistry",
       "shortName": "Secondary Education Major in Science with Specialization in Chemistry",
       "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
       "batchIds": [
         "118",
         "119",
@@ -728,6 +1245,7 @@
       "name": "Bachelor of Secondary Education Major in Science with Specialization in Physics",
       "shortName": "Secondary Education Major in Science with Specialization in Physics",
       "college": "BAGCED",
+      "collegeName": "Br. Andrew Gonzalez FSC College of Education",
       "batchIds": [
         "118",
         "119",
@@ -744,6 +1262,7 @@
       "name": "Bachelor of Science in Interactive Entertainment Major in Game Art and Design",
       "shortName": "Interactive Entertainment Major in Game Art and Design",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "119",
         "120",
@@ -759,6 +1278,7 @@
       "name": "Bachelor of Science in Interactive Entertainment Major in Game Development",
       "shortName": "Interactive Entertainment Major in Game Development",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "119",
         "120",
@@ -774,6 +1294,7 @@
       "name": "Bachelor of Science in Information Security",
       "shortName": "Information Security",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "125"
       ]
@@ -783,6 +1304,7 @@
       "name": "Bachelor of Science in Information Systems",
       "shortName": "Information Systems",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "119",
         "120",
@@ -798,6 +1320,7 @@
       "name": "Bachelor of Science in Information Technology",
       "shortName": "Information Technology",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "119",
         "120",
@@ -813,6 +1336,7 @@
       "name": "Bachelor of Science in Information Technology (Challenge Based Learning)",
       "shortName": "Information Technology (Challenge Based Learning)",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "125"
       ]
@@ -822,6 +1346,7 @@
       "name": "Bachelor of Science in Management Accounting with Specialization in Business Analytics",
       "shortName": "Management Accounting with Specialization in Business Analytics",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "125"
       ]
@@ -831,9 +1356,104 @@
       "name": "Bachelor of Science in Computer Science and Master of Science in Computer Science (Straight)",
       "shortName": "Computer Science and Master of Science in Computer Science (Straight)",
       "college": "CCS",
+      "collegeName": "College of Computer Studies",
       "batchIds": [
         "119",
         "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSMTH-BAP",
+      "name": "Bachelor of Science in Mathematics with Specialization in Business Application",
+      "shortName": "Mathematics with Specialization in Business Application",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSMTH-CAP",
+      "name": "Bachelor of Science in Mathematics with Specialization in Computer Application",
+      "shortName": "Mathematics with Specialization in Computer Application",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSPHY-ECO",
+      "name": "Bachelor of Science in Physics Minor in Economics",
+      "shortName": "Physics Minor in Economics",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "BSPHY-FIN",
+      "name": "Bachelor of Science in Physics Minor in Finance",
+      "shortName": "Physics Minor in Finance",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "BSPHY-MI",
+      "name": "Bachelor of Science in Physics with Specialization in Medical Instrumentation",
+      "shortName": "Physics with Specialization in Medical Instrumentation",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "BSPHY-MS",
+      "name": "Bachelor of Science in Physics with Specialization in Material Science",
+      "shortName": "Physics with Specialization in Material Science",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "BSSTT",
+      "name": "Bachelor of Science in Statistics Major in Actuarial Science",
+      "shortName": "Statistics Major in Actuarial Science",
+      "college": "COS",
+      "collegeName": "College of Science",
+      "batchIds": [
         "121",
         "122",
         "123",
@@ -846,6 +1466,7 @@
       "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Advertising Management",
       "shortName": "Communication Arts and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -864,6 +1485,7 @@
       "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Applied Corporate Management",
       "shortName": "Communication Arts and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -881,6 +1503,7 @@
       "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Accountancy",
       "shortName": "Communication Arts and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -895,6 +1518,7 @@
       "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Entrepreneurship",
       "shortName": "Communication Arts and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -913,6 +1537,7 @@
       "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Communication Arts and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -932,6 +1557,7 @@
       "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Legal Management",
       "shortName": "Communication Arts and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -950,6 +1576,7 @@
       "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Business Management",
       "shortName": "Communication Arts and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -968,6 +1595,7 @@
       "name": "Bachelor of Arts in Communication Arts and Bachelor of Science in Marketing Management",
       "shortName": "Communication Arts and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -985,6 +1613,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Advertising Management",
       "shortName": "Literature Major in Creative Writing and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -999,6 +1628,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Applied Corporate Management",
       "shortName": "Literature Major in Creative Writing and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -1012,6 +1642,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Accountancy",
       "shortName": "Literature Major in Creative Writing and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118",
         "119",
@@ -1026,6 +1657,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Entrepreneurship",
       "shortName": "Literature Major in Creative Writing and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -1039,6 +1671,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Literature Major in Creative Writing and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -1053,6 +1686,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Legal Management",
       "shortName": "Literature Major in Creative Writing and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "119",
         "120",
@@ -1068,6 +1702,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Business Management",
       "shortName": "Literature Major in Creative Writing and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -1081,6 +1716,7 @@
       "name": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Marketing Management",
       "shortName": "Literature Major in Creative Writing and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118",
         "119",
@@ -1097,6 +1733,7 @@
       "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Advertising Management",
       "shortName": "Development Studies and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1116,6 +1753,7 @@
       "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Applied Corporate Management",
       "shortName": "Development Studies and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1131,6 +1769,7 @@
       "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Accountancy",
       "shortName": "Development Studies and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1146,6 +1785,7 @@
       "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Entrepreneurship",
       "shortName": "Development Studies and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1164,6 +1804,7 @@
       "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Development Studies and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1182,6 +1823,7 @@
       "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Legal Management",
       "shortName": "Development Studies and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1200,6 +1842,7 @@
       "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Business Management",
       "shortName": "Development Studies and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1217,6 +1860,7 @@
       "name": "Bachelor of Arts in Development Studies and Bachelor of Science in Marketing Management",
       "shortName": "Development Studies and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1232,16 +1876,116 @@
       ]
     },
     {
+      "program": "ECM-ADV",
+      "name": "Bachelor of Arts Major in Economics and Bachelor of Science in Advertising Management",
+      "shortName": "Economics and Advertising Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-APC",
+      "name": "Bachelor of Arts Major in Economics and Bachelor of Science in Applied Corporate Management",
+      "shortName": "Economics and Applied Corporate Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-BSA",
+      "name": "Bachelor of Arts Major in Economics and Bachelor of Science in Accountancy",
+      "shortName": "Economics and Accountancy",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-FIN",
+      "name": "Bachelor of Arts Major in Economics and Bachelor of Science in Management of Financial Institutions",
+      "shortName": "Economics and Management of Financial Institutions",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-LGL",
+      "name": "Bachelor of Arts Major in Economics and Bachelor of Science in Legal Management",
+      "shortName": "Economics and Legal Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-MGT",
+      "name": "Bachelor of Arts Major in Economics and Bachelor of Science in Business Management",
+      "shortName": "Economics and Business Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-MKT",
+      "name": "Bachelor of Arts Major in Economics and Bachelor of Science in Marketing Management",
+      "shortName": "Economics and Marketing Management",
+      "college": "CLTSOE",
+      "collegeName": "Carlos L. Tiu School of Economics",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
       "program": "ENT",
       "name": "Bachelor of Science in Entrepreneurship",
       "shortName": "Entrepreneurship",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "119",
         "120",
         "121",
         "122",
         "123",
+        "124",
         "125"
       ]
     },
@@ -1250,12 +1994,14 @@
       "name": "Bachelor of Science in Management of Financial Institutions",
       "shortName": "Management of Financial Institutions",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "118",
         "120",
         "121",
         "122",
         "123",
+        "124",
         "125"
       ]
     },
@@ -1264,6 +2010,7 @@
       "name": "Bachelor of Arts in History and Bachelor of Science in Advertising Management",
       "shortName": "History and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1283,6 +2030,7 @@
       "name": "Bachelor of Arts in History and Bachelor of Science in Applied Corporate Management",
       "shortName": "History and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1298,6 +2046,7 @@
       "name": "Bachelor of Arts in History and Bachelor of Science in Accountancy",
       "shortName": "History and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1314,6 +2063,7 @@
       "name": "Bachelor of Arts in History and Bachelor of Science in Entrepreneurship",
       "shortName": "History and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1330,6 +2080,7 @@
       "name": "Bachelor of Arts in History and Bachelor of Science in Management of Financial Institutions",
       "shortName": "History and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1347,6 +2098,7 @@
       "name": "Bachelor of Arts in History and Bachelor of Science in Legal Management",
       "shortName": "History and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1366,6 +2118,7 @@
       "name": "Bachelor of Arts in History and Bachelor of Science in Business Management",
       "shortName": "History and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1382,6 +2135,7 @@
       "name": "Bachelor of Arts in History and Bachelor of Science in Marketing Management",
       "shortName": "History and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1401,12 +2155,14 @@
       "name": "Bachelor of Science in Interdisciplinary Business Studies",
       "shortName": "Interdisciplinary Business Studies",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "119",
         "120",
         "121",
         "122",
         "123",
+        "124",
         "125"
       ]
     },
@@ -1415,6 +2171,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Advertising Management",
       "shortName": "International Studies Major in American Studies and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1432,6 +2189,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Applied Corporate Management",
       "shortName": "International Studies Major in American Studies and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -1446,6 +2204,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Accountancy",
       "shortName": "International Studies Major in American Studies and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1461,6 +2220,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Entrepreneurship",
       "shortName": "International Studies Major in American Studies and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1477,6 +2237,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Management of Financial Institutions",
       "shortName": "International Studies Major in American Studies and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -1492,6 +2253,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Legal Management",
       "shortName": "International Studies Major in American Studies and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1509,6 +2271,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Business Management",
       "shortName": "International Studies Major in American Studies and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1525,6 +2288,7 @@
       "name": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Marketing Management",
       "shortName": "International Studies Major in American Studies and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1542,6 +2306,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Advertising Management",
       "shortName": "International Studies Major in Chinese Studies and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -1557,6 +2322,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Applied Corporate Management",
       "shortName": "International Studies Major in Chinese Studies and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -1571,6 +2337,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Accountancy",
       "shortName": "International Studies Major in Chinese Studies and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1586,6 +2353,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Entrepreneurship",
       "shortName": "International Studies Major in Chinese Studies and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1602,6 +2370,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Management of Financial Institutions",
       "shortName": "International Studies Major in Chinese Studies and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1619,6 +2388,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Legal Management",
       "shortName": "International Studies Major in Chinese Studies and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "119",
@@ -1635,6 +2405,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Business Management",
       "shortName": "International Studies Major in Chinese Studies and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1651,6 +2422,7 @@
       "name": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Marketing Management",
       "shortName": "International Studies Major in Chinese Studies and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -1666,6 +2438,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Advertising Management",
       "shortName": "International Studies Major in European Studies and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1685,6 +2458,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Applied Corporate Management",
       "shortName": "International Studies Major in European Studies and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1703,6 +2477,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Accountancy",
       "shortName": "International Studies Major in European Studies and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1719,6 +2494,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Entrepreneurship",
       "shortName": "International Studies Major in European Studies and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1737,6 +2513,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Management of Financial Institutions",
       "shortName": "International Studies Major in European Studies and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1754,6 +2531,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Legal Management",
       "shortName": "International Studies Major in European Studies and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1773,6 +2551,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Business Management",
       "shortName": "International Studies Major in European Studies and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1791,6 +2570,7 @@
       "name": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Marketing Management",
       "shortName": "International Studies Major in European Studies and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -1810,6 +2590,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Advertising Management",
       "shortName": "International Studies Major in Japanese Studies and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1827,6 +2608,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Applied Corporate Management",
       "shortName": "International Studies Major in Japanese Studies and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1843,6 +2625,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Accountancy",
       "shortName": "International Studies Major in Japanese Studies and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1858,6 +2641,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Entrepreneurship",
       "shortName": "International Studies Major in Japanese Studies and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1873,6 +2657,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Management of Financial Institutions",
       "shortName": "International Studies Major in Japanese Studies and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1890,6 +2675,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Legal Management",
       "shortName": "International Studies Major in Japanese Studies and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1907,6 +2693,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Business Management",
       "shortName": "International Studies Major in Japanese Studies and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1923,6 +2710,7 @@
       "name": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Marketing Management",
       "shortName": "International Studies Major in Japanese Studies and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -1940,6 +2728,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Advertising Management",
       "shortName": "Literature Major in Literary and Cultural Studies and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -1954,6 +2743,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Applied Corporate Management",
       "shortName": "Literature Major in Literary and Cultural Studies and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -1967,6 +2757,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Accountancy",
       "shortName": "Literature Major in Literary and Cultural Studies and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118",
         "119",
@@ -1981,6 +2772,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Entrepreneurship",
       "shortName": "Literature Major in Literary and Cultural Studies and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -1994,6 +2786,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Literature Major in Literary and Cultural Studies and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -2008,6 +2801,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Legal Management",
       "shortName": "Literature Major in Literary and Cultural Studies and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "119",
         "120",
@@ -2023,6 +2817,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Business Management",
       "shortName": "Literature Major in Literary and Cultural Studies and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -2035,6 +2830,7 @@
       "name": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Marketing Management",
       "shortName": "Literature Major in Literary and Cultural Studies and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "118",
         "119",
@@ -2051,12 +2847,14 @@
       "name": "Bachelor of Science in Legal Management",
       "shortName": "Legal Management",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "119",
         "120",
         "121",
         "122",
         "123",
+        "124",
         "125"
       ]
     },
@@ -2065,6 +2863,7 @@
       "name": "Bachelor of Arts in Literature and Bachelor of Science in Advertising Management",
       "shortName": "Literature and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2076,6 +2875,7 @@
       "name": "Bachelor of Arts in Literature and Bachelor of Science in Applied Corporate Management",
       "shortName": "Literature and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2087,6 +2887,7 @@
       "name": "Bachelor of Arts in Literature and Bachelor of Science in Accountancy",
       "shortName": "Literature and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2098,6 +2899,7 @@
       "name": "Bachelor of Arts in Literature and Bachelor of Science in Entrepreneurship",
       "shortName": "Literature and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2109,6 +2911,7 @@
       "name": "Bachelor of Arts in Literature and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Literature and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2120,6 +2923,7 @@
       "name": "Bachelor of Arts in Literature and Bachelor of Science in Legal Management",
       "shortName": "Literature and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2131,6 +2935,7 @@
       "name": "Bachelor of Arts in Literature and Bachelor of Science in Business Management",
       "shortName": "Literature and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2142,6 +2947,7 @@
       "name": "Bachelor of Arts in Literature and Bachelor of Science in Marketing Management",
       "shortName": "Literature and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2153,12 +2959,14 @@
       "name": "Bachelor of Science in Business Management",
       "shortName": "Business Management",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "119",
         "120",
         "121",
         "122",
         "123",
+        "124",
         "125"
       ]
     },
@@ -2167,9 +2975,11 @@
       "name": "Bachelor of Science in Business Management with Specialization in Business Analytics",
       "shortName": "Business Management with Specialization in Business Analytics",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "122",
         "123",
+        "124",
         "125"
       ]
     },
@@ -2178,12 +2988,14 @@
       "name": "Bachelor of Science in Marketing Management",
       "shortName": "Marketing Management",
       "college": "RVRCOB",
+      "collegeName": "Ramon V. del Rosario College of Business",
       "batchIds": [
         "119",
         "120",
         "121",
         "122",
         "123",
+        "124",
         "125"
       ]
     },
@@ -2192,6 +3004,7 @@
       "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Advertising Management",
       "shortName": "Organizational Communication and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2210,6 +3023,7 @@
       "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Applied Corporate Management",
       "shortName": "Organizational Communication and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2226,6 +3040,7 @@
       "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Accountancy",
       "shortName": "Organizational Communication and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2240,6 +3055,7 @@
       "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Entrepreneurship",
       "shortName": "Organizational Communication and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2258,6 +3074,7 @@
       "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Organizational Communication and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2277,6 +3094,7 @@
       "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Legal Management",
       "shortName": "Organizational Communication and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2294,6 +3112,7 @@
       "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Business Management",
       "shortName": "Organizational Communication and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2312,6 +3131,7 @@
       "name": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Marketing Management",
       "shortName": "Organizational Communication and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2329,6 +3149,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Advertising Management",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2348,6 +3169,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Applied Corporate Management",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2366,6 +3188,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Accountancy",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2383,6 +3206,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Entrepreneurship",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2399,6 +3223,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2418,6 +3243,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Legal Management",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2436,6 +3262,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Business Management",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2454,6 +3281,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Marketing Management",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2473,6 +3301,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Advertising Management",
       "shortName": "Philippine Studies Major in Filipino in Mass Media and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -2488,6 +3317,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Applied Corporate Management",
       "shortName": "Philippine Studies Major in Filipino in Mass Media and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -2501,6 +3331,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Accountancy",
       "shortName": "Philippine Studies Major in Filipino in Mass Media and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -2516,6 +3347,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Entrepreneurship",
       "shortName": "Philippine Studies Major in Filipino in Mass Media and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -2529,6 +3361,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Philippine Studies Major in Filipino in Mass Media and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -2542,6 +3375,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Legal Management",
       "shortName": "Philippine Studies Major in Filipino in Mass Media and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -2557,6 +3391,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Business Management",
       "shortName": "Philippine Studies Major in Filipino in Mass Media and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "120",
@@ -2570,6 +3405,7 @@
       "name": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Marketing Management",
       "shortName": "Philippine Studies Major in Filipino in Mass Media and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "118",
@@ -2585,6 +3421,7 @@
       "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Advertising Management",
       "shortName": "Philosophy and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2604,6 +3441,7 @@
       "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Applied Corporate Management",
       "shortName": "Philosophy and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2621,6 +3459,7 @@
       "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Accountancy",
       "shortName": "Philosophy and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2636,6 +3475,7 @@
       "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Entrepreneurship",
       "shortName": "Philosophy and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2653,6 +3493,7 @@
       "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Philosophy and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2670,6 +3511,7 @@
       "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Legal Management",
       "shortName": "Philosophy and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2689,6 +3531,7 @@
       "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Business Management",
       "shortName": "Philosophy and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2707,6 +3550,7 @@
       "name": "Bachelor of Arts in Philosophy and Bachelor of Science in Marketing Management",
       "shortName": "Philosophy and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2726,6 +3570,7 @@
       "name": "Bachelor of Arts in Political Science and Bachelor of Science in Advertising Management",
       "shortName": "Political Science and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2745,6 +3590,7 @@
       "name": "Bachelor of Arts in Political Science and Bachelor of Science in Applied Corporate Management",
       "shortName": "Political Science and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2762,6 +3608,7 @@
       "name": "Bachelor of Arts in Political Science and Bachelor of Science in Accountancy",
       "shortName": "Political Science and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2778,6 +3625,7 @@
       "name": "Bachelor of Arts in Political Science and Bachelor of Science in Entrepreneurship",
       "shortName": "Political Science and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2796,6 +3644,7 @@
       "name": "Bachelor of Arts in Political Science and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Political Science and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2813,6 +3662,7 @@
       "name": "Bachelor of Arts in Political Science and Bachelor of Science in Legal Management",
       "shortName": "Political Science and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2832,6 +3682,7 @@
       "name": "Bachelor of Arts in Political Science and Bachelor of Science in Business Management",
       "shortName": "Political Science and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2850,6 +3701,7 @@
       "name": "Bachelor of Arts in Political Science and Bachelor of Science in Marketing Management",
       "shortName": "Political Science and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2869,6 +3721,7 @@
       "name": "Bachelor of Arts in Psychology and Bachelor of Science in Advertising Management",
       "shortName": "Psychology and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2888,6 +3741,7 @@
       "name": "Bachelor of Arts in Psychology and Bachelor of Science in Applied Corporate Management",
       "shortName": "Psychology and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2904,6 +3758,7 @@
       "name": "Bachelor of Arts in Psychology and Bachelor of Science in Accountancy",
       "shortName": "Psychology and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2921,6 +3776,7 @@
       "name": "Bachelor of Arts in Psychology and Bachelor of Science in Entrepreneurship",
       "shortName": "Psychology and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2939,6 +3795,7 @@
       "name": "Bachelor of Arts in Psychology and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Psychology and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2958,6 +3815,7 @@
       "name": "Bachelor of Arts in Psychology and Bachelor of Science in Legal Management",
       "shortName": "Psychology and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2977,6 +3835,7 @@
       "name": "Bachelor of Arts in Psychology and Bachelor of Science in Business Management",
       "shortName": "Psychology and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -2995,6 +3854,7 @@
       "name": "Bachelor of Arts in Psychology and Bachelor of Science in Marketing Management",
       "shortName": "Psychology and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "115",
         "116",
@@ -3014,6 +3874,7 @@
       "name": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Master of Arts in Behavioral Sciences (Straight)",
       "shortName": "Behavioral Sciences Major in Organizational and Social Systems Development and Master of Arts in Behavioral Sciences (Straight)",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "124",
         "125",
@@ -3025,6 +3886,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Advertising Management",
       "shortName": "Southeast Asian Studies and Advertising Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -3039,6 +3901,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Applied Corporate Management",
       "shortName": "Southeast Asian Studies and Applied Corporate Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "121",
         "122",
@@ -3051,6 +3914,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Accountancy",
       "shortName": "Southeast Asian Studies and Accountancy",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "121",
         "122",
@@ -3062,6 +3926,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Entrepreneurship",
       "shortName": "Southeast Asian Studies and Entrepreneurship",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "121",
         "122",
@@ -3074,6 +3939,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Management of Financial Institutions",
       "shortName": "Southeast Asian Studies and Management of Financial Institutions",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "120",
         "121",
@@ -3088,6 +3954,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Legal Management",
       "shortName": "Southeast Asian Studies and Legal Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "121",
         "122",
@@ -3101,6 +3968,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Business Management",
       "shortName": "Southeast Asian Studies and Business Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "121",
         "122",
@@ -3113,6 +3981,7 @@
       "name": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Marketing Management",
       "shortName": "Southeast Asian Studies and Marketing Management",
       "college": "CLA",
+      "collegeName": "College of Liberal Arts",
       "batchIds": [
         "121",
         "122",

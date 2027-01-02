@@ -30,7 +30,7 @@ describe('a checklist', () => {
   it('[B5] follows a moved course, and leaves out terms without courses', () => {
     expect(shape(table(small, { moves: { C: { year: 2, term: 3, row: 0 } }, editing: true }))).toEqual([[1, [[1, ['A']], [2, ['B', 'LAB']]]], [2, [[3, ['C']]]]]);
   });
-  it('[B6] has every scheduled course of all 1,496 checklists once, in its own term', () => {
+  it('[B6] has every scheduled course of all 1,721 checklists once, in its own term', () => {
     const wrong = allChecklists().filter((c) => {
       const listed = toChecklist(normalize(c)).years.flatMap((y) => y.terms.flatMap((t) => t.rows.map((r) => `${r.course.code}@${y.year}-${t.term}`))).sort();
       return !listed.length !== !c.courses.some((x) => x.terms.length) || listed.join() !== c.courses.flatMap((x) => x.terms.map((t) => `${x.code}@${t.year}-${t.term}`)).sort().join();

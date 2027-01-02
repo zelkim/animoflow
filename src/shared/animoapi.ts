@@ -27,7 +27,10 @@ export const Checklist = z.object({
     }),
   ),
 });
-export type Program = z.infer<typeof Programs>['items'][number];
+export type Program = z.infer<typeof Programs>['items'][number] & {
+  /** Such as "Economics (CLTSOE)". Missing when the names could not be loaded. */
+  collegeTitle?: string;
+};
 export type ApiChecklist = z.infer<typeof Checklist>;
 export type Found<T> = { found: true; value: T } | { found: false; message: string };
 
@@ -59,6 +62,9 @@ async function read<T>(response: Response, schema: z.ZodType<T>): Promise<T> {
 export async function getPrograms(signal?: AbortSignal): Promise<Program[]> {
   return (await read(await request('/v1/programs', signal), Programs)).items;
 }
+
+export interface CollegeItem { college: string; name: string; shortName: string }
+export const getColleges = async (_signal?: AbortSignal): Promise<CollegeItem[]> => [];
 
 /** Something that is not there, in animoAPI's own words if it has any. */
 async function missing(response: Response, otherwise: string): Promise<{ found: false; message: string }> {

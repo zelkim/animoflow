@@ -91,7 +91,7 @@ test('[B7] shows 6 matches at most and says how many there are, and the search s
   const popover = page.getByRole('dialog', { name: 'New flowchart' });
   await popover.getByRole('searchbox').fill('bachelor');
   await expect(popover.getByRole('link')).toHaveCount(6);
-  await expect(popover.getByText('6 of 203 programs. Type more to narrow it down.')).toBeVisible();
+  await expect(popover.getByText('6 of 252 programs. Type more to narrow it down.')).toBeVisible();
   await popover.getByRole('link').last().scrollIntoViewIfNeeded();
   await expect(popover.getByRole('searchbox')).toBeInViewport({ ratio: 1 });
   await expect(popover.getByRole('combobox', { name: 'ID number' })).toBeInViewport({ ratio: 1 });

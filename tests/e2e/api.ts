@@ -21,6 +21,7 @@ export async function api(page: Page, override: Record<string, () => { status?: 
     if (custom === 'abort') return route.abort();
     if (custom) return route.fulfill(json(custom.body, custom.status));
     if (path === '/v1/programs') return route.fulfill(json(contract('programs')));
+    if (path === '/v1/colleges') return route.fulfill(json(contract('colleges')));
     if (path === '/v1/checklists/BSCS-ST/123') return route.fulfill(json(contract('checklist-BSCS-ST-123')));
     if (path === '/v1/checklists/BSA/123') return route.fulfill(json(contract('checklist-BSA-123')));
     if (path === '/v1/courses') return route.fulfill(json(courses(new URL(route.request().url()).searchParams)));

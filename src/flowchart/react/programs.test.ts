@@ -4,9 +4,9 @@ import type { Program } from '@/shared/animoapi';
 import { allIds, browse, filterPrograms, searchPrograms } from './programs';
 
 const programs = [
-  { program: 'BSA', name: 'Bachelor of Science in Accountancy', shortName: 'Accountancy', college: 'RVRCOB', batchIds: ['119', '120', '121', '123', '125'] },
-  { program: 'BSCS-ST', name: 'Bachelor of Science in Computer Science Major in Software Technology', shortName: 'Computer Science Major in Software Technology', college: 'CCS', batchIds: ['123', '124'] },
-  { program: 'AB-PSM (Fast Track)', name: 'Bachelor of Arts in Psychology (Fast Track)', shortName: 'Psychology (Fast Track)', college: 'CLA', batchIds: ['118'] },
+  { program: 'BSA', name: 'Bachelor of Science in Accountancy', shortName: 'Accountancy', college: 'RVRCOB', collegeTitle: 'Business (RVRCOB)', batchIds: ['119', '120', '121', '123', '125'] },
+  { program: 'BSCS-ST', name: 'Bachelor of Science in Computer Science Major in Software Technology', shortName: 'Computer Science Major in Software Technology', college: 'CCS', collegeTitle: 'Computer Studies (CCS)', batchIds: ['123', '124'] },
+  { program: 'AB-PSM (Fast Track)', name: 'Bachelor of Arts in Psychology (Fast Track)', shortName: 'Psychology (Fast Track)', college: 'CLA', collegeTitle: 'Liberal Arts (CLA)', batchIds: ['118'] },
 ];
 const names = (query: string, id = '') => filterPrograms(programs, query, id).flatMap((g) => g.programs.map((p) => p.program));
 
@@ -55,14 +55,14 @@ it('[B10] a search with an ID number only finds programs that have it', () => {
 });
 it('[B11] browsing groups the double degrees by their first degree, and leaves out no program', () => {
   const colleges = browse(real, '');
-  expect(colleges.map((c) => [c.title, c.count, c.single.length, c.combined.length])).toEqual([
-    ['Education (BAGCED)', 9, 9, 0], ['Computer Studies (CCS)', 11, 11, 0], ['Liberal Arts (CLA)', 172, 36, 17], ['Business (RVRCOB)', 11, 11, 0],
+  expect(colleges.map((c) => [c.college, c.count, c.single.length, c.combined.length])).toEqual([
+    ['BAGCED', 9, 9, 0], ['CCS', 11, 11, 0], ['CLA', 172, 36, 17], ['CLTSOE', 28, 7, 3], ['COS', 21, 21, 0], ['RVRCOB', 11, 11, 0],
   ]);
   const all = colleges.flatMap((c) => [...c.single, ...c.combined.flatMap((x) => x.seconds.map((s) => s.item))].map((i) => i.program));
   expect(all.sort()).toEqual(real.map((p) => p.program).sort());
 });
 it('[B12] a double degree row names the first degree, and the legend names the second ones', () => {
-  const cla = browse(real, '').find((c) => c.title.startsWith('Liberal'));
+  const cla = browse(real, '').find((c) => c.college === 'CLA');
   expect(cla?.combined[0]?.first).toBe('Communication Arts');
   expect(cla?.combined[0]?.seconds.map((s) => [s.code, s.item.program]).slice(0, 2)).toEqual([['ADV', 'CAM-ADV'], ['APC', 'CAM-APC']]);
   expect(cla?.legend).toHaveLength(8);

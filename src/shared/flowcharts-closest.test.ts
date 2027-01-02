@@ -4,7 +4,9 @@ import { afterEach, expect, it, vi } from 'vitest';
 import { getClosestFlowchart } from './flowcharts';
 
 const contract = (name: string) => readFileSync(path.resolve(import.meta.dirname, '../../tests/contracts', `${name}.json`), 'utf8');
-function answer(programs: [string, number] = [contract('programs'), 200]) {
+/** Today's program list, as if nobody had the BSA flowchart of ID 124 yet. */
+const without124 = JSON.stringify({ items: JSON.parse(contract('programs')).items.map((p: { program: string; batchIds: string[] }) => (p.program === 'BSA' ? { ...p, batchIds: p.batchIds.filter((id) => id !== '124') } : p)) });
+function answer(programs: [string, number] = [without124, 200]) {
   const asked: string[] = [];
   vi.stubGlobal('fetch', async (url: string) => {
     if (url.startsWith('/api/')) return new Response('{}', { status: 404 });

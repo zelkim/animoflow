@@ -40,10 +40,10 @@ test('[B3] typing shows the first 8 matches, and the rest on request', async ({ 
   await home(page);
   await search(page).fill('business');
   await expect(results(page)).toHaveCount(8);
-  await expect(page.getByRole('status')).toContainText('21 programs');
+  await expect(page.getByRole('status')).toContainText('26 programs');
   await expect(page.getByRole('button', { name: /^Computer Studies/ })).toHaveCount(0);
-  await page.getByRole('button', { name: 'Show all 21' }).click();
-  await expect(results(page)).toHaveCount(21);
+  await page.getByRole('button', { name: 'Show all 26' }).click();
+  await expect(results(page)).toHaveCount(26);
   await search(page).fill('psychology');
   await expect(results(page)).toHaveCount(8);
 });

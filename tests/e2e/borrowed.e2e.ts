@@ -1,5 +1,9 @@
 import { expect, test, type Page } from '@playwright/test';
-import { api, contract, course, violations } from './api';
+import { api as answers, contract, course, violations } from './api';
+
+/** Today's program list, as if nobody had the BSA flowchart of ID 124 yet. */
+const without124 = JSON.stringify({ items: JSON.parse(contract('programs')).items.map((p: { program: string; batchIds: string[] }) => (p.program === 'BSA' ? { ...p, batchIds: p.batchIds.filter((id) => id !== '124') } : p)) });
+const api = (page: Page, override: Parameters<typeof answers>[1] = {}) => answers(page, { '/v1/programs': () => ({ body: without124 }), ...override });
 
 const note = (page: Page) => page.getByRole('status').filter({ hasText: 'yoinked' });
 

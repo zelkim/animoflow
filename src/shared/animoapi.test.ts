@@ -17,7 +17,7 @@ describe('animoAPI', () => {
   it('[B1] reads the real program list', async () => {
     answer(contract('programs'));
     const programs = await getPrograms();
-    expect(programs).toHaveLength(203);
+    expect(programs).toHaveLength(252);
     expect(programs.find((p) => p.program === 'BSCS-ST')).toEqual({ program: 'BSCS-ST', name: 'Bachelor of Science in Computer Science Major in Software Technology', shortName: 'Computer Science Major in Software Technology', college: 'CCS', batchIds: ['119', '120', '121', '122', '123', '124', '125'] });
   });
   it('[B2] reads a real checklist with its terms', async () => {

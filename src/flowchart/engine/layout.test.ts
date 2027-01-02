@@ -55,8 +55,8 @@ describe('layout', () => {
   });
 });
 
-it('[B10] twelve real checklists from across the colleges lay out without a problem', () => {
-  expect(sweep(7, 125)).toEqual({ count: 12, found: [] });
+it('[B10] fourteen real checklists from across the colleges lay out without a problem', () => {
+  expect(sweep(7, 125)).toEqual({ count: 14, found: [] });
 });
 
 describe('tidiness, which may only get better', () => {
@@ -65,7 +65,7 @@ describe('tidiness, which may only get better', () => {
   it.each([
     ['BSCS-ST 123', (i: number) => `${all[i]?.program} ${all[i]?.batchId}` === 'BSCS-ST 123', { straight: 25, corners: 98, climb: 3338 }],
     ['BSA 123', (i: number) => `${all[i]?.program} ${all[i]?.batchId}` === 'BSA 123', { straight: 24, corners: 132, climb: 3917 }],
-    ['a sample of twelve', (i: number) => i % 125 === 7, { straight: 305, corners: 1552, climb: 47100 }],
+    ['a sample of fourteen', (i: number) => i % 125 === 7, { straight: 355, corners: 1896, climb: 60261 }],
   ])('[B11] %s keeps its straight arrows and adds no corners or climbs', (_name, chosen, limit) => {
     const now = effort(all.filter((_, i) => chosen(i)));
     expect(now.straight).toBeGreaterThanOrEqual(limit.straight);

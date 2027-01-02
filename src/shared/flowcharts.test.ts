@@ -51,11 +51,11 @@ it('[B5] programs and ID numbers that only exist as submissions are in the progr
   const item = (program: string, batchId: string) => ({ program, programName: 'Bachelor of New Things', college: 'CCS', batchId });
   answer([JSON.stringify({ items: [item('BSCS-ST', '126'), item('BSNEW', '125'), item('BSCS-ST', '123')] }), 200], [contract('programs'), 200]);
   const programs = await getAllPrograms();
-  expect(programs).toHaveLength(204);
+  expect(programs).toHaveLength(253);
   expect(programs.find((p) => p.program === 'BSCS-ST')?.batchIds).toEqual(['119', '120', '121', '122', '123', '124', '125', '126']);
   expect(programs.find((p) => p.program === 'BSNEW')).toEqual({ program: 'BSNEW', name: 'Bachelor of New Things', shortName: 'Bachelor of New Things', college: 'CCS', batchIds: ['125'] });
 });
 it('[B6] without our server the program list is the one from animoAPI', async () => {
   answer(null, [contract('programs'), 200]);
-  expect(await getAllPrograms()).toHaveLength(203);
+  expect(await getAllPrograms()).toHaveLength(252);
 });

@@ -1,0 +1,104 @@
+{
+  "total": 6,
+  "items": [
+    {
+      "college": "BAGCED",
+      "name": "Br. Andrew Gonzalez FSC College of Education",
+      "shortName": "Education",
+      "programCount": 9,
+      "checklistCount": 65,
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "college": "CCS",
+      "name": "College of Computer Studies",
+      "shortName": "Computer Studies",
+      "programCount": 11,
+      "checklistCount": 61,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "college": "CLA",
+      "name": "College of Liberal Arts",
+      "shortName": "Liberal Arts",
+      "programCount": 172,
+      "checklistCount": 1312,
+      "batchIds": [
+        "115",
+        "116",
+        "117",
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125",
+        "126"
+      ]
+    },
+    {
+      "college": "CLTSOE",
+      "name": "Carlos L. Tiu School of Economics",
+      "shortName": "Economics",
+      "programCount": 28,
+      "checklistCount": 127,
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "college": "COS",
+      "name": "College of Science",
+      "shortName": "Science",
+      "programCount": 21,
+      "checklistCount": 88,
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "college": "RVRCOB",
+      "name": "Ramon V. del Rosario College of Business",
+      "shortName": "Business",
+      "programCount": 11,
+      "checklistCount": 68,
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    }
+  ]
+}

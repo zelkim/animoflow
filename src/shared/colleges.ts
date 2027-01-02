@@ -9,5 +9,6 @@ const NAMES: Record<string, string> = {
   SOE: 'Economics',
 };
 export const COLLEGES = Object.keys(NAMES);
+export const collegeChoices = (_known: readonly { college: string; shortName: string }[]): { value: string; label: string }[] => [];
 /** CCS → "Computer Studies (CCS)" */
 export const collegeName = (code: string) => (NAMES[code] ? `${NAMES[code]} (${code})` : code);
