@@ -1,5 +1,133 @@
 {
   "code": "CCPROG2",
+  "title": "Programming with Structured Data Types",
+  "firstSeen": {
+    "batchId": "119",
+    "programs": [
+      "BSCS-CSE",
+      "BSCS-NIS",
+      "BSCS-ST",
+      "BSIS",
+      "BSIT",
+      "BSMSCS"
+    ]
+  },
+  "lastSeen": {
+    "batchId": "125",
+    "programs": [
+      "BSCS-CSE",
+      "BSCS-NIS",
+      "BSCS-ST",
+      "BSIS",
+      "BSIT",
+      "BSMSCS"
+    ]
+  },
+  "programCount": 6,
+  "programs": [
+    {
+      "program": "BSCS-CSE",
+      "programName": "Bachelor of Science in Computer Science Major in Computer Systems Engineering",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSCS-NIS",
+      "programName": "Bachelor of Science in Computer Science Major in Network and Information Security",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSCS-ST",
+      "programName": "Bachelor of Science in Computer Science Major in Software Technology",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSIS",
+      "programName": "Bachelor of Science in Information Systems",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSIT",
+      "programName": "Bachelor of Science in Information Technology",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSMSCS",
+      "programName": "Bachelor of Science in Computer Science and Master of Science in Computer Science (Straight)",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "title": "Programming with Structured Data Types",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 42
+    }
+  ],
+  "formerCodes": [],
+  "laterCodes": [],
+  "relatedCodes": [],
   "variantCount": 1,
   "variants": [
     {

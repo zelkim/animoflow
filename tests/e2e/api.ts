@@ -5,10 +5,10 @@ import type { Page } from '@playwright/test';
 export const contract = (name: string) => readFileSync(`tests/contracts/${name}.json`, 'utf8');
 const json = (body: string, status = 200) => ({ status, body, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' } });
 
-const SAVED_COURSES = ['CCPROG2', 'CSMATH1', 'FDNACCT'];
+const SAVED_COURSES = ['CCPROG2', 'CSMATH1', 'FDNACCT', 'ACCTREM', 'ACCREME', 'LBYCALC'];
 /** Searches the first 200 courses, and CCPROG2, the way animoAPI does. */
 function courses(query: URLSearchParams) {
-  const all = JSON.parse(contract('courses')).items.concat({ code: 'CCPROG2', title: 'Programming with Structured Data Types', otherTitles: [], colleges: ['CCS'], batchIds: ['119', '120', '121', '122', '123', '124', '125'], programCount: 6 });
+  const all = JSON.parse(contract('courses')).items.concat({ code: 'CCPROG2', title: 'Programming with Structured Data Types', otherTitles: [], formerCodes: [], colleges: ['CCS'], batchIds: ['119', '120', '121', '122', '123', '124', '125'], programCount: 6 });
   const wanted = (query.get('q') ?? '').toLowerCase();
   const found = all.filter((c: { code: string; title: string }) => `${c.code} ${c.title}`.toLowerCase().includes(wanted));
   return JSON.stringify({ total: found.length, limit: 50, offset: 0, items: found.slice(0, Number(query.get('limit') ?? 50)) });

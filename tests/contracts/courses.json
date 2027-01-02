@@ -7,6 +7,7 @@
       "code": "ABPSYCH",
       "title": "Abnormal Psychology",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -21,6 +22,7 @@
       "code": "ABS514M",
       "title": "Theories and Applications of Behavioral Sciences",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -35,6 +37,7 @@
       "code": "ABS531M",
       "title": "Foundations of Social Development",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -49,6 +52,7 @@
       "code": "ABS676M",
       "title": "Social Dimensions of Corporate Organization",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -63,6 +67,7 @@
       "code": "ABS679M",
       "title": "Social and Organizational Change Management",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -77,6 +82,7 @@
       "code": "ABS686M",
       "title": "Community, Organizational, & Academic Leadership",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -91,6 +97,7 @@
       "code": "ABS816M",
       "title": "Program Planning, Management, and Evaluation",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -105,6 +112,7 @@
       "code": "ABS851M",
       "title": "Thesis Writing 1 (and Proposal Defense)",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -119,6 +127,7 @@
       "code": "ABS852M",
       "title": "Thesis Writing 2 (and Thesis Final Defense)",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -132,6 +141,7 @@
       "code": "ABSTALG",
       "title": "Abstract Algebra 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "BAGCED"
       ],
@@ -151,6 +161,7 @@
       "code": "ACCBUS1",
       "title": "Management Accounting",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -167,6 +178,7 @@
       "otherTitles": [
         "Corporation & Controls"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -181,6 +193,7 @@
       "code": "ACCBUS3",
       "title": "Accounting for Business Sustainability",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -200,6 +213,7 @@
         "Accounting 1",
         "Accounting Essentials for Business"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -227,6 +241,7 @@
         "FINANCIAL ACCOUNTING",
         "Financial Accounting"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -253,6 +268,7 @@
         "Accounting 3",
         "Basic Management Accounting"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -274,6 +290,9 @@
       "code": "ACCREME",
       "title": "Research Method",
       "otherTitles": [],
+      "formerCodes": [
+        "ACCTREM"
+      ],
       "colleges": [
         "CLA"
       ],
@@ -287,6 +306,7 @@
       "code": "ACCRESM",
       "title": "Research Methods",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "RVRCOB"
       ],
@@ -299,6 +319,7 @@
       "code": "ACCTAX1",
       "title": "Income Taxation",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -315,6 +336,7 @@
       "otherTitles": [
         "Tax on Business"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -331,6 +353,7 @@
       "otherTitles": [
         "Accountng (Fundamentals of Accounting)"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "COS"
@@ -354,6 +377,7 @@
         "Accounting II (Partnership and Corporation Accounting)",
         "Accounting for Partnership and Corporation"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "COS"
@@ -376,6 +400,7 @@
       "otherTitles": [
         "Management Accounting"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -390,6 +415,7 @@
       "code": "ACCTREM",
       "title": "Research Method",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -402,6 +428,7 @@
       "code": "ACETHIC",
       "title": "Ethics and Corporate Social Responsibility for BSA",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -416,6 +443,7 @@
       "code": "ACFINA1",
       "title": "Financial Mgt. for Accounting Majors",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -430,6 +458,7 @@
       "code": "ACFINA2",
       "title": "Financial Mgt. for Accounting Majors II",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -447,6 +476,7 @@
         "Financial Mgt. for Accounting Majors III",
         "Financial Mgt. for Accounting Majors Il]"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -461,6 +491,7 @@
       "code": "ACMBRES",
       "title": "Business Research",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -481,6 +512,7 @@
       "otherTitles": [
         "Management and Organizational Communication"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -502,6 +534,9 @@
       "code": "ACMCRIT",
       "title": "Critical Thinking",
       "otherTitles": [],
+      "formerCodes": [
+        "CRITHIN"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -523,6 +558,7 @@
       "code": "ACMDIGW",
       "title": "Management in a Digital World",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -547,6 +583,7 @@
         "ACM Elective 1 (Sustainability Management 1)",
         "Elective for ACM Students ***"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -573,6 +610,7 @@
       "otherTitles": [
         "Elective for ACM Students ***"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -599,6 +637,7 @@
       "otherTitles": [
         "Elective for ACM Students ***"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -625,6 +664,7 @@
       "otherTitles": [
         "Elective for ACM Students ***"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -651,6 +691,7 @@
       "otherTitles": [
         "Elective for ACM Students ***"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -675,6 +716,7 @@
       "code": "ACMHUMA",
       "title": "Humanistic Management",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -696,6 +738,7 @@
       "code": "ACMORGD",
       "title": "Organizational Development",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -717,6 +760,7 @@
       "code": "ACMPRC1",
       "title": "Internship 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE"
@@ -733,6 +777,7 @@
       "code": "ACMPRC2",
       "title": "Internship 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE"
@@ -749,6 +794,7 @@
       "code": "ACMPRC3",
       "title": "Internship 3",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE"
@@ -765,6 +811,7 @@
       "code": "ACMSERV",
       "title": "Service Management",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -786,6 +833,7 @@
       "code": "ACMSUST",
       "title": "Sustainability Management",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -808,6 +856,7 @@
       "otherTitles": [
         "Sustainability Management 2"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -822,6 +871,7 @@
       "code": "ACMTHS2",
       "title": "ACM Thesis Final Defense",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -839,6 +889,7 @@
       "code": "ACTBAS",
       "title": "Introductory Accountng Part-1 (Service)",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -853,6 +904,7 @@
       "otherTitles": [
         "Introductory Accountng Part-1 (Service)"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -869,6 +921,7 @@
       "otherTitles": [
         "Introductory Acctng. Part-2 (Trading)"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -885,6 +938,7 @@
       "otherTitles": [
         "Introductory Accounting Part-3"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -901,6 +955,7 @@
       "otherTitles": [
         "Introductory Accounting Part-4"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -915,6 +970,7 @@
       "code": "ACTBFAR",
       "title": "Basic Financial Accounting and Reporting",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -934,6 +990,7 @@
       "code": "ACTCOB1",
       "title": "Fundamentals of Accounting",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "COS"
       ],
@@ -947,6 +1004,7 @@
       "code": "ACTCOB2",
       "title": "Accounting for Partnership and Corporation",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "COS"
       ],
@@ -960,6 +1018,7 @@
       "code": "ACTCOMM",
       "title": "Business Communication for BSA",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -984,6 +1043,7 @@
         "Free Elective",
         "Free Professional Elective"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1005,6 +1065,7 @@
       "code": "ACTFMKT",
       "title": "Financial Markets",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1026,6 +1087,7 @@
       "code": "ACTREDE",
       "title": "Action Research in Development",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -1040,6 +1102,7 @@
       "code": "ACTREG1",
       "title": "Regulatory Framework for Bus. Transactions 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1061,6 +1124,7 @@
       "otherTitles": [
         "Regulatory Framework for Business Transactions 2"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1082,6 +1146,7 @@
       "otherTitles": [
         "Regulatory Framework for Business Transactions 3"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1101,6 +1166,9 @@
       "code": "ACTREMA",
       "title": "Research Methods Proposal",
       "otherTitles": [],
+      "formerCodes": [
+        "ACTREMP"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1119,6 +1187,9 @@
       "title": "Reseach Methods Final",
       "otherTitles": [
         "Research Methods Final"
+      ],
+      "formerCodes": [
+        "ACTREMF"
       ],
       "colleges": [
         "CLA",
@@ -1139,6 +1210,7 @@
       "otherTitles": [
         "Research Methods Final"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1157,6 +1229,7 @@
       "code": "ACTREMP",
       "title": "Research Methods Proposal",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1175,6 +1248,7 @@
       "code": "ACTTAX1",
       "title": "Taxation 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1194,6 +1268,7 @@
       "code": "ACTTAX2",
       "title": "Taxation 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1213,6 +1288,7 @@
       "code": "ACTTAX3",
       "title": "Taxation 3",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1232,6 +1308,9 @@
       "code": "ACTTXN1",
       "title": "Taxation 1",
       "otherTitles": [],
+      "formerCodes": [
+        "ACTTAX1"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1246,6 +1325,9 @@
       "code": "ACTTXN2",
       "title": "Taxation 2",
       "otherTitles": [],
+      "formerCodes": [
+        "ACTTAX2"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1260,6 +1342,9 @@
       "code": "ACTTXN3",
       "title": "Taxation 3",
       "otherTitles": [],
+      "formerCodes": [
+        "ACTTAX3"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1274,6 +1359,7 @@
       "code": "ACYAFAR",
       "title": "Integrating: Advanced Financial Accounting and Reporting",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1293,6 +1379,9 @@
       "code": "ACYAFR1",
       "title": "Advanced Financial Accounting and Reporting 1",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYAVA1"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1307,6 +1396,9 @@
       "code": "ACYAFR2",
       "title": "Advanced Financial Accounting and Reporting 2",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYAVA2"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1321,6 +1413,9 @@
       "code": "ACYAFR3",
       "title": "Advanced Financial Accounting and Reporting 3",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYAVA3"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1335,6 +1430,7 @@
       "code": "ACYASP1",
       "title": "Principles of Assurance",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1349,6 +1445,7 @@
       "code": "ACYASP2",
       "title": "Other Assurance and Non-Assurance Engagements",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1363,6 +1460,7 @@
       "code": "ACYASR1",
       "title": "Auditing and Assurance Services 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1382,6 +1480,7 @@
       "code": "ACYASR2",
       "title": "Auditing and Assurance Services 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1401,6 +1500,7 @@
       "code": "ACYASR3",
       "title": "Auditing and Assurance Services 3",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1420,6 +1520,7 @@
       "code": "ACYASR4",
       "title": "Auditing and Assurance Services 4",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1439,6 +1540,7 @@
       "code": "ACYAUDI",
       "title": "Integrating: Auditing",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1458,6 +1560,7 @@
       "code": "ACYAVA1",
       "title": "Advanced Financial Accounting and Reporting 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1477,6 +1580,7 @@
       "code": "ACYAVA2",
       "title": "Advanced Financial Accounting and Reporting 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1496,6 +1600,7 @@
       "code": "ACYAVA3",
       "title": "Advanced Financial Accounting and Reporting 3",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1515,6 +1620,9 @@
       "code": "ACYCOS1",
       "title": "Cost Accounting 1",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYCST1"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1529,6 +1637,9 @@
       "code": "ACYCOS2",
       "title": "Cost Accounting 2",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYCST2"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1543,6 +1654,7 @@
       "code": "ACYCST1",
       "title": "Cost Accounting 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1562,6 +1674,7 @@
       "code": "ACYCST2",
       "title": "Cost Accounting 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1581,6 +1694,9 @@
       "code": "ACYFAR1",
       "title": "Financial Accounting and Reporting 1",
       "otherTitles": [],
+      "formerCodes": [
+        "MODFIN1"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1600,6 +1716,9 @@
       "code": "ACYFAR2",
       "title": "Financial Accounting and Reporting 2",
       "otherTitles": [],
+      "formerCodes": [
+        "MODFIN2"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1619,6 +1738,9 @@
       "code": "ACYFAR3",
       "title": "Financial Accounting and Reporting 3",
       "otherTitles": [],
+      "formerCodes": [
+        "MODFIN3"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1638,6 +1760,9 @@
       "code": "ACYFAR4",
       "title": "Financial Accounting and Reporting 4",
       "otherTitles": [],
+      "formerCodes": [
+        "MODFIN4"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1657,6 +1782,7 @@
       "code": "ACYFAR5",
       "title": "Financial Accounting and Reporting 5",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1676,6 +1802,7 @@
       "code": "ACYFARP",
       "title": "Integrating: Financial Accounting and Reporting",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1695,6 +1822,9 @@
       "code": "ACYFDR1",
       "title": "Financial Accounting and Reporting 1",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYFAR1"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1709,6 +1839,9 @@
       "code": "ACYFDR2",
       "title": "Financial Accounting and Reporting 2",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYFAR2"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1723,6 +1856,9 @@
       "code": "ACYFDR3",
       "title": "Financial Accounting and Reporting 3",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYFAR3"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1737,6 +1873,9 @@
       "code": "ACYFDR4",
       "title": "Financial Accounting and Reporting 4",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYFAR4"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1751,6 +1890,9 @@
       "code": "ACYFDR5",
       "title": "Financial Accounting and Reporting 5",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYFAR5"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1765,6 +1907,7 @@
       "code": "ACYFDR6",
       "title": "Financial Accounting and Reporting 6",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1779,6 +1922,7 @@
       "code": "ACYFMG1",
       "title": "Financial Management 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1798,6 +1942,7 @@
       "code": "ACYFMG2",
       "title": "Financial Management 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -1817,6 +1962,9 @@
       "code": "ACYFMT1",
       "title": "Financial Management 1",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYFMG1"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1831,6 +1979,9 @@
       "code": "ACYFMT2",
       "title": "Financial Management 2",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYFMG2"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1845,6 +1996,7 @@
       "code": "ACYFSA1",
       "title": "Financial Statements Audit 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1859,6 +2011,7 @@
       "code": "ACYFSA2",
       "title": "Financial Statements Audit 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1873,6 +2026,7 @@
       "code": "ACYGOVE",
       "title": "Governance, Business Ethics, Risk Management and Internal Control",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1887,6 +2041,9 @@
       "code": "ACYINT1",
       "title": "Integrating: Financial Accounting and Reporting",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYFARP"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1901,6 +2058,7 @@
       "code": "ACYINT2",
       "title": "Integrating: Auditing and Assurance",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1917,6 +2075,9 @@
       "otherTitles": [
         "Integrating: Regulatory Framework for Business Transactions."
       ],
+      "formerCodes": [
+        "ACYRFBT"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1931,6 +2092,9 @@
       "code": "ACYINT4",
       "title": "Integrating: Taxation",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYTAXN"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1945,6 +2109,7 @@
       "code": "ACYINT5",
       "title": "Integrating: Management Services",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1959,6 +2124,7 @@
       "code": "ACYINT6",
       "title": "Integrating: Information Systems and Control",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1973,6 +2139,7 @@
       "code": "ACYISC1",
       "title": "Information Systems and Control 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -1989,6 +2156,7 @@
       "otherTitles": [
         "Information Systems and Control 2"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -2003,6 +2171,7 @@
       "code": "ACYISC3",
       "title": "Audit of Information Systems and Control",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -2017,6 +2186,7 @@
       "code": "ACYITM1",
       "title": "Information Technology Management 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2038,6 +2208,7 @@
       "otherTitles": [
         "Information Technology Management 1"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2057,6 +2228,7 @@
       "code": "ACYMAG1",
       "title": "Management Accounting 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2076,6 +2248,7 @@
       "code": "ACYMAG2",
       "title": "Management Accounting 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2095,6 +2268,7 @@
       "code": "ACYMANS",
       "title": "Integrating: Management Advisory Services",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2114,6 +2288,9 @@
       "code": "ACYMAS1",
       "title": "Management Accounting 1",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYMAG1"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -2128,6 +2305,9 @@
       "code": "ACYMAS2",
       "title": "Management Accounting 2",
       "otherTitles": [],
+      "formerCodes": [
+        "ACYMAG2"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -2142,6 +2322,9 @@
       "code": "ACYREG1",
       "title": "Regulatory Framework for Bus. Transactions 1",
       "otherTitles": [],
+      "formerCodes": [
+        "ACTREG1"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -2156,6 +2339,9 @@
       "code": "ACYREG2",
       "title": "Regulatory Framework for Bus. Transactions 2",
       "otherTitles": [],
+      "formerCodes": [
+        "ACTREG2"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -2170,6 +2356,9 @@
       "code": "ACYREG3",
       "title": "Regulatory Framework for Bus. Transactions 3",
       "otherTitles": [],
+      "formerCodes": [
+        "ACTREG3"
+      ],
       "colleges": [
         "CLTSOE",
         "RVRCOB"
@@ -2186,6 +2375,7 @@
       "otherTitles": [
         "Integrating: Regulatory Framework for Business Transactions."
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2205,6 +2395,9 @@
       "code": "ACYTAXN",
       "title": "Integrating: Taxation",
       "otherTitles": [],
+      "formerCodes": [
+        "INTTAXN"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2224,6 +2417,9 @@
       "code": "AD-FUND",
       "title": "Game Art Fundamentals",
       "otherTitles": [],
+      "formerCodes": [
+        "ADFUNDA"
+      ],
       "colleges": [
         "CCS"
       ],
@@ -2240,6 +2436,7 @@
       "code": "AD-MOVE",
       "title": "Fundamentals of Human Movement",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2258,6 +2455,9 @@
       "code": "AD-VSFX",
       "title": "Lights, camera, and Visual Effects",
       "otherTitles": [],
+      "formerCodes": [
+        "ADVISFX"
+      ],
       "colleges": [
         "CCS"
       ],
@@ -2275,6 +2475,7 @@
       "code": "ADANI-1",
       "title": "Animation I: Modeling and Rigging",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2292,6 +2493,7 @@
       "code": "ADANI-2",
       "title": "Animation II: Advanced Rigging and Animation Execution",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2309,6 +2511,7 @@
       "code": "ADANIM1",
       "title": "Game Animation 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2321,6 +2524,7 @@
       "code": "ADANIM2",
       "title": "Game Animation 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2333,6 +2537,7 @@
       "code": "ADART-1",
       "title": "Drawing Art Foundations",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2349,6 +2554,7 @@
       "code": "ADART-2",
       "title": "Figure Drawing of Human Anatomy",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2365,6 +2571,7 @@
       "code": "ADART-3",
       "title": "Environment Art",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2381,6 +2588,7 @@
       "code": "ADARTS1",
       "title": "Art Fundamentals 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2394,6 +2602,7 @@
       "code": "ADARTS2",
       "title": "Art Fundamentals 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2407,6 +2616,7 @@
       "code": "ADARTS3",
       "title": "Art Fundamentals 3",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2422,6 +2632,7 @@
       "otherTitles": [
         "Broadcast Advertising Production and Management"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2446,6 +2657,7 @@
       "code": "ADCHAR1",
       "title": "Character Design",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2458,6 +2670,7 @@
       "code": "ADCHAR2",
       "title": "Advanced Game Character and Materials",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2470,6 +2683,9 @@
       "code": "ADCHR-1",
       "title": "Character Design",
       "otherTitles": [],
+      "formerCodes": [
+        "ADCHAR1"
+      ],
       "colleges": [
         "CCS"
       ],
@@ -2487,6 +2703,9 @@
       "code": "ADCHR-2",
       "title": "Advanced Game Character and Materials",
       "otherTitles": [],
+      "formerCodes": [
+        "ADCHAR2"
+      ],
       "colleges": [
         "CCS"
       ],
@@ -2504,6 +2723,7 @@
       "code": "ADCOMPU",
       "title": "Computer Graphics in Advertising",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -2518,6 +2738,7 @@
       "code": "ADCON-1",
       "title": "Concept Art 1 (Characters and Props)",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2535,6 +2756,7 @@
       "code": "ADCON-2",
       "title": "Concept Art 2 (Creatures and Environment)",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2554,6 +2776,7 @@
       "otherTitles": [
         "Advertising E-Commerce"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2575,6 +2798,7 @@
       "code": "ADELEC1",
       "title": "Game Art and Design Elective 1",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2593,6 +2817,7 @@
       "code": "ADELEC2",
       "title": "Game Art and Design Elective 2",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2611,6 +2836,7 @@
       "code": "ADELEC3",
       "title": "Game Art and Design Elective 3",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2628,6 +2854,7 @@
       "code": "ADEVENT",
       "title": "Events Advertising",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -2641,6 +2868,9 @@
       "title": "Events Management",
       "otherTitles": [
         "Events Advertising"
+      ],
+      "formerCodes": [
+        "ADEVENT"
       ],
       "colleges": [
         "CLA",
@@ -2665,6 +2895,7 @@
       "code": "ADFUNDA",
       "title": "Game Art Fundamentals",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2678,6 +2909,9 @@
       "code": "ADGAM-1",
       "title": "Introduction to 2D and 3D Game Art",
       "otherTitles": [],
+      "formerCodes": [
+        "ADGAME1"
+      ],
       "colleges": [
         "CCS"
       ],
@@ -2694,6 +2928,9 @@
       "code": "ADGAM-2",
       "title": "Advanced 2D and 3D Game Art",
       "otherTitles": [],
+      "formerCodes": [
+        "ADGAME2"
+      ],
       "colleges": [
         "CCS"
       ],
@@ -2711,6 +2948,7 @@
       "code": "ADGAM-3",
       "title": "Game Prop Modeling",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2728,6 +2966,9 @@
       "code": "ADGAM-4",
       "title": "Game Environment and Level Design",
       "otherTitles": [],
+      "formerCodes": [
+        "ADLEVEL"
+      ],
       "colleges": [
         "CCS"
       ],
@@ -2745,6 +2986,7 @@
       "code": "ADGAME1",
       "title": "Introduction to 2D and 3D Game Art",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2758,6 +3000,7 @@
       "code": "ADGAME2",
       "title": "Advanced 2D and 3D Game Art",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2773,6 +3016,7 @@
         "Direct Response Advig. & Sales Promo",
         "Direct Response Advtg. & Sales Promo"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2797,6 +3041,7 @@
       "code": "ADLEVEL",
       "title": "Game Environment and Level Design",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2809,6 +3054,7 @@
       "code": "ADLIGHT",
       "title": "Chiaroscuro",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2824,6 +3070,7 @@
       "otherTitles": [
         "Multi-media Production"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2848,6 +3095,7 @@
       "code": "ADMIPRO",
       "title": "Administrative Law and Procedure",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -2860,6 +3108,7 @@
       "code": "ADNARA1",
       "title": "Basic Games Narratives",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2876,6 +3125,7 @@
       "code": "ADNARA2",
       "title": "Visual Narratives",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2892,6 +3142,7 @@
       "code": "ADPRINS",
       "title": "Principles of Advertising and Marketing Communication",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -2904,6 +3155,7 @@
       "code": "ADPRINT",
       "title": "Print Advertising Production and Management",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -2918,6 +3170,7 @@
       "code": "ADPROPS",
       "title": "Game Prop Modelling",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2930,6 +3183,7 @@
       "code": "ADRAPHO",
       "title": "Advertising Photography",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -2942,6 +3196,9 @@
       "code": "ADRAPTO",
       "title": "Advertising Photography",
       "otherTitles": [],
+      "formerCodes": [
+        "ADRAPHO"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -2965,6 +3222,7 @@
       "code": "ADRENDR",
       "title": "Introduction to Rendering Techniques",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2977,6 +3235,7 @@
       "code": "ADRIGGS",
       "title": "Modeling and Rigging",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -2989,6 +3248,9 @@
       "code": "ADRNDER",
       "title": "Introduction to Rendering Techniques",
       "otherTitles": [],
+      "formerCodes": [
+        "ADRENDR"
+      ],
       "colleges": [
         "CCS"
       ],
@@ -3006,6 +3268,7 @@
       "code": "ADRULES",
       "title": "Game Mechanics",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -3027,6 +3290,7 @@
         "Salesmanship in Advertising (required ADVELES)",
         "Salesmanship in Advertising (required Elective)"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -3051,6 +3315,7 @@
       "code": "ADSERCH",
       "title": "Advertising, Consumer and Media Research",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3063,6 +3328,7 @@
       "code": "ADSTORY",
       "title": "Game Story Essentials",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -3076,6 +3342,7 @@
       "code": "ADSTRAT",
       "title": "Strategic Planning and Account Management",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3088,6 +3355,7 @@
       "code": "ADSTUDY",
       "title": "Art Studies and History",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -3106,6 +3374,7 @@
       "code": "ADTXTUR",
       "title": "Introduction to Textures and Materials",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -3118,6 +3387,7 @@
       "code": "ADUIDGN",
       "title": "User Interface and Design",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -3135,6 +3405,7 @@
       "code": "ADVAFIN",
       "title": "Advanced Financial Management",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3149,6 +3420,7 @@
       "code": "ADVASTA",
       "title": "Advanced Statistics and Multivariate Research Techniques",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3163,6 +3435,7 @@
       "code": "ADVCRPS",
       "title": "Advertising Creative Problem Solving",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3176,6 +3449,9 @@
       "title": "Advertising Elective 1",
       "otherTitles": [
         "Advertising Elective 1 ** (see Table 1)"
+      ],
+      "formerCodes": [
+        "AMGELE1"
       ],
       "colleges": [
         "CLA",
@@ -3203,6 +3479,9 @@
       "otherTitles": [
         "Advertising Elective 2 ** (see Table 1)"
       ],
+      "formerCodes": [
+        "AMGELE2"
+      ],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -3225,6 +3504,7 @@
       "code": "ADVELE3",
       "title": "Advertising Elective 3 ** (see Table 1)",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3239,6 +3519,7 @@
       "code": "ADVELE4",
       "title": "Advertising Elective 4 ** (see Table 1)",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3253,6 +3534,7 @@
       "code": "ADVELE5",
       "title": "Advertising Elective 5 ** (see Table 1)",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3265,6 +3547,7 @@
       "code": "ADVFASH",
       "title": "Fashion Advertising",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3277,6 +3560,7 @@
       "code": "ADVGRT",
       "title": "Advertising Retail",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA"
       ],
@@ -3289,6 +3573,7 @@
       "code": "ADVISFX",
       "title": "Lights, Camera and Visual Effects",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -3301,6 +3586,7 @@
       "code": "ADVISNA",
       "title": "Visual Communication and Perception",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CCS"
       ],
@@ -3314,6 +3600,7 @@
       "code": "ADVISUA",
       "title": "Advertising Visualization and Art Direction",
       "otherTitles": [],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",
@@ -3342,6 +3629,7 @@
         "Advocacy Advertising and Public Relations (required AW 2)",
         "Advocacy Adving & Public Relations (required Elective)"
       ],
+      "formerCodes": [],
       "colleges": [
         "CLA",
         "CLTSOE",

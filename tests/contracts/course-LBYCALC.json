@@ -1,0 +1,844 @@
+{
+  "code": "LBYCALC",
+  "title": "Economics Calculus 2 Laboratory",
+  "firstSeen": {
+    "batchId": "121",
+    "programs": [
+      "AB-ECM",
+      "AB-ECM (Fast Track)",
+      "AEF-ADV",
+      "AEF-APC",
+      "AEF-BSA",
+      "AEF-FIN",
+      "AEF-LGL",
+      "AEF-MGT",
+      "AEF-MKT",
+      "AEI-ADV",
+      "AEI-APC",
+      "AEI-BSA",
+      "AEI-FIN",
+      "AEI-LGL",
+      "AEI-MGT",
+      "AEI-MKT",
+      "BS-AEF",
+      "BS-AEF (Fast Track)",
+      "BS-AEI",
+      "BS-AEI (Fast Track)",
+      "BS-AEL",
+      "ECM-ADV",
+      "ECM-APC",
+      "ECM-BSA",
+      "ECM-FIN",
+      "ECM-LGL",
+      "ECM-MGT",
+      "ECM-MKT"
+    ]
+  },
+  "lastSeen": {
+    "batchId": "125",
+    "programs": [
+      "AB-ECM",
+      "BS-AEF",
+      "BS-AEI"
+    ]
+  },
+  "programCount": 28,
+  "programs": [
+    {
+      "program": "AB-ECM",
+      "programName": "Bachelor of Arts in Economics",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AB-ECM (Fast Track)",
+      "programName": "Bachelor of Arts in Economics (Fast Track)",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEF-ADV",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Advertising Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEF-APC",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Applied Corporate Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEF-BSA",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Accountancy",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "123"
+      ]
+    },
+    {
+      "program": "AEF-FIN",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEF-LGL",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Legal Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEF-MGT",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Business Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEF-MKT",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Marketing Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEI-ADV",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Advertising Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEI-APC",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Applied Corporate Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEI-BSA",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Accountancy",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121"
+      ]
+    },
+    {
+      "program": "AEI-FIN",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEI-LGL",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Legal Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEI-MGT",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Business Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "AEI-MKT",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Marketing Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "BS-AEF",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BS-AEF (Fast Track)",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics (Fast Track)",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "BS-AEI",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BS-AEI (Fast Track)",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics (Fast Track)",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "BS-AEL",
+      "programName": "Bachelor of Science in Applied Economics and Master of Science in Economics",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121"
+      ]
+    },
+    {
+      "program": "ECM-ADV",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Advertising Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ECM-APC",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Applied Corporate Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ECM-BSA",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Accountancy",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ECM-FIN",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ECM-LGL",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Legal Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ECM-MGT",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Business Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ECM-MKT",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Marketing Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "title": "Economics Calculus 2 Laboratory",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 77
+    },
+    {
+      "title": "Economics Calculus 2-Laboratory",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ],
+      "checklistCount": 8
+    }
+  ],
+  "formerCodes": [],
+  "laterCodes": [],
+  "relatedCodes": [
+    {
+      "code": "LBYC121",
+      "title": "Economics Calculus 2 Laboratory",
+      "seenIn": 21,
+      "is": "newer"
+    }
+  ],
+  "variantCount": 3,
+  "variants": [
+    {
+      "title": "Economics Calculus 2 Laboratory",
+      "units": 1,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 71,
+      "usedBy": [
+        {
+          "program": "AB-ECM",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AB-ECM (Fast Track)",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEF-ADV",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEF-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEF-BSA",
+          "batchIds": [
+            "121",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEF-FIN",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEF-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEF-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEF-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEI-ADV",
+          "batchIds": [
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEI-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEI-BSA",
+          "batchIds": [
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEI-FIN",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEI-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BS-AEF",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BS-AEF (Fast Track)",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BS-AEI",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BS-AEI (Fast Track)",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BS-AEL",
+          "batchIds": [
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ECM-ADV",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ECM-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ECM-BSA",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ECM-FIN",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ECM-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ECM-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ECM-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Economics Calculus 2-Laboratory",
+      "units": 1,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 8,
+      "usedBy": [
+        {
+          "program": "AEI-ADV",
+          "batchIds": [
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEI-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "AEI-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Economics Calculus 2 Laboratory",
+      "units": 1,
+      "unitType": "academic",
+      "sharesUnitsWith": [
+        "LBYC121"
+      ],
+      "pre": [
+        "ECOCAL1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 6,
+      "usedBy": [
+        {
+          "program": "AB-ECM",
+          "batchIds": [
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BS-AEF",
+          "batchIds": [
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BS-AEI",
+          "batchIds": [
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

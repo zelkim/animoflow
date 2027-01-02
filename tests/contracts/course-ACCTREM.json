@@ -1,0 +1,359 @@
+{
+  "code": "ACCTREM",
+  "title": "Research Method",
+  "firstSeen": {
+    "batchId": "115",
+    "programs": [
+      "CAM-BSA",
+      "DSM-BSA",
+      "HIM-BSA",
+      "ISA-BSA",
+      "ISC-BSA",
+      "ISE-BSA",
+      "ISJ-BSA",
+      "LIM-BSA",
+      "OCM-BSA",
+      "OSD-BSA",
+      "PHM-BSA",
+      "PLM-BSA",
+      "POM-BSA",
+      "PSM-BSA"
+    ]
+  },
+  "lastSeen": {
+    "batchId": "115",
+    "programs": [
+      "CAM-BSA",
+      "DSM-BSA",
+      "HIM-BSA",
+      "ISA-BSA",
+      "ISC-BSA",
+      "ISE-BSA",
+      "ISJ-BSA",
+      "LIM-BSA",
+      "OCM-BSA",
+      "OSD-BSA",
+      "PHM-BSA",
+      "PLM-BSA",
+      "POM-BSA",
+      "PSM-BSA"
+    ]
+  },
+  "programCount": 14,
+  "programs": [
+    {
+      "program": "CAM-BSA",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "DSM-BSA",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "HIM-BSA",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "ISA-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "ISC-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "ISE-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "ISJ-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "LIM-BSA",
+      "programName": "Bachelor of Arts in Literature and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "OCM-BSA",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "OSD-BSA",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "PHM-BSA",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "PLM-BSA",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "POM-BSA",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    },
+    {
+      "program": "PSM-BSA",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "115"
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "title": "Research Method",
+      "batchIds": [
+        "115"
+      ],
+      "checklistCount": 14
+    }
+  ],
+  "formerCodes": [],
+  "laterCodes": [
+    {
+      "code": "ACCREME",
+      "title": "Research Method",
+      "seenIn": 10
+    }
+  ],
+  "relatedCodes": [],
+  "variantCount": 1,
+  "variants": [
+    {
+      "title": "Research Method",
+      "units": 1.5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 14,
+      "usedBy": [
+        {
+          "program": "CAM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LIM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-BSA",
+          "batchIds": [
+            "115"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

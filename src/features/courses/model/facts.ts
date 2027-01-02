@@ -3,6 +3,8 @@ import type { ApiCourse } from '@/shared/animoapi';
 
 export interface Used {
   program: string;
+  /** Without "Bachelor of Science in". */
+  name: string;
   /** Newest first. */
   ids: string[];
 }
@@ -15,6 +17,12 @@ export interface Facts {
   nonAcademic: boolean;
   /** The first ID number that has it. null when that is our oldest, because it may be older still. */
   firstId: string | null;
+  /** Such as "from ID 119 to ID 125". */
+  span: string;
+  /** Codes it had before, codes that replaced it, and codes with the same name that are in use beside it. */
+  former: Link[];
+  later: Link[];
+  related: Link[];
   programs: Used[];
 }
 /** animoAPI starts here. What its first checklists have may be older. */
@@ -26,7 +34,7 @@ export function factsOf({ code, variants }: ApiCourse): Facts {
   const sorted = variants.toSorted((a, b) => newest(b) - newest(a));
   const ids = new Map<string, Set<string>>();
   for (const { program, batchIds } of variants.flatMap((v) => v.usedBy)) ids.set(program, new Set([...(ids.get(program) ?? []), ...batchIds]));
-  const programs = [...ids].map(([program, all]): Used => ({ program, ids: [...all].sort(newestFirst) }));
+  const programs = [...ids].map(([program, all]): Used => ({ program, name: '', ids: [...all].sort(newestFirst) }));
   const first = programs.flatMap((p) => p.ids).sort(newestFirst).at(-1) ?? OLDEST;
   const title = sorted[0]?.title ?? '';
   return {
@@ -36,6 +44,7 @@ export function factsOf({ code, variants }: ApiCourse): Facts {
     units: sorted[0]?.units ?? null,
     nonAcademic: sorted[0]?.unitType === 'non-academic',
     firstId: first === OLDEST ? null : first,
+    span: '', former: [], later: [], related: [],
     programs: programs.sort((a, b) => newestFirst(a.ids[0] ?? '', b.ids[0] ?? '') || a.program.localeCompare(b.program)),
   };
 }
