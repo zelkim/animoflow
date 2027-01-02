@@ -12,6 +12,7 @@ export interface SectionProps {
   actions?: ReactNode;
   /** For links to this section. */
   anchor?: string;
+  nested?: boolean;
 }
 
 export function Section({ title, description, children, icon, actions, anchor }: SectionProps) {
