@@ -17,10 +17,12 @@ export function CourseRow({ code, title, units, nonAcademic, colleges, details }
     <Link kind="item" href={coursePath(code)}>
       <Stack direction="row" gap="md" align="center">
         <Icon name={courseIcon(colleges)} size="lg" tone="muted" />
-        <CourseBox code={code} units={units} nonAcademic={nonAcademic} />
-        <Stack gap="none">
-          <Text>{title || 'No title'}</Text>
-          {details.map((d) => <Text key={d} size="xs" tone="muted">{d}</Text>)}
+        <Stack direction="row" gap="md" align="center" stacked="phone">
+          <CourseBox code={code} units={units} nonAcademic={nonAcademic} />
+          <Stack gap="none">
+            <Text>{title || 'No title'}</Text>
+            {details.map((d) => <Text key={d} size="xs" tone="muted">{d}</Text>)}
+          </Stack>
         </Stack>
       </Stack>
     </Link>
