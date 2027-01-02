@@ -1,4 +1,4 @@
-import { useEffect, useState, type ReactNode } from 'react';
+import { Fragment, useEffect, useState, type ReactNode } from 'react';
 import { AppHeader, AppShell, Box, Button, DataRegion, EmptyState, Grid, Heading, Link, Section, Select, Skeleton, Stack, Text } from '@/design-system';
 import { ApiError, getCourse } from '@/shared/animoapi';
 import { getFlowchart } from '@/shared/flowcharts';
@@ -42,7 +42,7 @@ function Load({ code, where }: { code: string; where: Where | null }) {
 }
 
 function Course({ facts, start }: { facts: Facts; start: Where | null }) {
-  const { code, title, otherTitles, units, nonAcademic, firstId, programs } = facts;
+  const { code, title, otherTitles, units, nonAcademic, span, former, later, related, programs } = facts;
   const has = ({ program, id }: Where) => programs.some((p) => p.program === program && p.ids.includes(id));
   const newest = programs[0] ? { program: programs[0].program, id: programs[0].ids[0] ?? '' } : null;
   const [where, setWhere] = useState(start && has(start) ? start : newest);
@@ -57,13 +57,22 @@ function Course({ facts, start }: { facts: Facts; start: Where | null }) {
         <Text size="md">{title || 'No title'}</Text>
         {otherTitles.length > 0 && <Text tone="muted">{`Also printed as ${otherTitles.slice(0, NAMES).join('; ')}${otherTitles.length > NAMES ? `, and ${otherTitles.length - NAMES} more ways` : ''}`}</Text>}
         <Text tone="muted">{units === null ? 'Units not set' : nonAcademic ? `${formatUnits(units, true)} non-academic units` : formatTotal(units, 0)}</Text>
-        {firstId && <Text tone="muted">{`First appeared in ID ${firstId}`}</Text>}
+        {span && <Text tone="muted">{`On checklists ${span}`}</Text>}
+        <Codes before="Was " codes={former} after=" before" />
+        <Codes before="Now " codes={later} />
+        <Codes before="Also offered as " codes={related} />
       </Stack>
       {where && <InProgram code={code} programs={programs} where={where} onChange={go} />}
       <Programs programs={programs} />
       <Text tone="muted">This is unofficial. Confirm with your college before you enlist.</Text>
     </Stack>
   );
+}
+
+/** Other codes of this course in one sentence, each leading to its page. */
+function Codes({ before, codes, after = '' }: { before: string; codes: To[]; after?: string }) {
+  if (!codes.length) return null;
+  return <Text>{before}{codes.map((c, i) => <Fragment key={c.code}>{i > 0 && ', '}<Link href={coursePath(c.code)}>{c.code}</Link></Fragment>)}{after}</Text>;
 }
 
 /** The same course can need different things in another program or for another ID number. */
@@ -148,11 +157,12 @@ function Programs({ programs }: { programs: Facts['programs'] }) {
     <Section title="Programs" description="Where this course is on the checklist, and for which ID numbers.">
       <Stack gap="md">
         <Grid as="ul" size="sm" gap="none">
-          {(all ? programs : programs.slice(0, FIRST)).map(({ program, ids }) => (
+          {(all ? programs : programs.slice(0, FIRST)).map(({ program, name, ids }) => (
             <Box key={program} as="li">
               <Link kind="item" href={flowchartPath(program, ids[0] ?? '')}>
                 <Stack as="span" gap="none">
                   <Text as="span" weight="medium">{program}</Text>
+                  <Text as="span" tone="muted">{name}</Text>
                   <Text as="span" size="xs" tone="muted">{`ID ${formatIds(ids)}`}</Text>
                 </Stack>
               </Link>

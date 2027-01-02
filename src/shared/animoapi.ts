@@ -82,10 +82,23 @@ export async function getChecklist(program: string, id: string, signal?: AbortSi
   return { found: true, value: await read(response, Checklist) };
 }
 
-const Courses = z.object({ total: z.number(), items: z.array(z.object({ code: z.string(), title: z.string(), batchIds: z.array(z.string()), programCount: z.number() })) });
+const Courses = z.object({ total: z.number(), items: z.array(z.object({ code: z.string(), title: z.string(), formerCodes: z.array(z.string()), batchIds: z.array(z.string()), programCount: z.number() })) });
 export type CourseItem = z.infer<typeof Courses>['items'][number];
+const OtherCodes = z.array(z.object({ code: z.string(), title: z.string() }));
+const Seen = z.object({ batchId: z.string() });
 const OneCourse = z.object({
   code: z.string(),
+  /** As the newest checklist prints it. */
+  title: z.string(),
+  /** Every name it is printed under, newest first. */
+  titles: z.array(z.object({ title: z.string() })),
+  firstSeen: Seen,
+  lastSeen: Seen,
+  programs: z.array(z.object({ program: z.string(), programName: z.string(), batchIds: z.array(z.string()) })),
+  formerCodes: OtherCodes,
+  laterCodes: OtherCodes,
+  /** The same name under another code, while both are in use. */
+  relatedCodes: OtherCodes,
   /** Checklists that print it the same way, together. */
   variants: z.array(z.object({
     title: z.string(),

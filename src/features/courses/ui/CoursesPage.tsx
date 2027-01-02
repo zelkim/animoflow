@@ -76,13 +76,14 @@ function List({ start }: { start: string }) {
   );
 }
 
-function Row({ course: { code, title, batchIds, programCount } }: { course: CourseItem }) {
+function Row({ course: { code, title, formerCodes, batchIds, programCount } }: { course: CourseItem }) {
   return (
     <Box as="li">
       <Link kind="item" href={coursePath(code)}>
         <Stack as="span" gap="none">
           <Text as="span" weight="semibold">{code}</Text>
           <Text as="span" tone="muted">{title || 'No title'}</Text>
+          {formerCodes.length > 0 && <Text as="span" size="xs" tone="muted">{`Was ${formerCodes.join(', ')} before`}</Text>}
           <Text as="span" size="xs" tone="muted">{`${plural(programCount, 'program', 'programs')}, ID ${formatIds(batchIds)}`}</Text>
         </Stack>
       </Link>

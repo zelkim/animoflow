@@ -15,8 +15,6 @@ export interface Facts {
   otherTitles: string[];
   units: number | null;
   nonAcademic: boolean;
-  /** The first ID number that has it. null when that is our oldest, because it may be older still. */
-  firstId: string | null;
   /** Such as "from ID 119 to ID 125". */
   span: string;
   /** Codes it had before, codes that replaced it, and codes with the same name that are in use beside it. */
@@ -29,23 +27,29 @@ export interface Facts {
 const OLDEST = '115';
 const newestFirst = (a: string, b: string) => Number(b) - Number(a);
 
-export function factsOf({ code, variants }: ApiCourse): Facts {
+function spanOf(first: string, last: string): string {
+  if (!first) return '';
+  const from = first === OLDEST ? `ID ${first} or earlier` : `ID ${first}`;
+  return first === last ? `for ${from}` : `from ${from} to ID ${last}`;
+}
+const links = (codes: readonly Link[]) => codes.map(({ code, title }): Link => ({ code, title }));
+
+export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes, laterCodes, relatedCodes, programs, variants }: ApiCourse): Facts {
   const newest = (v: ApiCourse['variants'][number]) => Math.max(0, ...v.usedBy.flatMap((u) => u.batchIds.map(Number)));
-  const sorted = variants.toSorted((a, b) => newest(b) - newest(a));
-  const ids = new Map<string, Set<string>>();
-  for (const { program, batchIds } of variants.flatMap((v) => v.usedBy)) ids.set(program, new Set([...(ids.get(program) ?? []), ...batchIds]));
-  const programs = [...ids].map(([program, all]): Used => ({ program, name: '', ids: [...all].sort(newestFirst) }));
-  const first = programs.flatMap((p) => p.ids).sort(newestFirst).at(-1) ?? OLDEST;
-  const title = sorted[0]?.title ?? '';
+  const latest = variants.toSorted((a, b) => newest(b) - newest(a))[0];
   return {
     code,
     title,
-    otherTitles: [...new Set(sorted.map((v) => v.title))].filter((t) => t && t !== title),
-    units: sorted[0]?.units ?? null,
-    nonAcademic: sorted[0]?.unitType === 'non-academic',
-    firstId: first === OLDEST ? null : first,
-    span: '', former: [], later: [], related: [],
-    programs: programs.sort((a, b) => newestFirst(a.ids[0] ?? '', b.ids[0] ?? '') || a.program.localeCompare(b.program)),
+    otherTitles: titles.map((t) => t.title).filter((t) => t && t !== title),
+    units: latest?.units ?? null,
+    nonAcademic: latest?.unitType === 'non-academic',
+    span: spanOf(firstSeen.batchId, lastSeen.batchId),
+    former: links(formerCodes),
+    later: links(laterCodes),
+    related: links(relatedCodes),
+    programs: programs
+      .map((p): Used => ({ program: p.program, name: p.programName.replaceAll(/\bBachelor of (?:Arts|Science) in /g, ''), ids: p.batchIds.toSorted(newestFirst) }))
+      .sort((a, b) => newestFirst(a.ids[0] ?? '', b.ids[0] ?? '') || a.program.localeCompare(b.program)),
   };
 }
 
