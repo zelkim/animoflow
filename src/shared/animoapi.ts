@@ -82,7 +82,9 @@ export async function getChecklist(program: string, id: string, signal?: AbortSi
   return { found: true, value: await read(response, Checklist) };
 }
 
-const Courses = z.object({ total: z.number(), items: z.array(z.object({ code: z.string(), title: z.string(), formerCodes: z.array(z.string()), batchIds: z.array(z.string()), programCount: z.number() })) });
+/** animoAPI does not send these for courses in lists yet. They are shown once it does. */
+const Units = { units: z.number().nullable().optional(), unitType: z.enum(['academic', 'non-academic', 'optional']).nullable().optional() };
+const Courses = z.object({ total: z.number(), items: z.array(z.object({ ...Units, code: z.string(), title: z.string(), formerCodes: z.array(z.string()), batchIds: z.array(z.string()), programCount: z.number() })) });
 export type CourseItem = z.infer<typeof Courses>['items'][number];
 const OtherCodes = z.array(z.object({ code: z.string(), title: z.string() }));
 const Seen = z.object({ batchId: z.string() });
@@ -99,6 +101,10 @@ const OneCourse = z.object({
   laterCodes: OtherCodes,
   /** The same name under another code, while both are in use. */
   relatedCodes: OtherCodes,
+  /** Courses that need this one, those in the most programs first. */
+  requiredBy: z.array(z.object({ ...Units, code: z.string(), title: z.string(), as: z.array(z.enum(['pre', 'softPre'])), programCount: z.number(), batchIds: z.array(z.string()) })),
+  /** Every code in `variants`, with its name and units. Not sent yet either. */
+  requires: z.array(z.object({ ...Units, code: z.string(), title: z.string() })).optional(),
   /** Checklists that print it the same way, together. */
   variants: z.array(z.object({
     title: z.string(),

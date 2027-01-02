@@ -1,17 +1,12 @@
 import { Fragment, useEffect, useState, type ReactNode } from 'react';
-import { AppHeader, AppShell, Box, DataRegion, EmptyState, Grid, Heading, Link, Section, Select, ShowMore, Skeleton, Stack, Text } from '@/design-system';
+import { AppHeader, AppShell, Box, CourseBox, DataRegion, EmptyState, Heading, Link, Section, ShowMore, Skeleton, Stack, Text } from '@/design-system';
 import { ApiError, getCourse } from '@/shared/animoapi';
-import { getFlowchart } from '@/shared/flowcharts';
 import { formatIds, formatTotal, formatUnits, plural } from '@/shared/format';
-import { colorOfId } from '@/shared/id-color';
 import { coursePath, flowchartPath, LINKS } from '@/shared/navigation';
 import { useResource } from '@/shared/useResource';
-import { factsOf, placeIn, versionsOf, type Facts, type Link as To, type Place, type Version } from '../model/facts';
+import { factsOf, versionsOf, type Facts, type Link as To, type Opened, type Version } from '../model/facts';
+import { CourseRow } from './CourseRow';
 
-interface Where {
-  program: string;
-  id: string;
-}
 /** How much of each long list is shown at first. */
 const FIRST = { versions: 3, courses: 6, programs: 12 };
 /** Most other names differ by a comma or a shortened word. */
@@ -21,36 +16,25 @@ const faultOf = (error: Error) => (error instanceof ApiError ? error.fault : 'us
 
 export function CoursePage() {
   // The address is only known in the browser.
-  const [wanted, setWanted] = useState<{ code: string; where: Where | null } | null>(null);
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const [program, id] = [params.get('program'), params.get('id')];
-    setWanted({ code: params.get('code') ?? '', where: program && id ? { program, id } : null });
-  }, []);
-  return <AppShell header={header}>{wanted && <Load {...wanted} />}</AppShell>;
+  const [code, setCode] = useState<string | null>(null);
+  useEffect(() => setCode(new URLSearchParams(window.location.search).get('code') ?? ''), []);
+  return <AppShell header={header}>{code !== null && <Load code={code} />}</AppShell>;
 }
 
-function Load({ code, where }: { code: string; where: Where | null }) {
+function Load({ code }: { code: string }) {
   const { data, error, refreshing, retry } = useResource((signal) => getCourse(code, signal), code);
   if (data && !data.found) return <EmptyState reason="first-use" icon="search" title="No such course" body={data.message} action={{ label: 'See all courses', onClick: () => window.location.assign('/courses') }} />;
   return (
     <Box padding="page" width="reading">
       <DataRegion label="Course" data={data} error={error && { what: 'The course could not be loaded', fault: faultOf(error) }} refreshing={refreshing} onRetry={retry} skeleton={<Skeleton shape="row" count={6} />} empty={null}>
-        {(found) => (found.found ? <Course facts={factsOf(found.value)} versions={versionsOf(found.value)} start={where} /> : null)}
+        {(found) => (found.found ? <Course facts={factsOf(found.value)} versions={versionsOf(found.value)} /> : null)}
       </DataRegion>
     </Box>
   );
 }
 
-function Course({ facts, versions, start }: { facts: Facts; versions: Version[]; start: Where | null }) {
-  const { code, title, otherTitles, units, nonAcademic, span, former, later, related, programs } = facts;
-  const has = ({ program, id }: Where) => programs.some((p) => p.program === program && p.ids.includes(id));
-  const newest = programs[0] ? { program: programs[0].program, id: programs[0].ids[0] ?? '' } : null;
-  const [where, setWhere] = useState(start && has(start) ? start : newest);
-  const go = (next: Where) => {
-    setWhere(next);
-    window.history.replaceState(null, '', coursePath(code, next));
-  };
+function Course({ facts, versions }: { facts: Facts; versions: Version[] }) {
+  const { code, title, otherTitles, units, nonAcademic, span, former, later, related, opens, opensSoft, about, programs } = facts;
   return (
     <Stack gap="lg">
       <Stack gap="xs">
@@ -63,13 +47,11 @@ function Course({ facts, versions, start }: { facts: Facts; versions: Version[];
         <OtherCodes before="Now " codes={later} />
         <OtherCodes before="Also offered as " codes={related} />
       </Stack>
-      {where && (
-        <Box>
-          <Required versions={versions} where={where} />
-          <LeadsTo code={code} programs={programs} where={where} onChange={go} />
-          <Programs programs={programs} />
-        </Box>
-      )}
+      <Box>
+        <Required versions={versions} about={about} />
+        <LeadsTo opens={opens} opensSoft={opensSoft} />
+        <Programs programs={programs} />
+      </Box>
       <Text tone="muted">This is unofficial. Confirm with your college before you enlist.</Text>
     </Stack>
   );
@@ -82,27 +64,27 @@ function OtherCodes({ before, codes, after = '' }: { before: string; codes: To[]
 }
 
 /** What it requires in every program at once. Programs that agree are together. */
-function Required({ versions, where }: { versions: Version[]; where: Where }) {
+function Required({ versions, about }: { versions: Version[]; about: Facts['about'] }) {
   return (
     <Section title="Required to take">
       <ShowMore
         first={FIRST.versions}
         apart
-        items={versions.map((version) => ({ key: JSON.stringify(version), content: <OneVersion version={version} only={versions.length === 1} where={where} /> }))}
+        items={versions.map((version) => ({ key: JSON.stringify(version), content: <OneVersion version={version} only={versions.length === 1} about={about} /> }))}
       />
     </Section>
   );
 }
 
-function OneVersion({ version: { hard, soft, together, notes, programs }, only, where }: { version: Version; only: boolean; where: Where }) {
+function OneVersion({ version: { hard, soft, together, notes, programs }, only, about }: { version: Version; only: boolean; about: Facts['about'] }) {
   const nothing = hard.length + soft.length + together.length === 0 && !notes;
   const count = plural(programs.length, 'program', 'programs');
   return (
     <Stack gap="sm">
       {nothing && <Text>{only ? 'Nothing, in any program. It can be taken right away.' : 'Nothing. It can be taken right away.'}</Text>}
-      <Codes title="Pass first" codes={hard} where={where} />
-      <Codes title="Take first, passing is not needed" codes={soft} where={where} />
-      <Codes title="Take together with" codes={together} where={where} />
+      <Codes title="Pass first" codes={hard} about={about} />
+      <Codes title="Take first, passing is not needed" codes={soft} about={about} />
+      <Codes title="Take together with" codes={together} about={about} />
       {notes && <Group title="Also printed on the checklist"><Text>{notes}</Text></Group>}
       {only ? !nothing && <Text size="xs" tone="muted">{programs.length === 1 ? 'In its only program' : `In all ${count}`}</Text> : (
         <Group title={`In ${count}`}>
@@ -113,46 +95,21 @@ function OneVersion({ version: { hard, soft, together, notes, programs }, only, 
   );
 }
 
-function Codes({ title, codes, where }: { title: string; codes: string[]; where: Where }) {
+function Codes({ title, codes, about }: { title: string; codes: string[]; about: Facts['about'] }) {
   if (!codes.length) return null;
-  return <Group title={title}><ShowMore layout="flow" first={FIRST.courses} items={codes.map((code) => ({ key: code, content: <Link href={coursePath(code, where)}>{code}</Link> }))} /></Group>;
+  return <Group title={title}><ShowMore layout="flow" first={FIRST.courses} items={codes.map((code) => ({ key: code, content: <CourseBox {...(about.get(code) ?? { code })} href={coursePath(code)} /> }))} /></Group>;
 }
 
-/** What it leads to, in one program: animoAPI cannot answer that for all of them at once yet. */
-function LeadsTo({ code, programs, where, onChange }: { code: string; programs: Facts['programs']; where: Where; onChange: (where: Where) => void }) {
-  const { data, error, refreshing, retry } = useResource((signal) => getFlowchart(where.program, where.id, signal), `${where.program} ${where.id}`);
-  const ids = programs.find((p) => p.program === where.program)?.ids ?? [];
-  const choose = (program: string) => {
-    const has = programs.find((p) => p.program === program)?.ids ?? [];
-    onChange({ program, id: has.includes(where.id) ? where.id : (has[0] ?? '') });
-  };
+/** The courses that need it in some program. */
+function LeadsTo({ opens, opensSoft }: { opens: Opened[]; opensSoft: Opened[] }) {
   return (
-    <Section title="Pre-requisite to" description="In one program at a time.">
+    <Section title="Pre-requisite to">
       <Stack gap="md">
-        <Grid size="sm">
-          <Select label="Program" value={where.program} options={programs.map((p) => ({ value: p.program, label: p.program })).sort((a, b) => a.label.localeCompare(b.label))} onChange={choose} />
-          <Select label="ID number" value={where.id} options={ids.map((id) => ({ value: id, label: `ID ${id}`, color: colorOfId(id) }))} onChange={(id) => onChange({ ...where, id })} />
-        </Grid>
-        <DataRegion label="In this program" data={data} error={error && { what: 'This checklist could not be loaded', fault: faultOf(error) }} refreshing={refreshing} onRetry={retry} skeleton={<Skeleton shape="row" count={4} />} empty={null}>
-          {(found) => {
-            const place = found.found ? placeIn(found.value, code) : null;
-            return place ? <Around place={place} where={where} /> : <Text tone="muted">{`This course is not on the ${where.program} checklist for ID ${where.id} anymore.`}</Text>;
-          }}
-        </DataRegion>
+        <Courses title="Has to be passed for" items={opens} />
+        <Courses title="Has to be taken for" items={opensSoft} />
+        {opens.length + opensSoft.length === 0 && <Text tone="muted">No other course needs it.</Text>}
       </Stack>
     </Section>
-  );
-}
-
-function Around({ place, where }: { place: Place; where: Where }) {
-  const leads = place.opens.length + place.opensSoft.length > 0;
-  return (
-    <Stack gap="md">
-      <Text tone="muted">{`Taken in ${place.when.join(' and ') || 'no fixed term'}. `}<Link href={flowchartPath(where.program, where.id)}>Open this flowchart</Link></Text>
-      <Courses title="Has to be passed for" items={place.opens} where={where} />
-      <Courses title="Has to be taken for" items={place.opensSoft} where={where} />
-      {!leads && <Text tone="muted">No other course in this program needs it.</Text>}
-    </Stack>
   );
 }
 
@@ -160,23 +117,13 @@ function Group({ title, children }: { title: string; children: ReactNode }) {
   return <Stack gap="xs"><Text size="xs" tone="muted">{title}</Text>{children}</Stack>;
 }
 
-function Courses({ title, items, where }: { title: string; items: To[]; where: Where }) {
+function Courses({ title, items }: { title: string; items: Opened[] }) {
   if (!items.length) return null;
   return (
     <Group title={title}>
       <ShowMore
         first={FIRST.courses}
-        items={items.map((c) => ({
-          key: c.code,
-          content: (
-            <Link kind="item" href={coursePath(c.code, where)}>
-              <Stack as="span" gap="none">
-                <Text as="span" weight="semibold">{c.code}</Text>
-                {c.title && <Text as="span" tone="muted">{c.title}</Text>}
-              </Stack>
-            </Link>
-          ),
-        }))}
+        items={items.map(({ programCount, ids, ...course }) => ({ key: course.code, content: <CourseRow {...course} details={[`${plural(programCount, 'program', 'programs')}, ID ${formatIds(ids)}`]} /> }))}
       />
     </Group>
   );

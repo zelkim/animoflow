@@ -3,7 +3,7 @@ import { Button } from '../../atoms/Button';
 import { cx } from '../../lib/cx';
 
 const styles = {
-  layout: { list: 'flex flex-col', grid: 'grid grid-fill-md', flow: 'flex flex-wrap gap-x-3 gap-y-1' },
+  layout: { list: 'flex flex-col', grid: 'grid grid-fill-md', flow: 'flex flex-wrap gap-x-3 gap-y-2' },
 };
 
 export interface ShowMoreProps {
@@ -27,7 +27,7 @@ export function ShowMore({ items, first, layout = 'list', apart = false, label }
     if (next instanceof HTMLElement) (next.querySelector<HTMLElement>('a[href], button') ?? next).focus();
   }, [all]);
   return (
-    <div className="flex min-w-0 flex-col items-start gap-2">
+    <div className={cx('flex min-w-0 flex-col items-start', apart ? 'gap-6' : 'gap-2')}>
       <ul ref={list} aria-label={label} className={cx('w-full min-w-0', styles.layout[layout], apart && 'gap-6')}>
         {(all ? items : items.slice(0, first)).map(({ key, content }, i) => <li key={key} tabIndex={i === first ? -1 : undefined} className="min-w-0 wrap-anywhere">{content}</li>)}
       </ul>

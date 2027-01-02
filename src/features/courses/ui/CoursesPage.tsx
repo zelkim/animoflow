@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
-import { AppHeader, AppShell, Box, Button, DataRegion, EmptyState, Heading, Link, SearchField, Skeleton, Stack, Text } from '@/design-system';
+import { AppHeader, AppShell, Box, Button, DataRegion, EmptyState, Heading, SearchField, Skeleton, Stack, Text } from '@/design-system';
 import { ApiError, getCourses, MOST_COURSES, type CourseItem } from '@/shared/animoapi';
 import { formatIds, plural } from '@/shared/format';
-import { coursePath, coursesPath, LINKS } from '@/shared/navigation';
+import { coursesPath, LINKS } from '@/shared/navigation';
 import { useResource } from '@/shared/useResource';
+import { CourseRow } from './CourseRow';
 
 const PAGE = 50;
 /** Long enough that a word typed at normal speed is one request. */
@@ -76,17 +77,7 @@ function List({ start }: { start: string }) {
   );
 }
 
-function Row({ course: { code, title, formerCodes, batchIds, programCount } }: { course: CourseItem }) {
-  return (
-    <Box as="li">
-      <Link kind="item" href={coursePath(code)}>
-        <Stack as="span" gap="none">
-          <Text as="span" weight="semibold">{code}</Text>
-          <Text as="span" tone="muted">{title || 'No title'}</Text>
-          {formerCodes.length > 0 && <Text as="span" size="xs" tone="muted">{`Was ${formerCodes.join(', ')} before`}</Text>}
-          <Text as="span" size="xs" tone="muted">{`${plural(programCount, 'program', 'programs')}, ID ${formatIds(batchIds)}`}</Text>
-        </Stack>
-      </Link>
-    </Box>
-  );
+function Row({ course: { code, title, units, unitType, formerCodes, batchIds, programCount } }: { course: CourseItem }) {
+  const details = [...(formerCodes.length ? [`Was ${formerCodes.join(', ')} before`] : []), `${plural(programCount, 'program', 'programs')}, ID ${formatIds(batchIds)}`];
+  return <Box as="li"><CourseRow code={code} title={title} units={units} nonAcademic={unitType === 'non-academic'} details={details} /></Box>;
 }

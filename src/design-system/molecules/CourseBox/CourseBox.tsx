@@ -6,7 +6,7 @@ import { cx } from '../../lib/cx';
 
 const styles = {
   // One fixed size. The flowchart engine places boxes without measuring them.
-  box: 'flex h-course-h w-course-w items-stretch overflow-hidden rounded-md border text-left text-sm',
+  box: 'flex shrink-0 h-course-h w-course-w items-stretch overflow-hidden rounded-md border text-left text-sm',
   selected: 'border-accent bg-accent-soft text-ink',
   // Quieter by color, not by fading, so it can still be read.
   dimmed: 'border-line-faint bg-base text-muted',
@@ -27,8 +27,9 @@ const breakAfterSlash = (code: string) => code.split(/(?<=\/)/).map((part, i) =>
 export interface CourseBoxProps {
   code: string;
   title?: string;
-  /** null when the checklist prints none. */
-  units?: number | null;
+  /** null when the checklist prints none. Left out when nobody knows them yet: then the box has no units part. */
+  units?: number | null | undefined;
+  /** Leads to a page, outside a flowchart. */
   href?: string;
   nonAcademic?: boolean;
   /** A printed requirement that is not a course, such as "CGPA of 2.0". */
@@ -43,8 +44,8 @@ export interface CourseBoxProps {
   onFocus?: (event: FocusEvent<HTMLButtonElement>) => void;
 }
 
-export function CourseBox({ code, title, units = null, nonAcademic = false, note, color = null, comment, selected = false, dimmed = false, onSelect, onFocus }: CourseBoxProps) {
-  const spoken = [code, title, describeUnits(units, nonAcademic), note, color, comment && `note: ${comment}`].filter(Boolean).join(', ');
+export function CourseBox({ code, title, units, nonAcademic = false, note, href, color = null, comment, selected = false, dimmed = false, onSelect, onFocus }: CourseBoxProps) {
+  const spoken = [code, title, units !== undefined && describeUnits(units, nonAcademic), note, color, comment && `note: ${comment}`].filter(Boolean).join(', ');
   const className = cx(styles.box, color && !(dimmed && !selected) ? cx(styles.color[color], selected && 'outline-2 outline-offset-2 outline-accent') : selected ? styles.selected : dimmed ? styles.dimmed : styles.rest);
   const content = (
     <>
@@ -54,9 +55,10 @@ export function CourseBox({ code, title, units = null, nonAcademic = false, note
         {note && <span className="shrink-0 text-warning"><Icon name="note" size="xs" /></span>}
         {comment && <span className="shrink-0"><Icon name="comment" size="xs" /></span>}
       </span>
-      <span aria-hidden="true" className={cx('flex shrink-0 items-center border-l px-2 text-xs', color && !(dimmed && !selected) ? 'border-inherit text-ink' : selected ? 'border-accent/40 text-accent' : 'border-line text-muted')}>{formatUnits(units, nonAcademic)}</span>
+      {units !== undefined && <span aria-hidden="true" className={cx('flex shrink-0 items-center border-l px-2 text-xs', color && !(dimmed && !selected) ? 'border-inherit text-ink' : selected ? 'border-accent/40 text-accent' : 'border-line text-muted')}>{formatUnits(units, nonAcademic)}</span>}
     </>
   );
+  if (href) return <a href={href} className={cx(className, 'press hover:border-accent/60')} title={spoken}>{content}</a>;
   if (!onSelect) return <div className={className} title={spoken}>{content}</div>;
   return (
     <button type="button" className={cx(className, 'press hover:border-accent/60')} title={spoken} aria-pressed={selected} onClick={onSelect} onFocus={onFocus}>

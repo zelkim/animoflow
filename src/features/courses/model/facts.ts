@@ -1,4 +1,3 @@
-import type { Checklist } from '@/flowchart/engine';
 import type { ApiCourse } from '@/shared/animoapi';
 
 export interface Used {
@@ -51,7 +50,11 @@ function spanOf(first: string, last: string): string {
 }
 const links = (codes: readonly Link[]) => codes.map(({ code, title }): Link => ({ code, title }));
 
-export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes, laterCodes, relatedCodes, programs, variants }: ApiCourse): Facts {
+type InList = Pick<ApiCourse['requiredBy'][number], 'code' | 'title' | 'units' | 'unitType'>;
+const linked = ({ code, title, units, unitType }: InList): Linked => ({ code, title, units, nonAcademic: unitType === 'non-academic' });
+
+export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes, laterCodes, relatedCodes, requiredBy, requires = [], programs, variants }: ApiCourse): Facts {
+  const opened = requiredBy.map((c) => ({ hard: c.as.includes('pre'), course: { ...linked(c), programCount: c.programCount, ids: c.batchIds } }));
   const newest = (v: ApiCourse['variants'][number]) => Math.max(0, ...v.usedBy.flatMap((u) => u.batchIds.map(Number)));
   const latest = variants.toSorted((a, b) => newest(b) - newest(a))[0];
   return {
@@ -64,7 +67,9 @@ export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes,
     former: links(formerCodes),
     later: links(laterCodes),
     related: links(relatedCodes),
-    opens: [], opensSoft: [], about: new Map(),
+    opens: opened.filter((c) => c.hard).map((c) => c.course),
+    opensSoft: opened.filter((c) => !c.hard).map((c) => c.course),
+    about: new Map(requires.map((c) => [c.code, linked(c)])),
     programs: byNewest(programs.map((p): Used => ({ program: p.program, name: p.programName.replaceAll(/\bBachelor of (?:Arts|Science) in /g, ''), ids: p.batchIds.toSorted(newestFirst) }))),
   };
 }
@@ -97,25 +102,4 @@ export function versionsOf({ variants }: ApiCourse): Version[] {
   return [...found.values()]
     .sort((a, b) => b.lists - a.lists)
     .map(({ version, used }) => ({ ...version, programs: byNewest([...used].map(([program, ids]) => ({ program, ids: [...new Set(ids)].sort(newestFirst) }))) }));
-}
-
-export interface Place {
-  /** Such as "Year 1, Term 2". */
-  when: string[];
-  /** Courses that need it: passed, or only taken. */
-  opens: Link[];
-  opensSoft: Link[];
-}
-/** When a course is taken in one program, and what it leads to there. null when the checklist does not have it. */
-export function placeIn({ courses }: Checklist, code: string): Place | null {
-  const course = courses.find((c) => c.code === code);
-  if (!course) return null;
-  const titles = new Map(courses.map((c) => [c.code, c.title]));
-  const link = (other: string): Link => ({ code: other, title: titles.get(other) ?? '' });
-  const opens = courses.filter((c) => c.pre.includes(code));
-  return {
-    when: course.terms.map((t) => `Year ${t.year}, Term ${t.term}`),
-    opens: opens.map((c) => link(c.code)),
-    opensSoft: courses.filter((c) => c.softPre.includes(code) && !opens.includes(c)).map((c) => link(c.code)),
-  };
 }

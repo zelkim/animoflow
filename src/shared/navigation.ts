@@ -16,8 +16,7 @@ export const sharedPath = (packed: string) => `/mine/shared#${packed}`;
 export const correctionPath = (program: string, id: string) => `/submit/edit?${query({ program, id })}`;
 export const draftPath = (draft: string) => `/submit/edit?${query({ draft })}`;
 export const coursesPath = (search: string) => (search ? `/courses?${query({ q: search })}` : '/courses');
-/** `place` keeps the program someone is looking at while they go from course to course. */
-export const coursePath = (code: string, place?: { program: string; id: string } | null) => `/course?${query({ code, ...place })}`;
+export const coursePath = (code: string) => `/course?${query({ code })}`;
 export const PRIVACY = '/privacy';
 /** Starts from a submission sent before, such as a declined one. */
 export const againPath = (submission: string) => `/submit/edit?${query({ again: submission })}`;
