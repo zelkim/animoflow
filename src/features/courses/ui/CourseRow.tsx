@@ -4,13 +4,13 @@ import { coursePath } from '@/shared/navigation';
 interface CourseRowProps {
   code: string;
   title: string;
-  units?: number | null | undefined;
-  nonAcademic?: boolean;
+  units: number | null;
+  nonAcademic: boolean;
   /** Small lines under the name. */
   details: string[];
 }
 /** A course in a list: its box as on a flowchart, with the name beside it. All of it leads to its page. */
-export function CourseRow({ code, title, units, nonAcademic = false, details }: CourseRowProps) {
+export function CourseRow({ code, title, units, nonAcademic, details }: CourseRowProps) {
   return (
     <Link kind="item" href={coursePath(code)}>
       <Stack direction="row" gap="md" align="center">

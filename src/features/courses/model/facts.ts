@@ -7,9 +7,9 @@ export interface Used {
   /** Newest first. */
   ids: string[];
 }
-/** A course in a list. Units are undefined while animoAPI does not send them, and null when none are printed. */
+/** A course in a list. Units are null when no checklist prints any. */
 export interface Linked extends Link {
-  units?: number | null | undefined;
+  units: number | null;
   nonAcademic: boolean;
 }
 export interface Opened extends Linked {
@@ -53,7 +53,7 @@ const links = (codes: readonly Link[]) => codes.map(({ code, title }): Link => (
 type InList = Pick<ApiCourse['requiredBy'][number], 'code' | 'title' | 'units' | 'unitType'>;
 const linked = ({ code, title, units, unitType }: InList): Linked => ({ code, title, units, nonAcademic: unitType === 'non-academic' });
 
-export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes, laterCodes, relatedCodes, requiredBy, requires = [], programs, units, unitType }: ApiCourse): Facts {
+export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes, laterCodes, relatedCodes, requiredBy, requires, programs, units, unitType }: ApiCourse): Facts {
   const opened = requiredBy.map((c) => ({ hard: c.as.includes('pre'), course: { ...linked(c), programCount: c.programCount, ids: c.batchIds } }));
   return {
     code,

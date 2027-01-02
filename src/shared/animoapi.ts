@@ -89,8 +89,8 @@ export async function getChecklist(program: string, id: string, signal?: AbortSi
   return { found: true, value: await read(path, Checklist, signal, response) };
 }
 
-/** animoAPI does not send these for courses in lists yet. They are shown once it does. */
-const Units = { units: z.number().nullable().optional(), unitType: z.enum(['academic', 'non-academic', 'optional']).nullable().optional() };
+/** From the newest checklist that prints them. null when none does. */
+const Units = { units: z.number().nullable(), unitType: z.enum(['academic', 'non-academic', 'optional']).nullable() };
 const Courses = z.object({ total: z.number(), items: z.array(z.object({ ...Units, code: z.string(), title: z.string(), formerCodes: z.array(z.string()), batchIds: z.array(z.string()), programCount: z.number() })) });
 export type CourseItem = z.infer<typeof Courses>['items'][number];
 const OtherCodes = z.array(z.object({ code: z.string(), title: z.string() }));
@@ -99,9 +99,7 @@ const OneCourse = z.object({
   code: z.string(),
   /** As the newest checklist prints it. */
   title: z.string(),
-  /** From the newest checklist that prints them. null when none does. */
-  units: z.number().nullable(),
-  unitType: z.enum(['academic', 'non-academic', 'optional']).nullable(),
+  ...Units,
   /** Every name it is printed under, newest first. */
   titles: z.array(z.object({ title: z.string() })),
   firstSeen: Seen,
@@ -113,8 +111,8 @@ const OneCourse = z.object({
   relatedCodes: OtherCodes,
   /** Courses that need this one, those in the most programs first. */
   requiredBy: z.array(z.object({ ...Units, code: z.string(), title: z.string(), as: z.array(z.enum(['pre', 'softPre'])), programCount: z.number(), batchIds: z.array(z.string()) })),
-  /** Every code in `variants`, with its name and units. Not sent yet either. */
-  requires: z.array(z.object({ ...Units, code: z.string(), title: z.string() })).optional(),
+  /** Every code that `variants` require, with its name and units. */
+  requires: z.array(z.object({ ...Units, code: z.string(), title: z.string() })),
   /** Checklists that print it the same way, together. */
   variants: z.array(z.object({
     title: z.string(),
