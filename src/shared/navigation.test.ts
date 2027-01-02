@@ -7,8 +7,8 @@ const read = (address: string) => {
 };
 const NAME = 'AB-PSM (Fast Track) & more';
 
-it('[B1] the header leads to every page', () => {
-  expect(LINKS).toEqual([{ label: 'Programs', href: '/' }, { label: 'Courses', href: '/courses' }, { label: 'My Flowcharts', href: '/mine' }, { label: 'Submit', href: '/submit' }, { label: 'Design', href: '/design' }]);
+it('[B1] the header leads to every page students use, and to the gallery while developing', () => {
+  expect(LINKS.map((l) => [l.label, l.href])).toEqual([['Programs', '/'], ['Courses', '/courses'], ['My Flowcharts', '/mine'], ['Design', '/design']]);
 });
 it('[B2] a program with spaces and signs in its name arrives whole', () => {
   const place = { program: NAME, id: '123' };
