@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { expect, it } from 'vitest';
 import { apiCourse } from '@tests/api-course';
-import { factsOf, placeIn } from './facts';
+import { factsOf, placeIn, versionsOf } from './facts';
 
 const contract = (name: string) => JSON.parse(readFileSync(new URL(`../../../../tests/contracts/${name}.json`, import.meta.url), 'utf8'));
 const variant = (change: object) => ({ title: 'Name', units: 3, unitType: 'academic', sharesUnitsWith: [], pre: [], softPre: [], coreq: [], preNotes: '', checklistCount: 1, usedBy: [], ...change });
@@ -23,11 +23,11 @@ it('[B4] reads a real course', () => {
   const facts = factsOf(contract('course-CSMATH1'));
   expect([facts.title, facts.units, facts.span, facts.programs.find((p) => p.program === 'BSCS-ST')?.ids]).toEqual(['Differential Calculus for Computer Science Students', 3, 'from ID 119 to ID 125', ['125', '124', '123', '122', '121', '120', '119']]);
 });
-it('[B5] in one program, says what it needs and what needs it', () => {
+it('[B5] in one program, says when it is taken and what needs it', () => {
   const place = placeIn(contract('checklist-BSCS-ST-123'), 'CCPROG2');
   expect(place?.when).toEqual(['Year 1, Term 2']);
-  expect(place?.hard).toEqual([{ code: 'CCPROG1', title: 'Logic Formulation and Introductory Programming' }]);
-  expect([place?.opens.map((c) => c.code), place?.opensSoft.map((c) => c.code), place?.soft, place?.together]).toEqual([['CCPROG3', 'CCINFOM'], ['CCDSALG'], [], []]);
+  expect([place?.opens.map((c) => c.code), place?.opensSoft.map((c) => c.code)]).toEqual([['CCPROG3', 'CCINFOM'], ['CCDSALG']]);
+  expect(versionsOf(contract('course-CCPROG2')).map((v) => [v.hard, v.soft, v.together, v.programs.length])).toEqual([[['CCPROG1'], [], [], 6]]);
 });
 it('[B6] a course the program does not have has no place in it', () => {
   expect(placeIn(contract('checklist-BSCS-ST-123'), 'FDNACCT')).toBe(null);

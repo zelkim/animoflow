@@ -1,7 +1,6 @@
 import { expect, it } from 'vitest';
-import { checklist, course } from '@tests/course';
 import { apiCourse } from '@tests/api-course';
-import { factsOf, placeIn } from './facts';
+import { factsOf, versionsOf } from './facts';
 
 const used = (program: string, ...batchIds: string[]) => ({ program, batchIds });
 const printed = (...usedBy: Parameters<typeof apiCourse>[0][number]['usedBy']) => apiCourse([{ usedBy }]);
@@ -19,6 +18,6 @@ it('[B4] a course no checklist prints has no facts to show, and does not crash',
   expect(factsOf(apiCourse([]))).toEqual({ code: 'X', title: '', otherTitles: [], units: null, nonAcademic: false, span: '', former: [], later: [], related: [], programs: [] });
 });
 it('[B5] what must be passed is not listed again as only taken', () => {
-  const place = placeIn(checklist(course('A', '1-1'), course('B', '1-1'), course('C', '1-2', { pre: ['A'], softPre: ['A', 'B'], coreq: ['Z'] })), 'C');
-  expect([place?.hard.map((c) => c.code), place?.soft, place?.together]).toEqual([['A'], [{ code: 'B', title: 'B title' }], [{ code: 'Z', title: '' }]]);
+  const [version] = versionsOf(apiCourse([{ pre: ['A'], softPre: ['A', 'B'], coreq: ['Z'], usedBy: [used('P', '123')] }]));
+  expect([version?.hard, version?.soft, version?.together]).toEqual([['A'], ['B'], ['Z']]);
 });

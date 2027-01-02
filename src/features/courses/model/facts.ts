@@ -57,6 +57,19 @@ export interface Link {
   code: string;
   title: string;
 }
+/** One way a course is printed: what it requires, and where. */
+export interface Version {
+  hard: string[];
+  /** Taken first, but not necessarily passed. */
+  soft: string[];
+  together: string[];
+  notes: string;
+  /** Programs still printing it first, each with its IDs, newest first. */
+  programs: { program: string; ids: string[] }[];
+}
+/** Every set of requirements a course has in some program, the most common first. */
+export const versionsOf = (_course: ApiCourse): Version[] => [];
+
 export interface Place {
   /** Such as "Year 1, Term 2". */
   when: string[];

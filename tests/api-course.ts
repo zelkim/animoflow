@@ -2,6 +2,11 @@ import type { ApiCourse } from '../src/shared/animoapi';
 
 interface Variant {
   title?: string;
+  pre?: string[];
+  softPre?: string[];
+  coreq?: string[];
+  preNotes?: string;
+  checklistCount?: number;
   usedBy: { program: string; batchIds: string[] }[];
 }
 /** A course as animoAPI answers it. What animoAPI sums up over all checklists is summed up here the same way. */
@@ -15,7 +20,7 @@ export function apiCourse(variants: Variant[], more: object = {}): ApiCourse {
     firstSeen: { batchId: ids(used)[0] ?? '' }, lastSeen: { batchId: ids(used).at(-1) ?? '' },
     programs: [...new Set(used.map((u) => u.program))].map((program) => ({ program, programName: `Bachelor of Science in ${program}`, batchIds: ids(used.filter((u) => u.program === program)) })),
     formerCodes: [], laterCodes: [], relatedCodes: [],
-    variants: variants.map((v) => ({ title: 'Name', units: 3, unitType: 'academic', ...v })),
+    variants: variants.map((v) => ({ title: 'Name', units: 3, unitType: 'academic', pre: [], softPre: [], coreq: [], preNotes: '', checklistCount: ids(v.usedBy).length, ...v })),
     ...more,
   } as unknown as ApiCourse;
 }

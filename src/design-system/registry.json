@@ -299,5 +299,12 @@
     "summary": "Opens one saved thing, with a picture above its name.",
     "public": true,
     "content": true
+  },
+  {
+    "name": "ShowMore",
+    "level": "molecules",
+    "summary": "A list that shows its first few items, and the rest on request.",
+    "public": true,
+    "content": true
   }
 ]
