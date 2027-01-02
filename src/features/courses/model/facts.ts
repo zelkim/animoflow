@@ -26,6 +26,9 @@ export interface Facts {
 /** animoAPI starts here. What its first checklists have may be older. */
 const OLDEST = '115';
 const newestFirst = (a: string, b: string) => Number(b) - Number(a);
+/** Programs that still have the course first, then by code. */
+const byNewest = <T extends { program: string; ids: string[] }>(programs: T[]): T[] =>
+  programs.sort((a, b) => newestFirst(a.ids[0] ?? '', b.ids[0] ?? '') || a.program.localeCompare(b.program));
 
 function spanOf(first: string, last: string): string {
   if (!first) return '';
@@ -47,9 +50,7 @@ export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes,
     former: links(formerCodes),
     later: links(laterCodes),
     related: links(relatedCodes),
-    programs: programs
-      .map((p): Used => ({ program: p.program, name: p.programName.replaceAll(/\bBachelor of (?:Arts|Science) in /g, ''), ids: p.batchIds.toSorted(newestFirst) }))
-      .sort((a, b) => newestFirst(a.ids[0] ?? '', b.ids[0] ?? '') || a.program.localeCompare(b.program)),
+    programs: byNewest(programs.map((p): Used => ({ program: p.program, name: p.programName.replaceAll(/\bBachelor of (?:Arts|Science) in /g, ''), ids: p.batchIds.toSorted(newestFirst) }))),
   };
 }
 
@@ -68,20 +69,29 @@ export interface Version {
   programs: { program: string; ids: string[] }[];
 }
 /** Every set of requirements a course has in some program, the most common first. */
-export const versionsOf = (_course: ApiCourse): Version[] => [];
+export function versionsOf({ variants }: ApiCourse): Version[] {
+  const found = new Map<string, { version: Omit<Version, 'programs'>; lists: number; used: Map<string, string[]> }>();
+  for (const { pre, softPre, coreq, preNotes, checklistCount, usedBy } of variants) {
+    const version = { hard: pre, soft: softPre.filter((c) => !pre.includes(c)), together: coreq, notes: preNotes };
+    const key = JSON.stringify([version.hard.toSorted(), version.soft.toSorted(), version.together.toSorted(), version.notes]);
+    const same = found.get(key) ?? { version, lists: 0, used: new Map<string, string[]>() };
+    same.lists += checklistCount;
+    for (const { program, batchIds } of usedBy) same.used.set(program, [...(same.used.get(program) ?? []), ...batchIds]);
+    found.set(key, same);
+  }
+  return [...found.values()]
+    .sort((a, b) => b.lists - a.lists)
+    .map(({ version, used }) => ({ ...version, programs: byNewest([...used].map(([program, ids]) => ({ program, ids: [...new Set(ids)].sort(newestFirst) }))) }));
+}
 
 export interface Place {
   /** Such as "Year 1, Term 2". */
   when: string[];
-  hard: Link[];
-  soft: Link[];
-  together: Link[];
-  notes: string;
   /** Courses that need it: passed, or only taken. */
   opens: Link[];
   opensSoft: Link[];
 }
-/** What a course needs and leads to in one program. null when the checklist does not have it. */
+/** When a course is taken in one program, and what it leads to there. null when the checklist does not have it. */
 export function placeIn({ courses }: Checklist, code: string): Place | null {
   const course = courses.find((c) => c.code === code);
   if (!course) return null;
@@ -90,10 +100,6 @@ export function placeIn({ courses }: Checklist, code: string): Place | null {
   const opens = courses.filter((c) => c.pre.includes(code));
   return {
     when: course.terms.map((t) => `Year ${t.year}, Term ${t.term}`),
-    hard: course.pre.map(link),
-    soft: course.softPre.filter((c) => !course.pre.includes(c)).map(link),
-    together: course.coreq.map(link),
-    notes: course.preNotes,
     opens: opens.map((c) => link(c.code)),
     opensSoft: courses.filter((c) => c.softPre.includes(code) && !opens.includes(c)).map((c) => link(c.code)),
   };

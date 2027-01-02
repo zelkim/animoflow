@@ -104,6 +104,11 @@ const OneCourse = z.object({
     title: z.string(),
     units: z.number().nullable(),
     unitType: z.enum(['academic', 'non-academic', 'optional']).nullable(),
+    pre: z.array(z.string()),
+    softPre: z.array(z.string()),
+    coreq: z.array(z.string()),
+    preNotes: z.string(),
+    checklistCount: z.number(),
     usedBy: z.array(z.object({ program: z.string(), batchIds: z.array(z.string()) })),
   })),
 });
