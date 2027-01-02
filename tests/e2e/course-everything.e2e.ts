@@ -17,8 +17,8 @@ const open = async (page: Page) => {
 test('[B1] every set of requirements is shown with its programs and IDs, without choosing anything', async ({ page }) => {
   await api(page);
   await page.goto('/course?code=CSMATH1');
-  await expect(needs(page).getByRole('link', { name: 'MTH101A', exact: true })).toHaveCount(2);
-  await expect(needs(page).getByRole('link', { name: 'BASMATH', exact: true })).toHaveCount(1);
+  await expect(needs(page).getByRole('link', { name: 'MTH101A, Foundation Course in Mathematics, 5 units', exact: true })).toHaveCount(2);
+  await expect(needs(page).getByRole('link', { name: 'BASMATH, Basic Math for the Sciences, 5 units', exact: true })).toHaveCount(1);
   await expect(needs(page)).toContainText('BSIET-GD (ID');
   await expect(needs(page).getByRole('combobox')).toHaveCount(0);
 });

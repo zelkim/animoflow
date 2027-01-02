@@ -184,10 +184,13 @@
     }
   ],
   "relatedCodes": [],
+  "requires": [],
   "requiredBy": [
     {
       "code": "LBYMODT",
       "title": "Auditing in a CIS Environment",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -199,6 +202,8 @@
     {
       "code": "MODAUD1",
       "title": "Auditing Problems 1",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -210,6 +215,8 @@
     {
       "code": "MODAUD2",
       "title": "Auditing Problems 2",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -221,6 +228,8 @@
     {
       "code": "MODMGT1",
       "title": "Management Advisory Services Part 1",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -232,6 +241,8 @@
     {
       "code": "MODMGT2",
       "title": "Management Advisory Services Part 2",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -243,6 +254,8 @@
     {
       "code": "PRCACCT",
       "title": "Audit Practicum",
+      "units": 1.5,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -254,6 +267,8 @@
     {
       "code": "THSBSAP",
       "title": "Thesis Proposal",
+      "units": 1.5,
+      "unitType": "academic",
       "as": [
         "pre"
       ],

@@ -374,10 +374,20 @@
       "is": "newer"
     }
   ],
+  "requires": [
+    {
+      "code": "ECOCAL1",
+      "title": "Economics Calculus",
+      "units": 3,
+      "unitType": "academic"
+    }
+  ],
   "requiredBy": [
     {
       "code": "ECOMATH",
       "title": "Mathematical Economics",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -393,6 +403,8 @@
     {
       "code": "LBYMATH",
       "title": "Mathematical Economics Laboratory",
+      "units": 1,
+      "unitType": "academic",
       "as": [
         "pre"
       ],

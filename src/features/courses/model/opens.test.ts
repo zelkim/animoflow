@@ -18,9 +18,9 @@ it('[B2] a course that must be passed in some program is not listed again as onl
 it('[B3] keeps the order of animoAPI, which has the most programs first', () => {
   expect(facts(needing('Z', ['pre']), needing('A', ['pre'])).opens.map((c) => c.code)).toEqual(['Z', 'A']);
 });
-it('[B4] units are passed on once animoAPI sends them, and are unknown until then', () => {
-  const { opens } = facts(needing('A', ['pre']), needing('B', ['pre'], { units: 3, unitType: 'non-academic' }), needing('C', ['pre'], { units: null, unitType: null }));
-  expect(opens.map((c) => [c.units, c.nonAcademic])).toEqual([[undefined, false], [3, true], [null, false]]);
+it('[B4] units are passed on, also when no checklist prints any', () => {
+  const { opens } = facts(needing('B', ['pre'], { units: 3, unitType: 'non-academic' }), needing('C', ['pre'], { units: null, unitType: null }));
+  expect(opens.map((c) => [c.units, c.nonAcademic])).toEqual([[3, true], [null, false]]);
 });
 it('[B5] names and units of required courses are found by their code', () => {
   const { about } = factsOf(apiCourse([], { requires: [{ code: 'A', title: 'First', units: 5, unitType: 'academic' }] }));

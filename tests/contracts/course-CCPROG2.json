@@ -146,10 +146,20 @@
   "formerCodes": [],
   "laterCodes": [],
   "relatedCodes": [],
+  "requires": [
+    {
+      "code": "CCPROG1",
+      "title": "Logic Formulation and Introductory Programming",
+      "units": 3,
+      "unitType": "academic"
+    }
+  ],
   "requiredBy": [
     {
       "code": "CCDSALG",
       "title": "Data Structures and Algorithms",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "softPre"
       ],
@@ -167,6 +177,8 @@
     {
       "code": "CCINFOM",
       "title": "Information Management",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -184,6 +196,8 @@
     {
       "code": "CCPROG3",
       "title": "Object-Oriented Programming",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],

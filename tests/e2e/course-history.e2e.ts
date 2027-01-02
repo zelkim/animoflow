@@ -19,7 +19,7 @@ test('[B2] a code that shares its name with another is offered beside it, and a 
   await expect(page.getByText('Also offered as LBYC121')).toBeVisible();
   await expect(page.getByText(/^(Was|Now) /)).toHaveCount(0);
   await page.goto('/course?code=CCPROG2&program=BSCS-ST&id=123');
-  await expect(page.getByText('3 units')).toBeVisible();
+  await expect(page.getByText('3 units', { exact: true })).toBeVisible();
   await expect(page.getByText(/^(Was|Now|Also offered as) /)).toHaveCount(0);
 });
 test('[B3] the list shows the code a course had before', async ({ page }) => {

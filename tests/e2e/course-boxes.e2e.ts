@@ -2,11 +2,12 @@ import { expect, test, type Page } from '@playwright/test';
 import { api, contract, violations } from './api';
 
 const region = (page: Page, name: string) => page.getByRole('region', { name });
-/** animoAPI as it will be: with the units of the courses in lists. */
-const units = { units: 3, unitType: 'academic' };
-const later = () => {
-  const course = JSON.parse(contract('course-CCPROG2'));
-  return { body: JSON.stringify({ ...course, requires: [{ code: 'CCPROG1', title: 'Logic Formulation', ...units }], requiredBy: course.requiredBy.map((c: object) => ({ ...c, ...units })) }) };
+/** An answer from before animoAPI sent units for courses in lists. */
+const withoutUnits = (courses: object[]) => courses.map((c) => ({ ...c, units: undefined, unitType: undefined }));
+/** Gives the old answer once, as a browser that kept it would, and then today's. */
+const keptOnce = (old: unknown, now: unknown) => {
+  let asked = 0;
+  return () => ({ body: JSON.stringify(asked++ ? now : old) });
 };
 
 test('[B1] what a course leads to is shown for all programs, without choosing one', async ({ page }) => {
@@ -30,16 +31,17 @@ test('[B2] courses look like on a flowchart: the same box, in the same size', as
   expect(await size('/course?code=CCPROG2', /^CCPROG1/, 'link')).toEqual(chart);
   expect(await size('/course?code=CCPROG2', /^CCINFOM/, 'link')).toEqual(chart);
 });
-test('[B3] units show up in the boxes as soon as animoAPI sends them', async ({ page }) => {
-  await api(page);
+test('[B3] answers kept from before units are asked for again, so the boxes have them at once', async ({ page }) => {
+  const [course, list] = [JSON.parse(contract('course-CCPROG2')), JSON.parse(contract('courses'))];
+  await api(page, {
+    '/v1/courses/CCPROG2': keptOnce({ ...course, requires: undefined, requiredBy: withoutUnits(course.requiredBy) }, course),
+    '/v1/courses': keptOnce({ ...list, items: withoutUnits(list.items) }, list),
+  });
   await page.goto('/course?code=CCPROG2');
-  await expect(region(page, 'Required to take').getByRole('link', { name: 'CCPROG1', exact: true })).toBeVisible();
-  await expect(page.getByText('not set')).toHaveCount(0);
-  await page.unrouteAll();
-  await api(page, { '/v1/courses/CCPROG2': later });
-  await page.reload();
-  await expect(region(page, 'Required to take').getByRole('link', { name: 'CCPROG1, Logic Formulation, 3 units' })).toBeVisible();
+  await expect(region(page, 'Required to take').getByRole('link', { name: 'CCPROG1, Logic Formulation and Introductory Programming, 3 units', exact: true })).toBeVisible();
   await expect(region(page, 'Pre-requisite to').getByRole('link', { name: /^CCINFOM, 3 units/ })).toBeVisible();
+  await page.goto('/courses');
+  await expect(page.getByRole('list', { name: 'Courses' }).getByRole('link', { name: /^ABPSYCH, 3 units/ })).toBeVisible();
 });
 test('[B4] a course that leads nowhere says so', async ({ page }) => {
   await api(page, { '/v1/courses/LAST': () => ({ body: JSON.stringify({ ...JSON.parse(contract('course-CCPROG2')), code: 'LAST', requiredBy: [] }) }) });
@@ -49,7 +51,7 @@ test('[B4] a course that leads nowhere says so', async ({ page }) => {
 for (const [name, viewport] of [['phone', { width: 320, height: 700 }], ['desktop', { width: 1280, height: 800 }]] as const)
   test(`[B5] the boxes fit a ${name} and have no accessibility violations, in the list and on a course page`, async ({ page }) => {
     await page.setViewportSize(viewport);
-    await api(page, { '/v1/courses/CCPROG2': later });
+    await api(page);
     for (const path of ['/courses?q=CCPROG2', '/course?code=CCPROG2']) {
       await page.goto(path);
       await page.getByRole('main').getByRole('link', { name: /^CCPROG/ }).first().waitFor();

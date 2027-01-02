@@ -32,10 +32,10 @@ test('[B3] a course page tells what it needs, what it leads to, where it is used
   await api(page);
   await page.goto('/course?code=CCPROG2&program=BSCS-ST&id=123');
   await expect(page.getByText('Programming with Structured Data Types').first()).toBeVisible();
-  await expect(page.getByText('3 units')).toBeVisible();
+  await expect(page.getByText('3 units', { exact: true })).toBeVisible();
   await expect(page.getByText('On checklists from ID 119 to ID 125')).toBeVisible();
   const needs = page.getByRole('region', { name: 'Required to take' });
-  await expect(needs.getByRole('link', { name: 'CCPROG1', exact: true })).toBeVisible();
+  await expect(needs.getByRole('link', { name: 'CCPROG1, Logic Formulation and Introductory Programming, 3 units', exact: true })).toBeVisible();
   await expect(needs).toContainText('In all 6 programs');
   await expect(needs.getByRole('combobox')).toHaveCount(0);
   const leads = page.getByRole('region', { name: 'Pre-requisite to' });

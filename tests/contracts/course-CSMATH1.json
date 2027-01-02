@@ -154,10 +154,26 @@
   "formerCodes": [],
   "laterCodes": [],
   "relatedCodes": [],
+  "requires": [
+    {
+      "code": "MTH101A",
+      "title": "Foundation Course in Mathematics",
+      "units": 5,
+      "unitType": "academic"
+    },
+    {
+      "code": "BASMATH",
+      "title": "Basic Math for the Sciences",
+      "units": 5,
+      "unitType": "academic"
+    }
+  ],
   "requiredBy": [
     {
       "code": "CSMODEL",
       "title": "Statistical Modeling and Simulation",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -175,6 +191,8 @@
     {
       "code": "ST-MATH",
       "title": "Integral Calculus for Computer Science Students",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -192,6 +210,8 @@
     {
       "code": "CE-MATH",
       "title": "Mathematical Models for Computer Systems Engineering",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],

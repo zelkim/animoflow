@@ -2401,10 +2401,13 @@
   "formerCodes": [],
   "laterCodes": [],
   "relatedCodes": [],
+  "requires": [],
   "requiredBy": [
     {
       "code": "ACCBUS1",
       "title": "Management Accounting",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -2416,6 +2419,8 @@
     {
       "code": "ACTBFAR",
       "title": "Basic Financial Accounting and Reporting",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -2432,6 +2437,8 @@
     {
       "code": "ACCBUS2",
       "title": "Corporate Accounting and Control",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -2443,6 +2450,8 @@
     {
       "code": "ACYFDR1",
       "title": "Financial Accounting and Reporting 1",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
@@ -2455,6 +2464,8 @@
     {
       "code": "ACYFDR2",
       "title": "Financial Accounting and Reporting 2",
+      "units": 3,
+      "unitType": "academic",
       "as": [
         "pre"
       ],
