@@ -156,7 +156,7 @@ function Programs({ programs }: { programs: Facts['programs'] }) {
   return (
     <Section title="Programs" description="Where this course is on the checklist, and for which ID numbers.">
       <Stack gap="md">
-        <Grid as="ul" size="sm" gap="none">
+        <Grid as="ul" gap="none">
           {(all ? programs : programs.slice(0, FIRST)).map(({ program, name, ids }) => (
             <Box key={program} as="li">
               <Link kind="item" href={flowchartPath(program, ids[0] ?? '')}>
