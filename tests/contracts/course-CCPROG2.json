@@ -1,6 +1,24 @@
 {
   "code": "CCPROG2",
   "title": "Programming with Structured Data Types",
+  "units": 3,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 3,
+      "unitType": "academic",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 42
+    }
+  ],
   "firstSeen": {
     "batchId": "119",
     "programs": [

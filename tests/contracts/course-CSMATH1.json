@@ -1,6 +1,24 @@
 {
   "code": "CSMATH1",
   "title": "Differential Calculus for Computer Science Students",
+  "units": 3,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 3,
+      "unitType": "academic",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 38
+    }
+  ],
   "firstSeen": {
     "batchId": "119",
     "programs": [

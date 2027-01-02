@@ -1,6 +1,19 @@
 {
   "code": "ACCREME",
   "title": "Research Method",
+  "units": 1.5,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 1.5,
+      "unitType": "academic",
+      "batchIds": [
+        "116",
+        "117"
+      ],
+      "checklistCount": 20
+    }
+  ],
   "firstSeen": {
     "batchId": "116",
     "programs": [

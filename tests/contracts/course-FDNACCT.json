@@ -1,6 +1,25 @@
 {
   "code": "FDNACCT",
   "title": "Fundamentals of Accountancy, Business & Mgmt.",
+  "units": 3,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 3,
+      "unitType": "academic",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 983
+    }
+  ],
   "firstSeen": {
     "batchId": "118",
     "programs": [

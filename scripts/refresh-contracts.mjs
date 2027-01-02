@@ -19,6 +19,8 @@ const FILES = {
   'course-CCPROG2': '/courses/CCPROG2',
   'course-CSMATH1': '/courses/CSMATH1',
   'course-FDNACCT': '/courses/FDNACCT',
+  // Its newest checklists print no units, older ones do.
+  'course-GELECSP': '/courses/GELECSP',
   // Renamed: ACCTREM became ACCREME. LBYCALC and LBYC121 share a name, and both are in use.
   'course-ACCTREM': '/courses/ACCTREM',
   'course-ACCREME': '/courses/ACCREME',

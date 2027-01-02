@@ -1,6 +1,18 @@
 {
   "code": "ACCTREM",
   "title": "Research Method",
+  "units": 1.5,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 1.5,
+      "unitType": "academic",
+      "batchIds": [
+        "115"
+      ],
+      "checklistCount": 14
+    }
+  ],
   "firstSeen": {
     "batchId": "115",
     "programs": [

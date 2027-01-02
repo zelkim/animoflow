@@ -1,6 +1,22 @@
 {
   "code": "LBYCALC",
   "title": "Economics Calculus 2 Laboratory",
+  "units": 1,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 1,
+      "unitType": "academic",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 85
+    }
+  ],
   "firstSeen": {
     "batchId": "121",
     "programs": [
