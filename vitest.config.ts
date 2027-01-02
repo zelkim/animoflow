@@ -16,6 +16,8 @@ export default defineConfig({
           name: 'node',
           environment: 'node',
           include: ['{scripts,eslint-rules,src}/**/*.test.ts'],
+          // Mutation testing repeats every test hundreds of times. It uses a sample of 12 checklists instead of all.
+          exclude: process.env['MUTATING'] ? ['**/sweep-*.test.ts', '**/node_modules/**'] : ['**/node_modules/**'],
           testTimeout: 30_000,
         },
       },

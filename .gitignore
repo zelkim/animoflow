@@ -1,9 +1,11 @@
 node_modules/
 dist/
 .astro/
+.data/
 .env
 .env.*
 !.env.example
+.vitest/
 coverage/
 reports/
 .stryker-tmp/

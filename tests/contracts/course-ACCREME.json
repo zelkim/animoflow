@@ -1,0 +1,485 @@
+{
+  "code": "ACCREME",
+  "title": "Research Method",
+  "units": 1.5,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 1.5,
+      "unitType": "academic",
+      "batchIds": [
+        "116",
+        "117"
+      ],
+      "checklistCount": 20
+    }
+  ],
+  "firstSeen": {
+    "batchId": "116",
+    "programs": [
+      "CAM-BSA",
+      "DSM-BSA",
+      "HIM-BSA",
+      "ISE-BSA",
+      "LIM-BSA",
+      "OCM-BSA",
+      "OSD-BSA",
+      "PLM-BSA",
+      "POM-BSA",
+      "PSM-BSA"
+    ]
+  },
+  "lastSeen": {
+    "batchId": "117",
+    "programs": [
+      "CAM-BSA",
+      "DSM-BSA",
+      "HIM-BSA",
+      "ISE-BSA",
+      "LIM-BSA",
+      "OCM-BSA",
+      "OSD-BSA",
+      "PLM-BSA",
+      "POM-BSA",
+      "PSM-BSA"
+    ]
+  },
+  "programCount": 10,
+  "programs": [
+    {
+      "program": "CAM-BSA",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "DSM-BSA",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "HIM-BSA",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "ISE-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "LIM-BSA",
+      "programName": "Bachelor of Arts in Literature and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "OCM-BSA",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "OSD-BSA",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "PLM-BSA",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "POM-BSA",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "program": "PSM-BSA",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "title": "Research Method",
+      "batchIds": [
+        "116",
+        "117"
+      ],
+      "checklistCount": 20
+    }
+  ],
+  "formerCodes": [
+    {
+      "code": "ACCTREM",
+      "title": "Research Method",
+      "seenIn": 10
+    }
+  ],
+  "laterCodes": [],
+  "relatedCodes": [],
+  "requires": [],
+  "requiredBy": [
+    {
+      "code": "LBYMODT",
+      "title": "Auditing in a CIS Environment",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 10,
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "code": "MODAUD1",
+      "title": "Auditing Problems 1",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 10,
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "code": "MODAUD2",
+      "title": "Auditing Problems 2",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 10,
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "code": "MODMGT1",
+      "title": "Management Advisory Services Part 1",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 10,
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "code": "MODMGT2",
+      "title": "Management Advisory Services Part 2",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 10,
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "code": "PRCACCT",
+      "title": "Audit Practicum",
+      "units": 1.5,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 10,
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    },
+    {
+      "code": "THSBSAP",
+      "title": "Thesis Proposal",
+      "units": 1.5,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 10,
+      "batchIds": [
+        "116",
+        "117"
+      ]
+    }
+  ],
+  "variantCount": 2,
+  "variants": [
+    {
+      "title": "Research Method",
+      "units": 1.5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "MODULE 2***",
+      "checklistCount": 14,
+      "usedBy": [
+        {
+          "program": "CAM-BSA",
+          "batchIds": [
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-BSA",
+          "batchIds": [
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-BSA",
+          "batchIds": [
+            "116",
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-BSA",
+          "batchIds": [
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LIM-BSA",
+          "batchIds": [
+            "116",
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-BSA",
+          "batchIds": [
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-BSA",
+          "batchIds": [
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-BSA",
+          "batchIds": [
+            "116",
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-BSA",
+          "batchIds": [
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-BSA",
+          "batchIds": [
+            "116",
+            "117"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Research Method",
+      "units": 1.5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "MODULE 2**",
+      "checklistCount": 6,
+      "usedBy": [
+        {
+          "program": "CAM-BSA",
+          "batchIds": [
+            "116"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-BSA",
+          "batchIds": [
+            "116"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-BSA",
+          "batchIds": [
+            "116"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-BSA",
+          "batchIds": [
+            "116"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-BSA",
+          "batchIds": [
+            "116"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-BSA",
+          "batchIds": [
+            "116"
+          ],
+          "terms": [
+            {
+              "year": 5,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

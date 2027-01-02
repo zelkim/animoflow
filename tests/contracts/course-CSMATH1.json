@@ -1,0 +1,416 @@
+{
+  "code": "CSMATH1",
+  "title": "Differential Calculus for Computer Science Students",
+  "units": 3,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 3,
+      "unitType": "academic",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 38
+    }
+  ],
+  "firstSeen": {
+    "batchId": "119",
+    "programs": [
+      "BSCS-CSE",
+      "BSCS-NIS",
+      "BSCS-ST",
+      "BSIET-GD",
+      "BSMSCS"
+    ]
+  },
+  "lastSeen": {
+    "batchId": "125",
+    "programs": [
+      "BSCS",
+      "BSCS-CSE",
+      "BSCS-NIS",
+      "BSCS-ST",
+      "BSIET-GD",
+      "BSMSCS"
+    ]
+  },
+  "programCount": 6,
+  "programs": [
+    {
+      "program": "BSCS",
+      "programName": "Bachelor of Science in Computer Science",
+      "college": "CCS",
+      "batchIds": [
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSCS-CSE",
+      "programName": "Bachelor of Science in Computer Science Major in Computer Systems Engineering",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSCS-NIS",
+      "programName": "Bachelor of Science in Computer Science Major in Network and Information Security",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSCS-ST",
+      "programName": "Bachelor of Science in Computer Science Major in Software Technology",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSIET-GD",
+      "programName": "Bachelor of Science in Interactive Entertainment Major in Game Development",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSMSCS",
+      "programName": "Bachelor of Science in Computer Science and Master of Science in Computer Science (Straight)",
+      "college": "CCS",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "title": "Differential Calculus for Computer Science Students",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 24
+    },
+    {
+      "title": "Differential Calculus",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 14
+    }
+  ],
+  "formerCodes": [],
+  "laterCodes": [],
+  "relatedCodes": [],
+  "requires": [
+    {
+      "code": "MTH101A",
+      "title": "Foundation Course in Mathematics",
+      "units": 5,
+      "unitType": "academic"
+    },
+    {
+      "code": "BASMATH",
+      "title": "Basic Math for the Sciences",
+      "units": 5,
+      "unitType": "academic"
+    }
+  ],
+  "requiredBy": [
+    {
+      "code": "CSMODEL",
+      "title": "Statistical Modeling and Simulation",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 4,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "ST-MATH",
+      "title": "Integral Calculus for Computer Science Students",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 4,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "CE-MATH",
+      "title": "Mathematical Models for Computer Systems Engineering",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 1,
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    }
+  ],
+  "variantCount": 3,
+  "variants": [
+    {
+      "title": "Differential Calculus for Computer Science Students",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [
+        "MTH101A"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 15,
+      "usedBy": [
+        {
+          "program": "BSCS",
+          "batchIds": [
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "BSCS-ST",
+          "batchIds": [
+            "121",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSIET-GD",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSMSCS",
+          "batchIds": [
+            "119",
+            "121",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Differential Calculus",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [
+        "MTH101A"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 14,
+      "usedBy": [
+        {
+          "program": "BSCS-CSE",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSCS-NIS",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Differential Calculus for Computer Science Students",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [
+        "MTH101A",
+        "BASMATH"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 9,
+      "usedBy": [
+        {
+          "program": "BSCS-ST",
+          "batchIds": [
+            "119",
+            "120",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSIET-GD",
+          "batchIds": [
+            "119",
+            "120"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "BSMSCS",
+          "batchIds": [
+            "120",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

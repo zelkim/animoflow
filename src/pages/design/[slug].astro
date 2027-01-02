@@ -1,0 +1,12 @@
+---
+import Document from '@/design-system/Document.astro';
+import { TemplatePreview, templatePages } from '@/features/design-gallery';
+
+export const getStaticPaths = () => templatePages.map(({ slug, label }) => ({ params: { slug }, props: { label } }));
+const { slug } = Astro.params;
+const { label } = Astro.props;
+---
+
+<Document title={label} description="A page template preview.">
+  <TemplatePreview slug={slug} client:load />
+</Document>

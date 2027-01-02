@@ -1,0 +1,6350 @@
+{
+  "code": "FDNACCT",
+  "title": "Fundamentals of Accountancy, Business & Mgmt.",
+  "units": 3,
+  "unitType": "academic",
+  "allUnits": [
+    {
+      "units": 3,
+      "unitType": "academic",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 983
+    }
+  ],
+  "firstSeen": {
+    "batchId": "118",
+    "programs": [
+      "CAM-APC",
+      "CAM-BSA",
+      "CAM-ENT",
+      "CAM-FIN",
+      "CAM-LGL",
+      "CAM-MGT",
+      "CRW-BSA",
+      "CRW-MKT",
+      "DSM-ADV",
+      "DSM-BSA",
+      "DSM-ENT",
+      "DSM-FIN",
+      "DSM-LGL",
+      "DSM-MKT",
+      "FIN",
+      "HIM-ADV",
+      "HIM-BSA",
+      "HIM-ENT",
+      "HIM-LGL",
+      "HIM-MGT",
+      "HIM-MKT",
+      "ISA-ADV",
+      "ISA-BSA",
+      "ISA-ENT",
+      "ISA-LGL",
+      "ISA-MGT",
+      "ISA-MKT",
+      "ISC-BSA",
+      "ISC-ENT",
+      "ISC-FIN",
+      "ISC-MGT",
+      "ISE-ADV",
+      "ISE-APC",
+      "ISE-BSA",
+      "ISE-ENT",
+      "ISE-LGL",
+      "ISE-MGT",
+      "ISE-MKT",
+      "ISJ-ADV",
+      "ISJ-APC",
+      "ISJ-BSA",
+      "ISJ-ENT",
+      "ISJ-FIN",
+      "ISJ-LGL",
+      "ISJ-MGT",
+      "ISJ-MKT",
+      "LCS-BSA",
+      "LCS-MKT",
+      "OCM-BSA",
+      "OCM-ENT",
+      "OCM-FIN",
+      "OCM-MGT",
+      "OSD-ADV",
+      "OSD-APC",
+      "OSD-BSA",
+      "OSD-FIN",
+      "OSD-LGL",
+      "OSD-MGT",
+      "OSD-MKT",
+      "PHM-ADV",
+      "PHM-BSA",
+      "PHM-LGL",
+      "PHM-MKT",
+      "PLM-ADV",
+      "PLM-APC",
+      "PLM-ENT",
+      "PLM-LGL",
+      "PLM-MGT",
+      "PLM-MKT",
+      "POM-ADV",
+      "POM-APC",
+      "POM-BSA",
+      "POM-ENT",
+      "POM-LGL",
+      "POM-MGT",
+      "POM-MKT",
+      "PSM-ADV",
+      "PSM-APC",
+      "PSM-BSA",
+      "PSM-ENT",
+      "PSM-FIN",
+      "PSM-LGL",
+      "PSM-MGT",
+      "PSM-MKT"
+    ]
+  },
+  "lastSeen": {
+    "batchId": "125",
+    "programs": [
+      "ADV",
+      "AEF-ADV",
+      "AEF-APC",
+      "AEF-BSA",
+      "AEF-FIN",
+      "AEF-LGL",
+      "AEF-MGT",
+      "AEF-MKT",
+      "AEI-ADV",
+      "AEI-APC",
+      "AEI-BSA",
+      "AEI-FIN",
+      "AEI-LGL",
+      "AEI-MGT",
+      "AEI-MKT",
+      "APC",
+      "BSA",
+      "BSMA-BA",
+      "CAM-ADV",
+      "CAM-APC",
+      "CAM-FIN",
+      "CAM-LGL",
+      "CAM-MKT",
+      "CRW-ADV",
+      "CRW-APC",
+      "CRW-FIN",
+      "CRW-LGL",
+      "CRW-MKT",
+      "DSM-ADV",
+      "DSM-APC",
+      "DSM-FIN",
+      "DSM-LGL",
+      "DSM-MKT",
+      "ECM-ADV",
+      "ECM-APC",
+      "ECM-BSA",
+      "ECM-FIN",
+      "ECM-LGL",
+      "ECM-MGT",
+      "ECM-MKT",
+      "ENT",
+      "FIN",
+      "HIM-ADV",
+      "HIM-APC",
+      "HIM-FIN",
+      "HIM-LGL",
+      "HIM-MKT",
+      "IBS",
+      "ISA-ADV",
+      "ISA-APC",
+      "ISA-FIN",
+      "ISA-LGL",
+      "ISA-MKT",
+      "ISC-ADV",
+      "ISC-APC",
+      "ISC-FIN",
+      "ISC-LGL",
+      "ISC-MKT",
+      "ISE-ADV",
+      "ISE-APC",
+      "ISE-FIN",
+      "ISE-LGL",
+      "ISE-MKT",
+      "ISJ-ADV",
+      "ISJ-APC",
+      "ISJ-FIN",
+      "ISJ-LGL",
+      "ISJ-MKT",
+      "LCS-ADV",
+      "LCS-APC",
+      "LCS-FIN",
+      "LCS-LGL",
+      "LCS-MKT",
+      "LGL",
+      "MGT",
+      "MGT-BAS",
+      "MKT",
+      "OCM-ADV",
+      "OCM-APC",
+      "OCM-FIN",
+      "OCM-LGL",
+      "OCM-MKT",
+      "OSD-ADV",
+      "OSD-APC",
+      "OSD-FIN",
+      "OSD-MKT",
+      "PLM-ADV",
+      "PLM-APC",
+      "PLM-FIN",
+      "PLM-LGL",
+      "PLM-MKT",
+      "POM-ADV",
+      "POM-APC",
+      "POM-FIN",
+      "POM-LGL",
+      "POM-MKT",
+      "PSM-ADV",
+      "PSM-APC",
+      "PSM-FIN",
+      "PSM-LGL",
+      "PSM-MKT",
+      "SEA-ADV",
+      "SEA-APC",
+      "SEA-FIN",
+      "SEA-LGL",
+      "SEA-MKT"
+    ]
+  },
+  "programCount": 160,
+  "programs": [
+    {
+      "program": "ADV",
+      "programName": "Bachelor of Science in Advertising Management",
+      "college": "RVRCOB",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-ADV",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Advertising Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-APC",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Applied Corporate Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-BSA",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Accountancy",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-FIN",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-LGL",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Legal Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-MGT",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Business Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEF-MKT",
+      "programName": "Bachelor of Science in Applied Economics Major in Financial Economics and Bachelor of Science in Marketing Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-ADV",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Advertising Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-APC",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Applied Corporate Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-BSA",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Accountancy",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-FIN",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-LGL",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Legal Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-MGT",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Business Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "AEI-MKT",
+      "programName": "Bachelor of Science in Applied Economics Major in Industrial Economics and Bachelor of Science in Marketing Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "APC",
+      "programName": "Bachelor of Science in Applied Corporate Management",
+      "college": "RVRCOB",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSA",
+      "programName": "Bachelor of Science in Accountancy",
+      "college": "RVRCOB",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "BSMA-BA",
+      "programName": "Bachelor of Science in Management Accounting with Specialization in Business Analytics",
+      "college": "RVRCOB",
+      "batchIds": [
+        "125"
+      ]
+    },
+    {
+      "program": "CAM-ADV",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "CAM-APC",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "CAM-BSA",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "122"
+      ]
+    },
+    {
+      "program": "CAM-ENT",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "CAM-FIN",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "CAM-LGL",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "CAM-MGT",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "CAM-MKT",
+      "programName": "Bachelor of Arts in Communication Arts and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "CRW-ADV",
+      "programName": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "CRW-APC",
+      "programName": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "CRW-BSA",
+      "programName": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "CRW-ENT",
+      "programName": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "CRW-FIN",
+      "programName": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "CRW-LGL",
+      "programName": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "CRW-MGT",
+      "programName": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "CRW-MKT",
+      "programName": "Bachelor of Arts in Literature Major in Creative Writing and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "DSM-ADV",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "DSM-APC",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "125"
+      ]
+    },
+    {
+      "program": "DSM-BSA",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122"
+      ]
+    },
+    {
+      "program": "DSM-ENT",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "DSM-FIN",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "DSM-LGL",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "DSM-MGT",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "DSM-MKT",
+      "programName": "Bachelor of Arts in Development Studies and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-ADV",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Advertising Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-APC",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Applied Corporate Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-BSA",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Accountancy",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-FIN",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-LGL",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Legal Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-MGT",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Business Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ECM-MKT",
+      "programName": "Bachelor of Arts Major in Economics and Bachelor of Science in Marketing Management",
+      "college": "CLTSOE",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ENT",
+      "programName": "Bachelor of Science in Entrepreneurship",
+      "college": "RVRCOB",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "FIN",
+      "programName": "Bachelor of Science in Management of Financial Institutions",
+      "college": "RVRCOB",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "HIM-ADV",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "HIM-APC",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "125"
+      ]
+    },
+    {
+      "program": "HIM-BSA",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "HIM-ENT",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "124"
+      ]
+    },
+    {
+      "program": "HIM-FIN",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "HIM-LGL",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "HIM-MGT",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "124"
+      ]
+    },
+    {
+      "program": "HIM-MKT",
+      "programName": "Bachelor of Arts in History and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "IBS",
+      "programName": "Bachelor of Science in Interdisciplinary Business Studies",
+      "college": "RVRCOB",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISA-ADV",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISA-APC",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "ISA-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ISA-ENT",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "ISA-FIN",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISA-LGL",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISA-MGT",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "ISA-MKT",
+      "programName": "Bachelor of Arts in International Studies Major in American Studies and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISC-ADV",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISC-APC",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "ISC-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ISC-ENT",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "ISC-FIN",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISC-LGL",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISC-MGT",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "ISC-MKT",
+      "programName": "Bachelor of Arts in International Studies Major in Chinese Studies and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISE-ADV",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISE-APC",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "ISE-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "123"
+      ]
+    },
+    {
+      "program": "ISE-ENT",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "ISE-FIN",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISE-LGL",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISE-MGT",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "ISE-MKT",
+      "programName": "Bachelor of Arts in International Studies Major in European Studies and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISJ-ADV",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISJ-APC",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "ISJ-BSA",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "ISJ-ENT",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "ISJ-FIN",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISJ-LGL",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "ISJ-MGT",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "ISJ-MKT",
+      "programName": "Bachelor of Arts in International Studies Major in Japanese Studies and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "LCS-ADV",
+      "programName": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "LCS-APC",
+      "programName": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "LCS-BSA",
+      "programName": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "LCS-ENT",
+      "programName": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "LCS-FIN",
+      "programName": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "LCS-LGL",
+      "programName": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "LCS-MGT",
+      "programName": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "LCS-MKT",
+      "programName": "Bachelor of Arts in Literature Major in Literary and Cultural Studies and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "LGL",
+      "programName": "Bachelor of Science in Legal Management",
+      "college": "RVRCOB",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "MGT",
+      "programName": "Bachelor of Science in Business Management",
+      "college": "RVRCOB",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "MGT-BAS",
+      "programName": "Bachelor of Science in Business Management with Specialization in Business Analytics",
+      "college": "RVRCOB",
+      "batchIds": [
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "MKT",
+      "programName": "Bachelor of Science in Marketing Management",
+      "college": "RVRCOB",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "OCM-ADV",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "OCM-APC",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "OCM-BSA",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "122"
+      ]
+    },
+    {
+      "program": "OCM-ENT",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "OCM-FIN",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "OCM-LGL",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "OCM-MGT",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "OCM-MKT",
+      "programName": "Bachelor of Arts in Organizational Communication and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "119",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "OSD-ADV",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "OSD-APC",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "OSD-BSA",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "OSD-ENT",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "OSD-FIN",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "OSD-LGL",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "OSD-MGT",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "OSD-MKT",
+      "programName": "Bachelor of Arts in Behavioral Sciences Major in Organizational and Social Systems Development and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "PHM-ADV",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PHM-APC",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PHM-BSA",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PHM-ENT",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PHM-FIN",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PHM-LGL",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PHM-MGT",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PHM-MKT",
+      "programName": "Bachelor of Arts in Philippine Studies Major in Filipino in Mass Media and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PLM-ADV",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "PLM-APC",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "PLM-BSA",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PLM-ENT",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "PLM-FIN",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "PLM-LGL",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "PLM-MGT",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "PLM-MKT",
+      "programName": "Bachelor of Arts in Philosophy and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "POM-ADV",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "POM-APC",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "125"
+      ]
+    },
+    {
+      "program": "POM-BSA",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "POM-ENT",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "POM-FIN",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "POM-LGL",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "POM-MGT",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "POM-MKT",
+      "programName": "Bachelor of Arts in Political Science and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "PSM-ADV",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "PSM-APC",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "120",
+        "121",
+        "122",
+        "125"
+      ]
+    },
+    {
+      "program": "PSM-BSA",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "PSM-ENT",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "PSM-FIN",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "PSM-LGL",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "PSM-MGT",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "PSM-MKT",
+      "programName": "Bachelor of Arts in Psychology and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "SEA-ADV",
+      "programName": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Advertising Management",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "SEA-APC",
+      "programName": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Applied Corporate Management",
+      "college": "CLA",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "125"
+      ]
+    },
+    {
+      "program": "SEA-BSA",
+      "programName": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Accountancy",
+      "college": "CLA",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "program": "SEA-ENT",
+      "programName": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Entrepreneurship",
+      "college": "CLA",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "SEA-FIN",
+      "programName": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Management of Financial Institutions",
+      "college": "CLA",
+      "batchIds": [
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "SEA-LGL",
+      "programName": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Legal Management",
+      "college": "CLA",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    },
+    {
+      "program": "SEA-MGT",
+      "programName": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Business Management",
+      "college": "CLA",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124"
+      ]
+    },
+    {
+      "program": "SEA-MKT",
+      "programName": "Bachelor of Arts in Southeast Asian Studies and Bachelor of Science in Marketing Management",
+      "college": "CLA",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgmt.",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 833
+    },
+    {
+      "title": "Fundamentals of Accounting, Business & Mgmt.",
+      "batchIds": [
+        "121",
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 97
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Management",
+      "batchIds": [
+        "122",
+        "123",
+        "124",
+        "125"
+      ],
+      "checklistCount": 29
+    },
+    {
+      "title": "Fundamentals of Accounting, Business & Mgmt",
+      "batchIds": [
+        "121",
+        "122",
+        "123"
+      ],
+      "checklistCount": 5
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgt.",
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121"
+      ],
+      "checklistCount": 15
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgmt",
+      "batchIds": [
+        "120",
+        "121"
+      ],
+      "checklistCount": 2
+    },
+    {
+      "title": "Fundamentals of Accountanct, Business & Mgmt.",
+      "batchIds": [
+        "120",
+        "121"
+      ],
+      "checklistCount": 2
+    }
+  ],
+  "formerCodes": [],
+  "laterCodes": [],
+  "relatedCodes": [],
+  "requires": [],
+  "requiredBy": [
+    {
+      "code": "ACCBUS1",
+      "title": "Management Accounting",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 91,
+      "batchIds": [
+        "125"
+      ]
+    },
+    {
+      "code": "ACTBFAR",
+      "title": "Basic Financial Accounting and Reporting",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 20,
+      "batchIds": [
+        "118",
+        "119",
+        "120",
+        "121",
+        "122",
+        "123"
+      ]
+    },
+    {
+      "code": "ACCBUS2",
+      "title": "Corporate Accounting and Control",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 17,
+      "batchIds": [
+        "125"
+      ]
+    },
+    {
+      "code": "ACYFDR1",
+      "title": "Financial Accounting and Reporting 1",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 5,
+      "batchIds": [
+        "124",
+        "125"
+      ]
+    },
+    {
+      "code": "ACYFDR2",
+      "title": "Financial Accounting and Reporting 2",
+      "units": 3,
+      "unitType": "academic",
+      "as": [
+        "pre"
+      ],
+      "programCount": 5,
+      "batchIds": [
+        "124",
+        "125"
+      ]
+    }
+  ],
+  "variantCount": 7,
+  "variants": [
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgmt.",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 833,
+      "usedBy": [
+        {
+          "program": "CAM-ADV",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CAM-MKT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CAM-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-LGL",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CRW-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "CRW-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "CRW-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-ADV",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-BSA",
+          "batchIds": [
+            "118",
+            "120",
+            "121",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "DSM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-FIN",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "DSM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-LGL",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "DSM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "DSM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "DSM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-BSA",
+          "batchIds": [
+            "118",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-ENT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "HIM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "HIM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "HIM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "HIM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISA-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISC-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISC-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-LGL",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISC-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISC-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISE-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-ENT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ISJ-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISJ-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-LGL",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "LCS-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LCS-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "LCS-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-ADV",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-APC",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-BSA",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-BSA",
+          "batchIds": [
+            "119",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-LGL",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OCM-MKT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-ADV",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OSD-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "OSD-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "OSD-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OSD-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "OSD-MKT",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PHM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PHM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PHM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PHM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-BSA",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-ENT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PLM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PLM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-APC",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-BSA",
+          "batchIds": [
+            "118",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "POM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "POM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "POM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "POM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-ADV",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-APC",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PSM-APC",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-BSA",
+          "batchIds": [
+            "118",
+            "119",
+            "120",
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-ENT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PSM-ENT",
+          "batchIds": [
+            "120",
+            "121",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 3,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "PSM-ENT",
+          "batchIds": [
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-FIN",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "PSM-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-LGL",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "PSM-LGL",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "PSM-MGT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "PSM-MKT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 3
+            }
+          ]
+        },
+        {
+          "program": "PSM-MKT",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-ADV",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-BSA",
+          "batchIds": [
+            "121",
+            "122",
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-ENT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-FIN",
+          "batchIds": [
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "SEA-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ADV",
+          "batchIds": [
+            "119",
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "APC",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "BSA",
+          "batchIds": [
+            "119",
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ENT",
+          "batchIds": [
+            "119",
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "FIN",
+          "batchIds": [
+            "118",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "IBS",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "LGL",
+          "batchIds": [
+            "119",
+            "120",
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "MKT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accounting, Business & Mgmt.",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 97,
+      "usedBy": [
+        {
+          "program": "AEF-ADV",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-BSA",
+          "batchIds": [
+            "121",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-FIN",
+          "batchIds": [
+            "121",
+            "122",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-ADV",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-BSA",
+          "batchIds": [
+            "121",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-FIN",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-ADV",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-APC",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-BSA",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-FIN",
+          "batchIds": [
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-LGL",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-MGT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-MKT",
+          "batchIds": [
+            "121",
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Management",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 29,
+      "usedBy": [
+        {
+          "program": "ADV",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "BSA",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "BSMA-BA",
+          "batchIds": [
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ENT",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "IBS",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "MGT",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "MGT-BAS",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "MKT",
+          "batchIds": [
+            "122",
+            "123",
+            "124",
+            "125"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgt.",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 15,
+      "usedBy": [
+        {
+          "program": "CAM-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "DSM-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "HIM-MGT",
+          "batchIds": [
+            "118"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISA-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISC-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "ISE-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OCM-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "OSD-MGT",
+          "batchIds": [
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "POM-MGT",
+          "batchIds": [
+            "118",
+            "119"
+          ],
+          "terms": [
+            {
+              "year": 2,
+              "term": 2
+            }
+          ]
+        },
+        {
+          "program": "MGT",
+          "batchIds": [
+            "119",
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accounting, Business & Mgmt",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 5,
+      "usedBy": [
+        {
+          "program": "AEF-FIN",
+          "batchIds": [
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEF-MKT",
+          "batchIds": [
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "AEI-LGL",
+          "batchIds": [
+            "123"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        },
+        {
+          "program": "ECM-FIN",
+          "batchIds": [
+            "121",
+            "122"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accountancy, Business & Mgmt",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 2,
+      "usedBy": [
+        {
+          "program": "IBS",
+          "batchIds": [
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of Accountanct, Business & Mgmt.",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "checklistCount": 2,
+      "usedBy": [
+        {
+          "program": "MKT",
+          "batchIds": [
+            "120",
+            "121"
+          ],
+          "terms": [
+            {
+              "year": 1,
+              "term": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

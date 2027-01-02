@@ -1,0 +1,1663 @@
+{
+  "college": "CCS",
+  "collegeName": "College of Computer Studies",
+  "program": "BSCS-ST",
+  "programName": "Bachelor of Science in Computer Science Major in Software Technology",
+  "batchId": "123",
+  "readMethod": "text layer",
+  "courseCount": 73,
+  "termTotals": [
+    {
+      "year": 1,
+      "term": 1,
+      "academicYear": "2023-2024",
+      "academicUnits": 14,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 1,
+      "term": 2,
+      "academicYear": "2023-2024",
+      "academicUnits": 17,
+      "nonAcademicUnits": 3
+    },
+    {
+      "year": 1,
+      "term": 3,
+      "academicYear": "2023-2024",
+      "academicUnits": 17,
+      "nonAcademicUnits": 3
+    },
+    {
+      "year": 2,
+      "term": 1,
+      "academicYear": "2024-2025",
+      "academicUnits": 17,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 2,
+      "term": 2,
+      "academicYear": "2024-2025",
+      "academicUnits": 17,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 2,
+      "term": 3,
+      "academicYear": "2024-2025",
+      "academicUnits": 15,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 3,
+      "term": 1,
+      "academicYear": "2025-2026",
+      "academicUnits": 16,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 3,
+      "term": 2,
+      "academicYear": "2025-2026",
+      "academicUnits": 15,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 3,
+      "term": 3,
+      "academicYear": "2025-2026",
+      "academicUnits": 14,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 4,
+      "term": 1,
+      "academicYear": "2026-2027",
+      "academicUnits": 14,
+      "nonAcademicUnits": 0
+    },
+    {
+      "year": 4,
+      "term": 2,
+      "academicYear": "2026-2027",
+      "academicUnits": 15,
+      "nonAcademicUnits": 1
+    },
+    {
+      "year": 4,
+      "term": 3,
+      "academicYear": "2026-2027",
+      "academicUnits": 2,
+      "nonAcademicUnits": 0
+    }
+  ],
+  "courses": [
+    {
+      "code": "CCPROG1",
+      "title": "Logic Formulation and Introductory Programming",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CCPROG2"
+      ]
+    },
+    {
+      "code": "MTH101A",
+      "title": "Foundation Course in Mathematics",
+      "units": 5,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CSMATH1",
+        "CSMATH2"
+      ]
+    },
+    {
+      "code": "LCC..01",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..02",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "NSTP101",
+      "title": "NSTP Orientation",
+      "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 1,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "NSTP-01"
+      ]
+    },
+    {
+      "code": "CCPROG2",
+      "title": "Programming with Structured Data Types",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "CCPROG1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CCPROG3",
+        "CCDSALG",
+        "CCINFOM"
+      ]
+    },
+    {
+      "code": "CCICOMP",
+      "title": "Introduction to Computing",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CSARCH1",
+        "CSNETWK"
+      ]
+    },
+    {
+      "code": "CCDSTRU",
+      "title": "Discrete Structures",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CCDSALG",
+        "CSINTSY"
+      ]
+    },
+    {
+      "code": "CSMATH1",
+      "title": "Differential Calculus for Computer Science Students",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "MTH101A"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "ST-MATH",
+        "CSMODEL"
+      ]
+    },
+    {
+      "code": "PE1CRDO",
+      "title": "Physical Fitness and Wellness",
+      "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "PE2FTEX",
+        "PETHREE",
+        "PEDFOUR"
+      ]
+    },
+    {
+      "code": "LCC..03",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "NSTP-01",
+      "title": "National Service Training Program Phase 1",
+      "units": 3,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "NSTP101"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "NSTP-02"
+      ]
+    },
+    {
+      "code": "LASARE1",
+      "title": "Lasallian Recollection 1",
+      "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 2,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "LASARE2"
+      ]
+    },
+    {
+      "code": "CCPROG3",
+      "title": "Object Oriented Programming",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "CCPROG2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CSADPRG",
+        "CCAPDEV",
+        "STCLOUD"
+      ]
+    },
+    {
+      "code": "CCDSALG",
+      "title": "Data Structures and Algorithms",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [
+        "CCPROG2",
+        "CCDSTRU"
+      ],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CSALGCM",
+        "CSINTSY"
+      ]
+    },
+    {
+      "code": "CSMATH2",
+      "title": "Linear Algebra for Computer Science Students",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "MTH101A"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CSMODEL"
+      ]
+    },
+    {
+      "code": "STT101A",
+      "title": "Foundation Course in Statistics",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CSMODEL"
+      ]
+    },
+    {
+      "code": "PE2FTEX",
+      "title": "Physical Fitness and WeLLness in Dance",
+      "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "PE1CRDO"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "PETHREE",
+        "PEDFOUR"
+      ]
+    },
+    {
+      "code": "LCC..04",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "SAS1000",
+      "title": "Student Affairs Services 1000",
+      "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "SAS2000"
+      ]
+    },
+    {
+      "code": "NSTP-02",
+      "title": "National Service Training Program Phase 2",
+      "units": 3,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 1,
+          "term": 3,
+          "academicYear": "2023-2024"
+        }
+      ],
+      "pre": [
+        "NSTP-01"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "CSADPRG",
+      "title": "Advanced Programing and Theory of Programming Languages",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CCPROG3"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "CCINFOM",
+      "title": "Information Management",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CCPROG2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CCAPDEV",
+        "STADVDB"
+      ]
+    },
+    {
+      "code": "CSALGCM",
+      "title": "Algorithms and Complexity",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CCDSALG"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "STALGCM",
+        "STMETHD"
+      ]
+    },
+    {
+      "code": "CSINTSY",
+      "title": "Introduction to Intelligent Systems",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CCDSTRU",
+        "CCDSALG"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "STMETHD",
+        "STINTSY"
+      ]
+    },
+    {
+      "code": "PETHREE",
+      "title": "Physical Fitness and Wellness in Individual Sports",
+      "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "PE1CRDO",
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..05",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 1,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "CCAPDEV",
+      "title": "Web Application Development",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CCINFOM",
+        "CCPROG3"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CSSWENG",
+        "CSSECDV",
+        "PRCCC01"
+      ]
+    },
+    {
+      "code": "CSARCH1",
+      "title": "Introduction to Computer Organization and Architecture 1",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CCICOMP"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "CSARCH2"
+      ]
+    },
+    {
+      "code": "ST-MATH",
+      "title": "Integral Calculus for Computer Science Students",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CSMATH1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "STALGCM",
+      "title": "Advanced Algorithms and Complexities",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CSALGCM"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "PEDFOUR",
+      "title": "Physical Fitness and Wellness in Team Sports",
+      "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "PE1CRDO",
+        "PE2FTEX"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..06",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCLSONE",
+      "title": "Lasallian Studies 1",
+      "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "LCLSTWO"
+      ]
+    },
+    {
+      "code": "LASARE2",
+      "title": "Lasallian Recollection 2",
+      "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 2,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "LASARE1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "LASARE3"
+      ]
+    },
+    {
+      "code": "CSSWENG",
+      "title": "Software Engineering",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CCAPDEV"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "STSWENG"
+      ]
+    },
+    {
+      "code": "STHCIUX",
+      "title": "Human Computer Interactions",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "CSNETWK",
+      "title": "Introduction to Computer Networks",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "CCICOMP"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "CSMODEL",
+      "title": "Statistical Modelling and Simulation",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "STT101A",
+        "CSMATH1",
+        "CSMATH2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..07",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "SAS2000",
+      "title": "Student Affairs Services 2000",
+      "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 2,
+          "term": 3,
+          "academicYear": "2024-2025"
+        }
+      ],
+      "pre": [
+        "SAS1000"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "SAS3000"
+      ]
+    },
+    {
+      "code": "STSWENG",
+      "title": "Advanced Software Engineering",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "CSSWENG"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "STMETHD"
+      ]
+    },
+    {
+      "code": "STADVDB",
+      "title": "Advanced Database Systems",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "CCINFOM"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "CSARCH2",
+      "title": "Introduction to Computer Organization and Architecture 2",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "CSARCH1"
+      ],
+      "softPre": [],
+      "coreq": [
+        "LBYARCH"
+      ],
+      "preNotes": "",
+      "requiredBy": [
+        "CSOPESY"
+      ]
+    },
+    {
+      "code": "LBYARCH",
+      "title": "Laboratory for Computer Organization and Architecture Laboratory",
+      "units": 1,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "STELEC1",
+      "title": "ST Elective 1",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..08",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "SAS3000",
+      "title": "Student Affairs Services 3000",
+      "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "SAS2000"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "PRCCSCI"
+      ]
+    },
+    {
+      "code": "LCLSTWO",
+      "title": "Lasallian Studies 2",
+      "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "LCLSONE"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "LCLSTRI"
+      ]
+    },
+    {
+      "code": "LASARE3",
+      "title": "Lasallian Recollection 3",
+      "units": 0,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 1,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "LASARE2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "STMETHD",
+      "title": "ST Research Methods",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "CSINTSY",
+        "STSWENG",
+        "CSALGCM"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "THS-ST1"
+      ]
+    },
+    {
+      "code": "STINTSY",
+      "title": "Advanced Intelligent Systems",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "CSINTSY"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "STELEC2",
+      "title": "ST Elective 2",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..09",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..10",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 2,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "STCLOUD",
+      "title": "Introduction to Cloud Computing",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "CCPROG3"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "THS-ST1",
+      "title": "Thesis in Software Technology 1",
+      "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "STMETHD"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "THS-ST2"
+      ]
+    },
+    {
+      "code": "CSOPESY",
+      "title": "Introduction to Operating Systems",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [
+        "CSARCH2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "STDISCM"
+      ]
+    },
+    {
+      "code": "STELEC3",
+      "title": "ST Elective 3",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..11",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 3,
+          "term": 3,
+          "academicYear": "2025-2026"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "THS-ST2",
+      "title": "Thesis in Software Technology 2",
+      "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "THS-ST1"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "THS-ST3"
+      ]
+    },
+    {
+      "code": "CCINOV8",
+      "title": "Innovation and Technology Management",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "STDISCM",
+      "title": "Distributed Computing",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "CSOPESY"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "STELEC4",
+      "title": "ST Elective 4",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..12",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 1,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "CSSECDV",
+      "title": "Secure Web Development",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "CCAPDEV"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "PRCCC01",
+      "title": "Orientation course for CS-ST, CS, and BSMSCS students",
+      "units": 1,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "CCAPDEV"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": [
+        "PRCCSCI"
+      ]
+    },
+    {
+      "code": "THS-ST3",
+      "title": "Thesis in Software Technology 3",
+      "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "THS-ST2"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..13",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..14",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCC..15",
+      "title": "Lasallian Core Curriculum",
+      "units": 3,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "LCLSTRI",
+      "title": "Lasallian Studies 3",
+      "units": 1,
+      "unitType": "non-academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 2,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "LCLSTWO"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    },
+    {
+      "code": "PRCCSCI",
+      "title": "Practicum for ST Students",
+      "units": 2,
+      "unitType": "academic",
+      "sharesUnitsWith": [],
+      "terms": [
+        {
+          "year": 4,
+          "term": 3,
+          "academicYear": "2026-2027"
+        }
+      ],
+      "pre": [
+        "PRCCC01",
+        "SAS3000"
+      ],
+      "softPre": [],
+      "coreq": [],
+      "preNotes": "",
+      "requiredBy": []
+    }
+  ]
+}

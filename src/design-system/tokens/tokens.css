@@ -1,0 +1,260 @@
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/preflight.css' layer(base);
+@import 'tailwindcss/utilities.css' layer(utilities) source('../../');
+
+/*
+  Shared with animo.li (zelkim/animo.li, src/app/globals.css): font, accent, text, error color, radii, control sizes.
+  Ours alone: no mono font.
+
+  The only CSS file in the project, and the only place a raw value may appear.
+  Tailwind's defaults are removed, so a class that is not built from these tokens does not exist.
+  Meaning and usage: docs/design/principles.md
+*/
+@theme static {
+  --*: initial;
+
+  /* One typeface for everything, codes included. */
+  --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+  --default-font-family: var(--font-sans);
+  --default-mono-font-family: var(--font-sans);
+
+  /*
+    Surfaces, lines and text are animo.li's own values, named on the right. A browser test compares them.
+    One background runs under everything. A line separates regions. A fill and a line together mark an object.
+  */
+  --color-base: oklch(0.13 0.005 260); /* --background */
+  --color-panel: oklch(0.17 0.005 260); /* --card, --popover */
+  --color-raised: oklch(0.22 0.005 260); /* --secondary, --muted */
+  --color-hover: oklch(0.22 0.01 160); /* --accent */
+  /* Ours, after HeroUI: fields have no line, so the fill has to carry them. It gets lighter under the pointer. */
+  --color-field: oklch(1 0 0 / 9%);
+  --color-field-hover: oklch(1 0 0 / 13%);
+  --color-scrim: rgb(0 0 0 / 0.5);
+
+  --color-line: oklch(1 0 0 / 10%); /* --border: around an object */
+  --color-line-faint: oklch(1 0 0 / 6%); /* between regions and sections */
+  --color-line-input: oklch(1 0 0 / 12%); /* --input */
+
+  /* Ours: what students color their courses with. Bright enough for a line, and as a tint behind white text. */
+  --color-tag-red: oklch(0.72 0.17 22);
+  --color-tag-red-soft: color-mix(in srgb, var(--color-tag-red) 26%, var(--color-base));
+  --color-tag-orange: oklch(0.76 0.16 55);
+  --color-tag-orange-soft: color-mix(in srgb, var(--color-tag-orange) 26%, var(--color-base));
+  --color-tag-yellow: oklch(0.84 0.16 95);
+  --color-tag-yellow-soft: color-mix(in srgb, var(--color-tag-yellow) 26%, var(--color-base));
+  --color-tag-lime: oklch(0.84 0.19 128);
+  --color-tag-lime-soft: color-mix(in srgb, var(--color-tag-lime) 26%, var(--color-base));
+  --color-tag-teal: oklch(0.79 0.12 195);
+  --color-tag-teal-soft: color-mix(in srgb, var(--color-tag-teal) 26%, var(--color-base));
+  --color-tag-blue: oklch(0.72 0.14 250);
+  --color-tag-blue-soft: color-mix(in srgb, var(--color-tag-blue) 26%, var(--color-base));
+  --color-tag-violet: oklch(0.72 0.16 295);
+  --color-tag-violet-soft: color-mix(in srgb, var(--color-tag-violet) 26%, var(--color-base));
+  --color-tag-pink: oklch(0.76 0.16 350);
+  --color-tag-pink-soft: color-mix(in srgb, var(--color-tag-pink) 26%, var(--color-base));
+  --color-wire: oklch(0.5 0.01 260); /* ours: prerequisite arrows, 3:1 on the canvas */
+
+  /* Hierarchy is two tones: what matters is white, the rest is muted. */
+  --color-ink: oklch(0.985 0 0); /* --foreground */
+  --color-muted: oklch(0.65 0.01 260); /* --muted-foreground */
+
+  /* Emerald marks the current page, links, the main action and a chosen course. Nothing else. */
+  --color-accent: oklch(0.696 0.17 162.48); /* --primary */
+  --color-accent-hover: color-mix(in srgb, var(--color-accent) 90%, var(--color-base)); /* primary/90 */
+  --color-accent-soft: color-mix(in srgb, var(--color-accent) 15%, var(--color-base)); /* primary/15 */
+  --color-on-accent: oklch(0.13 0.02 160); /* --primary-foreground */
+
+  /* Status. Always paired with an icon and words. */
+  --color-danger: oklch(0.704 0.191 22.216); /* --destructive */
+  --color-danger-fill: color-mix(in srgb, var(--color-danger) 60%, var(--color-base)); /* destructive/60 */
+  --color-danger-fill-hover: color-mix(in srgb, var(--color-danger) 50%, var(--color-base));
+  --color-danger-soft: color-mix(in srgb, var(--color-danger) 12%, var(--color-base));
+  --color-warning: oklch(0.769 0.188 70.08); /* --chart-3 */
+  --color-warning-soft: color-mix(in srgb, var(--color-warning) 12%, var(--color-base));
+
+  --spacing-0: 0;
+  --spacing-px: 1px;
+  --spacing-0.5: 0.125rem;
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-9: 2.25rem;
+  --spacing-10: 2.5rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  /* Course boxes have one fixed size, so the flowchart can be laid out without measuring. */
+  --spacing-course-w: 9rem;
+  --spacing-course-h: 2.25rem;
+  --spacing-header: 3.5rem;
+  --spacing-tabbar: 3.5rem; /* the links at the bottom of a phone */
+  --spacing-sidebar: 15rem;
+  --spacing-side: 20rem;
+  --spacing-dialog: 30rem;
+  --spacing-dialog-wide: 64rem;
+  --spacing-course-code: 6.5rem;
+  --spacing-course-code-tight: 5.5rem;
+  --spacing-course-units: 3.5rem;
+  --spacing-course-units-tight: 2.75rem;
+  --spacing-course-extra: 4rem;
+  --spacing-course-extra-tight: 3.5rem;
+  --spacing-reading: 48rem;
+  --spacing-touch: 2.75rem;
+  --spacing-measure: 42rem;
+  --spacing-tip: 16rem;
+  --spacing-popover: 26rem;
+  --spacing-canvas: 24rem;
+  --spacing-canvas-thumb: 9rem;
+
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-md: 1rem;
+  --text-md--line-height: 1.5rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.625rem;
+  --text-xl: 1.375rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.875rem;
+  --text-2xl--line-height: 2.25rem;
+
+  /* Icons are named after the text they sit beside, about 1.2 times its size. */
+  --spacing-icon-xs: 0.875rem;
+  --spacing-icon-sm: 1rem;
+  --spacing-icon-md: 1.25rem;
+  --spacing-icon-lg: 1.5rem;
+  --spacing-icon-xl: 3rem;
+  /* Each kind of text has its own weight: docs/design/principles.md */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --tracking-tight: -0.025em;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.625rem;
+  --radius-xl: 0.875rem;
+  --radius-full: 999px;
+
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --container-path: 36rem; /* three course boxes with arrows between them */
+
+  /* Motion: three durations, two curves. docs/design/motion.md */
+  --transition-duration-quick: 120ms;
+  --transition-duration-standard: 200ms;
+  --transition-duration-slow: 300ms;
+  --default-transition-duration: 120ms;
+  --default-transition-timing-function: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --animate-spin: spin 800ms linear infinite;
+  --animate-breathe: breathe 1600ms var(--ease-in-out) infinite;
+
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  @keyframes breathe {
+    50% { opacity: 0.55; }
+  }
+}
+
+@utility canvas-dots {
+  background-image: radial-gradient(var(--color-line) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
+@utility grid-fill-xs {
+  grid-template-columns: repeat(auto-fill, minmax(4.5rem, 1fr));
+}
+@utility grid-fill-sm {
+  grid-template-columns: repeat(auto-fill, minmax(min(11rem, 100%), 1fr));
+}
+@utility grid-fill-lg {
+  grid-template-columns: repeat(auto-fill, minmax(min(24rem, 100%), 1fr));
+}
+@utility grid-fill-md {
+  grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr));
+}
+@utility path-columns {
+  /* What comes before, the course, and what comes after. */
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+@utility path-rail {
+  /* The upright part of the arrows of a CoursePath, from the first box to the last, whatever is between them. */
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  li:first-child > * > & { top: calc(var(--spacing-course-h) / 2); }
+  li:last-child > * > & { bottom: auto; height: calc(var(--spacing-course-h) / 2); }
+  li:only-child > * > & { height: 0; }
+}
+@utility popup-fit {
+  /* A list that opens from a control: at least as wide, and never taller than the room there is. */
+  min-width: var(--anchor-width);
+  max-width: min(var(--spacing-dialog), var(--available-width));
+  max-height: min(var(--spacing-canvas), var(--available-height));
+  transform-origin: var(--transform-origin);
+}
+@utility fits-longest {
+  /* As wide as its longest option (data-longest), so choosing another moves nothing around it. */
+  &::after { content: attr(data-longest); display: block; height: 0; overflow: hidden; visibility: hidden; white-space: pre; }
+}
+@utility appear {
+  /* For things that enter and leave. Pair with a duration and ease-out. */
+  transition-property: opacity, transform;
+}
+@utility press {
+  /* The shared press response: 0.97, and nothing when motion is reduced.
+     Something being dragged is held, not pressed, so it goes back to its real size. */
+  transition: transform 120ms var(--ease-out), background-color 120ms var(--ease-out), border-color 120ms var(--ease-out);
+  @media (prefers-reduced-motion: no-preference) {
+    &:active:not([aria-disabled='true'], .dragging *) { transform: scale(0.97); }
+  }
+}
+
+@layer base {
+  :root { color-scheme: dark; }
+  /* The scrollbar always has its room, so nothing jumps when a page grows long enough to scroll. Its track is invisible.
+     A page that fills the window never scrolls by itself and would only show an empty strip. */
+  html:not(:has([data-fill])) { overflow-y: scroll; }
+  /* What gets the focus stops above the bar at the bottom of a phone, and below the header. */
+  @media (width < 48rem) { html { scroll-padding: var(--spacing-header) 0 calc(var(--spacing-tabbar) + 0.5rem); } }
+  body { background: var(--color-base); color: var(--color-ink); font-size: var(--text-md); line-height: 1.5rem; font-variant-numeric: tabular-nums; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; caret-color: var(--color-accent); scrollbar-color: var(--color-raised) transparent; }
+  ::selection { background: var(--color-accent); color: var(--color-on-accent); }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  astro-island { display: contents; }
+  :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+  @media (forced-colors: active) {
+    /* High-contrast mode removes every fill, so anything you can operate gets an edge. */
+    button, input, textarea, [role='listbox'], [role='dialog'], [role='status'], [role='alert'] { border: 1px solid CanvasText; }
+    [aria-pressed='true'], [aria-current='page'] { forced-color-adjust: none; background: Highlight; color: HighlightText; }
+  }
+}
+
+/* Printed pages: black on white, whatever the screen looks like. Read by src/flowchart/document. */
+:root {
+  --paper-paper: #ffffff;
+  --paper-ink: #111418;
+  --paper-muted: #555b63;
+  --paper-wire: #3f454d;
+  --paper-rule: #c9cdd2;
+  --paper-band: #e9ebee;
+  --paper-stripe: #f6f7f8;
+  --paper-tint-red: #ffd6d3;
+  --paper-tint-orange: #ffdcc0;
+  --paper-tint-yellow: #fdeeb0;
+  --paper-tint-lime: #dff3bd;
+  --paper-tint-teal: #c3eeed;
+  --paper-tint-blue: #cfe3ff;
+  --paper-tint-violet: #e3dbff;
+  --paper-tint-pink: #ffd7e9;
+}

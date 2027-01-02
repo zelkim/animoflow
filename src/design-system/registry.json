@@ -1,0 +1,324 @@
+[
+  {
+    "name": "Box",
+    "level": "atoms",
+    "summary": "A plain container: surface, padding, sideways scroll.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Stack",
+    "level": "atoms",
+    "summary": "Places items in a row or column with an even gap.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Grid",
+    "level": "atoms",
+    "summary": "Equal-width columns that follow the available space.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Text",
+    "level": "atoms",
+    "summary": "Every piece of text that is not a heading.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Heading",
+    "level": "atoms",
+    "summary": "Page and section titles.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Icon",
+    "level": "atoms",
+    "summary": "The project's Lucide icons, sized to match their text.",
+    "public": true,
+    "content": false
+  },
+  {
+    "name": "Link",
+    "level": "atoms",
+    "summary": "Goes to another page or place.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Button",
+    "level": "atoms",
+    "summary": "Runs an action, and guards against double clicks.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "IconButton",
+    "level": "atoms",
+    "summary": "A square button that shows only an icon.",
+    "public": true,
+    "content": false
+  },
+  {
+    "name": "Input",
+    "level": "atoms",
+    "summary": "A bare text box.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Badge",
+    "level": "atoms",
+    "summary": "A short status word.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Spinner",
+    "level": "atoms",
+    "summary": "A small busy sign. Private: features get it through Button and DataRegion.",
+    "public": false,
+    "content": false
+  },
+  {
+    "name": "Skeleton",
+    "level": "atoms",
+    "summary": "A placeholder the size of the content to come.",
+    "public": true,
+    "content": false
+  },
+  {
+    "name": "Field",
+    "level": "molecules",
+    "summary": "A labelled text box with hint and validation.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "SearchField",
+    "level": "molecules",
+    "summary": "A text box for finding things, with a clear button.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Select",
+    "level": "molecules",
+    "summary": "Picks one of a short list of options.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Tooltip",
+    "level": "molecules",
+    "summary": "A few words that name or explain a control.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Notice",
+    "level": "molecules",
+    "summary": "A message that stays until its cause is gone.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "EmptyState",
+    "level": "molecules",
+    "summary": "Explains why there is nothing here, and what to do.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "ErrorState",
+    "level": "molecules",
+    "summary": "Says what failed, whose fault it is, and offers a retry.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "CourseBox",
+    "level": "molecules",
+    "summary": "One course on a flowchart: code and units.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "AppHeader",
+    "level": "organisms",
+    "summary": "App name, main links and page-wide buttons.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Panel",
+    "level": "organisms",
+    "summary": "A box for one object that can be picked, moved or repeated.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Dialog",
+    "level": "organisms",
+    "summary": "Asks for a decision or a few details on top of the page.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "DataRegion",
+    "level": "organisms",
+    "summary": "The only way to show fetched data. Handles loading, empty, error and refresh.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "AppShell",
+    "level": "templates",
+    "summary": "The frame of every page: header, optional side navigation, content.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "CanvasPage",
+    "level": "templates",
+    "summary": "A title, tools, a large canvas and side content.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Section",
+    "level": "organisms",
+    "summary": "A titled part of a page, without a box.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "TermColumn",
+    "level": "molecules",
+    "summary": "The heading of one term on a flowchart.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "TextArea",
+    "level": "atoms",
+    "summary": "A bare box for a few lines of text.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "ColorPicker",
+    "level": "molecules",
+    "summary": "Picks one of eight colors for a course, or none.",
+    "public": true,
+    "content": false
+  },
+  {
+    "name": "FileButton",
+    "level": "molecules",
+    "summary": "Opens a file from the device.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "FileView",
+    "level": "molecules",
+    "summary": "Shows a PDF or a picture inside the page.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "SignIn",
+    "level": "organisms",
+    "summary": "Signing in, and who is signed in.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Disclosure",
+    "level": "molecules",
+    "summary": "A heading that opens and closes what is under it.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Logo",
+    "level": "atoms",
+    "summary": "The mark of animoflow, small or large.",
+    "public": true,
+    "content": false
+  },
+  {
+    "name": "Tabs",
+    "level": "molecules",
+    "summary": "Switches between views of the same thing.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "CourseTable",
+    "level": "organisms",
+    "summary": "The courses of one term as a table.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Switch",
+    "level": "atoms",
+    "summary": "Turns one thing on or off, at once.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "PagePreview",
+    "level": "molecules",
+    "summary": "Shows pages the way they will be printed.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Popover",
+    "level": "molecules",
+    "summary": "A few controls that open beside their button.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "BadgePicker",
+    "level": "organisms",
+    "summary": "Picks one short value, shown as a colored badge.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "LinkCard",
+    "level": "molecules",
+    "summary": "Opens one saved thing, with a picture above its name.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "ShowMore",
+    "level": "molecules",
+    "summary": "A list that shows its first few items, and the rest on request.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "Facts",
+    "level": "molecules",
+    "summary": "A few short facts about one thing, each under its label.",
+    "public": true,
+    "content": true
+  },
+  {
+    "name": "CoursePath",
+    "level": "organisms",
+    "summary": "What comes before a course and after it, as a small flowchart.",
+    "public": true,
+    "content": true
+  }
+]
