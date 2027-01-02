@@ -85,6 +85,7 @@ animoAPI answer → normalize → rearrange → place → route → Scene → to
 draft (this device) → findProblems → sign in, source → POST /api/submissions → queue → approve → GET /api/published → getFlowchart
 ```
 
+- Browsers keep animoAPI's answers for an hour. One that lacks a part the app needs is asked for once more, past that copy (`read` in `shared/animoapi.ts`), so an update of animoAPI breaks no page.
 - `getFlowchart` in `shared/flowcharts.ts` is how every page gets a flowchart: an approved submission if there is one, otherwise animoAPI. It waits at most 2.5 seconds for our server.
 - A submission holds a whole flowchart, not changes. `compare` shows a reviewer what differs from the one shown now.
 - `fingerprint` of the flowchart a draft started from goes along. When it no longer matches, the reviewer is warned.

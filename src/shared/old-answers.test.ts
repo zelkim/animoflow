@@ -5,7 +5,7 @@ import { ApiError, getChecklist, getCourse, getPrograms } from './animoapi';
 
 const now = JSON.parse(readFileSync(path.resolve(import.meta.dirname, '../../tests/contracts/course-CCPROG2.json'), 'utf8'));
 /** The same answer from before animoAPI had units and requiredBy. */
-const { units: _units, requiredBy: _requiredBy, ...before } = now;
+const before = Object.fromEntries(Object.entries(now).filter(([key]) => key !== 'units' && key !== 'requiredBy'));
 /** What the browser kept, and what animoAPI says when that copy is skipped. null: no connection. */
 function answers(kept: unknown, fresh: [unknown, number] | null) {
   const asked: (string | undefined)[] = [];

@@ -44,29 +44,35 @@ export class ApiError extends Error {
   }
 }
 
-async function request(path: string, signal?: AbortSignal) {
+/** `cache: 'reload'` skips the copy the browser kept: animoAPI lets it keep an answer for an hour. */
+async function request(path: string, signal?: AbortSignal, cache?: RequestCache) {
   try {
-    return await fetch(`${API_URL}${path}`, signal ? { signal } : {});
+    return await fetch(`${API_URL}${path}`, { ...(signal && { signal }), ...(cache && { cache }) });
   } catch (error) {
     if (error instanceof DOMException && error.name === 'AbortError') throw error;
     throw new ApiError('network', 'animoAPI could not be reached');
   }
 }
-async function read<T>(response: Response, schema: z.ZodType<T>): Promise<T> {
+/** null when it is not what this app expects. */
+async function parse<T>(response: Response, schema: z.ZodType<T>): Promise<T | null> {
   if (!response.ok) throw new ApiError(response.status === 429 ? 'busy' : 'source', `animoAPI answered ${response.status}`);
-  const parsed = schema.safeParse(await response.json().catch(() => null));
-  if (!parsed.success) throw new ApiError('source', 'animoAPI answered in an unknown shape');
-  return parsed.data;
+  return schema.safeParse(await response.json().catch(() => null)).data ?? null;
+}
+/** An answer with parts missing may be one the browser kept from before animoAPI was updated, so it is asked for once more. */
+async function read<T>(path: string, schema: z.ZodType<T>, signal?: AbortSignal, first?: Response): Promise<T> {
+  const data = (await parse(first ?? (await request(path, signal)), schema)) ?? (await parse(await request(path, signal, 'reload'), schema));
+  if (data === null) throw new ApiError('source', 'animoAPI answered in an unknown shape');
+  return data;
 }
 
 export async function getPrograms(signal?: AbortSignal): Promise<Program[]> {
-  return (await read(await request('/v1/programs', signal), Programs)).items;
+  return (await read('/v1/programs', Programs, signal)).items;
 }
 
 const Colleges = z.object({ items: z.array(z.object({ college: z.string(), name: z.string(), shortName: z.string() })) });
 /** The names of the colleges. Nice to have: nothing may wait for them or fail without them. */
 export async function getColleges(signal?: AbortSignal): Promise<z.infer<typeof Colleges>['items']> {
-  return (await read(await request('/v1/colleges', signal), Colleges)).items;
+  return (await read('/v1/colleges', Colleges, signal)).items;
 }
 
 /** Something that is not there, in animoAPI's own words if it has any. */
@@ -77,9 +83,10 @@ async function missing(response: Response, otherwise: string): Promise<{ found: 
 
 /** A missing checklist is a normal answer, not an error. animoAPI's message says which IDs exist. */
 export async function getChecklist(program: string, id: string, signal?: AbortSignal): Promise<Found<ApiChecklist>> {
-  const response = await request(`/v1/checklists/${encodeURIComponent(program)}/${encodeURIComponent(id)}`, signal);
+  const path = `/v1/checklists/${encodeURIComponent(program)}/${encodeURIComponent(id)}`;
+  const response = await request(path, signal);
   if (response.status === 404) return missing(response, `There is no ${program} checklist for ID ${id}.`);
-  return { found: true, value: await read(response, Checklist) };
+  return { found: true, value: await read(path, Checklist, signal, response) };
 }
 
 /** animoAPI does not send these for courses in lists yet. They are shown once it does. */
@@ -128,9 +135,10 @@ export const MOST_COURSES = 200;
 /** Courses whose code or name matches. An empty search gives them all, in alphabetical order. */
 export async function getCourses(query: string, limit: number, signal?: AbortSignal): Promise<z.infer<typeof Courses>> {
   const search = query.trim() && `&q=${encodeURIComponent(query.trim().slice(0, 100))}`;
-  return read(await request(`/v1/courses?limit=${limit}${search}`, signal), Courses);
+  return read(`/v1/courses?limit=${limit}${search}`, Courses, signal);
 }
 export async function getCourse(code: string, signal?: AbortSignal): Promise<Found<ApiCourse>> {
-  const response = await request(`/v1/courses/${encodeURIComponent(code)}`, signal);
-  return response.status === 404 ? missing(response, `There is no course ${code}.`) : { found: true, value: await read(response, OneCourse) };
+  const path = `/v1/courses/${encodeURIComponent(code)}`;
+  const response = await request(path, signal);
+  return response.status === 404 ? missing(response, `There is no course ${code}.`) : { found: true, value: await read(path, OneCourse, signal, response) };
 }
