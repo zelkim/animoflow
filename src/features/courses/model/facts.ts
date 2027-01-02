@@ -53,16 +53,14 @@ const links = (codes: readonly Link[]) => codes.map(({ code, title }): Link => (
 type InList = Pick<ApiCourse['requiredBy'][number], 'code' | 'title' | 'units' | 'unitType'>;
 const linked = ({ code, title, units, unitType }: InList): Linked => ({ code, title, units, nonAcademic: unitType === 'non-academic' });
 
-export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes, laterCodes, relatedCodes, requiredBy, requires = [], programs, variants }: ApiCourse): Facts {
+export function factsOf({ code, title, titles, firstSeen, lastSeen, formerCodes, laterCodes, relatedCodes, requiredBy, requires = [], programs, units, unitType }: ApiCourse): Facts {
   const opened = requiredBy.map((c) => ({ hard: c.as.includes('pre'), course: { ...linked(c), programCount: c.programCount, ids: c.batchIds } }));
-  const newest = (v: ApiCourse['variants'][number]) => Math.max(0, ...v.usedBy.flatMap((u) => u.batchIds.map(Number)));
-  const latest = variants.toSorted((a, b) => newest(b) - newest(a))[0];
   return {
     code,
     title,
     otherTitles: titles.map((t) => t.title).filter((t) => t && t !== title),
-    units: latest?.units ?? null,
-    nonAcademic: latest?.unitType === 'non-academic',
+    units,
+    nonAcademic: unitType === 'non-academic',
     span: spanOf(firstSeen.batchId, lastSeen.batchId),
     former: links(formerCodes),
     later: links(laterCodes),

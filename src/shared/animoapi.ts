@@ -92,6 +92,9 @@ const OneCourse = z.object({
   code: z.string(),
   /** As the newest checklist prints it. */
   title: z.string(),
+  /** From the newest checklist that prints them. null when none does. */
+  units: z.number().nullable(),
+  unitType: z.enum(['academic', 'non-academic', 'optional']).nullable(),
   /** Every name it is printed under, newest first. */
   titles: z.array(z.object({ title: z.string() })),
   firstSeen: Seen,

@@ -2,6 +2,8 @@ import type { ApiCourse } from '../src/shared/animoapi';
 
 interface Variant {
   title?: string;
+  units?: number | null;
+  unitType?: string;
   pre?: string[];
   softPre?: string[];
   coreq?: string[];
@@ -15,8 +17,9 @@ export function apiCourse(variants: Variant[], more: object = {}): ApiCourse {
   const used = variants.flatMap((v) => v.usedBy);
   const names = [...new Set(variants.map((v) => v.title ?? 'Name'))].map((title) => ({ title, batchIds: ids(variants.filter((v) => (v.title ?? 'Name') === title).flatMap((v) => v.usedBy)) }));
   names.sort((a, b) => Number(b.batchIds.at(-1)) - Number(a.batchIds.at(-1)));
+  const newest = variants.toSorted((a, b) => Number(ids(b.usedBy).at(-1)) - Number(ids(a.usedBy).at(-1))).find((v) => v.units !== null);
   return {
-    code: 'X', title: names[0]?.title ?? '', titles: names,
+    code: 'X', units: newest ? (newest.units ?? 3) : null, unitType: newest ? (newest.unitType ?? 'academic') : null, title: names[0]?.title ?? '', titles: names,
     firstSeen: { batchId: ids(used)[0] ?? '' }, lastSeen: { batchId: ids(used).at(-1) ?? '' },
     programs: [...new Set(used.map((u) => u.program))].map((program) => ({ program, programName: `Bachelor of Science in ${program}`, batchIds: ids(used.filter((u) => u.program === program)) })),
     formerCodes: [], laterCodes: [], relatedCodes: [], requiredBy: [],
