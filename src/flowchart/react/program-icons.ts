@@ -1,11 +1,11 @@
 import type { IconName } from '@/design-system';
 
-// Chosen per subject, not per program: 203 programs are about 51 subjects. Studies of a country or region get
+// Chosen per subject, not per program: 252 programs are about 69 subjects. Studies of a country or region get
 // a neutral icon on purpose, never one that stands for a people.
 
 /** Programs by their code, without what is in brackets. */
 const SINGLE: Partial<Record<IconName, string[]>> = {
-  atom: ['BSE-SCIP'],
+  atom: ['BSE-SCIP', 'BSAPHS', 'BSPHY-ECO', 'BSPHY-FIN'],
   baby: ['BECED', 'BECEDS'],
   'book-a': ['BSE-ENG'],
   'book-marked': ['ABLIM-LC'],
@@ -20,9 +20,23 @@ const SINGLE: Partial<Record<IconName, string[]>> = {
   code: ['BSCS-ST'],
   cpu: ['BSCS-CSE'],
   database: ['BSIS'],
-  dna: ['BSE-SCIB'],
+  'chart-candlestick': ['BS-AEF'],
+  'chart-line': ['BS-AEL'],
+  'chart-spline': ['BSSTT'],
+  coins: ['AB-ECM'],
+  dna: ['BSE-SCIB', 'BSBIO-MBB'],
+  factory: ['BS-AEI'],
+  gem: ['BSPHY-MS'],
+  'heart-pulse': ['BSBIO-MED', 'BSBIO-MEDS'],
+  leaf: ['BSBIO-SEC'],
+  'paw-print': ['BSABIO'],
+  'person-standing': ['BHBIO', 'BHBIOS'],
+  scan: ['BSPHY-MI'],
+  stethoscope: ['BPMPH', 'BPMPHS'],
+  'test-tubes': ['BSBCH'],
+  wheat: ['BSCHYFSS'],
   'file-chart-column': ['BSMA-BA'],
-  'flask-conical': ['BSE-SCIC'],
+  'flask-conical': ['BSE-SCIC', 'BSCHY', 'BSCHY-BUS'],
   'gamepad-2': ['BSIET-GD'],
   globe: ['AB-ISA', 'AB-ISC', 'AB-ISE', 'AB-ISJ'],
   goal: ['MGT'],
@@ -43,7 +57,7 @@ const SINGLE: Partial<Record<IconName, string[]>> = {
   scale: ['LGL'],
   'scroll-text': ['AB-HIM'],
   'server-cog': ['BSIT', 'BSIT-CBL'],
-  sigma: ['BSE-MAT'],
+  sigma: ['BSE-MAT', 'BSMTH-BAP', 'BSMTH-CAP'],
   speech: ['AB-CAM'],
   sprout: ['AB-DSM'],
   target: ['MKT'],
@@ -57,6 +71,9 @@ const FIRST_DEGREE: Partial<Record<IconName, string[]>> = {
   'book-marked': ['LCS'],
   'book-open': ['LIM'],
   brain: ['PSM'],
+  'chart-candlestick': ['AEF'],
+  coins: ['ECM'],
+  factory: ['AEI'],
   globe: ['ISA', 'ISC', 'ISE', 'ISJ'],
   lightbulb: ['PLM'],
   'map-pinned': ['SEA'],
@@ -79,6 +96,6 @@ export function iconOf(program: string): IconName {
 
 /** All eight colleges, also those animoAPI has no programs of yet. */
 const COLLEGE: Record<string, IconName> = {
-  BAGCED: 'school', CCS: 'monitor', CLA: 'library', COL: 'gavel', COS: 'microscope', GCOE: 'wrench', RVRCOB: 'building-2', SOE: 'trending-up',
+  BAGCED: 'school', CCS: 'monitor', CLA: 'library', COL: 'gavel', COS: 'microscope', GCOE: 'wrench', RVRCOB: 'building-2', CLTSOE: 'trending-up',
 };
 export const collegeIcon = (college: string): IconName => COLLEGE[college] ?? 'graduation-cap';

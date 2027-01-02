@@ -67,7 +67,7 @@ animoAPI answer → normalize → rearrange → place → route → Scene → to
 - A prerequisite printed in the same or a later term is drawn as printed and flagged, never fixed silently.
 - Each course that arrows come from gets its own lane, so arrows of different courses cross but never overlap.
 
-**Every change to the engine is checked on all 1,496 checklists** (`sweep-*.test.ts`): each course in its printed term, no overlapping boxes, no arrow through a box or on top of another.
+**Every change to the engine is checked on all 1,721 checklists** (`sweep-*.test.ts`): each course in its printed term, no overlapping boxes, no arrow through a box or on top of another.
 
 ## Personal versions
 

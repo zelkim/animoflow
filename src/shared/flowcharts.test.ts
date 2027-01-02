@@ -9,6 +9,7 @@ const corrected = JSON.stringify({ ...JSON.parse(official), courses: JSON.parse(
 /** Answers our own server and animoAPI apart. null: no connection. */
 function answer(own: [string, number] | null, animo: [string, number] | null) {
   vi.stubGlobal('fetch', async (url: string) => {
+    if (url.endsWith('/v1/colleges')) return new Response('{}', { status: 404 });
     const [body, status] = (url.startsWith('/api/') ? own : animo) ?? [];
     if (body === undefined) throw new TypeError('Failed to fetch');
     return new Response(body, { status: status ?? 200 });

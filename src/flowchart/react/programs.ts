@@ -1,5 +1,4 @@
 import type { Program } from '@/shared/animoapi';
-import { collegeName } from '@/shared/colleges';
 import { formatIds } from '@/shared/format';
 import { flowchartPath } from '@/shared/navigation';
 
@@ -27,7 +26,7 @@ export function filterPrograms(programs: Program[], query: string, id: string, p
   const colleges = [...new Set(matches.map((p) => p.college))].sort();
   return colleges.map((college) => ({
     college,
-    title: collegeName(college),
+    title: matches.find((p) => p.college === college)?.collegeTitle ?? college,
     programs: matches
       .filter((p) => p.college === college)
       .map((p) => ({ program: p.program, name: p.shortName, ids: `ID ${formatIds(p.batchIds)}`, href: path(p.program, id || (allIds([p])[0] ?? '')) })),
@@ -50,10 +49,12 @@ export interface College {
   legend: { code: string; name: string }[];
 }
 
-/** The programs matching a search, best first: the code itself, codes that start with it, other codes, names. */
+/** The programs matching a search, best first: the code or the whole name itself, codes that start with it, other codes, names. */
 export function searchPrograms(programs: Program[], query: string, id: string, path = flowchartPath): Item[] {
   const wanted = bare(query);
+  const named = new Set(programs.filter((p) => [p.name, p.shortName].some((n) => bare(n) === wanted)).map((p) => p.program));
   const distance = ({ program }: Item) => {
+    if (named.has(program)) return 0;
     const at = bare(program).indexOf(wanted);
     if (at < 0) return 3;
     return at > 0 ? 2 : bare(program) === wanted ? 0 : 1;

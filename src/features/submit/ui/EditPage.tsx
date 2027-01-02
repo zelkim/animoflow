@@ -2,8 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { AppHeader, AppShell, Box, Button, CanvasPage, DataRegion, EmptyState, Field, IconButton, Notice, Select, Skeleton, Stack, Text, Tooltip } from '@/design-system';
 import { layout, type Problem } from '@/flowchart/engine';
 import { FlowCanvas, Overview, ZoomTools, type CanvasControls, CourseEditor } from '@/flowchart/react';
-import { ApiError } from '@/shared/animoapi';
-import { COLLEGES, collegeName } from '@/shared/colleges';
+import { ApiError, getColleges } from '@/shared/animoapi';
+import { collegeChoices } from '@/shared/colleges';
 import { getFlowchart } from '@/shared/flowcharts';
 import { plural } from '@/shared/format';
 import { draftPath, LINKS, sendPath } from '@/shared/navigation';
@@ -161,10 +161,12 @@ interface AboutProps {
   children: React.ReactNode;
 }
 function About({ draft, change, onPick, saved, children }: AboutProps) {
+  // Without the names, the codes still say enough to choose.
+  const colleges = useResource(getColleges, 'colleges').data ?? [];
   return (
     <>
       <Field label="Program name" value={draft.programName} maxLength={200} hint="In full, such as Bachelor of Science in Accountancy" onChange={(programName) => change((d) => ({ ...d, programName }), 'program name')} />
-      <Select label="College" value={draft.college || null} options={COLLEGES.map((c) => ({ value: c, label: collegeName(c) }))} onChange={(college) => change((d) => ({ ...d, college }))} />
+      <Select label="College" value={draft.college || null} options={collegeChoices(colleges)} onChange={(college) => change((d) => ({ ...d, college }))} />
       <Stack gap="none">
         <Text>{describeChanges(draft)}</Text>
         <Text tone="muted">{saved ? 'Saved on this device' : 'Saved on this device once you change something'}</Text>

@@ -1,5 +1,5 @@
 import {
-  Atom, Baby, BookA, BookMarked, BookOpen, Brain, BrainCircuit, Briefcase, Brush, Calculator, CaseSensitive, ChartColumn, Code, Cpu, Database, Dna, FileChartColumn, FlaskConical, Gamepad2, Globe, Goal, GraduationCap, HeartHandshake, Landmark, Laptop, LibraryBig, Lightbulb, LockKeyhole, MapPinned, Megaphone, MessagesSquare, Network, Newspaper, PenLine, Puzzle, Rocket, Scale, ScrollText, ServerCog, Sigma, Speech, Sprout, Target, Trophy, UsersRound, Vote, Workflow, School, Monitor, Library, Gavel, Microscope, Wrench, Building2, TrendingUp,
+  Atom, Baby, BookA, BookMarked, BookOpen, Brain, BrainCircuit, Briefcase, Brush, Calculator, CaseSensitive, ChartColumn, Code, Cpu, Database, Dna, FileChartColumn, FlaskConical, Gamepad2, Globe, Goal, GraduationCap, HeartHandshake, Landmark, Laptop, LibraryBig, Lightbulb, LockKeyhole, MapPinned, Megaphone, MessagesSquare, Network, Newspaper, PenLine, Puzzle, Rocket, Scale, ScrollText, ServerCog, Sigma, Speech, Sprout, Target, Trophy, UsersRound, Vote, Workflow, School, Monitor, Library, Gavel, Microscope, Wrench, Building2, TrendingUp, ChartCandlestick, ChartLine, ChartSpline, Coins, Factory, Gem, HeartPulse, Leaf, PawPrint, PersonStanding, Scan, Stethoscope, TestTubes, Wheat,
 } from 'lucide-react';
 
 /** What a program is about. Which program gets which is in src/features/programs/model/icons.ts. */
@@ -59,4 +59,18 @@ export const SUBJECT_ICONS = {
   wrench: Wrench,
   'building-2': Building2,
   'trending-up': TrendingUp,
+  'chart-candlestick': ChartCandlestick,
+  'chart-line': ChartLine,
+  'chart-spline': ChartSpline,
+  coins: Coins,
+  factory: Factory,
+  gem: Gem,
+  'heart-pulse': HeartPulse,
+  leaf: Leaf,
+  'paw-print': PawPrint,
+  'person-standing': PersonStanding,
+  scan: Scan,
+  stethoscope: Stethoscope,
+  'test-tubes': TestTubes,
+  wheat: Wheat,
 };

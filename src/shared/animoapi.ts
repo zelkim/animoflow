@@ -63,8 +63,11 @@ export async function getPrograms(signal?: AbortSignal): Promise<Program[]> {
   return (await read(await request('/v1/programs', signal), Programs)).items;
 }
 
-export interface CollegeItem { college: string; name: string; shortName: string }
-export const getColleges = async (_signal?: AbortSignal): Promise<CollegeItem[]> => [];
+const Colleges = z.object({ items: z.array(z.object({ college: z.string(), name: z.string(), shortName: z.string() })) });
+/** The names of the colleges. Nice to have: nothing may wait for them or fail without them. */
+export async function getColleges(signal?: AbortSignal): Promise<z.infer<typeof Colleges>['items']> {
+  return (await read(await request('/v1/colleges', signal), Colleges)).items;
+}
 
 /** Something that is not there, in animoAPI's own words if it has any. */
 async function missing(response: Response, otherwise: string): Promise<{ found: false; message: string }> {

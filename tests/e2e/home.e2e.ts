@@ -12,7 +12,7 @@ const home = async (page: Page) => {
 test('[B1] before searching, the page shows colleges and no programs, and fits one screen', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await home(page);
-  await expect(page.getByRole('button', { name: /programs$/ })).toHaveCount(4);
+  await expect(page.getByRole('button', { name: /programs$/ })).toHaveCount(6);
   await expect(page.getByRole('main').getByRole('link', { name: /BS|AB/ })).toHaveCount(0);
   expect(await page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight)).toBeLessThan(80);
 });
@@ -64,7 +64,7 @@ test('[B5] clearing the search brings the colleges back', async ({ page }) => {
   await search(page).fill('bsa');
   await results(page).first().waitFor();
   await search(page).press('Escape');
-  await expect(page.getByRole('button', { name: /programs$/ })).toHaveCount(4);
+  await expect(page.getByRole('button', { name: /programs$/ })).toHaveCount(6);
 });
 
 test('[B6] a double degree can be opened from the row of its first degree, by keyboard', async ({ page }) => {

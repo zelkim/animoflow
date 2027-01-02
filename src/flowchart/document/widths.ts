@@ -12,5 +12,7 @@ export function widthOf(text: string, size: number, bold: boolean): number {
   for (const letter of text) sum += widths.get(letter) ?? 0;
   return (sum * size) / 1000;
 }
+/** Plain English letters and signs, which the font always has. Nearly every text is only these. */
+const PLAIN = /^[ -~]*$/;
 /** Replaces what the font cannot draw. */
-export const printable = (text: string) => [...text.replaceAll(/\s/g, ' ')].map((letter) => (tables.regular.has(letter) ? letter : '?')).join('');
+export const printable = (text: string) => PLAIN.test(text) ? text : [...text.replaceAll(/\s/g, ' ')].map((letter) => (tables.regular.has(letter) ? letter : '?')).join('');
